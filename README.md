@@ -41,7 +41,7 @@ de la carrera cuando documenta una sola, y en la de la universidad cuando cubre 
 |---|---|---|
 | UNCUYO — Lic. en Ciencias de la Computación | **44** | 34/40 obligatorias + optativas |
 | UBA Exactas — Lic. en Ciencias de la Computación | **58** | Completo pero desactualizado |
-| UNER — Bioingeniería | **33** | De archivo (2016–2019) |
+| UNER — Bioingeniería | **18** | De archivo (2016–2019) |
 | UNER — Lic. en Bioinformática | **0** | Solo contenidos mínimos |
 | UM — Bioingeniería | **0** | No publicado |
 
@@ -162,10 +162,18 @@ bajo el 2025.
 
 ### `bioingenieria/` — Bioingeniería
 
-`programas/` — **33 cátedras**, un `.md` por materia, cada uno con sus secciones en orden
-(Descripción, Objetivos, Programa Analítico, Metodología, Bibliografía, Cuerpo Docente).
-Rescatados de la Wayback Machine (snapshots 2016–2019) y fusionados desde 125 fragmentos
-sueltos; los fragmentos originales quedan en `_fragmentos-originales/`.
+`programas/` — **18 cátedras con programa analítico real**, un `.md` por materia, con sus
+secciones en orden (Descripción, Objetivos, Programa Analítico, Metodología, Bibliografía,
+Cuerpo Docente). El programa analítico va de ~2.000 a ~6.400 caracteres, con contenidos
+unidad por unidad y bibliografía con ediciones. Rescatados de la Wayback Machine
+(snapshots 2016–2019) y fusionados desde 125 fragmentos sueltos; los fragmentos originales
+quedan en `_fragmentos-originales/`.
+
+`_fichas-sin-programa/` — **15 cátedras cuyo archivo NO contiene programa analítico.**
+El sitio original solo había publicado una descripción de la materia, y en dos casos
+(`biomateriales-y-biocompatibilidad`, `proyecto-final`) únicamente la lista de docentes.
+`complementos-de-bioingenieria` tiene una sección titulada "Programa Analítico" que en el
+sitio original era un stub vacío que solo repite el título. **No usar como programas.**
 
 `plan-de-estudios/` — planes 2025 y 2008 + correlatividades.
 `_departamentos/` — 8 páginas institucionales de departamento (no son programas).
