@@ -95,7 +95,8 @@ archivos son **43 materias únicas**: muchas se repetían entre años y ordenanz
   Actividades Físicas Saludables. Se buscaron en los otros cinco shares de la facultad
   (629 PDFs) sin resultado.
 
-`_versiones-anteriores/` guarda los 47 duplicados de años previos.
+Los 47 duplicados de años previos fueron descartados; `programas/` tiene una sola versión
+por materia, la más reciente.
 
 **Renombres a tener en cuenta:** *Sistemas Inteligentes I/II* se publican como
 *Inteligencia Artificial I/II*; *Ingeniería del Software* como *Ingeniería de/en Software*;
