@@ -25,9 +25,12 @@ UNER/               bioinformatica · bioingenieria
 ```
 
 **No hay carpetas por año.** Cuando una materia tenía programa en 2024, 2025 y 2026, se
-conservó **el más reciente** en `programas/`; las versiones viejas quedaron en
-`_versiones-anteriores/` (no se borró nada). Los nombres de archivo están normalizados
-(`sistemas-operativos.pdf`), no con el nombre original del share.
+conservó **el más reciente** y se descartaron las versiones viejas. Los nombres de archivo
+están normalizados (`sistemas-operativos.pdf`), no con el nombre original del share.
+
+En `programas/` hay **solo programas analíticos reales**: cada archivo tiene contenidos y
+bibliografía. Fichas descriptivas, listas de docentes y páginas institucionales fueron
+eliminadas, no archivadas.
 
 En Stanford y MIT la "carrera" es el programa de maestría, y los syllabi de cada uno
 viven dentro de su carpeta (`syllabi/`, `ocw-syllabi/`). El `INDEX.md` está en la carpeta
@@ -166,17 +169,14 @@ bajo el 2025.
 secciones en orden (Descripción, Objetivos, Programa Analítico, Metodología, Bibliografía,
 Cuerpo Docente). El programa analítico va de ~2.000 a ~6.400 caracteres, con contenidos
 unidad por unidad y bibliografía con ediciones. Rescatados de la Wayback Machine
-(snapshots 2016–2019) y fusionados desde 125 fragmentos sueltos; los fragmentos originales
-quedan en `_fragmentos-originales/`.
-
-`_fichas-sin-programa/` — **15 cátedras cuyo archivo NO contiene programa analítico.**
-El sitio original solo había publicado una descripción de la materia, y en dos casos
-(`biomateriales-y-biocompatibilidad`, `proyecto-final`) únicamente la lista de docentes.
-`complementos-de-bioingenieria` tiene una sección titulada "Programa Analítico" que en el
-sitio original era un stub vacío que solo repite el título. **No usar como programas.**
+(snapshots 2016–2019) y fusionados desde fragmentos sueltos del sitio original.
 
 `plan-de-estudios/` — planes 2025 y 2008 + correlatividades.
-`_departamentos/` — 8 páginas institucionales de departamento (no son programas).
+
+De las 33 cátedras que el archivo tenía, **15 fueron descartadas por no contener programa
+analítico**: el sitio solo había publicado una descripción de la materia y, en dos casos,
+únicamente la lista de docentes. Si se necesitan, se reconstruyen desde la Wayback Machine
+sobre `ingenieria.uner.edu.ar/academica/catedras/` (el sitio vivo está caído, 404).
 
 **Advertencia:** estos programas son de **Bioingeniería**, no de Bioinformática, y son de
 2016–2019. Mapearlos a materias de Bioinformática es inferencia: las fuentes nunca dicen a
