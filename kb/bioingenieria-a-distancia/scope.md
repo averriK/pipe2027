@@ -1,0 +1,37 @@
+# Scope and criteria
+
+## Purpose
+
+| Item | Statement of the request |
+|---|---|
+| Plan | A remote study program of online courses that belong to undergraduate or graduate degrees. |
+| Setting | Computer science is studied locally; the remote courses are taken during that degree. |
+| Target | After the computer science degree, a robust background in the hard subjects of an undergraduate biomedical engineering degree. The courses contribute to a master's or an undergraduate degree in biomedical engineering, biotechnology or bioinformatics. |
+| Institutions | Harvard, MIT, Stanford, UT, Johns Hopkins, or other prestigious universities that offer distance courses at the same level as their in-person courses. |
+| Credit | The courses grant credits. Some credits are used toward an undergraduate degree and a doctorate. |
+| Travel | A requirement to travel to sit exams is not an impediment. |
+
+## What the pre-research identifies
+
+- Universities, courses and costs.
+- Syllabi of the key subjects: anatomy, physiology, histopathology, biology and the other subjects that are basal to a bioengineering degree.
+- A university that meets most of the requirements.
+
+## Failure criteria
+
+| Criterion | A course fails when |
+|---|---|
+| Content | it is lightweight, without the content of a degree course. |
+| Duration | it has a short duration. |
+| Institution | it does not belong to a prestigious university. |
+
+## Base subject list
+
+The request names anatomy, physiology, histopathology and biology, and delegates the remaining basal subjects. The pre-research uses the list below; the reference curriculum of the undergraduate biomedical engineering degree confirms or corrects it.
+
+| Group | Subjects |
+|---|---|
+| Life sciences | General biology; cell and molecular biology; biochemistry; genetics; organic chemistry. |
+| Biomedical sciences | Human anatomy; human physiology; histology; pathology and histopathology; biostatistics. |
+| Biomedical engineering | Biomechanics; biomaterials; biomedical instrumentation; biomedical signals and imaging; transport phenomena; quantitative or systems physiology. |
+| Bioinformatics and biotechnology | Bioinformatics and genomics; computational and systems biology; biotechnology and genetic engineering. |

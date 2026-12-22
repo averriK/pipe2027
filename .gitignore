@@ -1,2 +1,11 @@
 .DS_Store
 *.tmp
+
+# Rendered output; `ngr render` regenerates it from the masters
+html/
+
+# Skill copies the front door brings into this repository, and their receipts
+.claude/skills/
+.claude/agents-skills.json
+.agents/skills/
+.agents/agents-skills.json

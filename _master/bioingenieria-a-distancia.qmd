@@ -1,0 +1,6 @@
+---
+title: "Remote Study Plan: Biomedical Engineering Foundation for a Computer Science Student"
+lang: en
+---
+
+{{< include /kb/bioingenieria-a-distancia/scope.md >}}
