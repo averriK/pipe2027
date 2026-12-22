@@ -4,3 +4,33 @@ lang: en
 ---
 
 {{< include /kb/A1/scope.md >}}
+
+{{< include /kb/A1/jhu.md >}}
+
+{{< include /kb/A1/harvard.md >}}
+
+{{< include /kb/A1/stanford.md >}}
+
+{{< include /kb/A1/utexas.md >}}
+
+{{< include /kb/A1/columbia.md >}}
+
+{{< include /kb/A1/purdue.md >}}
+
+{{< include /kb/A1/uiuc.md >}}
+
+{{< include /kb/A1/usc.md >}}
+
+{{< include /kb/A1/case.md >}}
+
+{{< include /kb/A1/umd.md >}}
+
+{{< include /kb/A1/uw.md >}}
+
+{{< include /kb/A1/nyu.md >}}
+
+{{< include /kb/A1/northeastern.md >}}
+
+{{< include /kb/A1/brandeis.md >}}
+
+{{< include /kb/A1/out.md >}}

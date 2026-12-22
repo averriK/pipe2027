@@ -17,6 +17,25 @@
 - Syllabi of the key subjects: anatomy, physiology, histopathology, biology and the other subjects that are basal to a bioengineering degree.
 - A university that meets most of the requirements.
 
+## What is sought
+
+| Item | Statement of the request |
+|---|---|
+| Programs | Tracks, master's degrees, and graduate and postgraduate courses with credit, that can be taken at a distance. |
+| Test | Whether a course is a serious course or a course of the Coursera type. |
+| Cost | Not required. A ficha is complete without it. |
+
+## Class of a route
+
+Each university ficha classes its routes by the facts the university states.
+
+| Class | Facts |
+|---|---|
+| Degree | A degree of the university that can be completed at a distance, with admission to the degree. |
+| Degree credit | The university gives credit for the course without admission to a degree, and states that the credit can count toward one of its degrees. |
+| Credit, no degree use stated | The university gives credit for the course, and the pages read do not state that it counts toward one of its degrees. |
+| No credit | A certificate of completion, continuing-education units or an open online course, without credit of the university. |
+
 ## Failure criteria
 
 | Criterion | A course fails when |
