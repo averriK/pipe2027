@@ -3,4 +3,4 @@ title: "Remote Study Plan: Biomedical Engineering Foundation for a Computer Scie
 lang: en
 ---
 
-{{< include /kb/bioingenieria-a-distancia/scope.md >}}
+{{< include /kb/A1/scope.md >}}

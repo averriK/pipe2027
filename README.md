@@ -20,9 +20,12 @@ los prompts y los documentos compilados quedan en `md/`, y sus bibliografías en
 
 ## Temas
 
-| Tema | Master | Salida |
-|---|---|---|
-| `bioingenieria-a-distancia` | `_master/bioingenieria-a-distancia.qmd` | `html/bioingenieria-a-distancia/index.html` |
+Cada tema lleva un código corto (`A1`, `A2`, ...), que es su nombre en
+`_master/`, `kb/`, `html/` y el manifiesto. Esta tabla dice qué es cada uno.
+
+| Tema | Documento | Master | Salida |
+|---|---|---|---|
+| `A1` | Remote Study Plan: Biomedical Engineering Foundation for a Computer Science Student | `_master/A1.qmd` | `html/A1/index.html` |
 
 ## Renderizar
 

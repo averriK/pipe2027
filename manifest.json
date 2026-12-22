@@ -2,11 +2,11 @@
   "schemaVersion": 2,
   "artifacts": [
     {
-      "alias": "bioingenieria-a-distancia",
+      "alias": "A1",
       "kind": "quarto",
-      "renderSource": "_master/bioingenieria-a-distancia.qmd",
+      "renderSource": "_master/A1.qmd",
       "profile": "html",
-      "path": "html/bioingenieria-a-distancia",
+      "path": "html/A1",
       "required": true,
       "siteSlug": null,
       "domain": null
