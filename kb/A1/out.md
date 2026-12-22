@@ -119,3 +119,81 @@ Universities whose pages show no online route in biomedical engineering, or a ro
 | B55 | Pennsylvania, Take a Course | https://online.engineering.upenn.edu/lifelong-learning/take-a-course/ |
 | B56 | Florida, UF EDGE, Non-Degree Seeking | https://ufedge.ufl.edu/online-graduate-programs/non-degree-seeking/ |
 | B62 | Texas A&M, Biomedical Engineering graduate admissions FAQ | https://engineering.tamu.edu/biomedical/admissions-and-aid/graduate-admissions/frequently-asked-questions.html |
+
+## Bioinformatics and biotechnology at other universities of the United States
+
+The universities with an online master's or per-course route in these fields have their own fichas (New York University, Northeastern, Brandeis, Illinois, Washington). These are out:
+
+| University and route | Result | Text of the page | Source |
+|---|---|---|---|
+| Maryland, MS in Bioinformatics and Computational Biology | Taught on campus | "The program features instructional delivery through face-to-face instruction at the UMD College Park campus, mostly in the evenings." | F50 |
+| Maryland, online variant of the same master's | Closed | "this program is Not currently accepting applications." | F52 |
+| Georgia Institute of Technology, MS in Bioinformatics | The catalog entry names no online or distance delivery; the program includes a full-time internship | "A full-time summer internship in a corporate or academic bioinformatics group is an essential part of the curriculum." | F36 |
+| Boston University | Its list of online degrees and certificates has no program of bioinformatics or biotechnology | | F40 |
+| Pennsylvania, Master of Biotechnology | Campus program | "Penn Engineering Master's Philadelphia Campus students may not take courses listed with an Online Campus." | F42 |
+| Brandeis Online, microcredentials | No credit | "Brandeis Online microcredentials are non-credit-bearing, which means they do not apply toward for-credit degree programs." | F9 |
+| New York University, Tandon Bridge | No credit | "the non-credit NYU Tandon Bridge certificate program" | F12 |
+
+| Key | Page | URL |
+|---|---|---|
+| F9 | Brandeis Online, Microcredentials FAQ | https://www.brandeis.edu/online/academics/microcredentials/faq.html |
+| F12 | NYU Tandon, Bioinformatics Master's Degree, Online | https://engineering.nyu.edu/academics/programs/bioinformatics-ms-online |
+| F36 | Georgia Tech Catalog, Master of Science in Bioinformatics | https://catalog.gatech.edu/programs/bioinformatics-ms/ |
+| F40 | Boston University, Online Degrees & Certificates | https://www.bu.edu/online/degrees-certificates/ |
+| F42 | Pennsylvania, University Catalog, Biotechnology, MBIOT | https://catalog.upenn.edu/graduate/programs/biotechnology-mbiot/ |
+| F50 | Maryland, Bioinformatics and Computational Biology, Master of Science | https://cmns.umd.edu/graduate/science-academy/bioinformatics-and-computational-biology-master-science |
+| F52 | Maryland, Graduate Catalog, Bioinformatics and Computational Biology (online) | https://academiccatalog.umd.edu/graduate/programs/bioinformatics-and-computational-biology-online-sabo/ |
+
+## Undergraduate life sciences at other universities of the United States
+
+The universities with online credit courses of life sciences open without admission to a degree have their own fichas (UCLA, Berkeley, UC San Diego, Oregon State, Florida, Arizona State, Pennsylvania, Columbia). These are out, or could not be read at course level:
+
+| University and route | Result | Text of the page | Source |
+|---|---|---|---|
+| Columbia, School of Professional Studies, Postbaccalaureate Studies | On campus; first degree required | "Bachelor's degree or its equivalent from an accredited American or foreign university required" | L124 |
+| UC Berkeley Extension, Concurrent Enrollment | Courses of the campus, in person | "provides an opportunity to enroll in UC Berkeley campus courses on a space-available basis without formal admission to the University" | L9 |
+| UCLA Extension, Concurrent | Courses of the campus, in the daytime | "Regular session daytime courses at UCLA. Application and UCLA Extension registration required." | L38 |
+| Northwestern, School of Professional Studies, pre-health programs | Evening classes with weekend laboratories | "classes in these programs are primarily offered in the evening, with some labs held during weekends" | L132 |
+| Northwestern, School of Professional Studies, student-at-large | A statement that online courses are open; the course list could not be read | "Online courses can be taken by admitted bachelor's degree students or by students-at-large." | L131 |
+| Washington University in St. Louis, Continuing & Professional Studies | Non-degree admission exists; the modality of each course was not read | "Students enrolling as non-degree-seeking are limited to taking CAPS courses only." | L135 |
+| University of Arizona, Arizona Online | Non-degree admission to individual courses; no course was read | "The University of Arizona offers undergraduate and graduate-level courses for non-degree-seeking students." | L137 |
+
+| Key | Page | URL |
+|---|---|---|
+| L9 | UC Berkeley Extension, Concurrent Enrollment | https://extension.berkeley.edu/static/studentservices/concurrent/ |
+| L38 | UCLA Extension, Course Formats | https://www.uclaextension.edu/course/formats |
+| L124 | Columbia, School of Professional Studies, Postbaccalaureate Studies | https://sps.columbia.edu/academics/postbaccalaureate-studies |
+| L131 | Northwestern, School of Professional Studies, Online Programs | https://sps.northwestern.edu/main/online-programs.html |
+| L132 | Northwestern, Premedicine and Professional Health Careers | https://sps.northwestern.edu/premedicine-prohealth/ |
+| L135 | Washington University in St. Louis, Continuing & Professional Studies, Bulletin | https://bulletin.wustl.edu/undergrad/caps/ |
+| L137 | University of Arizona Online, Individual Courses | https://online.arizona.edu/programs/individual-courses |
+
+## Universities outside the United States
+
+The universities with a route to credit at a distance have their own fichas (Universitat Oberta de Catalunya, Queen's, Edinburgh, The Open University). These are out, or give only a short award:
+
+| University and route | Result | Text of the page | Source |
+|---|---|---|---|
+| University of Toronto, School of Continuing Studies, online physiology course | No degree credit | "This course cannot be applied towards any university's undergraduate bachelor degree, or any degree at the University of Toronto." | N42 |
+| McGill, School of Continuing Studies, special students | Only courses of that school | "does not extend to courses offered by other McGill faculties, schools, or departments." | N44 |
+| KU Leuven, credit contract | Closed to a person outside the European Economic Area who does not live in Belgium | "Non-EEA citizens residing in Belgium, when the intended study period is covered by the period of one's legal residence" | N56 |
+| ETH Zurich, auditors | No examinations and no credit | "is not entitled to acquire ECTS credit points" | N59 |
+| University of Oxford, Lifelong Learning short online courses | Credit points; courses of ten weeks at beginners' level in the record read | "All those enrolled on an online course are registered for credit and will be awarded CATS points" | N35 |
+| University of Cambridge, Professional and Continuing Education | Open online undergraduate certificates of 60 credits; a short award, with no single module of the base list read | | N32 |
+| University of Manchester, units of continuing professional development | Credit toward an award; the units of genomic medicine read are mostly face to face | "Most of our CPD course units confer credits that can be used to progress towards a postgraduate or undergraduate award" | N37 |
+| EPFL, Certificate of Open Studies | Online classes with examinations in person at a test centre, 10 to 29 ECTS; the subject areas were not read | "open to anyone, with no prerequisite university degree" | N58 |
+| Athabasca University | Online course of human anatomy and physiology with invigilated examinations; a distance university outside the starting list | "Individualized study online and Paced study" | N66 |
+
+The sites of the University of London, the London School of Hygiene & Tropical Medicine, University College London, Melbourne, Monash, TU Delft (contract education), UNIR and the distance pages of the University of British Columbia could not be read.
+
+| Key | Page | URL |
+|---|---|---|
+| N32 | University of Cambridge, Professional and Continuing Education, Undergraduate courses | https://www.pace.cam.ac.uk/course-type/undergraduate-courses |
+| N35 | Oxford Lifelong Learning, The Biology of Viral Infections | https://lifelong-learning.ox.ac.uk/courses/the-biology-of-viral-infections-o26p746biz/ |
+| N37 | University of Manchester, How our CPD courses work | https://www.bmh.manchester.ac.uk/study/cpd/about/ |
+| N42 | University of Toronto, SCS2159 Online Human Physiology Course | https://physiology.utoronto.ca/scs2159-online-human-physiology-course |
+| N44 | McGill, School of Continuing Studies, Special Students | https://www.mcgill.ca/continuingstudies/scs-future-students/special-students |
+| N56 | KU Leuven, Application instructions for a credit contract | https://www.kuleuven.be/english/apply/application-instructions/instructionscredit |
+| N58 | EPFL, Certifications and Credentials | https://www.epfl.ch/education/continuing-education/certifications/ |
+| N59 | ETH Zurich, information sheet for auditors | https://ethz.ch/content/dam/ethz/main/education/non-degree/hoerer/merkblaetter/en/information-sheet-auditors-non-eth-members.pdf |
+| N66 | Athabasca University, BIOL 235 Human Anatomy and Physiology | https://www.athabascau.ca/syllabi/biol/biol235.html |

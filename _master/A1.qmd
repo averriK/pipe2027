@@ -5,6 +5,10 @@ lang: en
 
 {{< include /kb/A1/scope.md >}}
 
+{{< include /kb/A1/options.md >}}
+
+{{< include /kb/A1/core.md >}}
+
 {{< include /kb/A1/jhu.md >}}
 
 {{< include /kb/A1/harvard.md >}}
@@ -32,5 +36,27 @@ lang: en
 {{< include /kb/A1/northeastern.md >}}
 
 {{< include /kb/A1/brandeis.md >}}
+
+{{< include /kb/A1/ucla.md >}}
+
+{{< include /kb/A1/berkeley.md >}}
+
+{{< include /kb/A1/ucsd.md >}}
+
+{{< include /kb/A1/oregonstate.md >}}
+
+{{< include /kb/A1/uf.md >}}
+
+{{< include /kb/A1/asu.md >}}
+
+{{< include /kb/A1/penn.md >}}
+
+{{< include /kb/A1/uoc.md >}}
+
+{{< include /kb/A1/queens.md >}}
+
+{{< include /kb/A1/edinburgh.md >}}
+
+{{< include /kb/A1/ou.md >}}
 
 {{< include /kb/A1/out.md >}}

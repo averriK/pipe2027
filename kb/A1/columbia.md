@@ -8,6 +8,7 @@ Read: pages of the Columbia Engineering Bulletin (Columbia Video Network; Biomed
 |---|---|---|---|---|---|
 | Nondegree courses of Columbia Video Network (CVN) | Fu Foundation School of Engineering and Applied Science | Graduate | Online | No; first degree in engineering, mathematics or a related field; six credits at most | Degree credit |
 | M.S. in Biomedical Engineering through CVN, 30 credits | Fu Foundation School of Engineering and Applied Science | Master's | Online | Yes | Degree |
+| Online Prerequisites for Entry to Nursing (OPEN) | School of Nursing | Undergraduate, introductory | Remote online, courses of 10 weeks | No; admission to the program | Credit, no degree use stated |
 
 ## Evidence
 
@@ -21,6 +22,8 @@ Read: pages of the Columbia Engineering Bulletin (Columbia Video Network; Biomed
 | Nondegree credit enters the master's | "Up to six credits earned as a nondegree student may be applied toward the M.S. course requirements." | B1 |
 | The master's is online coursework | "The M.S. is a coursework-based master's, which requires 30 credits of online coursework." | B1 |
 | Nondegree application | "The application requires a minimum cumulative undergraduate GPA of 3.0, a resume/CV, a 250-word personal/professional statement, and unofficial transcripts from every university attended." | B1 |
+| The nursing prerequisites are a closed online program | "The OPEN Program is a remote online non-degree program. Students in the OPEN program can only enroll in Columbia Nursing OPEN courses." | L126 |
+| Workload of a nursing prerequisite | "12-14 hours per week" | L129 |
 
 ## Courses on the base list
 
@@ -36,6 +39,8 @@ Entries of the Bulletin of the Department of Biomedical Engineering, graduate le
 | Biomedical instrumentation | BMEE E4740 Bioinstrumentation |
 | Biomedical signals and imaging | BMEN E4410 Principles of Ultrasound in Medicine; BMEN E4420 Signal Modeling; BMEN E4430 Principles of Magnetic Resonance Imaging |
 | Transport phenomena | BMCH E4500 Biological Transport and Rate Processes |
+
+Courses of the OPEN program of the School of Nursing, undergraduate level, with online laboratory (source L126): NURS4105N Human Anatomy & Physiology I with Lab (4 credits); NURS4106N Human Anatomy & Physiology II with Lab (4); NURS4110N Microbiology with Lab (4); NURS4112N Biostatistics (3).
 
 Content of one course, as the Bulletin describes it:
 
@@ -60,3 +65,5 @@ Content of one course, as the Bulletin describes it:
 | B1 | Engineering Bulletin, Columbia Video Network | https://bulletin.columbia.edu/columbia-engineering/graduate-studies/columbia-video-network/ |
 | B4 | Engineering Bulletin, Graduate Tuition, Fees, and Payments | https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-tuition-fees-payments/ |
 | B6 | Engineering Bulletin, Biomedical Engineering, department and courses | https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/ |
+| L126 | School of Nursing, Online Prerequisites for Entry to Nursing (OPEN) | https://www.nursing.columbia.edu/academics/academic-programs/online-prerequisites-entry-nursing |
+| L129 | School of Nursing, FAQ of the OPEN Program | https://www.nursing.columbia.edu/academics/academic-programs/online-prerequisites-entry-nursing/faq-open-program |

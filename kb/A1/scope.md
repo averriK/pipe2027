@@ -32,7 +32,7 @@ Each university ficha classes its routes by the facts the university states.
 | Class | Facts |
 |---|---|
 | Degree | A degree of the university that can be completed at a distance, with admission to the degree. |
-| Degree credit | The university gives credit for the course without admission to a degree, and states that the credit can count toward one of its degrees. |
+| Degree credit | The university gives credit for the course without admission to a degree, and states that the credit can count toward one of its degrees or that the course is the course taught to its degree students. |
 | Credit, no degree use stated | The university gives credit for the course, and the pages read do not state that it counts toward one of its degrees. |
 | No credit | A certificate of completion, continuing-education units or an open online course, without credit of the university. |
 
