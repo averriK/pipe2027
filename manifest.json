@@ -10,6 +10,16 @@
       "required": true,
       "siteSlug": null,
       "domain": null
+    },
+    {
+      "alias": "book",
+      "kind": "quarto",
+      "renderSource": "_master/book.en.qmd",
+      "profile": "book",
+      "path": "html/book.en",
+      "required": true,
+      "siteSlug": null,
+      "domain": null
     }
   ],
   "scaffolds": {

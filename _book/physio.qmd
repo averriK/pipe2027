@@ -1,0 +1,25 @@
+# Physiology
+
+## Courses {#sec-physio-courses}
+
+{{< include /_chapters/physio.courses.md >}}
+
+## Credit {#sec-physio-credit}
+
+{{< include /_chapters/physio.credit.md >}}
+
+## Enrollment {#sec-physio-enrollment}
+
+{{< include /_chapters/physio.enrollment.md >}}
+
+## Syllabus {#sec-physio-syllabus}
+
+{{< include /_chapters/physio.syllabus.md >}}
+
+## Bibliography {#sec-physio-bibliography}
+
+{{< include /_chapters/physio.bibliography.md >}}
+
+## Gaps {#sec-physio-gaps}
+
+{{< include /_chapters/physio.gaps.md >}}

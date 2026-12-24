@@ -4,6 +4,9 @@
 # Rendered output; `ngr render` regenerates it from the masters
 html/
 
+# Copies of the source pages the book cites; the task state cites path and SHA-256
+evidence/
+
 # Skill copies the front door brings into this repository, and their receipts
 .claude/skills/
 .claude/agents-skills.json
