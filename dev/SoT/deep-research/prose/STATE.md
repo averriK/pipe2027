@@ -20,7 +20,7 @@ Escribir, en inglés y en prosa profesional, borradores de secciones del capítu
 NEXT-CLOSED {"evidence":"La corrida wf_2af95ae0-0c1 devolvió el 2026-12-23 la sección de ingeniería biomédica; el coordinador la guardó en esta carpeta el 2026-12-24 (commit 1c4ce1f). El texto quedó superado: usa 69 de los 140 códigos de curso y el plan aprobado el 2026-12-24 organiza el libro por materia","id":"run-stage"}
 
 ## Effects
-- Resultado guardado por el coordinador en esta carpeta el 2026-12-24: `wf_2af95ae0-0c1.json` (borrador, texto cotejado y cambios).
+- Resultado de la corrida: `wf_2af95ae0-0c1.json` (borrador, texto cotejado y cambios). Está en esta carpeta en el commit `1c4ce1f` y fuera del árbol desde el 2026-12-24, con la lista que aprobó el owner; el estado del coordinador trae su SHA-256.
 
 ## Blocker
 none

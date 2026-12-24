@@ -22,7 +22,7 @@ Investigación con fuentes auditadas para el segundo capítulo del libro, el de 
 NEXT-CLOSED {"evidence":"La corrida wf_523ba034-767 terminó completa el 2026-12-23 (15 agentes, sin fallos); el coordinador guardó su resultado en esta carpeta el 2026-12-24 (commit 1c4ce1f)","id":"run-stage"}
 
 ## Effects
-- Resultado guardado por el coordinador en esta carpeta el 2026-12-24: `wf_523ba034-767.json` (seis planes de grado con 246 líneas, 110 hechos de formatos, 102 de campos y 95 entradas de BibLaTeX).
+- Resultado de la corrida: `wf_523ba034-767.json` (seis planes de grado con 246 líneas, 110 hechos de formatos, 102 de campos y 95 entradas de BibLaTeX). Está en esta carpeta en el commit `1c4ce1f` y fuera del árbol desde el 2026-12-24, con la lista que aprobó el owner; el estado del coordinador trae su SHA-256.
 
 ## Blocker
 none
