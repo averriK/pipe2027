@@ -18,14 +18,16 @@ Investigación con fuentes auditadas para el primer capítulo del libro, el de l
 ## Evidence and no-repeat
 - `kb/A1/` tiene 29 fichas en el commit `13f611a`: 25 de universidades, `options.md`, `core.md`, `out.md` y `scope.md`.
 
+NEXT-CLOSED {"evidence":"Las corridas wf_879791a8-e13 y wf_78ba4fc8-dbe terminaron el 2026-12-23 cortadas por el límite de uso, y la auditoría wf_0b176086-b3e fue detenida por orden del owner; el coordinador guardó sus resultados en esta carpeta el 2026-12-24 (commit 1c4ce1f). No se relanzan: el plan aprobado el 2026-12-24 no pide más investigación de planes","id":"run-stage"}
+
 ## Effects
-- Ninguno todavía.
+- Resultados guardados por el coordinador en esta carpeta el 2026-12-24: `wf_879791a8-e13.json`, `wf_78ba4fc8-dbe.json`, `wf_0b176086-b3e.rows.jsonl`, `wf_0b176086-b3e.verdicts.json` y `subjects.md`.
 
 ## Blocker
 none
 
 ## Next
-NEXT-ID {"action":"Ejecutar la etapa que indica el mensaje de lanzamiento del workflow y devolver su salida con el esquema pedido","id":"run-stage"}
+none
 
 ## Status
-ACTIVE
+DONE

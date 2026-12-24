@@ -19,14 +19,16 @@ Investigación con fuentes auditadas para el segundo capítulo del libro, el de 
 ## Evidence and no-repeat
 - `kb/A1/` tiene 29 fichas en el commit `13f611a`.
 
+NEXT-CLOSED {"evidence":"La corrida wf_523ba034-767 terminó completa el 2026-12-23 (15 agentes, sin fallos); el coordinador guardó su resultado en esta carpeta el 2026-12-24 (commit 1c4ce1f)","id":"run-stage"}
+
 ## Effects
-- Ninguno todavía.
+- Resultado guardado por el coordinador en esta carpeta el 2026-12-24: `wf_523ba034-767.json` (seis planes de grado con 246 líneas, 110 hechos de formatos, 102 de campos y 95 entradas de BibLaTeX).
 
 ## Blocker
 none
 
 ## Next
-NEXT-ID {"action":"Ejecutar la etapa que indica el mensaje de lanzamiento del workflow y devolver su salida con el esquema pedido","id":"run-stage"}
+none
 
 ## Status
-ACTIVE
+DONE

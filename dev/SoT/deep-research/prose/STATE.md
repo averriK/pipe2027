@@ -17,14 +17,16 @@ Escribir, en inglés y en prosa profesional, borradores de secciones del capítu
 ## Evidence and no-repeat
 - Las filas auditadas de planes de estudio salen de la corrida `wf_879791a8-e13` del 2026-12-23.
 
+NEXT-CLOSED {"evidence":"La corrida wf_2af95ae0-0c1 devolvió el 2026-12-23 la sección de ingeniería biomédica; el coordinador la guardó en esta carpeta el 2026-12-24 (commit 1c4ce1f). El texto quedó superado: usa 69 de los 140 códigos de curso y el plan aprobado el 2026-12-24 organiza el libro por materia","id":"run-stage"}
+
 ## Effects
-- Ninguno todavía.
+- Resultado guardado por el coordinador en esta carpeta el 2026-12-24: `wf_2af95ae0-0c1.json` (borrador, texto cotejado y cambios).
 
 ## Blocker
 none
 
 ## Next
-NEXT-ID {"action":"Ejecutar la etapa que indica el mensaje de lanzamiento del workflow y devolver su salida con el esquema pedido","id":"run-stage"}
+none
 
 ## Status
-ACTIVE
+DONE
