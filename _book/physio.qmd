@@ -19,7 +19,3 @@
 ## Bibliography {#sec-physio-bibliography}
 
 {{< include /_chapters/physio.bibliography.md >}}
-
-## Gaps {#sec-physio-gaps}
-
-{{< include /_chapters/physio.gaps.md >}}
