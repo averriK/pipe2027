@@ -1,0 +1,2206 @@
+# Subject index, first cut by title keywords
+
+## Programming and computing (28 universities, 58 rows)
+
+- Harvard University:  Mathematics & Computer Science** (2 half courses)
+- Johns Hopkins University:  One elective from computer science
+- Johns Hopkins University: AS.410.634 Practical Computer Concepts for Bioinformatics
+- Johns Hopkins University: AS.410.712 Advanced Practical Computer Concepts for Bioinformatics
+- Johns Hopkins University: EN.500.112 Gateway Computing: JAVA
+- Johns Hopkins University: EN.500.113 Gateway Computing: Python (3)
+- Massachusetts Institute of Technology: 6.100A Introduction to Computer Science Programming in Python (6)
+- Northeastern University: BINF 6200 Bioinformatics Programming (4)
+- Northeastern University: CS 5010 Programming Design Paradigm
+- Northeastern University: CS 5340 Computer/Human Interaction (4)
+- Northeastern University (College of Professional Studies): ITC 1000 Computer Applications (3)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:198:111 Introduction to Computer Science ((4))
+- Stanford University: CS 106A Programming Methodology (3-5 Units)
+- Stanford University: CS 106B Programming Abstractions (3-5 Units)
+- The University of Edinburgh: IBMS08013 Database and Software Technology 2 (20 credits)
+- The University of Texas at Austin: BME 303 Introduction to Computing (3)
+- The University of Texas at Austin: I 304 Programming for Informatics (3)
+- Universidad Autónoma de Barcelona: 101909 Bioinformática (6)
+- Universidad Autónoma de Madrid:  Bioinformática y Biología Molecular de Sistemas (6 ECTS)
+- Universidad Autónoma de Madrid:  Herramientas de Programación en Bioquímica y Biología Molecular (6 ECTS)
+- Universidad Complutense de Madrid: 803477 BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Complutense de Madrid: 803478 LABORATORIO INTEGRADO DE BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Fundamentos de Computación y Redes (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Introducción a la Bioinformática (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Fundamentos de Programación (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioinformática 1 (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioinformática 2 (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Programación Orientada a Objetos (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioinformática 3 (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Taller de Bioinformática (4 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Inmunoinformática (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Gestión de Proyectos de Bioinformática (4 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Ingeniería del Software (7 CRED)
+- Universidad Nacional de Quilmes:  Informática (6)
+- Universidad Nacional de Quilmes:  Bioinformática (12)
+- Universidad Nacional del Litoral:  Bioinformática
+- Universidad Nacional del Litoral:  Requisitos: inglés e informática
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: AP3 Applied Programming III (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: HPC High Performance Computing (6 ECTS)
+- Universidad Politécnica de Madrid: 20504114 Fundamentos de Programación (6)
+- Universidad Politécnica de Madrid: 20504312 Bioinformática (6)
+- Universidad Politécnica de Madrid: 20504417 Programación para Bioinformática (5)
+- Universidad Pompeu Fabra:  Bioinformática/Bioinformatics (6)
+- Universidad de Buenos Aires: 38. Elementos de Bioinformática y Biología Computacional (49 horas)
+- Universidad de Cantabria:  Bioinformática y Análisis de Datos Ómicos (6)
+- Universidad de Santiago de Compostela:  Bioinformática (6)
+- Universidad de Santiago de Compostela:  Análisis genómico y bioinformática (6 ECTS)
+- Universitat Autònoma de Barcelona: 100948 Bioinformática (3)
+- Universitat Internacional de Catalunya:  Introducción a la Bioinformática (6)
+- Universitat Oberta de Catalunya:  Bioinformática (6)
+- Universitat Oberta de Catalunya:  Programación avanzada (6)
+- Universitat Politècnica de Catalunya:  Programming and Problem Solving in Bioengineering (6)
+- University of California San Diego: CSE 11 and CSE 12 and CSE 21* Computer Science
+- University of California San Diego: MAE 08 MATLAB Programming for Engineering Analysis ((4))
+- University of Florida: CGN 2328 or EML 2023 Technical Drawing and Visualization or Computer Aided Graphics and Design (3)
+- University of Florida: COP 2271 & 2271L Computer Programming for Engineers and Computer Programming for Engineers Laboratory
+- University of Florida: COP 2273 Python Programming for Engineers
+- University of Washington: HIHIM 420 Healthcare Computer Systems and Electronic Health Records ((5))
+
+## Elective groups (28 universities, 78 rows)
+
+- Harvard University:  Approved Elective (1 course)
+- Harvard University (Harvard Extension School):  Genetown applied active learning elective
+- Harvard University (Harvard Extension School):  business cross-train elective
+- Harvard University (Harvard Extension School):  cross-train elective (4-credit)
+- Johns Hopkins University:  BME CORE ELECTIVES (12)
+- Johns Hopkins University:  FREE ELECTIVES
+- Johns Hopkins University:  One elective from computer science
+- Johns Hopkins University:  One elective from biotechnology
+- Johns Hopkins University:  General Elective (3 - 4)
+- Johns Hopkins University:  Elective Courses (at least 30 quarter credits)
+- Johns Hopkins University:  Electives (Concentration in Biodefense) (12)
+- Johns Hopkins University:  Electives (Concentration in Bioinformatics) (8)
+- Johns Hopkins University:  Electives (Concentration in Biotechnology Enterprise) (8)
+- Johns Hopkins University:  Elective Courses (Concentration in Molecular Targets and Drug Discovery) (8)
+- Johns Hopkins University:  Electives (Concentration in Regulatory Affairs) (8)
+- Johns Hopkins University:  Electives (Concentration in Regenerative and Stem Cell Technologies) (8)
+- Massachusetts Institute of Technology:  Restricted Electives in Science and Technology (REST) Requirement (2)
+- Massachusetts Institute of Technology:  Restricted Electives (33-36)
+- Massachusetts Institute of Technology:  Unrestricted Electives (48)
+- Massachusetts Institute of Technology:  restricted electives (six thematic areas)
+- New York University, Tandon School of Engineering:  Electives (9)
+- New York University, Tandon School of Engineering:  Bioinformatics Electives
+- New York University, Tandon School of Engineering:  Bioinformatics Electives from Other NYU Schools
+- Northeastern University:  Electives Option (10 hours)
+- Northeastern University:  Electives Option (4 semester hours)
+- Northeastern University:  Restricted Electives
+- Northeastern University:  Additional Electives
+- Northeastern University:  Electives (6-8)
+- Northeastern University:  Elective (4)
+- Northeastern University:  Complete one of the following. Students must petition to take electives outside the approved list: (4)
+- Northeastern University (College of Professional Studies):  Concentration or Electives Option
+- Northeastern University (College of Professional Studies):  Biological Science Concentration, electives
+- Northeastern University (College of Professional Studies):  Regulatory Affairs Concentration, electives
+- Oregon State University:  Remaining Core Ed and Electives (47)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  General Biotechnology, Electives ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Animal Biotechnology, Electives ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Bioinformatics, Elective ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Microbial Biotechnology, Electives ((8.5-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Plant Biotechnology, Electives, three courses ((9-10))
+- Stanford University:  Fundamentals Elective
+- Stanford University:  Depth Electives
+- The University of Edinburgh:  IBMS Y3 electives (Select exactly 20 credits)
+- The University of Edinburgh:  BMI Y4 Electives (Select exactly 40 credits)
+- The University of Edinburgh:  Biological Sciences (Biotechnology) recommended elective courses
+- The University of Edinburgh:  Biological Sciences (Biotechnology) alternative elective courses
+- The University of Edinburgh:  Biological Sciences (Biochemistry) alternative elective courses - level 10 (between 0 and 10 credits)
+- The University of Texas at Austin:  Informatics Elective (3)
+- The University of Texas at Austin:  Free electives (30)
+- The University of Texas at Austin:  Free electives: Additional coursework to reach total hours required. (3)
+- Universidad Autónoma de Madrid:  Optativas (24 ECTS)
+- Universidad Complutense de Madrid:  Módulo Avanzado (Optativo)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Unidades curriculares optativas (Al menos DIEZ (10))
+- Universidad Nacional del Litoral:  Optativas/Electivas/Actividades Extracurriculares (300 horas)
+- Universidad Politécnica de Madrid:  Optativas (6)
+- Universidad Politécnica de Madrid:  Optativa (9)
+- Universidad Politécnica de Madrid:  OPTATIVIDAD DEL ITINERARIO
+- Universidad Politécnica de Madrid:  MODULO OPTATIVIDAD (15)
+- Universidad Pompeu Fabra:  Créditos de formación optativa (12)
+- Universidad de Buenos Aires: 41. Asignatura Optativa 1 (relacionada con la a la orientación) (35 horas)
+- Universidad de Buenos Aires: 42. Asignatura Optativa 2 (relacionada con la a la orientación) (35 horas)
+- Universidad de Cantabria:  Asignaturas Optativas (24)
+- Universidad de Granada:  Optativas (60)
+- Universidad de Santiago de Compostela:  Optativas (OP) (31,5)
+- Universidad de Santiago de Compostela:  Optativas (OP) (36 ECTS)
+- Universitat Autònoma de Barcelona:  Asignaturas optativas
+- Universitat Internacional de Catalunya:  Optativas Fundamentos Culturales I (3)
+- Universitat Internacional de Catalunya:  Optativas Fundamentos Culturales II (3)
+- Universitat Internacional de Catalunya:  Optativas (18)
+- Universitat Internacional de Catalunya:  Optativas (20)
+- Universitat Oberta de Catalunya:  Asignaturas optativas (48 ECTS)
+- Universitat Politècnica de Catalunya:  Créditos Optativos (24)
+- University of California San Diego:  Major electives (at least eight units)
+- University of California San Diego:  Three restricted biochemistry electives chosen from the following courses:
+- University of California San Diego:  One additional elective.
+- University of California San Diego: TE Technical elective (TE) courses
+- University of Florida:  Engineering elective (3)
+- University of Florida:  Department electives (5)
+- University of Florida:  Technical electives (6)
+
+## Genetics and genomics (27 universities, 85 rows)
+
+- Harvard University: Life Sciences 1b Genetics, Genomics, and Evolution
+- Johns Hopkins University:  Genomics and Systems Biology
+- Johns Hopkins University: AS.410.610 Epigenetics, Gene Organization & Expression
+- Johns Hopkins University: AS.410.635 Bioinformatics: Tools for Genome Analysis
+- Johns Hopkins University: AS.410.640 Molecular Phylogenetic Techniques
+- Johns Hopkins University: AS.410.709 Cancer Genomics
+- Johns Hopkins University: AS.410.713 Advanced Genomics and Genetics Analyses
+- Johns Hopkins University: AS.410.734 Practical Introduction to Metagenomics
+- Johns Hopkins University: AS.410.736 Genomic and Personalized Medicine
+- Johns Hopkins University: EN.605.653 Computational Genomics
+- Johns Hopkins University: PH.120.605 Genome Integrity (4th term)
+- Johns Hopkins University: PH.120.614 Genetic Engineering for the Public’s Health
+- Massachusetts Institute of Technology: 7.03 Genetics (12)
+- New York University, Tandon School of Engineering: BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics
+- New York University, Tandon School of Engineering: BI-GY 7733 Translational Genomics and Computational Biology
+- Northeastern University (College of Professional Studies): BIO 2500 and BIO 2501 Genetics and Molecular Biology and Lab for BIO 2500 (4)
+- Oregon State University: BB 486 ADVANCED MOLECULAR GENETICS (3)
+- Oregon State University: BB 492 BIOCHEMISTRY 3: GENETIC BIOCHEMISTRY (3)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:447:380 Genetics ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:481 Molecular Genetics ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:482 Molecular Genetics Laboratory ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:305 Plant Genetics ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:485 Functional Genomics for Research ((3))
+- Stanford University: BIO 82 Genetics (4 Units)
+- The University of Edinburgh: BILG08025 Biology 2B: Genetics and Evolution (20 credits)
+- The University of Edinburgh: BILG08025 Biology 2B: Genetics and Evolution (20 credits)
+- The University of Edinburgh: BILG09002 Molecular Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09002 Molecular Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09002 Molecular Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09004 Evolutionary and Ecological Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09004 Evolutionary and Ecological Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09005 Genomes and Genomics 3 (20 credits)
+- The University of Edinburgh: BILG09005 Genomes and Genomics 3 (20 credits)
+- The University of Edinburgh: IBMS08006 Biomedical Genetics 2 (20 credits)
+- The University of Edinburgh: IBMS08014 Genomics and Proteomics 2 (20 credits)
+- The University of Edinburgh: IBMS09004 Molecular Biology and Epigenetics 3 (20 credits)
+- The University of Texas at Austin: BIO 315H Advanced Introduction to Genetics: Honors
+- The University of Texas at Austin: BIO 325 Genetics
+- The University of Texas at Austin: BIO 325H Genetics: Honors
+- Universidad Autónoma de Barcelona: 101886 Genética Médica (6)
+- Universidad Autónoma de Barcelona: 101887 Genética humana (6)
+- Universidad Autónoma de Barcelona: 101913 Genética (6)
+- Universidad Autónoma de Madrid:  Genética Molecular e Ingeniería Genética (6 ECTS)
+- Universidad Autónoma de Madrid:  Genoma y Enfermedad (6 ECTS)
+- Universidad Complutense de Madrid: 803474 INGENIERÍA GENÉTICA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Genética (7 CRED)
+- Universidad Nacional de Quilmes:  Genética Molecular (16)
+- Universidad Nacional de Quilmes:  Ingeniería Genética I (16)
+- Universidad Nacional de Quilmes:  Fisiología y Genética de Bacterias (12)
+- Universidad Nacional de Quilmes:  Ingeniería Genética II (16)
+- Universidad Nacional de Quilmes:  Núcleo Complementario Electivo del Ciclo Superior, Orientación Genética Molecular (38)
+- Universidad Nacional del Litoral:  Ingeniería Genética
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: CG Computational Genomics (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: GG Genetics and Genomics (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: PCG Phylogenomics and Comparative Genomics (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: PGME Population Genetics and Molecular Evolution (6 ECTS)
+- Universidad Politécnica de Madrid: 20504214 Genética (6)
+- Universidad Politécnica de Madrid: 20504225 Genética Molecular y Regulación de la Expresión Génica (6)
+- Universidad Politécnica de Madrid: 20504313 Ingeniería Genética (dos grupos) (6)
+- Universidad Politécnica de Madrid: 20504330 Genética Humana (7)
+- Universidad Politécnica de Madrid: 20504413 Mejora Genética Vegetal (6)
+- Universidad Pompeu Fabra:  Genética Básica (6)
+- Universidad Pompeu Fabra:  Genética Clínica/Clinic Genetics (4)
+- Universidad de Barcelona:  Genética (18)
+- Universidad de Barcelona:  Genética Avanzada y Genómica (12 (one cell spanning the three Optativa rows))
+- Universidad de Buenos Aires: 22. Genética Molecular (70 horas)
+- Universidad de Buenos Aires: 34. Genética Forense (35 horas)
+- Universidad de Cantabria:  Genética (12)
+- Universidad de Santiago de Compostela:  Genética I (6)
+- Universidad de Santiago de Compostela:  Genética II (6)
+- Universidad de Santiago de Compostela:  Ingeniería genética (6)
+- Universidad de Santiago de Compostela:  Genética molecular e ingeniería genética (6 ECTS)
+- Universidad de Santiago de Compostela:  Análisis genómico y bioinformática (6 ECTS)
+- Universitat Autònoma de Barcelona: 100936 Biología y Genética Molecular (6)
+- Universitat Autònoma de Barcelona: 100944 Genética (3)
+- Universitat Autònoma de Barcelona: 100947 Genómica, Proteómica E Interactómica (6)
+- Universitat Internacional de Catalunya:  Genética (6)
+- Universitat Internacional de Catalunya:  Ingeniería Genética y Modelos de Experimentación (3)
+- Universitat Internacional de Catalunya:  Genética Clínica (3)
+- Universitat Politècnica de Catalunya:  Genomics and Breeding (6)
+- University of California San Diego: BENG 183 Applied Genomic Technologies
+- University of California San Diego: BICD 100 Genetics
+- University of California San Diego: BICD 100 Genetics ((4))
+- University of California San Diego: BICD 100 Genetics
+- University of California San Diego: CHEM 115 Genome, Epigenome, and Transcriptome Editing
+
+## Design, project and thesis (27 universities, 105 rows)
+
+- Harvard University:  Independent Project
+- Harvard University (Harvard Extension School):  Internship (4-credit)
+- Harvard University (Harvard Extension School): BIOS 597 Precapstone: Meta-Analysis: From Theory to Practice
+- Harvard University (Harvard Extension School): BIOS 599 Capstone: Meta-Analysis: Implementation and Publication
+- Harvard University (Harvard Extension School): BIOT 597 Precapstone: Business Ideas and Entrepreneurial Innovation
+- Harvard University (Harvard Extension School): BIOT 599 Capstone: Business Ideas and Entrepreneurial Innovation
+- Johns Hopkins University:  DESIGN (8)
+- Johns Hopkins University: AS.410.605 Experimental Design in Biotechnology
+- Johns Hopkins University: AS.410.605 Experimental Design in Biotechnology
+- Johns Hopkins University: AS.410.751 Drug Design and Chemical Libraries
+- Johns Hopkins University: AS.410.801 Biotechnology Thesis
+- Johns Hopkins University: EN.501.124 FYS: Design Cornerstone (2)
+- Johns Hopkins University: EN.530.403 & EN.530.404 MechE Senior Design Project I and MechE Senior Design Project II
+- Johns Hopkins University: EN.580.311 & EN.580.312 Design Team Health-Tech Project I and Design Team Health-Tech Project II
+- Johns Hopkins University: EN.580.411 & EN.580.412 Design Team Health-Tech Project I and Design Team Health-Tech Project II
+- Johns Hopkins University: EN.580.437 & EN.580.438 Biomedical Data Design and Biomedical Data Design II
+- Johns Hopkins University: EN.580.471 & EN.580.472 Principles of Design of BME Instrumentation and Advanced Projects in Biomedical Instrumentation
+- Johns Hopkins University: EN.660.345 & EN.660.346 Multidisciplinary Engineering Design 1 and Multidisciplinary Engineering Design 2
+- Johns Hopkins University: PH.120.860 Thesis Preparation (3rd term, pass/fail) (2)
+- Johns Hopkins University: PH.120.870 Thesis in Biochemistry and Molecular Biology (4th term) (5)
+- Massachusetts Institute of Technology:  Thesis
+- Massachusetts Institute of Technology: 20.380 Biological Engineering Design (CI-M) (12)
+- Massachusetts Institute of Technology: 6.2000 Electrical Circuits: Modeling and Design of Physical Systems
+- New York University, Tandon School of Engineering: BI-GY 810X Bioinformatics Capstone (3)
+- Northeastern University: CS 5010 Programming Design Paradigm
+- Northeastern University: EMGT 5220 Engineering Project Management
+- Northeastern University: EMGT 5220 Engineering Project Management
+- Northeastern University: HINF 5300 Personal Health Interface Design and Development
+- Northeastern University: HINF 5300 Personal Health Interface Design and Development
+- Northeastern University: HINF 6201 Organizational Behavior, Work Flow Design, and Change Management
+- Northeastern University: HINF 6201 Organizational Behavior, Work Flow Design, and Change Management
+- Northeastern University: HINF 6215 Project Management
+- Northeastern University: HINF 6215 Project Management
+- Northeastern University: HINF 6220 Database Design, Access, Modeling, and Security
+- Northeastern University: HINF 6220 Database Design, Access, Modeling, and Security
+- Northeastern University: HINF 7701 Health Informatics Capstone Project (3)
+- Northeastern University: HINF 7701 Health Informatics Capstone Project (3)
+- Northeastern University: HINF 7701 Health Informatics Capstone Project
+- Northeastern University: HINF 7990 Thesis
+- Northeastern University: INSH 5302 Information Design and Visual Analytics
+- Northeastern University (College of Professional Studies): BTC 4850 Biotechnology Senior Project (3)
+- Northeastern University (College of Professional Studies): RGA 3300 Strategic Planning and Project Management for Regulatory Affairs (3)
+- Stanford University: BIOE 103 Systems Physiology and Design (4 Units)
+- Stanford University: BIOE 141A Senior Capstone Design I (4 Units)
+- Stanford University: BIOE 141B Senior Capstone Design II (4 Units)
+- The University of Edinburgh: BICH10018 Biochemistry Research Project (60 credits)
+- The University of Edinburgh: BITE10013 Biotechnology Research Project (60 credits)
+- The University of Edinburgh: IBMS10005 Integrative Biomedical Sciences Project Preview (10 credits)
+- The University of Edinburgh: IBMS10008 Integrative Biomedical Sciences Research Project (40 credits)
+- The University of Texas at Austin:  Approved course/experienced by Capstone Advisor
+- The University of Texas at Austin: BCH 368H Capstone Honors Research
+- The University of Texas at Austin: BCH 368L Capstone Course-Based Research Experience
+- The University of Texas at Austin: BCH 368M Capstone Experience in Biochemistry (Fall and Spring only)
+- The University of Texas at Austin: BCH 368R Supervised Capstone Research
+- The University of Texas at Austin: BCH 368T Biotechnology Capstone
+- The University of Texas at Austin: BME 214L Computational Fundamentals of Biomedical Engineering Design (2)
+- The University of Texas at Austin: BME 245L Experimental Principles of Biomedical Engineering Design (2)
+- The University of Texas at Austin: BME 261L Development and Analysis in Biomedical Engineering Design (2)
+- The University of Texas at Austin: BME 303L Introduction to Biomedical Engineering Design (3)
+- The University of Texas at Austin: BME 370 Biomedical Engineering Capstone Design I (3)
+- The University of Texas at Austin: BME 371 Biomedical Engineering Capstone Design II (3)
+- The University of Texas at Austin: I 310U Introduction to User Experience Design
+- The University of Texas at Austin: I 379C Capstone (3)
+- Universidad Autónoma de Madrid:  Biosíntesis de Macromoléculas (6 ECTS)
+- Universidad Autónoma de Madrid:  Diseño y Ejecución de Proyectos (6 ECTS)
+- Universidad Autónoma de Madrid:  Trabajo Fin de Grado (18 ECTS)
+- Universidad Autónoma de Madrid:  Prácticas Externas (6 ECTS)
+- Universidad Complutense de Madrid: 803462 BIOSÍNTESIS DE MACROMOLECULAS (6.0)
+- Universidad Complutense de Madrid: 803472 FUNDAMENTOS DEL DISEÑO DE BIORREACTORES (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Gestión de Proyectos de Bioinformática (4 CRED)
+- Universidad Nacional del Litoral:  Ingeniería y Diseño Enzimático
+- Universidad Politécnica de Madrid: 20504000 TRABAJO FIN DE GRADO (12)
+- Universidad Pompeu Fabra:  Prácticas Profesionalizadoras (16)
+- Universidad Pompeu Fabra:  Trabajo de Fin de Grado/Final Degree Thesis (24)
+- Universidad de Barcelona:  Prácticas Externas Obligatorias (12)
+- Universidad de Barcelona:  Trabajo Fin de Grado (12)
+- Universidad de Cantabria:  Trabajo Fin de Grado (6)
+- Universidad de Granada:  Trabajo Fin de Grado (6)
+- Universidad de Santiago de Compostela:  Prácticas externas obligatorias (4,5)
+- Universidad de Santiago de Compostela:  Trabajo fin de grado (15)
+- Universidad de Santiago de Compostela:  Prácticas obligatorias externas (6 ECTS)
+- Universidad de Santiago de Compostela:  Trabajo fin de grado (12 ECTS)
+- Universitat Autònoma de Barcelona: 100962 Análisis y Síntesis de Bioprocesos (6)
+- Universitat Internacional de Catalunya:  Prácticas de Biología Molecular, Biología Celular y Bioquímica (3)
+- Universitat Internacional de Catalunya:  Trabajo Final de Grado (10)
+- Universitat Oberta de Catalunya:  Gestión de proyectos (6)
+- Universitat Oberta de Catalunya:  Trabajo final de grado (12)
+- Universitat Politècnica de Catalunya:  Design of Biosystems Facilities (6)
+- University of California San Diego: BENG 186A Principles of Biomaterials Design ((4))
+- University of California San Diego: BENG 187A Bioengineering Design Project: Planning ((1))
+- University of California San Diego: BENG 187B Bioengineering Design Project: Development ((1))
+- University of California San Diego: BENG 187C Bioengineering Design Project: Implementation ((1))
+- University of California San Diego: BENG 187D Bioengineering Design Project: Presentation ((1))
+- University of California San Diego: BENG 188A Design Development in Bioengineering ((3))
+- University of California San Diego: BENG 188B Design Implementation in Bioengineering ((3))
+- University of California San Diego: CHEM 168 Drug Synthesis and Design
+- University of California San Diego: CHEM 41B Organic Chemistry II: Reactivity and Synthesis ((4))
+- University of California San Diego: CSE 101 Design and Analysis of Algorithms
+- University of Florida: ABE 4042C Biological Engineering Design 1 (2)
+- University of Florida: ABE 4043C Biological Engineering Design 2 (2)
+- University of Florida: CGN 2328 or EML 2023 Technical Drawing and Visualization or Computer Aided Graphics and Design (3)
+- University of Florida: EGN 2020C Engineering Design & Society (2)
+- University of Washington: HIHIM 425/BIOST 406/STAT 406 Research Design and Statistics for HIHIM ((3))
+- University of Washington: HIHIM 462 Capstone Project ((5))
+- University of Washington: HIHIM 480 Health Information Management Operations and Project Management ((4))
+
+## Molecular biology (26 universities, 96 rows)
+
+- Harvard University: Life Sciences 1a Chemistry, Molecular Biology, and Cell Biology
+- Johns Hopkins University:  Concentration Courses, one of a list (Concentration in Molecular Targets and Drug Discovery) (4)
+- Johns Hopkins University:  Elective Courses (Concentration in Molecular Targets and Drug Discovery) (8)
+- Johns Hopkins University: AS.410.602 Molecular Biology
+- Johns Hopkins University: AS.410.640 Molecular Phylogenetic Techniques
+- Johns Hopkins University: AS.410.662 Molecular Modeling for Drug Discovery Lab
+- Johns Hopkins University: AS.410.750 Molecular Targets & Cancer
+- Johns Hopkins University: EN.580.151 Cellular and Molecular Foundations (2)
+- Johns Hopkins University: EN.580.231 Biochemistry and Molecular Engineering (3)
+- Johns Hopkins University: EN.580.233 Biochemistry and Molecular Engineering Laboratory (1)
+- Johns Hopkins University: PH.120.602 Concepts of Molecular Biology (1st term) (4)
+- Johns Hopkins University: PH.120.870 Thesis in Biochemistry and Molecular Biology (4th term) (5)
+- Massachusetts Institute of Technology: 20.110[J] Thermodynamics of Biomolecular Systems (12)
+- Massachusetts Institute of Technology: 20.320 Analysis of Biomolecular and Cellular Systems (12)
+- Massachusetts Institute of Technology: 20.410[J] Molecular, Cellular, and Tissue Biomechanics
+- Massachusetts Institute of Technology: 20.420[J] Principles of Molecular Bioengineering
+- Northeastern University (College of Professional Studies): BIO 2500 and BIO 2501 Genetics and Molecular Biology and Lab for BIO 2500 (4)
+- Oregon State University:  Complete one of three options in Advanced Molecular Biology, Computational Molecular Biology, or Pre-Medicine/Biochemistry and Molecular Biology (22)
+- Oregon State University: BB 211 +PROFESSIONAL DEVELOPMENT I FOR BIOCHEMISTS AND MOLECULAR LIFE SCIENTISTS (1)
+- Oregon State University: BB 314 CELL AND MOLECULAR BIOLOGY (4)
+- Oregon State University: BB 315 MOLECULAR BIOLOGY LABORATORY (3)
+- Oregon State University: BB 332 +*MOLECULAR MEDICINE (3)
+- Oregon State University: BB 345 PYTHON FOR MOLECULAR BIOLOGISTS (3)
+- Oregon State University: BB 481 MACROMOLECULAR STRUCTURE
+- Oregon State University: BB 486 ADVANCED MOLECULAR GENETICS (3)
+- Oregon State University: BB 494 BIOCHEMISTRY LABORATORY MOLECULAR TECHNIQUES (4)
+- Oregon State University: BB 498 +PROFESSIONAL DEVELOPMENT II FOR BIOCHEMISTS AND MOLECULAR LIFE SCIENTISTS (1)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:492 Molecular and Cellular Physiology ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:427 Methods and Applications in Molecular Biology ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:481 Molecular Genetics ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:482 Molecular Genetics Laboratory ((4))
+- Stanford University: BIO 83 Biochemistry & Molecular Biology (4 Units)
+- The University of Edinburgh: BILG09001 Molecular Cell Biology 3 (20 credits)
+- The University of Edinburgh: BILG09001 Molecular Cell Biology 3 (20 credits)
+- The University of Edinburgh: BILG09001 Molecular Cell Biology 3 (20 credits)
+- The University of Edinburgh: BILG09002 Molecular Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09002 Molecular Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09002 Molecular Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09013 Molecular Microbiology 3 (20 credits)
+- The University of Edinburgh: BILG09013 Molecular Microbiology 3 (20 credits)
+- The University of Edinburgh: BILG09013 Molecular Microbiology 3 (20 credits)
+- The University of Edinburgh: BILG09021 Molecular and Synthetic Plant Biology 3 (20 credits)
+- The University of Edinburgh: BILG09021 Molecular and Synthetic Plant Biology 3 (20 credits)
+- The University of Edinburgh: IBMS08001 Introduction to Cellular and Molecular Biology 1 (20 credits)
+- The University of Edinburgh: IBMS09004 Molecular Biology and Epigenetics 3 (20 credits)
+- The University of Edinburgh: MLBI10017 Molecular Biology of Disease (10 credits)
+- The University of Texas at Austin:  Biomedical Engineering, Cellular and Biomolecular Engineering (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Engineering, Cellular and Biomolecular Engineering (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Engineering, Molecular, Cellular, and Tissue Biomechanics (BSBiomedE) (12)
+- The University of Texas at Austin: BCH 339M Structure and Function of Molecular Machines (3)
+- The University of Texas at Austin: BME 355 Molecular Engineering (3)
+- The University of Texas at Austin: MBS 344 Molecular Biology (3)
+- Universidad Autónoma de Barcelona: 101898 Biología Molecular de la Célula (6)
+- Universidad Autónoma de Madrid:  Genética Molecular e Ingeniería Genética (6 ECTS)
+- Universidad Autónoma de Madrid:  Bases Moleculares de la Patología I (6 ECTS)
+- Universidad Autónoma de Madrid:  Bases Moleculares de la Patología II (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioinformática y Biología Molecular de Sistemas (6 ECTS)
+- Universidad Autónoma de Madrid:  Modelos Experimentales en Biomedicina Molecular (6 ECTS)
+- Universidad Autónoma de Madrid:  Neurobiología Molecular (6 ECTS)
+- Universidad Autónoma de Madrid:  Herramientas de Programación en Bioquímica y Biología Molecular (6 ECTS)
+- Universidad Complutense de Madrid: 803460 LABORATORIO DE BIOQUÍMICA Y BIOLOGÍA MOLECULAR I (9.0)
+- Universidad Complutense de Madrid: 803461 LABORATORIO DE BIOQUÍMICA Y BIOLOGÍA MOLECULAR II (6.0)
+- Universidad Complutense de Madrid: 803468 PATOLOGÍA MOLECULAR (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Biología Molecular y Celular (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Modelado y Simulación De Estructuras Biomoleculares (8 CRED)
+- Universidad Nacional de Quilmes:  Bioquímica Celular y Molecular (12)
+- Universidad Nacional de Quilmes:  Genética Molecular (16)
+- Universidad Nacional de Quilmes:  Biología Celular y Molecular (16)
+- Universidad Nacional de Quilmes:  Núcleo Complementario Electivo del Ciclo Superior, Orientación Genética Molecular (38)
+- Universidad Nacional del Litoral:  Biología Celular y Molecular
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: PGME Population Genetics and Molecular Evolution (6 ECTS)
+- Universidad Politécnica de Madrid: 20504225 Genética Molecular y Regulación de la Expresión Génica (6)
+- Universidad Politécnica de Madrid: 20504314 Biología Molecular de Plantas / Plant Molecular Biology (docencia en inglés) (6)
+- Universidad Politécnica de Madrid: 20504329 Evolución Molecular y Filogenia (4)
+- Universidad Politécnica de Madrid: 20504331 Patología Molecular (6)
+- Universidad Politécnica de Madrid: 20504430 Diagnóstico Molecular (4)
+- Universidad Pompeu Fabra:  Evolución Molecular (4)
+- Universidad de Barcelona:  Patología y Terapéutica Molecular (12 (one cell spanning the three Optativa rows))
+- Universidad de Buenos Aires: 11. Biología Celular y Molecular (112 horas)
+- Universidad de Buenos Aires: 22. Genética Molecular (70 horas)
+- Universidad de Cantabria:  Biología Molecular de la Célula (6)
+- Universidad de Santiago de Compostela:  Biología molecular (6 ECTS)
+- Universidad de Santiago de Compostela:  Endocrinología molecular (6 ECTS)
+- Universidad de Santiago de Compostela:  Farmacología molecular (6 ECTS)
+- Universidad de Santiago de Compostela:  Genética molecular e ingeniería genética (6 ECTS)
+- Universidad de Santiago de Compostela:  Biología molecular de las plantas (6 ECTS)
+- Universitat Autònoma de Barcelona: 100936 Biología y Genética Molecular (6)
+- Universitat Autònoma de Barcelona: 100952 Microbiología Molecular (6)
+- Universitat Internacional de Catalunya:  Biología Molecular (6)
+- Universitat Internacional de Catalunya:  Prácticas de Biología Molecular, Biología Celular y Bioquímica (3)
+- Universitat Politècnica de Catalunya:  Molecular Biology and Biotechnology Tools (6)
+- University of California San Diego: BENG 160 Chemical and Molecular Bioengineering Techniques ((4))
+- University of California San Diego: BENG 168 Biomolecular Engineering ((4))
+- University of California San Diego: BIMM 100 Molecular Biology
+- University of California San Diego: BIMM 181 Molecular Sequence Analysis
+- University of California San Diego: CHEM 114D Molecular and Cellular Biochemistry
+
+## Probability and statistics (24 universities, 47 rows)
+
+- Harvard University: AM 101 Statistical Inference for Scientists & Engineers
+- Johns Hopkins University: EN.553.311 Intermediate Probability and Statistics (4-8)
+- Johns Hopkins University: EN.553.420 & EN.553.413 Probability and Applied Statistics & Data Analysis I
+- Johns Hopkins University: EN.553.420 & EN.553.430 Probability and Mathematical Statistics
+- Johns Hopkins University: EN.553.421 & EN.553.413 Honors Probability and Applied Statistics & Data Analysis I
+- Johns Hopkins University: EN.553.421 & EN.553.431 Honors Probability and Honors Mathematical Statistics
+- Johns Hopkins University: EN.580.241 Statistical Physics (2)
+- Johns Hopkins University: EN.605.657 Statistics for Bioinformatics
+- Massachusetts Institute of Technology: 1.010 Probability and Causal Inference
+- Massachusetts Institute of Technology: 18.05 Introduction to Probability and Statistics
+- Massachusetts Institute of Technology: 6.3700 Introduction to Probability
+- New York University, Tandon School of Engineering: BI-GY 7673 Applied Biostatistics for Bioinformatics (3)
+- Northeastern University: IE 6200 Engineering Probability and Statistics (4)
+- Northeastern University: INSH 5301 Introduction to Computational Statistics
+- Northeastern University: MATH 7340 Statistics for Bioinformatics (4)
+- Northeastern University: PHTH 5210 Biostatistics in Public Health
+- Northeastern University: PHTH 5210 Biostatistics in Public Health (3)
+- Northeastern University: PHTH 7440 Advanced Methods in Biostatistics
+- Northeastern University (College of Professional Studies): MTH 2310 Statistics for the Behavioral and Social Sciences (3)
+- Oregon State University: ST 351 INTRODUCTION TO STATISTICAL METHODS (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:960:212 Statistics II ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:960:401 Basic Statistics for Research ((3))
+- Stanford University: CME 106 Introduction to Probability and Statistics for Engineers (4 Units)
+- Stanford University: STATS 110 Introduction to Statistics for Engineering and the Sciences (5 Units)
+- Stanford University: STATS 141 Introduction to Statistics for Biology (5 Units)
+- The University of Texas at Austin: BME 335 Engineering Probability and Statistics (3)
+- The University of Texas at Austin: I 306 Statistics for Informatics (3)
+- The University of Texas at Austin: SDS 320E Elements of Statistics (3)
+- Universidad Autónoma de Barcelona: 101917 Bioestadística y Análisis de Datos (6)
+- Universidad Autónoma de Madrid:  Estadística Aplicada (6 ECTS)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Probabilidad y Estadística (5 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Métodos Estadísticos (7 CRED)
+- Universidad Nacional del Litoral:  Estadística
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: BDA Biostatistics and Data Analysis (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: SL Statistical Learning (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: SMSP Statistical Models and Stochastic Processes (6 ECTS)
+- Universidad Politécnica de Madrid: 20504122 Estadística (6)
+- Universidad Pompeu Fabra:  Bioestadística (6)
+- Universidad de Buenos Aires: 44. Bioestadística (56 horas)
+- Universidad de Cantabria:  Bioestadística (6)
+- Universitat Internacional de Catalunya:  Bioestadística (6)
+- Universitat Oberta de Catalunya:  Bioestadística (6)
+- Universitat Politècnica de Catalunya:  Statistics (6)
+- University of California San Diego: BENG 100 Introduction to Probability and Statistics for Bioengineers ((4))
+- University of California San Diego: MATH 11 Calculus-based Introductory Probability and Statistics
+- University of California San Diego: MATH 186 Probability and Statistics
+- University of Washington: HIHIM 425/BIOST 406/STAT 406 Research Design and Statistics for HIHIM ((3))
+
+## Physics (24 universities, 63 rows)
+
+- Harvard University: AP 50a Physics as a Foundation for Sci. & Eng. Part I
+- Harvard University: AP 50b Physics as a Foundation for Sci. & Eng. Part II
+- Harvard University: PS 2, PS 12a, Physics 15a or 16, or Applied Physics 50a Physics (Mechanics)** (1 half course)
+- Harvard University: PS 3, PS 12b, Physics 15b, or Applied Physics 50b Physics (Electricity & Magnetism)** (1 half course)
+- Johns Hopkins University: AS.171.101 General Physics: Physical Science Major I (4)
+- Johns Hopkins University: AS.171.102 General Physics: Physical Science Major II (4)
+- Johns Hopkins University: AS.171.107 General Physics for Physical Sciences Majors (AL)
+- Johns Hopkins University: AS.171.108 General Physics for Physical Science Majors (AL)
+- Johns Hopkins University: AS.173.111 General Physics Laboratory I (1)
+- Johns Hopkins University: AS.173.112 General Physics Laboratory II (1)
+- Johns Hopkins University: EN.580.241 Statistical Physics (2)
+- Massachusetts Institute of Technology: 8.01, 8.011, 8.012, or 8.01L; and 8.02, 8.021, or 8.022 Physics
+- Northeastern University (College of Professional Studies): PHY 1200 and PHY 1201 Physics 1 and Lab for PHY 1200 (4)
+- Oregon State University: BB 111 INTRODUCTION TO BIOCHEMISTRY AND BIOPHYSICS RESEARCH (1)
+- Oregon State University: BB 470 CELL BIOPHYSICS (3)
+- Oregon State University: PH 201 & PH 202 & PH 203 +*GENERAL PHYSICS and *GENERAL PHYSICS and *GENERAL PHYSICS (15)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:750:193-194 Physics for the Sciences ((4,4))
+- The University of Texas at Austin: PHY 101L Laboratory for Physics 301
+- The University of Texas at Austin: PHY 105M Laboratory For Physics 302K, 303K, and 317K (1)
+- The University of Texas at Austin: PHY 105M Laboratory For Physics 302K, 303K, and 317K
+- The University of Texas at Austin: PHY 105M Laboratory For Physics 302K, 303K, and 317K
+- The University of Texas at Austin: PHY 105N Laboratory For Physics 302L, 303L, and 317L (1)
+- The University of Texas at Austin: PHY 105N Laboratory For Physics 302L, 303L, and 317L
+- The University of Texas at Austin: PHY 105N Laboratory For Physics 302L, 303L, and 317L
+- The University of Texas at Austin: PHY 116L Laboratory for Physics 316
+- The University of Texas at Austin: PHY 303K Engineering Physics I (3)
+- The University of Texas at Austin: PHY 303K Engineering Physics I
+- The University of Texas at Austin: PHY 303L Engineering Physics II (3)
+- The University of Texas at Austin: PHY 303L Engineering Physics II
+- The University of Texas at Austin: PHY 317K General Physics I
+- The University of Texas at Austin: PHY 317L General Physics II
+- Universidad Autónoma de Barcelona: 101892 Biofísica (6)
+- Universidad Autónoma de Madrid:  Física (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Física (6 ECTS)
+- Universidad Complutense de Madrid: 803477 BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Complutense de Madrid: 803478 LABORATORIO INTEGRADO DE BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Introducción a la Física (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Biofísica y Bioquímica (8 CRED)
+- Universidad Nacional de Quilmes:  Introducción al Conocimiento de la Física y la Química (10)
+- Universidad Nacional de Quilmes:  Física I (12)
+- Universidad Nacional de Quilmes:  Física II (12)
+- Universidad Nacional del Litoral:  Física I
+- Universidad Nacional del Litoral:  Física II
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: BP Biophysics (6 ECTS)
+- Universidad Politécnica de Madrid: 20504112 Física (6)
+- Universidad de Barcelona:  Física (6)
+- Universidad de Buenos Aires: 05. Física e Introducción a la Biofísica (053) (96 horas)
+- Universidad de Buenos Aires: 10. Física (112 horas)
+- Universidad de Cantabria:  Biofísica (6)
+- Universidad de Granada:  Física (6)
+- Universidad de Santiago de Compostela:  Química física I (6 ECTS)
+- Universidad de Santiago de Compostela:  Química física II (6 ECTS)
+- Universitat Internacional de Catalunya:  Física de los Procesos Biológicos (6)
+- Universitat Politècnica de Catalunya:  Physics I (6)
+- Universitat Politècnica de Catalunya:  Physics II (6)
+- University of California San Diego: PHYS 1A-B-C and PHYS 1AL-BL-CL Physics, including laboratories
+- University of California San Diego: PHYS 2A Physics—Mechanics ((4))
+- University of California San Diego: PHYS 2A-B-C Physics
+- University of California San Diego: PHYS 2B Physics—Electricity and Magnetism ((4))
+- University of California San Diego: PHYS 2C Physics—Fluids, Waves, Thermodynamics, and Optics ((4))
+- University of California San Diego: PHYS 2CL Physics Laboratory—Electricity and Magnetism ((2))
+- University of Florida: PHY 2048 & 2048L Physics with Calculus 1 and Laboratory for PHY 2048 (4)
+- University of Florida: PHY 2049 & 2049L Physics with Calculus 2 and Laboratory for PHY 2049 (4)
+
+## General biology (24 universities, 75 rows)
+
+- Massachusetts Institute of Technology: 7.012, 7.014, 7.015, or 7.016 Biology
+- New York University, Tandon School of Engineering: BI-GY 7683 Biology and Biotechnology for Bioinformatics (3)
+- Northeastern University (College of Professional Studies): BIO 1100 and BIO 1101 Principles of Biology 1 and Lab for BIO 1100 (4)
+- Northeastern University (College of Professional Studies): BIO 1200 and BIO 1201 Principles of Biology 2 and Lab for BIO 1200 (4)
+- Oregon State University: BI 221Z & BI 222Z & BI 223Z +*PRINCIPLES OF BIOLOGY: CELLS and *PRINCIPLES OF BIOLOGY: ORGANISMS and *PRINCIPLES OF BIOLOGY: ECOLOGY AND EVOLUTION (15)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:119:115 General Biology 1 ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:119:116 General Biology 2 ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:119:117 General Biology Laboratory ((2))
+- The University of Edinburgh: BILG08020 Biology 1A: Variation (20 credits)
+- The University of Edinburgh: BILG08020 Biology 1A: Variation (20 credits)
+- The University of Edinburgh: BILG08021 Biology 1B: Life (20 credits)
+- The University of Edinburgh: BILG08021 Biology 1B: Life (20 credits)
+- The University of Edinburgh: BILG08022 Biology 1C: Discovery (20 credits)
+- The University of Edinburgh: BILG08022 Biology 1C: Discovery (20 credits)
+- The University of Edinburgh: BILG08023 Biology 1D: Environment (20 credits)
+- The University of Edinburgh: BILG08023 Biology 1D: Environment (20 credits)
+- The University of Edinburgh: BILG08024 Biology 2A: Data Exploration in Biology (20 credits)
+- The University of Edinburgh: BILG08024 Biology 2A: Data Exploration in Biology (20 credits)
+- The University of Edinburgh: BILG08025 Biology 2B: Genetics and Evolution (20 credits)
+- The University of Edinburgh: BILG08025 Biology 2B: Genetics and Evolution (20 credits)
+- The University of Edinburgh: BILG08026 Biology 2C: Systems and Regulation (20 credits)
+- The University of Edinburgh: BILG08026 Biology 2C: Systems and Regulation (20 credits)
+- The University of Edinburgh: DEBI10032 Biology of Regeneration (10 credits)
+- The University of Texas at Austin: BIO 311C Introductory Biology I (3)
+- The University of Texas at Austin: BIO 311C Introductory Biology I
+- The University of Texas at Austin: BIO 311D Introductory Biology II
+- Universidad Autónoma de Barcelona: 101890 Biología del Desarrollo y Teratogenia (6)
+- Universidad Autónoma de Barcelona: 101898 Biología Molecular de la Célula (6)
+- Universidad Autónoma de Barcelona: 101914 Biología Celular (6)
+- Universidad Autónoma de Madrid:  Fundamentos de Biología (6 ECTS)
+- Universidad Autónoma de Madrid:  Biología del Desarrollo (6 ECTS)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Biología Molecular y Celular (6 CRED)
+- Universidad Nacional de Quilmes:  Biología General (12)
+- Universidad Nacional de Quilmes:  Microbiología General (16)
+- Universidad Nacional de Quilmes:  Biología Celular y Molecular (16)
+- Universidad Nacional del Litoral:  Biología General
+- Universidad Nacional del Litoral:  Biología Celular y Molecular
+- Universidad Nacional del Litoral:  Microbiología General
+- Universidad Nacional del Litoral:  Biología y Biotecnología Vegetal
+- Universidad Politécnica de Madrid: 20504124 Biología Celular e Histología (6)
+- Universidad Politécnica de Madrid: 20504314 Biología Molecular de Plantas / Plant Molecular Biology (docencia en inglés) (6)
+- Universidad Politécnica de Madrid: 20504424 Biología Estructural Computacional (5)
+- Universidad Politécnica de Madrid: 20505083 Biología Vegetal y Animal (3)
+- Universidad Politécnica de Madrid: 20505086 Biología Matemática (4)
+- Universidad Pompeu Fabra:  Biología Celular I (8)
+- Universidad Pompeu Fabra:  Fundamentos de Biología Computacional (6)
+- Universidad Pompeu Fabra:  Biología del Desarrollo (4)
+- Universidad Pompeu Fabra:  Biología de Sistemas/Systems Biology (6)
+- Universidad Pompeu Fabra:  Biología Celular II/Cell Biology II (4)
+- Universidad Pompeu Fabra:  Biología Estructural/Structural Biology (6)
+- Universidad de Barcelona:  Biología (12)
+- Universidad de Barcelona:  Biología Celular (24)
+- Universidad de Barcelona:  Biología del Desarrollo (6)
+- Universidad de Barcelona:  Biología del Cáncer (6)
+- Universidad de Buenos Aires: 04. Biología e Introducción a la Biología Celular (054) (96 horas)
+- Universidad de Buenos Aires: 11. Biología Celular y Molecular (112 horas)
+- Universidad de Cantabria:  Biología Celular y Tisular (6)
+- Universidad de Cantabria:  Biología Molecular de la Célula (6)
+- Universidad de Cantabria:  Biología Celular e Histología (12 (6 Básicos/ 6 Obligatorios))
+- Universidad de Cantabria:  Biología del Desarrollo y Medicina Regenerativa (6)
+- Universidad de Cantabria:  Biología del Cáncer (6)
+- Universidad de Granada:  Biología Tisular (6)
+- Universidad de Santiago de Compostela:  Biología del desarrollo (6 ECTS)
+- Universidad de Santiago de Compostela:  Biología molecular (6 ECTS)
+- Universidad de Santiago de Compostela:  Biología molecular de las plantas (6 ECTS)
+- Universitat Autònoma de Barcelona: 100936 Biología y Genética Molecular (6)
+- Universitat Autònoma de Barcelona: 100946 Biología Animal y Vegetal (3)
+- Universitat Internacional de Catalunya:  Biología Celular I (6)
+- Universitat Internacional de Catalunya:  Biología Molecular (6)
+- Universitat Internacional de Catalunya:  Biología Celular II (6)
+- Universitat Internacional de Catalunya:  Biología del Desarrollo (3)
+- Universitat Internacional de Catalunya:  Biología del Cáncer (3)
+- Universitat Politècnica de Catalunya:  General Biology (6)
+- University of California San Diego: BILD 1, 3, 4, and 5 Biology
+- University of Florida: BSC 2010 Integrated Principles of Biology 1 (3)
+
+## Ethics, regulation and quality (24 universities, 66 rows)
+
+- Johns Hopkins University:  Regulatory Affairs Concentration Courses (16)
+- Johns Hopkins University:  Electives (Concentration in Regulatory Affairs) (8)
+- Johns Hopkins University: EN.661.110 Professional Writing and Ethics (3)
+- Northeastern University: BIOL 6381 Ethics in Biological Research
+- Northeastern University: NNMD 5310 Bioethics in the Age of Artificial Intelligence
+- Northeastern University: PHTH 5232 Evaluating Healthcare Quality
+- Northeastern University: PHTH 5232 Evaluating Healthcare Quality
+- Northeastern University (College of Professional Studies):  Regulatory Affairs Concentration, electives
+- Northeastern University (College of Professional Studies): BTC 4450 Quality Control and Validation Issues (3)
+- Northeastern University (College of Professional Studies): PHL 2140 Ethical Issues in Science and Engineering (3)
+- Northeastern University (College of Professional Studies): RGA 1010 U.S. Regulatory Systems and Agencies (3)
+- Northeastern University (College of Professional Studies): RGA 1050 Regulatory Policy Development (3)
+- Northeastern University (College of Professional Studies): RGA 1080 Pharmaceutical Regulatory Affairs (3)
+- Northeastern University (College of Professional Studies): RGA 3300 Strategic Planning and Project Management for Regulatory Affairs (3)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:111 Ethical and Scientific Challenges in Biotechnology ((3))
+- Stanford University: BIOE 131 Ethics in Bioengineering (3 Units)
+- The University of Edinburgh: BILG08026 Biology 2C: Systems and Regulation (20 credits)
+- The University of Edinburgh: BILG08026 Biology 2C: Systems and Regulation (20 credits)
+- The University of Texas at Austin: I 303 Ethical Foundations for Informatics (3)
+- Universidad Autónoma de Barcelona: 101886 Genética Médica (6)
+- Universidad Autónoma de Barcelona: 101887 Genética humana (6)
+- Universidad Autónoma de Barcelona: 101901 Principios de Epidemiología, Salud Pública y Bioética (6)
+- Universidad Autónoma de Barcelona: 101913 Genética (6)
+- Universidad Autónoma de Madrid:  Genética Molecular e Ingeniería Genética (6 ECTS)
+- Universidad Autónoma de Madrid:  Biomembranas, Transporte y Bioenergética (6 ECTS)
+- Universidad Complutense de Madrid: 803474 INGENIERÍA GENÉTICA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Genética (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioética (3 CRED)
+- Universidad Nacional de Quilmes:  Genética Molecular (16)
+- Universidad Nacional de Quilmes:  Ingeniería Genética I (16)
+- Universidad Nacional de Quilmes:  Fisiología y Genética de Bacterias (12)
+- Universidad Nacional de Quilmes:  Ética y Legislación (10)
+- Universidad Nacional de Quilmes:  Ingeniería Genética II (16)
+- Universidad Nacional de Quilmes:  Núcleo Complementario Electivo del Ciclo Superior, Orientación Genética Molecular (38)
+- Universidad Nacional del Litoral:  Ética Profesional
+- Universidad Nacional del Litoral:  Ingeniería Genética
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: ESC Ethics and Scientific Communication (6 ECTS)
+- Universidad Politécnica de Madrid: 20504214 Genética (6)
+- Universidad Politécnica de Madrid: 20504225 Genética Molecular y Regulación de la Expresión Génica (6)
+- Universidad Politécnica de Madrid: 20504313 Ingeniería Genética (dos grupos) (6)
+- Universidad Politécnica de Madrid: 20504330 Genética Humana (7)
+- Universidad Politécnica de Madrid: 20504413 Mejora Genética Vegetal (6)
+- Universidad Pompeu Fabra:  Genética Básica (6)
+- Universidad Pompeu Fabra:  Genética Clínica/Clinic Genetics (4)
+- Universidad Pompeu Fabra:  Bioética/Bioetics (4)
+- Universidad de Barcelona:  Genética (18)
+- Universidad de Barcelona:  Genética Avanzada y Genómica (12 (one cell spanning the three Optativa rows))
+- Universidad de Buenos Aires:  Cinética Enzimática
+- Universidad de Buenos Aires: 22. Genética Molecular (70 horas)
+- Universidad de Buenos Aires: 34. Genética Forense (35 horas)
+- Universidad de Buenos Aires: 45. Legislación Bioquímica y Derechos Humanos (35 horas)
+- Universidad de Cantabria:  Genética (12)
+- Universidad de Santiago de Compostela:  Control de calidad (4,5)
+- Universidad de Santiago de Compostela:  Genética I (6)
+- Universidad de Santiago de Compostela:  Genética II (6)
+- Universidad de Santiago de Compostela:  Ingeniería genética (6)
+- Universidad de Santiago de Compostela:  Termodinámica y cinética química (6)
+- Universidad de Santiago de Compostela:  Genética molecular e ingeniería genética (6 ECTS)
+- Universitat Autònoma de Barcelona: 100936 Biología y Genética Molecular (6)
+- Universitat Autònoma de Barcelona: 100944 Genética (3)
+- Universitat Internacional de Catalunya:  Genética (6)
+- Universitat Internacional de Catalunya:  Ingeniería Genética y Modelos de Experimentación (3)
+- Universitat Internacional de Catalunya:  Ética (6)
+- Universitat Internacional de Catalunya:  Genética Clínica (3)
+- Universitat Oberta de Catalunya:  Bioética (6)
+- University of Washington: HIHIM 456 Quality Improvement in Healthcare ((5))
+
+## Biochemistry (23 universities, 85 rows)
+
+- Johns Hopkins University: EN.580.231 Biochemistry and Molecular Engineering (3)
+- Johns Hopkins University: EN.580.233 Biochemistry and Molecular Engineering Laboratory (1)
+- Johns Hopkins University: PH.120.600 Biochemistry I: Protein Structure and Enzyme Catalysis (3)
+- Johns Hopkins University: PH.120.601 Biochemistry II: Major Metabolic Pathways (5)
+- Johns Hopkins University: PH.120.870 Thesis in Biochemistry and Molecular Biology (4th term) (5)
+- Massachusetts Institute of Technology: 7.05 General Biochemistry
+- Massachusetts Institute of Technology: 7.05 General Biochemistry
+- Northeastern University (College of Professional Studies): BIO 3100 and BIO 3101 Biochemistry and Lab for BIO 3100 (4)
+- Oregon State University:  Complete one of three options in Advanced Molecular Biology, Computational Molecular Biology, or Pre-Medicine/Biochemistry and Molecular Biology (22)
+- Oregon State University: BB 111 INTRODUCTION TO BIOCHEMISTRY AND BIOPHYSICS RESEARCH (1)
+- Oregon State University: BB 211 +PROFESSIONAL DEVELOPMENT I FOR BIOCHEMISTS AND MOLECULAR LIFE SCIENTISTS (1)
+- Oregon State University: BB 490 BIOCHEMISTRY 1: STRUCTURE AND FUNCTION (3)
+- Oregon State University: BB 491 BIOCHEMISTRY 2: METABOLISM (3)
+- Oregon State University: BB 492 BIOCHEMISTRY 3: GENETIC BIOCHEMISTRY (3)
+- Oregon State University: BB 494 BIOCHEMISTRY LABORATORY MOLECULAR TECHNIQUES (4)
+- Oregon State University: BB 498 +PROFESSIONAL DEVELOPMENT II FOR BIOCHEMISTS AND MOLECULAR LIFE SCIENTISTS (1)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:115:313 Introductory Biochemistry Laboratory ((1))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:115:403-404 General Biochemistry ((4,3))
+- Stanford University: BIO 83 Biochemistry & Molecular Biology (4 Units)
+- The University of Edinburgh:  Biological Sciences (Biochemistry) recommended courses - Level 8 (between 0 and 60 credits)
+- The University of Edinburgh:  Biological Sciences (Biochemistry) - Level 10 (between 10 and 20 credits)
+- The University of Edinburgh:  Biological Sciences (Biochemistry) alternative elective courses - level 10 (between 0 and 10 credits)
+- The University of Edinburgh: BICH10006 Biochemical Techniques (10 credits)
+- The University of Edinburgh: BICH10014 Biochemistry Tutorials and Synoptic Exam (20 credits)
+- The University of Edinburgh: BICH10018 Biochemistry Research Project (60 credits)
+- The University of Texas at Austin: BCH 219L Introduction to Biochemical Laboratory Practices and Skills (2)
+- The University of Texas at Austin: BCH 339F Foundations of Biochemistry (3)
+- The University of Texas at Austin: BCH 368M Capstone Experience in Biochemistry (Fall and Spring only)
+- The University of Texas at Austin: BCH 369 Fundamentals of Biochemistry (3)
+- The University of Texas at Austin: BCH 370 Physical Methods of Biochemistry (3)
+- Universidad Autónoma de Barcelona: 101912 Bioquímica Clínica (6)
+- Universidad Autónoma de Madrid:  Fundamentos de Bioquímica (6 ECTS)
+- Universidad Autónoma de Madrid:  Metodología Bioquímica (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Física (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental I (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental II (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental Avanzada I (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental Avanzada II (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica y Sociedad (6 ECTS)
+- Universidad Autónoma de Madrid:  Herramientas de Programación en Bioquímica y Biología Molecular (6 ECTS)
+- Universidad Complutense de Madrid: 803460 LABORATORIO DE BIOQUÍMICA Y BIOLOGÍA MOLECULAR I (9.0)
+- Universidad Complutense de Madrid: 803461 LABORATORIO DE BIOQUÍMICA Y BIOLOGÍA MOLECULAR II (6.0)
+- Universidad Complutense de Madrid: 803466 TÉCNICAS DE ANÁLISIS BIOQUÍMICO II (6.0)
+- Universidad Complutense de Madrid: 803467 BIOQUÍMICA CLÍNICA (6.0)
+- Universidad Complutense de Madrid: 803473 FUNDAMENTOS DE INGENIERÍA BIOQUÍMICA (6.0)
+- Universidad Complutense de Madrid: 803479 BIOQUÍMICA DEL DESARROLLO (6.0)
+- Universidad Complutense de Madrid: 803480 BIOQUÍMICA FARMACOLÓGICA Y TOXICOLÓGICA (6.0)
+- Universidad Complutense de Madrid: 803481 HISTORIA DE LA BIOQUÍMICA (6.0)
+- Universidad Complutense de Madrid: 803485 BIOQUÍMICA AMBIENTAL (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Biofísica y Bioquímica (8 CRED)
+- Universidad Nacional de Quilmes:  Bioquímica Celular y Molecular (12)
+- Universidad Nacional de Quilmes:  Bioquímica I (12)
+- Universidad Nacional de Quilmes:  Bioquímica II (16)
+- Universidad Nacional del Litoral:  Bioquímica Básica de Macromoléculas
+- Universidad Politécnica de Madrid: 20504123 Bioquímica Estructural (6)
+- Universidad Pompeu Fabra:  Bioquímica I (6)
+- Universidad Pompeu Fabra:  Bioquímica II (6)
+- Universidad Pompeu Fabra:  Bioquímica III (6)
+- Universidad de Barcelona:  Bioquímica (12)
+- Universidad de Buenos Aires: 29. Bioquímica Clínica I (126 horas)
+- Universidad de Buenos Aires: 30. Práctica Profesional Bioquímica Interna (200 horas)
+- Universidad de Buenos Aires: 33. Bioquímica de Metabolopatías (70 horas)
+- Universidad de Buenos Aires: 35. Bioquímica Clínica II (126 horas)
+- Universidad de Buenos Aires: 36. Práctica Profesional Bioquímica Externa (300 horas)
+- Universidad de Buenos Aires: 37. Bioquímica Clínica III (70 horas)
+- Universidad de Buenos Aires: 39. Atención Bioquímica (56 horas)
+- Universidad de Buenos Aires: 45. Legislación Bioquímica y Derechos Humanos (35 horas)
+- Universidad de Cantabria:  Bioquímica Estructural y del Metabolismo (6)
+- Universidad de Santiago de Compostela:  Bioquímica y sociedad (6 ECTS)
+- Universitat Internacional de Catalunya:  Bioquímica I (6)
+- Universitat Internacional de Catalunya:  Prácticas de Biología Molecular, Biología Celular y Bioquímica (3)
+- Universitat Internacional de Catalunya:  Bioquímica II (6)
+- Universitat Internacional de Catalunya:  Bioquímica Clínica (3)
+- Universitat Politècnica de Catalunya:  Biochemistry (6)
+- University of California San Diego:  Three restricted biochemistry electives chosen from the following courses:
+- University of California San Diego: BENG 161B Biochemical Engineering ((4))
+- University of California San Diego: BIBC 100 Structural Biochemistry
+- University of California San Diego: BIBC 102 Metabolic Biochemistry
+- University of California San Diego: CHEM 108 Protein Biochemistry Laboratory
+- University of California San Diego: CHEM 114A Biochemical Structure and Function
+- University of California San Diego: CHEM 114A-B-C Three quarters of biochemistry
+- University of California San Diego: CHEM 114B Biochemical Energetics and Metabolism
+- University of California San Diego: CHEM 114D Molecular and Cellular Biochemistry
+- University of California San Diego: CHEM 119 RNA Biochemistry
+- University of California San Diego: CHEM 126A-B Two quarters of physical biochemistry
+
+## Cell biology (23 universities, 59 rows)
+
+- Harvard University: Life Sciences 1a Chemistry, Molecular Biology, and Cell Biology
+- Johns Hopkins University:  Translational Cell and Tissue Engineering
+- Johns Hopkins University:  Concentration Courses, one of a list (Concentration in Regenerative and Stem Cell Technologies) (4)
+- Johns Hopkins University:  Electives (Concentration in Regenerative and Stem Cell Technologies) (8)
+- Johns Hopkins University: AS.410.604 Cellular Signal Transduction
+- Johns Hopkins University: AS.410.753 Stem Cell Biology
+- Johns Hopkins University: EN.580.151 Cellular and Molecular Foundations (2)
+- Johns Hopkins University: EN.580.248 Systems Biology of the Cell (2)
+- Johns Hopkins University: PH.120.606 Cellular Stress in Physiology and Disease (4th term)
+- Johns Hopkins University: PH.120.626 Principles of Cell Biology (2nd term)
+- Massachusetts Institute of Technology: 20.320 Analysis of Biomolecular and Cellular Systems (12)
+- Massachusetts Institute of Technology: 20.410[J] Molecular, Cellular, and Tissue Biomechanics
+- Massachusetts Institute of Technology: 7.06 Cell Biology (12)
+- Northeastern University (College of Professional Studies): BIO 2300 Cell Biology (3)
+- Oregon State University: BB 314 CELL AND MOLECULAR BIOLOGY (4)
+- Oregon State University: BB 460 ADVANCED CELL BIOLOGY (3)
+- Oregon State University: BB 470 CELL BIOPHYSICS (3)
+- Oregon State University: BI 221Z & BI 222Z & BI 223Z +*PRINCIPLES OF BIOLOGY: CELLS and *PRINCIPLES OF BIOLOGY: ORGANISMS and *PRINCIPLES OF BIOLOGY: ECOLOGY AND EVOLUTION (15)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:492 Molecular and Cellular Physiology ((3))
+- The University of Edinburgh: BILG09001 Molecular Cell Biology 3 (20 credits)
+- The University of Edinburgh: BILG09001 Molecular Cell Biology 3 (20 credits)
+- The University of Edinburgh: BILG09001 Molecular Cell Biology 3 (20 credits)
+- The University of Edinburgh: BIME08011 Cells to Organisms 2 (20 credits)
+- The University of Edinburgh: CEBI10001 Cell Biology: from fundamental mechanism to human disease (10 credits)
+- The University of Edinburgh: IBMS08001 Introduction to Cellular and Molecular Biology 1 (20 credits)
+- The University of Texas at Austin:  Biomedical Engineering, Cellular and Biomolecular Engineering (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Engineering, Cellular and Biomolecular Engineering (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Engineering, Molecular, Cellular, and Tissue Biomechanics (BSBiomedE) (12)
+- Universidad Autónoma de Barcelona: 101914 Biología Celular (6)
+- Universidad Autónoma de Madrid:  Organización y Control Celular I (6 ECTS)
+- Universidad Autónoma de Madrid:  Organización y Control Celular II (6 ECTS)
+- Universidad Complutense de Madrid: 803459 SEÑALIZACIÓN CELULAR (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Biología Molecular y Celular (6 CRED)
+- Universidad Nacional de Quilmes:  Bioquímica Celular y Molecular (12)
+- Universidad Nacional de Quilmes:  Biología Celular y Molecular (16)
+- Universidad Nacional del Litoral:  Biología Celular y Molecular
+- Universidad Politécnica de Madrid: 20504124 Biología Celular e Histología (6)
+- Universidad Politécnica de Madrid: 20504311 Cultivos Celulares (6)
+- Universidad Pompeu Fabra:  Biología Celular I (8)
+- Universidad Pompeu Fabra:  Biología Celular II/Cell Biology II (4)
+- Universidad de Barcelona:  Biología Celular (24)
+- Universidad de Barcelona:  Señalización Celular (6)
+- Universidad de Buenos Aires: 04. Biología e Introducción a la Biología Celular (054) (96 horas)
+- Universidad de Buenos Aires: 11. Biología Celular y Molecular (112 horas)
+- Universidad de Cantabria:  Biología Celular y Tisular (6)
+- Universidad de Cantabria:  Biología Celular e Histología (12 (6 Básicos/ 6 Obligatorios))
+- Universidad de Santiago de Compostela:  Cultivos celulares e ingeniería tisular (4,5)
+- Universidad de Santiago de Compostela:  Herramientas tecnológicas celulares (6 ECTS)
+- Universidad de Santiago de Compostela:  Señalización celular (6 ECTS)
+- Universitat Autònoma de Barcelona: 100929 Cultivos Celulares (3)
+- Universitat Internacional de Catalunya:  Biología Celular I (6)
+- Universitat Internacional de Catalunya:  Biología Celular II (6)
+- Universitat Internacional de Catalunya:  Prácticas de Biología Molecular, Biología Celular y Bioquímica (3)
+- University of California San Diego: BENG 166A Cell and Tissue Engineering ((4))
+- University of California San Diego: BICD 110 Cell Biology
+- University of California San Diego: BILD 1 The Cell ((4))
+- University of California San Diego: BILD 1-2 General Cell Biology
+- University of California San Diego: BIPN 140 Cellular Neurobiology
+- University of California San Diego: CHEM 114D Molecular and Cellular Biochemistry
+
+## Laboratory methods (23 universities, 96 rows)
+
+- Johns Hopkins University: AS.030.105 Introductory Chemistry Laboratory I (1)
+- Johns Hopkins University: AS.030.106 Introductory Chemistry Laboratory II (1)
+- Johns Hopkins University: AS.173.111 General Physics Laboratory I (1)
+- Johns Hopkins University: AS.173.112 General Physics Laboratory II (1)
+- Johns Hopkins University: AS.410.605 Experimental Design in Biotechnology
+- Johns Hopkins University: AS.410.605 Experimental Design in Biotechnology
+- Johns Hopkins University: AS.410.640 Molecular Phylogenetic Techniques
+- Johns Hopkins University: EN.553.433 Monte Carlo Methods
+- Johns Hopkins University: EN.580.233 Biochemistry and Molecular Engineering Laboratory (1)
+- Johns Hopkins University: PH.552.602 The Role of Quantitative Methods in Public Health (2nd term) (0.5)
+- Johns Hopkins University: PH.552.603 The Role of Qualitative Methods and Science in Describing and Assessing a Population's Health (1st & 3rd term) (0.5)
+- Massachusetts Institute of Technology: 20.109 Laboratory Fundamentals in Biological Engineering (CI-M) (15)
+- Northeastern University: CS 6350 Empirical Research Methods (On campus only)
+- Northeastern University: PHTH 7440 Advanced Methods in Biostatistics
+- Oregon State University: BB 315 MOLECULAR BIOLOGY LABORATORY (3)
+- Oregon State University: BB 494 BIOCHEMISTRY LABORATORY MOLECULAR TECHNIQUES (4)
+- Oregon State University: CH 221Z & CH 227Z GENERAL CHEMISTRY I and +*GENERAL CHEMISTRY I LABORATORY (5)
+- Oregon State University: CH 222Z & CH 228Z GENERAL CHEMISTRY II and *GENERAL CHEMISTRY II LABORATORY (5)
+- Oregon State University: CH 223Z & CH 229Z GENERAL CHEMISTRY III and *GENERAL CHEMISTRY III LABORATORY (5)
+- Oregon State University: CH 337 ORGANIC CHEMISTRY LABORATORY (4)
+- Oregon State University: ST 351 INTRODUCTION TO STATISTICAL METHODS (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:119:117 General Biology Laboratory ((2))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:430 Animal Microtechniques and Tissue Culture ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:430 Animal Microtechniques and Tissue Culture ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:115:313 Introductory Biochemistry Laboratory ((1))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:427 Methods and Applications in Molecular Biology ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:482 Molecular Genetics Laboratory ((4))
+- Stanford University: MATH 53 Differential Equations with Linear Algebra, Fourier Methods, and Modern Applications (5 Units)
+- The University of Edinburgh: BICH10006 Biochemical Techniques (10 credits)
+- The University of Texas at Austin: BCH 219L Introduction to Biochemical Laboratory Practices and Skills (2)
+- The University of Texas at Austin: BCH 370 Physical Methods of Biochemistry (3)
+- The University of Texas at Austin: BIO 206L Introductory Laboratory Experiments in Biology (2)
+- The University of Texas at Austin: BME 245L Experimental Principles of Biomedical Engineering Design (2)
+- The University of Texas at Austin: BME 313L Introduction to Numerical Methods in Biomedical Engineering (3)
+- The University of Texas at Austin: I 305 Research Methods for Informatics (3)
+- The University of Texas at Austin: PHY 101L Laboratory for Physics 301
+- The University of Texas at Austin: PHY 105M Laboratory For Physics 302K, 303K, and 317K (1)
+- The University of Texas at Austin: PHY 105M Laboratory For Physics 302K, 303K, and 317K
+- The University of Texas at Austin: PHY 105M Laboratory For Physics 302K, 303K, and 317K
+- The University of Texas at Austin: PHY 105N Laboratory For Physics 302L, 303L, and 317L (1)
+- The University of Texas at Austin: PHY 105N Laboratory For Physics 302L, 303L, and 317L
+- The University of Texas at Austin: PHY 105N Laboratory For Physics 302L, 303L, and 317L
+- The University of Texas at Austin: PHY 116L Laboratory for Physics 316
+- Universidad Autónoma de Barcelona: 101906 Laboratorio II (6)
+- Universidad Autónoma de Barcelona: 101907 Laboratorio I (6)
+- Universidad Autónoma de Barcelona: 107963 Técnicas Experimentales en Biomedicina I (3)
+- Universidad Autónoma de Barcelona: 107964 Técnicas Experimentales en Biomedicina II (3)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental I (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental II (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental Avanzada I (6 ECTS)
+- Universidad Autónoma de Madrid:  Bioquímica Experimental Avanzada II (6 ECTS)
+- Universidad Autónoma de Madrid:  Modelos Experimentales en Biomedicina Molecular (6 ECTS)
+- Universidad Complutense de Madrid: 803460 LABORATORIO DE BIOQUÍMICA Y BIOLOGÍA MOLECULAR I (9.0)
+- Universidad Complutense de Madrid: 803461 LABORATORIO DE BIOQUÍMICA Y BIOLOGÍA MOLECULAR II (6.0)
+- Universidad Complutense de Madrid: 803466 TÉCNICAS DE ANÁLISIS BIOQUÍMICO II (6.0)
+- Universidad Complutense de Madrid: 803470 LABORATORIO INTEGRADO DE APLICACIONES BIOMÉDICAS (6.0)
+- Universidad Complutense de Madrid: 803475 LABORATORIO INTEGRADO DE BIOTECNOLOGÍA (6.0)
+- Universidad Complutense de Madrid: 803478 LABORATORIO INTEGRADO DE BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Métodos Estadísticos (7 CRED)
+- Universidad Nacional de Quilmes:  Técnicas Analíticas Instrumentales (12)
+- Universidad Nacional del Litoral:  Seguridad en Laboratorios
+- Universidad Nacional del Litoral:  Métodos Matemáticos aplicados a la Química y a la Biología
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: OT Omics Techniques (6 ECTS)
+- Universidad Politécnica de Madrid: 20504223 Técnicas Avanzadas en Biotecnología (6)
+- Universidad de Buenos Aires:  Laboratorio Integrador (20 horas)
+- Universidad de Cantabria:  Modelos Experimentales de Enfermedades (6)
+- Universidad de Granada:  Técnicas Instrumentales Aplicadas a la. Biotecnología (6)
+- Universitat Autònoma de Barcelona: 100921 Técnicas Instrumentales Básicas (3)
+- Universitat Autònoma de Barcelona: 100922 Técnicas Instrumentales Avanzadas (3)
+- Universitat Autònoma de Barcelona: 100923 Laboratorio Integrado 6 (3)
+- Universitat Autònoma de Barcelona: 100924 Laboratorio Integrado 5 (3)
+- Universitat Autònoma de Barcelona: 100925 Laboratorio Integrado 4 (3)
+- Universitat Autònoma de Barcelona: 100926 Laboratorio Integrado 3 (3)
+- Universitat Autònoma de Barcelona: 100927 Laboratorio Integrado 2 (3)
+- Universitat Autònoma de Barcelona: 100928 Laboratorio Integrado 1 (3)
+- Universitat Internacional de Catalunya:  Fundamentos de Laboratorio de Ciencias Biomédicas (6)
+- Universitat Internacional de Catalunya:  Técnicas de Análisis Biomédico I (6)
+- Universitat Internacional de Catalunya:  Técnicas de Análisis Biomédico II (3)
+- University of California San Diego: BENG 158 Biomaterials Laboratory for BTEC
+- University of California San Diego: BENG 160 Chemical and Molecular Bioengineering Techniques ((4))
+- University of California San Diego: BENG 162 Biotechnology Laboratory ((4))
+- University of California San Diego: CHEM 100A Analytical Chemistry Laboratory
+- University of California San Diego: CHEM 108 Protein Biochemistry Laboratory
+- University of California San Diego: CHEM 109 Recombinant DNA Laboratory
+- University of California San Diego: CHEM 41A-B-C and 43A or 43AM Organic chemistry, including laboratory
+- University of California San Diego: CHEM 6A-B-C or 6AH-BH-CH, and 7L or 7LM General chemistry including laboratory
+- University of California San Diego: CHEM 7L General Chemistry Laboratory ((4))
+- University of California San Diego: PHYS 1A-B-C and PHYS 1AL-BL-CL Physics, including laboratories
+- University of California San Diego: PHYS 2CL Physics Laboratory—Electricity and Magnetism ((2))
+- University of Florida: CHM 2045 & 2045L General Chemistry 1 and General Chemistry Laboratory
+- University of Florida: CHM 2046 & 2046L General Chemistry 2 and General Chemistry 2 Laboratory
+- University of Florida: CHM 2095 & CHM 2045L Applied General Chemistry 1 and General Chemistry Laboratory
+- University of Florida: CHM 2096 & CHM 2046L Applied General Chemistry 2 and General Chemistry 2 Laboratory
+- University of Florida: COP 2271 & 2271L Computer Programming for Engineers and Computer Programming for Engineers Laboratory
+- University of Florida: PHY 2048 & 2048L Physics with Calculus 1 and Laboratory for PHY 2048 (4)
+- University of Florida: PHY 2049 & 2049L Physics with Calculus 2 and Laboratory for PHY 2049 (4)
+
+## General and inorganic chemistry (22 universities, 64 rows)
+
+- Harvard University: CHEM (PS)10, PS11, CHEM 40, or CHEM 160 General or Inorganic Chemistry (1 half course)
+- Harvard University: Life Sciences 1a Chemistry, Molecular Biology, and Cell Biology
+- Massachusetts Institute of Technology: 3.091, 5.111, or 5.112 Chemistry
+- Northeastern University (College of Professional Studies): CHM 1100 and CHM 1101 General Chemistry 1 and Lab for CHM 1100 (4)
+- Northeastern University (College of Professional Studies): CHM 1200 and CHM 1201 General Chemistry 2 and Lab for CHM 1200 (4)
+- Oregon State University: CH 221Z & CH 227Z GENERAL CHEMISTRY I and +*GENERAL CHEMISTRY I LABORATORY (5)
+- Oregon State University: CH 222Z & CH 228Z GENERAL CHEMISTRY II and *GENERAL CHEMISTRY II LABORATORY (5)
+- Oregon State University: CH 223Z & CH 229Z GENERAL CHEMISTRY III and *GENERAL CHEMISTRY III LABORATORY (5)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:160:161 General Chemistry 1 ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:160:162 General Chemistry 2 ((4))
+- Stanford University: CHEM 31A Chemical Principles I (5 Units)
+- Stanford University: CHEM 31B Chemical Principles II (5 Units)
+- The University of Texas at Austin: CH 301 Principles of Chemistry I
+- The University of Texas at Austin: CH 302 Principles of Chemistry II
+- The University of Texas at Austin: CH 317 Descriptive Inorganic Chemistry
+- The University of Texas at Austin: CH 401 Principles of Chemistry I (4)
+- The University of Texas at Austin: CH 401 Principles of Chemistry I
+- The University of Texas at Austin: CH 402 Principles of Chemistry II (4)
+- The University of Texas at Austin: CH 402 Principles of Chemistry II
+- Universidad Autónoma de Barcelona: 101893 Química Orgánica (3)
+- Universidad Autónoma de Madrid:  Química (6 ECTS)
+- Universidad Autónoma de Madrid:  Química Orgánica (6 ECTS)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Química (9 CRED)
+- Universidad Nacional de Quilmes:  Química I (10)
+- Universidad Nacional de Quilmes:  Química II (14)
+- Universidad Nacional de Quilmes:  Química Orgánica I (16)
+- Universidad Nacional del Litoral:  Química General
+- Universidad Nacional del Litoral:  Química Inorgánica
+- Universidad Nacional del Litoral:  Química Orgánica I
+- Universidad Nacional del Litoral:  Química Orgánica II
+- Universidad Nacional del Litoral:  Química Analítica I
+- Universidad Nacional del Litoral:  Química Analítica II
+- Universidad Nacional del Litoral:  Química Biológica
+- Universidad Politécnica de Madrid: 20504113 Química (6)
+- Universidad Pompeu Fabra:  Química de los Fármacos (6)
+- Universidad de Barcelona:  Química (6)
+- Universidad de Buenos Aires: 02. Química (005) (96 horas)
+- Universidad de Buenos Aires: 07. Química General e Inorgánica (126 horas)
+- Universidad de Buenos Aires: 12. Química Orgánica I (126 horas)
+- Universidad de Buenos Aires: 13. Química Orgánica II (126 horas)
+- Universidad de Buenos Aires: 15. Química Analítica (119 horas)
+- Universidad de Buenos Aires: 17. Química Analítica Instrumental (112 horas)
+- Universidad de Buenos Aires: 18. Química Biológica (112 horas)
+- Universidad de Buenos Aires: 21. Química Biológica Superior (70 horas)
+- Universidad de Cantabria:  Química (6)
+- Universidad de Santiago de Compostela:  Bio-inorgánica (6 ECTS)
+- Universidad de Santiago de Compostela:  Química analítica (6 ECTS)
+- Universidad de Santiago de Compostela:  Química física I (6 ECTS)
+- Universidad de Santiago de Compostela:  Química física II (6 ECTS)
+- Universidad de Santiago de Compostela:  Química orgánica II (6 ECTS)
+- Universitat Autònoma de Barcelona: 100935 Química E Ingeniería de Proteínas (6)
+- Universitat Politècnica de Catalunya:  Chemistry I (6)
+- Universitat Politècnica de Catalunya:  Chemistry II (6)
+- University of California San Diego: CHEM 125 Bioinorganic Chemistry
+- University of California San Diego: CHEM 6A General Chemistry I ((4))
+- University of California San Diego: CHEM 6A-B General Chemistry
+- University of California San Diego: CHEM 6A-B-C or 6AH-BH-CH, and 7L or 7LM General chemistry including laboratory
+- University of California San Diego: CHEM 6B General Chemistry II ((4))
+- University of California San Diego: CHEM 6C General Chemistry III ((4))
+- University of California San Diego: CHEM 7L General Chemistry Laboratory ((4))
+- University of Florida: CHM 2045 & 2045L General Chemistry 1 and General Chemistry Laboratory
+- University of Florida: CHM 2046 & 2046L General Chemistry 2 and General Chemistry 2 Laboratory
+- University of Florida: CHM 2095 & CHM 2045L Applied General Chemistry 1 and General Chemistry Laboratory
+- University of Florida: CHM 2096 & CHM 2046L Applied General Chemistry 2 and General Chemistry 2 Laboratory
+
+## Bioinformatics and computational biology (21 universities, 58 rows)
+
+- Johns Hopkins University:  Bioinformatics Courses (Concentration in Bioinformatics) (16)
+- Johns Hopkins University:  Electives (Concentration in Bioinformatics) (8)
+- Johns Hopkins University: AS.410.633 Introduction to Bioinformatics
+- Johns Hopkins University: AS.410.633 Introduction to Bioinformatics
+- Johns Hopkins University: AS.410.634 Practical Computer Concepts for Bioinformatics
+- Johns Hopkins University: AS.410.635 Bioinformatics: Tools for Genome Analysis
+- Johns Hopkins University: AS.410.639 Protein Bioinformatics
+- Johns Hopkins University: AS.410.712 Advanced Practical Computer Concepts for Bioinformatics
+- Johns Hopkins University: EN.605.620 Algorithms for Bioinformatics
+- Johns Hopkins University: EN.605.651 Principles of Bioinformatics
+- Johns Hopkins University: EN.605.657 Statistics for Bioinformatics
+- Johns Hopkins University: EN.605.751 Algorithms for Structural Bioinformatics
+- New York University, Tandon School of Engineering:  Bioinformatics Electives
+- New York University, Tandon School of Engineering:  Bioinformatics Electives from Other NYU Schools
+- New York University, Tandon School of Engineering: BI-GY 7453 Algorithms and Data Structures for Bioinformatics (3)
+- New York University, Tandon School of Engineering: BI-GY 7543 Proteomics for Bioinformatics
+- New York University, Tandon School of Engineering: BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics (3)
+- New York University, Tandon School of Engineering: BI-GY 7663 Problem Solving For Bioinformatics (3)
+- New York University, Tandon School of Engineering: BI-GY 7673 Applied Biostatistics for Bioinformatics (3)
+- New York University, Tandon School of Engineering: BI-GY 7683 Biology and Biotechnology for Bioinformatics (3)
+- New York University, Tandon School of Engineering: BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics
+- New York University, Tandon School of Engineering: BI-GY 7733 Translational Genomics and Computational Biology
+- New York University, Tandon School of Engineering: BI-GY 7743 Machine Learning and Data Science for Bioinformatics (3)
+- New York University, Tandon School of Engineering: BI-GY 810X Bioinformatics Capstone (3)
+- Northeastern University:  Bioinformatics Enterprise Concentration
+- Northeastern University: BINF 6200 Bioinformatics Programming (4)
+- Northeastern University: BINF 6310 Introduction to Bioinformatics (4)
+- Northeastern University: MATH 7340 Statistics for Bioinformatics (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Bioinformatics, Elective ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:484 Tools for Bioinformatic Analysis ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:485 Bioinformatics ((3))
+- The University of Texas at Austin:  Biomedical Engineering, Computational Biomedical Engineering (BSBiomedE) (12)
+- The University of Texas at Austin: BCH 339N Systems Biology and Bioinformatics (3)
+- Universidad Autónoma de Barcelona: 101909 Bioinformática (6)
+- Universidad Autónoma de Madrid:  Bioinformática y Biología Molecular de Sistemas (6 ECTS)
+- Universidad Complutense de Madrid: 803477 BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Complutense de Madrid: 803478 LABORATORIO INTEGRADO DE BIOFÍSICA Y BIOINFORMÁTICA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Introducción a la Bioinformática (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioinformática 1 (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioinformática 2 (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bioinformática 3 (7 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Taller de Bioinformática (4 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Gestión de Proyectos de Bioinformática (4 CRED)
+- Universidad Nacional de Quilmes:  Bioinformática (12)
+- Universidad Nacional del Litoral:  Bioinformática
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: SB Structural Bioinformatics (6 ECTS)
+- Universidad Politécnica de Madrid: 20504312 Bioinformática (6)
+- Universidad Politécnica de Madrid: 20504417 Programación para Bioinformática (5)
+- Universidad Pompeu Fabra:  Fundamentos de Biología Computacional (6)
+- Universidad Pompeu Fabra:  Bioinformática/Bioinformatics (6)
+- Universidad de Buenos Aires: 38. Elementos de Bioinformática y Biología Computacional (49 horas)
+- Universidad de Cantabria:  Bioinformática y Análisis de Datos Ómicos (6)
+- Universidad de Santiago de Compostela:  Bioinformática (6)
+- Universidad de Santiago de Compostela:  Análisis genómico y bioinformática (6 ECTS)
+- Universitat Autònoma de Barcelona: 100948 Bioinformática (3)
+- Universitat Internacional de Catalunya:  Introducción a la Bioinformática (6)
+- Universitat Oberta de Catalunya:  Bioinformática (6)
+- University of California San Diego: CSE 185 Bioinformatics Lab
+
+## Bioprocess and biotechnology (20 universities, 82 rows)
+
+- Harvard University (Harvard Extension School): BIOT 100 Introduction to the Business & Science of Biotechnology
+- Harvard University (Harvard Extension School): LSCI 100 Proseminar: Introduction to Graduate Studies in Biology and Biotechnology
+- Johns Hopkins University:  One elective from biotechnology
+- Johns Hopkins University:  Biotechnology Enterprise Concentration Courses (16)
+- Johns Hopkins University:  Electives (Concentration in Biotechnology Enterprise) (8)
+- Johns Hopkins University: AS.410.605 Experimental Design in Biotechnology
+- Johns Hopkins University: AS.410.605 Experimental Design in Biotechnology
+- Johns Hopkins University: AS.410.606 Emerging Applications in Biotechnology
+- Johns Hopkins University: AS.410.606 Emerging Applications in Biotechnology
+- Johns Hopkins University: AS.410.607 The Biotechnology Enterprise
+- Johns Hopkins University: AS.410.800 Independent Research in Biotechnology
+- Johns Hopkins University: AS.410.801 Biotechnology Thesis
+- New York University, Tandon School of Engineering: BI-GY 7683 Biology and Biotechnology for Bioinformatics (3)
+- Northeastern University:  Biotechnology Concentration
+- Northeastern University (College of Professional Studies): BTC 1300 and BTC 1301 Introduction to Biotechnology and Lab for BTC 1300 (4)
+- Northeastern University (College of Professional Studies): BTC 4300 and BTC 4301 Biotechnology and Pharmaceutical Processing and Lab for BTC 4300 (4)
+- Northeastern University (College of Professional Studies): BTC 4850 Biotechnology Senior Project (3)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  General Biotechnology, group 2 ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  General Biotechnology, Electives ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Animal Biotechnology, Electives ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Microbial Biotechnology, Electives ((8.5-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Plant Biotechnology, Electives, three courses ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:110 Concepts and Issues in Biotechnology ((1.5))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:111 Ethical and Scientific Challenges in Biotechnology ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:401 Seminar in Biotechnology ((1.5))
+- The University of Edinburgh:  Biological Sciences (Biotechnology) specified level 8 courses
+- The University of Edinburgh:  Biological Sciences (Biotechnology) optional year 3 courses
+- The University of Edinburgh:  Biological Sciences (Biotechnology) recommended elective courses
+- The University of Edinburgh:  Biological Sciences (Biotechnology) alternative elective courses
+- The University of Edinburgh: BILG09014 Biotechnology 3 (20 credits)
+- The University of Edinburgh: BILG09014 Biotechnology 3 (20 credits)
+- The University of Edinburgh: BILG09014 Biotechnology 3 (20 credits)
+- The University of Edinburgh: BITE10006 Biotechnology Synoptic Examination (10 credits)
+- The University of Edinburgh: BITE10007 Biotechnology Industrial Visits and Core Skills (10 credits)
+- The University of Edinburgh: BITE10013 Biotechnology Research Project (60 credits)
+- The University of Edinburgh: PLSC10023 Plant Biotechnology (10 credits)
+- The University of Texas at Austin: BCH 368T Biotechnology Capstone
+- Universidad Autónoma de Madrid:  Biotecnología Sanitaria (6 ECTS)
+- Universidad Autónoma de Madrid:  Biotecnología Enzimática (6 ECTS)
+- Universidad Autónoma de Madrid:  Biotecnología Microbiana (6 ECTS)
+- Universidad Complutense de Madrid: 803475 LABORATORIO INTEGRADO DE BIOTECNOLOGÍA (6.0)
+- Universidad Complutense de Madrid: 803487 BIOTECNOLOGÍA CLÍNICA Y FARMACÉUTICA (6.0)
+- Universidad Complutense de Madrid: 803488 BIOTECNOLOGÍA DE ALIMENTOS (6.0)
+- Universidad Complutense de Madrid: 803489 BIOTECNOLOGÍA DE PLANTAS (6.0)
+- Universidad Nacional de Quilmes:  Bioprocesos I (16)
+- Universidad Nacional de Quilmes:  Bioprocesos II (16)
+- Universidad Nacional de Quilmes:  Núcleo Complementario Electivo del Ciclo Superior, Orientación Bioprocesos (38)
+- Universidad Nacional del Litoral:  Introducción a la Biotecnología
+- Universidad Nacional del Litoral:  Biotecnología Ambiental
+- Universidad Nacional del Litoral:  Biología y Biotecnología Vegetal
+- Universidad Nacional del Litoral:  Biotecnología Animal
+- Universidad Politécnica de Madrid: 20504223 Técnicas Avanzadas en Biotecnología (6)
+- Universidad Politécnica de Madrid: 20504224 Biorreactores / Bioreactors (docencia en inglés) (5)
+- Universidad Politécnica de Madrid: 20504421 Aspectos Legales y Sociales de la Biotecnología (dos grupos) (4)
+- Universidad Politécnica de Madrid: 20504422 Biotecnología Agrícola (6)
+- Universidad Politécnica de Madrid: 20504423 Biotecnología Forestal (3)
+- Universidad Politécnica de Madrid: 20504427 Biotecnología Aplicada al Desarrollo de Fármacos (6)
+- Universidad Politécnica de Madrid: 20504429 Biotecnología Regenerativa (3)
+- Universidad Politécnica de Madrid: 20505032 Biotecnología y Experimentación Animal (6)
+- Universidad Politécnica de Madrid: 20505085 Biotecnología microbiana aplicada a la producción de alimentos (3)
+- Universidad Pompeu Fabra:  Biotecnología/Biotechnology (6)
+- Universidad de Buenos Aires:  Procesos de Biotecnología
+- Universidad de Buenos Aires: 25. Biotecnología (49 horas)
+- Universidad de Granada:  Técnicas Instrumentales Aplicadas a la. Biotecnología (6)
+- Universidad de Granada:  Implicaciones Sociales de la Biotecnología (6)
+- Universidad de Santiago de Compostela:  Biotecnología ambiental (4,5)
+- Universidad de Santiago de Compostela:  Biotecnología animal (6)
+- Universidad de Santiago de Compostela:  Biotecnología de alimentos (4,5)
+- Universidad de Santiago de Compostela:  Biotecnología microbiana (4,5)
+- Universidad de Santiago de Compostela:  Biotecnología vegetal (6)
+- Universidad de Santiago de Compostela:  Fundamentos de ingeniería de bioprocesos (6)
+- Universidad de Santiago de Compostela:  Seguridad y aspectos legales y éticos de la biotecnología (4,5)
+- Universitat Autònoma de Barcelona: 100960 Fundamentos de Ingeniería de Bioprocesos (6)
+- Universitat Autònoma de Barcelona: 100962 Análisis y Síntesis de Bioprocesos (6)
+- Universitat Autònoma de Barcelona: 100970 Biotecnología y Sociedad (3)
+- Universitat Autònoma de Barcelona: 100971 Aspectos Legales de la Biotecnología (6)
+- Universitat Politècnica de Catalunya:  Molecular Biology and Biotechnology Tools (6)
+- Universitat Politècnica de Catalunya:  Bioreactors (6)
+- Universitat Politècnica de Catalunya:  Biotechnology for Production (6)
+- University of California San Diego: BENG 130 Biotechnology Thermodynamics and Kinetics ((4))
+- University of California San Diego: BENG 161A Bioreactor Engineering ((4))
+- University of California San Diego: BENG 162 Biotechnology Laboratory ((4))
+
+## Calculus and analysis (19 universities, 61 rows)
+
+- Harvard University:  Mathematics & Computer Science** (2 half courses)
+- Harvard University: Math 1a Introduction to Calculus I
+- Harvard University: Math 21a Multivariable Calculus
+- Johns Hopkins University: AS.110.108 Calculus I (Physical Sciences & Engineering) (4)
+- Johns Hopkins University: AS.110.109 Calculus II (For Physical Sciences and Engineering) (4)
+- Johns Hopkins University: AS.110.202 Calculus III (4)
+- Johns Hopkins University: AS.110.211 Honors Multivariable Calculus
+- Johns Hopkins University: EN.553.420 & EN.553.430 Probability and Mathematical Statistics
+- Johns Hopkins University: EN.553.421 & EN.553.431 Honors Probability and Honors Mathematical Statistics
+- Massachusetts Institute of Technology: 18.01, 18.01A, or 18.01L; and 18.02, 18.02A, or 18.022 Mathematics
+- Northeastern University (College of Professional Studies): MTH 2100 Calculus 1 (3)
+- Oregon State University: MTH 251Z +*DIFFERENTIAL CALCULUS (4)
+- Oregon State University: MTH 252Z INTEGRAL CALCULUS (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:640:135 Calculus 1 ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:640:136 Calculus 2 ((4))
+- Stanford University: CME 100 Vector Calculus for Engineers (5 Units)
+- Stanford University: MATH 19 Calculus (3 Units)
+- Stanford University: MATH 20 Calculus (3 Units)
+- Stanford University: MATH 21 Calculus (4 Units)
+- Stanford University: MATH 51 Linear Algebra, Multivariable Calculus, and Modern Applications (5 Units)
+- Stanford University: PHYSICS 41E Mechanics, Concepts, Calculations, and Context (5 Units)
+- Stanford University: PHYSICS 81 Electricity and Magnetism Using Special Relativity and Vector Calculus (4 Units)
+- The University of Texas at Austin: M 408C Differential and Integral Calculus (4)
+- The University of Texas at Austin: M 408C Differential and Integral Calculus
+- The University of Texas at Austin: M 408D Sequences, Series, and Multivariable Calculus (4)
+- The University of Texas at Austin: M 408D Sequences, Series, and Multivariable Calculus
+- The University of Texas at Austin: M 408M Multivariable Calculus
+- The University of Texas at Austin: M 408N Differential Calculus for Science
+- The University of Texas at Austin: M 408S Integral Calculus for Science
+- Universidad Autónoma de Madrid:  Matemáticas (6 ECTS)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Álgebra y Cálculo 1 (9 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Álgebra y Cálculo 2 (9 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Cálculo Vectorial (6 CRED)
+- Universidad Nacional de Quilmes:  Matemática (10)
+- Universidad Nacional de Quilmes:  Análisis Matemático I (12)
+- Universidad Nacional de Quilmes:  Análisis Matemático II (8)
+- Universidad Nacional del Litoral:  Matemática General
+- Universidad Nacional del Litoral:  Análisis Matemático
+- Universidad Nacional del Litoral:  Métodos Matemáticos aplicados a la Química y a la Biología
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: DMO Discrete Mathematics and Optimization (6 ECTS)
+- Universidad Politécnica de Madrid: 20504111 Matemáticas I (6)
+- Universidad Politécnica de Madrid: 20504121 Matemáticas II (6)
+- Universidad Politécnica de Madrid: 20505086 Biología Matemática (4)
+- Universidad de Barcelona:  Matemáticas (12)
+- Universidad de Buenos Aires: 01. Matemática (051) (96 horas)
+- Universidad de Buenos Aires: 08. Matemática (98 horas)
+- Universitat Politècnica de Catalunya:  Mathematics I (6)
+- Universitat Politècnica de Catalunya:  Mathematics II (6)
+- University of California San Diego: MATH 10A-B-C Calculus
+- University of California San Diego: MATH 11 Calculus-based Introductory Probability and Statistics
+- University of California San Diego: MATH 18, 20A-B-C Mathematics
+- University of California San Diego: MATH 20A Calculus for Science and Engineering ((4))
+- University of California San Diego: MATH 20A-B-C Calculus for Science and Engineering Majors
+- University of California San Diego: MATH 20B Calculus for Science and Engineering ((4))
+- University of California San Diego: MATH 20C Calculus and Analytic Geometry for Science and Engineering ((4))
+- University of California San Diego: MATH 20E Vector Calculus ((4))
+- University of Florida: MAC 2311 Analytic Geometry and Calculus 1 (4)
+- University of Florida: MAC 2312 Analytic Geometry and Calculus 2 (4)
+- University of Florida: MAC 2313 Analytic Geometry and Calculus 3 (4)
+- University of Florida: PHY 2048 & 2048L Physics with Calculus 1 and Laboratory for PHY 2048 (4)
+- University of Florida: PHY 2049 & 2049L Physics with Calculus 2 and Laboratory for PHY 2049 (4)
+
+## Microbiology (19 universities, 32 rows)
+
+- Johns Hopkins University: AS.410.613 Microbiological Threats & Emerging Infectious Diseases
+- Northeastern University (College of Professional Studies): BIO 2100 and BIO 2101 Microbiology and Lab for BIO 2100 (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:680:390 General Microbiology ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:680:494 Applied Microbiology ((4))
+- The University of Edinburgh: BILG09013 Molecular Microbiology 3 (20 credits)
+- The University of Edinburgh: BILG09013 Molecular Microbiology 3 (20 credits)
+- The University of Edinburgh: BILG09013 Molecular Microbiology 3 (20 credits)
+- The University of Edinburgh: BIME09002 Medical Microbiology 3 (20 credits)
+- Universidad Autónoma de Barcelona: 101928 Microbiología Médica (6)
+- Universidad Autónoma de Barcelona: 101933 Fundamentos de Microbiología y Virología (3)
+- Universidad Autónoma de Madrid:  Introducción a la Microbiología (6 ECTS)
+- Universidad Autónoma de Madrid:  Microbiología Clínica (6 ECTS)
+- Universidad Complutense de Madrid: 803471 MICROBIOLOGÍA, PARASOTOLOGÍA Y VIROLOGÍA CLÍNICAS (6.0)
+- Universidad Complutense de Madrid: 803490 MICROBIOLOGÍA INDUSTRIAL (6.0)
+- Universidad Nacional de Quilmes:  Microbiología General (16)
+- Universidad Nacional del Litoral:  Microbiología General
+- Universidad Politécnica de Madrid: 20504215 Microbiología (6)
+- Universidad Politécnica de Madrid: 20504414 Microbiología Agrícola (3)
+- Universidad Pompeu Fabra:  Microbiología/Microbiology (7)
+- Universidad de Barcelona:  Microbiología (12)
+- Universidad de Buenos Aires: 20. Microbiología (112 horas)
+- Universidad de Buenos Aires: 28. Microbiología Clínica (126 horas)
+- Universidad de Cantabria:  Microbiología (12)
+- Universidad de Santiago de Compostela:  Microbiología I (6)
+- Universidad de Santiago de Compostela:  Microbiología II (6)
+- Universidad de Santiago de Compostela:  Microbiología (6 ECTS)
+- Universitat Autònoma de Barcelona: 100952 Microbiología Molecular (6)
+- Universitat Autònoma de Barcelona: 100953 Microbiología (6)
+- Universitat Internacional de Catalunya:  Microbiología (3)
+- Universitat Internacional de Catalunya:  Microbiología Clínica (3)
+- Universitat Politècnica de Catalunya:  Microbiology and Microbial Metabolism (6)
+- University of California San Diego: BIMM 120 Microbiology
+
+## Physiology (19 universities, 34 rows)
+
+- Harvard University: BE 110 Physiological Systems
+- Harvard University: ES 53 Quantitative Physiology
+- Johns Hopkins University: EN.580.111 Biomedical Engineering: Health and Human Physiology (2)
+- Johns Hopkins University: PH.120.606 Cellular Stress in Physiology and Disease (4th term)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:300 Integrative Physiology ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:492 Molecular and Cellular Physiology ((3))
+- Stanford University: BIO 84 Physiology (4 Units)
+- Stanford University: BIOE 103 Systems Physiology and Design (4 Units)
+- The University of Texas at Austin: BME 365R Quantitative Engineering Physiology I (3)
+- The University of Texas at Austin: BME 365S Quantitative Engineering Physiology II (3)
+- Universidad Autónoma de Barcelona: 101894 Histología y Fisiología General (6)
+- Universidad Autónoma de Barcelona: 107959 Fisiología de Sistemas I (6)
+- Universidad Autónoma de Barcelona: 107960 Fisiología de Sistemas II (6)
+- Universidad Autónoma de Madrid:  Fisiología I (6 ECTS)
+- Universidad Autónoma de Madrid:  Fisiología II (6 ECTS)
+- Universidad Nacional de Quilmes:  Fisiología y Genética de Bacterias (12)
+- Universidad Nacional del Litoral:  Tópicos de Fisiología Animal
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: PN Physiology and Neurobiology (6 ECTS)
+- Universidad Politécnica de Madrid: 20504221 Fisiología de Sistemas (6)
+- Universidad Politécnica de Madrid: 20504316 Fisiología Vegetal (4)
+- Universidad Pompeu Fabra:  Neurofisiología (8)
+- Universidad Pompeu Fabra:  Fisiología de Sistemas (8)
+- Universidad de Barcelona:  Fisiología (12)
+- Universidad de Buenos Aires: 14. Fisiología (112 horas)
+- Universidad de Cantabria:  Fisiología I (6)
+- Universidad de Cantabria:  Fisiología (12 (6 Básicos/ 6 Obligatorios))
+- Universidad de Santiago de Compostela:  Fisiología vegetal (6)
+- Universidad de Santiago de Compostela:  Fisiología animal I (6 ECTS)
+- Universidad de Santiago de Compostela:  Fisiología animal II (6 ECTS)
+- Universidad de Santiago de Compostela:  Fisiología vegetal (6 ECTS)
+- Universitat Autònoma de Barcelona: 100945 Fisiología Vegetal (3)
+- Universitat Oberta de Catalunya:  Fisiología (6)
+- University of California San Diego: BIPN 100 Human Physiology I
+- University of California San Diego: BIPN 102 Human Physiology II
+
+## Immunology (18 universities, 29 rows)
+
+- Johns Hopkins University:  Immunoengineering
+- Northeastern University (College of Professional Studies): BTC 3210 Immunology (4)
+- Northeastern University (College of Professional Studies): BTC 3210 Immunology (4)
+- The University of Edinburgh: BILG09007 Immunology 3 (20 credits)
+- The University of Edinburgh: BILG09007 Immunology 3 (20 credits)
+- The University of Edinburgh: BILG09023 Infection and Immunity 3 (20 credits)
+- The University of Edinburgh: BILG09023 Infection and Immunity 3 (20 credits)
+- The University of Edinburgh: BIME08012 Microorganisms, Infection and Immunity 2 (20 credits)
+- Universidad Autónoma de Barcelona: 101929 Inmunopatología (3)
+- Universidad Autónoma de Barcelona: 101932 Inmunología (6)
+- Universidad Autónoma de Madrid:  Inmunología (6 ECTS)
+- Universidad Complutense de Madrid: 803469 INMUNOLOGÍA (6.0)
+- Universidad Complutense de Madrid: 803482 INMUNOLOGÍA APLICADA (6.0)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Inmunoinformática (6 CRED)
+- Universidad Nacional de Quilmes:  Inmunología (16)
+- Universidad Nacional del Litoral:  Inmunología Básica
+- Universidad Nacional del Litoral:  Tecnología Inmunológica
+- Universidad Politécnica de Madrid: 20504321 Inmunología / Immunology (docencia en inglés) (6)
+- Universidad Politécnica de Madrid: 20504431 Inmunología Aplicada (5)
+- Universidad Pompeu Fabra:  Inmunología/Immunology (4)
+- Universidad de Barcelona:  Inmunología (6)
+- Universidad de Buenos Aires:  Inmunología de los Procesos Infecciosos
+- Universidad de Buenos Aires: 23. Inmunología (112 horas)
+- Universidad de Cantabria:  Inmunología (12)
+- Universidad de Santiago de Compostela:  Inmunología (6)
+- Universidad de Santiago de Compostela:  Inmunología (6 ECTS)
+- Universitat Autònoma de Barcelona: 100918 Inmunología (6)
+- Universitat Internacional de Catalunya:  Inmunología (6)
+- University of California San Diego: BICD 140 Immunology
+
+## Modeling, simulation and control (15 universities, 25 rows)
+
+- Johns Hopkins University: AS.410.662 Molecular Modeling for Drug Discovery Lab
+- Johns Hopkins University: EN.580.242 Biological Models and Simulations (2)
+- Johns Hopkins University: EN.580.246 Systems and Controls (2)
+- Johns Hopkins University: EN.605.716 Modeling and Simulation of Complex Systems
+- Massachusetts Institute of Technology: 6.2000 Electrical Circuits: Modeling and Design of Physical Systems
+- Northeastern University: HINF 6220 Database Design, Access, Modeling, and Security
+- Northeastern University: HINF 6220 Database Design, Access, Modeling, and Security
+- Northeastern University (College of Professional Studies): BTC 4450 Quality Control and Validation Issues (3)
+- The University of Edinburgh: IBMS09010 Computational Modelling and Machine Learning 3 (20 credits)
+- Universidad Autónoma de Madrid:  Organización y Control Celular I (6 ECTS)
+- Universidad Autónoma de Madrid:  Organización y Control Celular II (6 ECTS)
+- Universidad Autónoma de Madrid:  Modelos Experimentales en Biomedicina Molecular (6 ECTS)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Modelado de Sistemas Biológicos (6 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Modelado y Simulación De Estructuras Biomoleculares (8 CRED)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: SMSP Statistical Models and Stochastic Processes (6 ECTS)
+- Universidad Politécnica de Madrid: 20504416 Modelización de Sistemas Biológicos (5)
+- Universidad de Cantabria:  Modelos Experimentales de Enfermedades (6)
+- Universidad de Santiago de Compostela:  Control de calidad (4,5)
+- Universitat Internacional de Catalunya:  Ingeniería Genética y Modelos de Experimentación (3)
+- Universitat Oberta de Catalunya:  Modelización de sistemas biológicos (6)
+- Universitat Politècnica de Catalunya:  Bioinstrumentation and Control (6)
+- Universitat Politècnica de Catalunya:  Modelling and Simulation of Biological Systems (6)
+- Universitat Politècnica de Catalunya:  Introduction to Fluid Modelling in Bio-Engineering (3)
+- University of California San Diego: BENG 123 Dynamic Simulation in Bioengineering ((4))
+- University of California San Diego: BENG 125 Modeling and Computation in Bioengineering ((4))
+
+## Organic chemistry (14 universities, 37 rows)
+
+- Harvard University: CHEM (PS)10, PS11, CHEM 40, or CHEM 160 General or Inorganic Chemistry (1 half course)
+- Harvard University: CHEM 17 OR CHEM 20 Organic Chemistry (2 half courses)
+- Harvard University: CHEM 27 OR CHEM 30 Organic Chemistry (2 half courses)
+- Harvard University: Chemistry 17 Principles of Organic Chemistry
+- Massachusetts Institute of Technology: 5.12 Organic Chemistry I (12)
+- Massachusetts Institute of Technology: 5.12 Organic Chemistry I (12)
+- Northeastern University (College of Professional Studies): CHM 2110 and CHM 2111 Organic Chemistry 1 and Lab for CHM 2110 (4)
+- Northeastern University (College of Professional Studies): CHM 2200 and CHM 2201 Organic Chemistry 2 and Lab for CHM 2200 (4)
+- Oregon State University: CH 334 & CH 335 & CH 336 ORGANIC CHEMISTRY and ORGANIC CHEMISTRY and ORGANIC CHEMISTRY (9)
+- Oregon State University: CH 337 ORGANIC CHEMISTRY LABORATORY (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:160:307-308 Organic Chemistry ((4,4))
+- The University of Texas at Austin: CH 317 Descriptive Inorganic Chemistry
+- The University of Texas at Austin: CH 320M Organic Chemistry I (3)
+- The University of Texas at Austin: CH 320M Organic Chemistry I (3)
+- The University of Texas at Austin: CH 328M Organic Chemistry I
+- Universidad Autónoma de Barcelona: 101893 Química Orgánica (3)
+- Universidad Autónoma de Madrid:  Química Orgánica (6 ECTS)
+- Universidad Nacional de Quilmes:  Química Orgánica I (16)
+- Universidad Nacional del Litoral:  Química Inorgánica
+- Universidad Nacional del Litoral:  Química Orgánica I
+- Universidad Nacional del Litoral:  Química Orgánica II
+- Universidad de Buenos Aires: 07. Química General e Inorgánica (126 horas)
+- Universidad de Buenos Aires: 12. Química Orgánica I (126 horas)
+- Universidad de Buenos Aires: 13. Química Orgánica II (126 horas)
+- Universidad de Santiago de Compostela:  Bio-inorgánica (6 ECTS)
+- Universidad de Santiago de Compostela:  Química orgánica II (6 ECTS)
+- University of California San Diego: CHEM 125 Bioinorganic Chemistry
+- University of California San Diego: CHEM 157 Bioorganic and Natural Products Chemistry
+- University of California San Diego: CHEM 40A Organic Chemistry for Life Sciences I ((4))
+- University of California San Diego: CHEM 40A-B Organic Chemistry
+- University of California San Diego: CHEM 40B Organic Chemistry for Life Sciences II ((4))
+- University of California San Diego: CHEM 41A Organic Chemistry I: Structure and Reactivity ((4))
+- University of California San Diego: CHEM 41A-B-C and 43A or 43AM Organic chemistry, including laboratory
+- University of California San Diego: CHEM 41B Organic Chemistry II: Reactivity and Synthesis ((4))
+- University of Florida: BCH 3023 Elementary Organic and Biological Chemistry
+- University of Florida: CHM 2200 or BCH 3023 Fundamentals of Organic Chemistry or Elementary Organic and Biological Chemistry
+- University of Florida: CHM 2210 Organic Chemistry 1
+
+## Ecology, evolution, plants and animals (14 universities, 58 rows)
+
+- Harvard University: Life Sciences 1b Genetics, Genomics, and Evolution
+- New York University, Tandon School of Engineering: BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics
+- Oregon State University: BI 221Z & BI 222Z & BI 223Z +*PRINCIPLES OF BIOLOGY: CELLS and *PRINCIPLES OF BIOLOGY: ORGANISMS and *PRINCIPLES OF BIOLOGY: ECOLOGY AND EVOLUTION (15)
+- Oregon State University: BI 445 EVOLUTION
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Animal Biotechnology, Electives ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Plant Biotechnology, Electives, three courses ((9-10))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:430 Animal Microtechniques and Tissue Culture ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:430 Animal Microtechniques and Tissue Culture ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:242 Plant Science ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:305 Plant Genetics ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:452 Plant Tissue Culture ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:452 Plant Tissue Culture and Engineering ((3))
+- The University of Edinburgh: BILG08011 Animal Biology 2 (20 credits)
+- The University of Edinburgh: BILG08025 Biology 2B: Genetics and Evolution (20 credits)
+- The University of Edinburgh: BILG08025 Biology 2B: Genetics and Evolution (20 credits)
+- The University of Edinburgh: BILG09004 Evolutionary and Ecological Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09004 Evolutionary and Ecological Genetics 3 (20 credits)
+- The University of Edinburgh: BILG09006 Behavioural Ecology 3 (20 credits)
+- The University of Edinburgh: BILG09006 Behavioural Ecology 3 (20 credits)
+- The University of Edinburgh: BILG09009 Population and Community Ecology 3 (20 credits)
+- The University of Edinburgh: BILG09009 Population and Community Ecology 3 (20 credits)
+- The University of Edinburgh: BILG09011 Evolution and Ecology of Plants 3 (20 credits)
+- The University of Edinburgh: BILG09011 Evolution and Ecology of Plants 3 (20 credits)
+- The University of Edinburgh: BILG09019 Animal Diversity and Evolution 3 (20 credits)
+- The University of Edinburgh: BILG09019 Animal Diversity and Evolution 3 (20 credits)
+- The University of Edinburgh: BILG09021 Molecular and Synthetic Plant Biology 3 (20 credits)
+- The University of Edinburgh: BILG09021 Molecular and Synthetic Plant Biology 3 (20 credits)
+- The University of Edinburgh: ECSC08006 Principles of Ecology (20 credits)
+- The University of Edinburgh: PLSC10023 Plant Biotechnology (10 credits)
+- Universidad Autónoma de Madrid:  Genes y Evolución (6 ECTS)
+- Universidad Complutense de Madrid: 803489 BIOTECNOLOGÍA DE PLANTAS (6.0)
+- Universidad Nacional del Litoral:  Tópicos de Fisiología Animal
+- Universidad Nacional del Litoral:  Biología y Biotecnología Vegetal
+- Universidad Nacional del Litoral:  Biotecnología Animal
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: PGME Population Genetics and Molecular Evolution (6 ECTS)
+- Universidad Politécnica de Madrid: 20504314 Biología Molecular de Plantas / Plant Molecular Biology (docencia en inglés) (6)
+- Universidad Politécnica de Madrid: 20504315 Fundamentos de la Producción Vegetal (3)
+- Universidad Politécnica de Madrid: 20504316 Fisiología Vegetal (4)
+- Universidad Politécnica de Madrid: 20504329 Evolución Molecular y Filogenia (4)
+- Universidad Politécnica de Madrid: 20504412 Patología y Protección Vegetal (6)
+- Universidad Politécnica de Madrid: 20504413 Mejora Genética Vegetal (6)
+- Universidad Politécnica de Madrid: 20505032 Biotecnología y Experimentación Animal (6)
+- Universidad Politécnica de Madrid: 20505083 Biología Vegetal y Animal (3)
+- Universidad Pompeu Fabra:  Organismos Animales y Biomedicina (5)
+- Universidad Pompeu Fabra:  Ecología humana (4)
+- Universidad Pompeu Fabra:  Evolución Molecular (4)
+- Universidad Pompeu Fabra:  Organismos Vegetales y Biomedicina (4)
+- Universidad de Santiago de Compostela:  Biotecnología animal (6)
+- Universidad de Santiago de Compostela:  Biotecnología vegetal (6)
+- Universidad de Santiago de Compostela:  Fisiología vegetal (6)
+- Universidad de Santiago de Compostela:  Fisiología animal I (6 ECTS)
+- Universidad de Santiago de Compostela:  Fisiología animal II (6 ECTS)
+- Universidad de Santiago de Compostela:  Fisiología vegetal (6 ECTS)
+- Universidad de Santiago de Compostela:  Biología molecular de las plantas (6 ECTS)
+- Universitat Autònoma de Barcelona: 100945 Fisiología Vegetal (3)
+- Universitat Autònoma de Barcelona: 100946 Biología Animal y Vegetal (3)
+- Universitat Politècnica de Catalunya:  Plant Biology (6)
+- Universitat Politècnica de Catalunya:  Ecology and Environmental Management Systems (6)
+
+## Writing, languages and humanities (14 universities, 35 rows)
+
+- Harvard University (Harvard Extension School): EXPO 42c Writing for the Sciences
+- Johns Hopkins University: AS.004.101 Reintroduction to Writing (3)
+- Johns Hopkins University: EN.661.110 Professional Writing and Ethics (3)
+- Northeastern University (College of Professional Studies): ENG 1105 and ENG 1106 College Writing 1 and Lab for ENG 1105 (4)
+- Northeastern University (College of Professional Studies): ENG 1107 and ENG 1108 College Writing 2 and Lab for ENG 1107 (4)
+- Northeastern University (College of Professional Studies): ENG 3105 and ENG 3106 Writing for the Professions: Science and Engineering and Lab for ENG 3105 (4)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:355:101 Expository Writing ((3))
+- The University of Texas at Austin:  Foreign Language other than English, Beginning Proficiency
+- The University of Texas at Austin:  Foreign Language other than English, Beginning Proficiency
+- The University of Texas at Austin: E S 333T Engineering Communication (3)
+- The University of Texas at Austin: RHE 306 Rhetoric and Writing (3)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Inglés 1 (4 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Inglés 2 (4 CRED)
+- Universidad Nacional de Quilmes:  Inglés (6)
+- Universidad Nacional del Litoral:  Requisitos: inglés e informática
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: ESC Ethics and Scientific Communication (6 ECTS)
+- Universidad Politécnica de Madrid: 20504211 Inglés para la Comunicación Profesional y Académica (dos grupos) (6)
+- Universidad Politécnica de Madrid: 20504224 Biorreactores / Bioreactors (docencia en inglés) (5)
+- Universidad Politécnica de Madrid: 20504314 Biología Molecular de Plantas / Plant Molecular Biology (docencia en inglés) (6)
+- Universidad Politécnica de Madrid: 20504321 Inmunología / Immunology (docencia en inglés) (6)
+- Universidad Politécnica de Madrid: 20504323 Biómica/ Biomic (docencia en inglés) (4)
+- Universidad Politécnica de Madrid: 20504411 Estructura e Ingeniería de Proteínas / Protein Structure And Engineering (docencia en inglés) (5)
+- Universidad de Buenos Aires: 43. Inglés (42 horas)
+- Universidad de Cantabria:  Inglés Biomédico (6)
+- Universidad de Cantabria:  Análisis Crítico y Comunicación Biomédica / Reproducción Asistida (6)
+- Universitat Oberta de Catalunya:  Inglés B2.1 (6)
+- Universitat Oberta de Catalunya:  Inglés B2.2 (6)
+- University of Florida:  Quest 1 (Writing Requirement, if needed) (3)
+- University of Florida:  State Core Gen Ed Humanities with International; Writing Requirement, if needed (3)
+- University of Florida:  State Core Gen Ed Social and Behavioral Sciences with International; Writing Requirement, if needed (3)
+- University of Florida:  Quest 2 (Writing Requirement, if needed) (3)
+- University of Florida:  State Core Gen Ed Social and Behavioral Sciences with International; Writing Requirement, if needed (3)
+- University of Florida:  State Core Gen Ed Composition; Writing Requirement: 6,000 words. Select one: (3)
+- University of Florida: ENC 1101 Expository and Argumentative Writing
+- University of Florida: ENC 2256 Writing in the Disciplines (3)
+
+## Economics and management (13 universities, 50 rows)
+
+- Harvard University (Harvard Extension School):  business cross-train elective
+- Harvard University (Harvard Extension School): BIOT 100 Introduction to the Business & Science of Biotechnology
+- Harvard University (Harvard Extension School): BIOT 597 Precapstone: Business Ideas and Entrepreneurial Innovation
+- Harvard University (Harvard Extension School): BIOT 599 Capstone: Business Ideas and Entrepreneurial Innovation
+- Northeastern University:  Business Management (6-7)
+- Northeastern University:  Business Management (6-7)
+- Northeastern University: EMGT 5220 Engineering Project Management
+- Northeastern University: EMGT 5220 Engineering Project Management
+- Northeastern University: HINF 5102 Data Management in Healthcare
+- Northeastern University: HINF 5102 Data Management in Healthcare
+- Northeastern University: HINF 5110 Global Health Information Management
+- Northeastern University: HINF 5110 Global Health Information Management
+- Northeastern University: HINF 5407 Business Application of Decision Support in Healthcare
+- Northeastern University: HINF 6201 Organizational Behavior, Work Flow Design, and Change Management
+- Northeastern University: HINF 6201 Organizational Behavior, Work Flow Design, and Change Management
+- Northeastern University: HINF 6202 Business of Healthcare Informatics
+- Northeastern University: HINF 6202 Business of Healthcare Informatics
+- Northeastern University: HINF 6215 Project Management
+- Northeastern University: HINF 6215 Project Management
+- Northeastern University: HINF 6335 Management Issues in Healthcare Information Technology
+- Northeastern University: HINF 6335 Management Issues in Healthcare Information Technology
+- Northeastern University: PHTH 5226 Management and Leadership in Public Health and Healthcare
+- Northeastern University: PHTH 5226 Management and Leadership in Public Health and Healthcare
+- Northeastern University (College of Professional Studies): RGA 3300 Strategic Planning and Project Management for Regulatory Affairs (3)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Business Management Concentration
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:373:121 Principles and Applications of Microeconomics ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:373:241 Introduction to Management ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:373:403 Innovation and Entrepreneurship ((3))
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Gestión de Proyectos de Bioinformática (4 CRED)
+- Universidad Nacional del Litoral:  Bioeconomía
+- Universidad Politécnica de Madrid: 20504222 Economía y Gestión de Empresas (6)
+- Universidad de Santiago de Compostela:  Economía y gestión de empresas (4,5)
+- Universitat Autònoma de Barcelona: 100969 Economía y Gestión de Empresa (3)
+- Universitat Internacional de Catalunya:  Introducción a la Empresa Biomédica (6)
+- Universitat Oberta de Catalunya:  Gestión de proyectos (6)
+- Universitat Oberta de Catalunya:  Gestión de información biomédica (6)
+- Universitat Politècnica de Catalunya:  Business Economics and Management (6)
+- Universitat Politècnica de Catalunya:  Ecology and Environmental Management Systems (6)
+- Universitat Politècnica de Catalunya:  Entrepreneurship (3)
+- Universitat Politècnica de Catalunya:  Entrepreneurship and Innovation in Agri-Food and Biosystems (3)
+- Universitat Politècnica de Catalunya:  Integrated Wastewater Management (6)
+- University of Washington: HIHIM 400 Health Care Language for Health Informatics and Information Management ((3))
+- University of Washington: HIHIM 408 Management Concepts with Health Information Management Applications ((3))
+- University of Washington: HIHIM 410 Foundations in Health Information Management ((4))
+- University of Washington: HIHIM 411 Health Data Management ((3))
+- University of Washington: HIHIM 413 Revenue Cycle Management ((3))
+- University of Washington: HIHIM 414 International Classification of Diseases, Clinical Documentation, and Revenue Management ((4))
+- University of Washington: HIHIM 415 CPT/HCPCS, Clinical Documentation and Revenue Management ((3))
+- University of Washington: HIHIM 455 Leadership and Strategic Management ((4))
+- University of Washington: HIHIM 480 Health Information Management Operations and Project Management ((4))
+
+## Physical and analytical chemistry (11 universities, 26 rows)
+
+- Harvard University: ES 181 Engineering Thermodynamics
+- Harvard University: MCB 65*, MCB 199, CHEM 60, or CHEM 161 Physical Chemistry** (1 half course)
+- Massachusetts Institute of Technology: 20.110[J] Thermodynamics of Biomolecular Systems (12)
+- Northeastern University (College of Professional Studies): CHM 2300 and CHM 2301 Analytical Chemistry and Lab for CHM 2300 (4)
+- The University of Texas at Austin: CH 353 Physical Chemistry I (3)
+- The University of Texas at Austin: CH 353M Physical Chemistry I for Life Sciences
+- The University of Texas at Austin: CH 455 Fundamentals of Analytical Chemistry (4)
+- Universidad Autónoma de Madrid:  Bioquímica Física (6 ECTS)
+- Universidad Nacional de Quilmes:  Álgebra y Geometría Analítica (12)
+- Universidad Nacional de Quilmes:  Fisicoquímica (12)
+- Universidad Nacional de Quilmes:  Técnicas Analíticas Instrumentales (12)
+- Universidad Nacional del Litoral:  Fisicoquímica
+- Universidad Nacional del Litoral:  Química Analítica I
+- Universidad Nacional del Litoral:  Química Analítica II
+- Universidad de Buenos Aires: 15. Química Analítica (119 horas)
+- Universidad de Buenos Aires: 16. Fisicoquímica (112 horas)
+- Universidad de Buenos Aires: 17. Química Analítica Instrumental (112 horas)
+- Universidad de Santiago de Compostela:  Termodinámica y cinética química (6)
+- Universidad de Santiago de Compostela:  Química analítica (6 ECTS)
+- Universidad de Santiago de Compostela:  Química física I (6 ECTS)
+- Universidad de Santiago de Compostela:  Química física II (6 ECTS)
+- University of California San Diego: BENG 130 Biotechnology Thermodynamics and Kinetics ((4))
+- University of California San Diego: CHEM 100A Analytical Chemistry Laboratory
+- University of California San Diego: CHEM 113 Physical Chemistry of Biological Macromolecules
+- University of California San Diego: PHYS 2C Physics—Fluids, Waves, Thermodynamics, and Optics ((4))
+- University of Florida: EML 3007 Elements of Thermodynamics and Heat Transfer (3)
+
+## Data science and analysis (11 universities, 16 rows)
+
+- Johns Hopkins University:  Biomedical Data Science
+- Johns Hopkins University: AS.410.671 Gene Expression Data Analysis and Visualization
+- Johns Hopkins University: EN.553.295 & AS.110.302 Linear Algebra for Data Science and Differential Equations and Applications
+- Johns Hopkins University: EN.553.420 & EN.553.413 Probability and Applied Statistics & Data Analysis I
+- Johns Hopkins University: EN.553.421 & EN.553.413 Honors Probability and Applied Statistics & Data Analysis I
+- Johns Hopkins University: EN.580.240 Introduction to Biomedical Data Science (2)
+- Massachusetts Institute of Technology: 6.100B Introduction to Computational Thinking and Data Science (6)
+- New York University, Tandon School of Engineering: BI-GY 7743 Machine Learning and Data Science for Bioinformatics (3)
+- Northeastern University (College of Professional Studies): ITC 2016 End-User Data Analysis Tools
+- The University of Edinburgh: IBMS08015 Applied Data Science 2 (20 credits)
+- The University of Texas at Austin: I 310D Introduction to Human-Centered Data Science
+- Universidad Autónoma de Barcelona: 101917 Bioestadística y Análisis de Datos (6)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: BDA Biostatistics and Data Analysis (6 ECTS)
+- Universidad de Barcelona:  Análisis de Datos (6)
+- Universidad de Cantabria:  Bioinformática y Análisis de Datos Ómicos (6)
+- Universitat Politècnica de Catalunya:  Data Analysis and Visualization (6)
+
+## Instrumentation (11 universities, 15 rows)
+
+- Johns Hopkins University: EN.580.471 & EN.580.472 Principles of Design of BME Instrumentation and Advanced Projects in Biomedical Instrumentation
+- Massachusetts Institute of Technology: 20.309[J] Instrumentation and Measurement for Biological Systems (12)
+- The University of Texas at Austin:  Biomedical Engineering, Biomedical Imaging and Instrumentation (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Engineering, Biomedical Imaging and Instrumentation (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Instrumentation Career Emphasis
+- The University of Texas at Austin: BME 349 Biomedical Instrumentation (3)
+- Universidad Nacional de Quilmes:  Técnicas Analíticas Instrumentales (12)
+- Universidad Politécnica de Madrid: 20504212 Análisis Instrumental (6)
+- Universidad de Buenos Aires: 17. Química Analítica Instrumental (112 horas)
+- Universidad de Granada:  Técnicas Instrumentales Aplicadas a la. Biotecnología (6)
+- Universidad de Santiago de Compostela:  Análisis instrumental (6 ECTS)
+- Universitat Autònoma de Barcelona: 100921 Técnicas Instrumentales Básicas (3)
+- Universitat Autònoma de Barcelona: 100922 Técnicas Instrumentales Avanzadas (3)
+- Universitat Politècnica de Catalunya:  Bioinstrumentation and Control (6)
+- University of Florida: CGN 3710 or EEL 3003 Experimentation and Instrumentation in Civil Engineering or Elements of Electrical Engineering (3)
+
+## Pathology (10 universities, 15 rows)
+
+- Oregon State University: BB 318 ^BIOLOGICAL BASIS OF NEUROPATHOLOGY
+- Universidad Autónoma de Barcelona: 101883 Bases Biológicas de la Patología (12)
+- Universidad Autónoma de Barcelona: 101929 Inmunopatología (3)
+- Universidad Autónoma de Madrid:  Bases Moleculares de la Patología I (6 ECTS)
+- Universidad Autónoma de Madrid:  Bases Moleculares de la Patología II (6 ECTS)
+- Universidad Complutense de Madrid: 803468 PATOLOGÍA MOLECULAR (6.0)
+- Universidad Politécnica de Madrid: 20504331 Patología Molecular (6)
+- Universidad Politécnica de Madrid: 20504412 Patología y Protección Vegetal (6)
+- Universidad de Barcelona:  Fisiopatología (6)
+- Universidad de Barcelona:  Patología y Terapéutica Molecular (12 (one cell spanning the three Optativa rows))
+- Universidad de Buenos Aires: 19. Fisiopatología (98 horas)
+- Universidad de Cantabria:  Patología Integrada (12)
+- Universitat Internacional de Catalunya:  Fisiopatología del Sistema Nervioso (3)
+- Universitat Internacional de Catalunya:  Fisiopatología de Sistemas (6)
+- Universitat Oberta de Catalunya:  Fisiopatología (6)
+
+## Pharmacology (10 universities, 12 rows)
+
+- Northeastern University (College of Professional Studies): BTC 4300 and BTC 4301 Biotechnology and Pharmaceutical Processing and Lab for BTC 4300 (4)
+- Northeastern University (College of Professional Studies): RGA 1080 Pharmaceutical Regulatory Affairs (3)
+- Universidad Autónoma de Barcelona: 101911 Farmacología (6)
+- Universidad Complutense de Madrid: 803480 BIOQUÍMICA FARMACOLÓGICA Y TOXICOLÓGICA (6.0)
+- Universidad Complutense de Madrid: 803487 BIOTECNOLOGÍA CLÍNICA Y FARMACÉUTICA (6.0)
+- Universidad Pompeu Fabra:  Farmacología/Pharmacology (5)
+- Universidad de Barcelona:  Farmacología (6)
+- Universidad de Buenos Aires: 24. Farmacología (119 horas)
+- Universidad de Cantabria:  Farmacología (12)
+- Universidad de Santiago de Compostela:  Farmacología molecular (6 ECTS)
+- Universitat Internacional de Catalunya:  Farmacología (6)
+- University of California San Diego: CHEM 118 Pharmacology and Toxicology
+
+## Neuroscience (9 universities, 10 rows)
+
+- Johns Hopkins University:  Neuroengineering
+- Oregon State University: BB 318 ^BIOLOGICAL BASIS OF NEUROPATHOLOGY
+- Universidad Autónoma de Madrid:  Neurobiología Molecular (6 ECTS)
+- Universidad Complutense de Madrid: 803483 NEUROQUÍMICA (6.0)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: PN Physiology and Neurobiology (6 ECTS)
+- Universidad Pompeu Fabra:  Neurofisiología (8)
+- Universidad Pompeu Fabra:  Neurobiología/Neurobiology (4)
+- Universidad de Barcelona:  Neurobiología (6)
+- Universidad de Cantabria:  Fundamentos de Neurociencias (6)
+- University of California San Diego: BIPN 140 Cellular Neurobiology
+
+## Circuits and electronics (9 universities, 12 rows)
+
+- Harvard University: PS 3, PS 12b, Physics 15b, or Applied Physics 50b Physics (Electricity & Magnetism)** (1 half course)
+- Massachusetts Institute of Technology: 6.2000 Electrical Circuits: Modeling and Design of Physical Systems
+- Stanford University: PHYSICS 43 Electricity and Magnetism (4 Units)
+- Stanford University: PHYSICS 81 Electricity and Magnetism Using Special Relativity and Vector Calculus (4 Units)
+- The University of Texas at Austin: PHY 316 Electricity and Magnetism
+- Universitat Oberta de Catalunya:  Teoría de circuitos (6)
+- Universitat Oberta de Catalunya:  Electrónica aplicada (6)
+- Universitat Politècnica de Catalunya:  Electronic Circuits and Systems (6)
+- University of California San Diego: PHYS 2B Physics—Electricity and Magnetism ((4))
+- University of California San Diego: PHYS 2CL Physics Laboratory—Electricity and Magnetism ((2))
+- University of Florida: CGN 3710 or EEL 3003 Experimentation and Instrumentation in Civil Engineering or Elements of Electrical Engineering (3)
+- University of Washington: HIHIM 420 Healthcare Computer Systems and Electronic Health Records ((5))
+
+## Tissue engineering (9 universities, 16 rows)
+
+- Johns Hopkins University:  Translational Cell and Tissue Engineering
+- Johns Hopkins University:  Concentration Courses, one of a list (Concentration in Regenerative and Stem Cell Technologies) (4)
+- Johns Hopkins University:  Electives (Concentration in Regenerative and Stem Cell Technologies) (8)
+- Johns Hopkins University: AS.410.653 Regenerative Medicine: from Bench to Bedside
+- Massachusetts Institute of Technology: 20.410[J] Molecular, Cellular, and Tissue Biomechanics
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:430 Animal Microtechniques and Tissue Culture ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:067:430 Animal Microtechniques and Tissue Culture ((4))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:452 Plant Tissue Culture ((3))
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:776:452 Plant Tissue Culture and Engineering ((3))
+- The University of Edinburgh: DEBI10032 Biology of Regeneration (10 credits)
+- The University of Texas at Austin:  Biomaterials/Regenerative Medicine Career Emphasis
+- The University of Texas at Austin:  Biomedical Engineering, Molecular, Cellular, and Tissue Biomechanics (BSBiomedE) (12)
+- Universidad Autónoma de Madrid:  Células, Tejidos y Órganos (6 ECTS)
+- Universidad Politécnica de Madrid: 20504429 Biotecnología Regenerativa (3)
+- Universidad de Cantabria:  Biología del Desarrollo y Medicina Regenerativa (6)
+- University of California San Diego: BENG 166A Cell and Tissue Engineering ((4))
+
+## Differential equations (8 universities, 13 rows)
+
+- Harvard University: Math 21b Linear Algebra and Differential Equations
+- Johns Hopkins University: AS.110.201 & AS.110.302 Linear Algebra and Differential Equations and Applications
+- Johns Hopkins University: AS.110.212 & AS.110.302 Honors Linear Algebra and Differential Equations and Applications
+- Johns Hopkins University: EN.553.291 Linear Algebra and Differential Equations (4-8)
+- Johns Hopkins University: EN.553.295 & AS.110.302 Linear Algebra for Data Science and Differential Equations and Applications
+- Massachusetts Institute of Technology: 18.03 Differential Equations (12)
+- Massachusetts Institute of Technology: 18.03 Differential Equations (12)
+- Stanford University: CME 102 Ordinary Differential Equations for Engineers (5 Units)
+- Stanford University: MATH 53 Differential Equations with Linear Algebra, Fourier Methods, and Modern Applications (5 Units)
+- The University of Texas at Austin: M 427J Differential Equations with Linear Algebra (4)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Ecuaciones Diferenciales (6 CRED)
+- University of California San Diego: MATH 20D Introduction to Differential Equations ((4))
+- University of Florida: MAP 2302 Elementary Differential Equations (3)
+
+## Mechanics and biomechanics (8 universities, 23 rows)
+
+- Harvard University: ES 123 Fluid Mechanics
+- Harvard University: ES 181 Engineering Thermodynamics
+- Harvard University: PS 2, PS 12a, Physics 15a or 16, or Applied Physics 50a Physics (Mechanics)** (1 half course)
+- Massachusetts Institute of Technology: 2.086 Numerical Computation for Mechanical Engineers
+- Massachusetts Institute of Technology: 20.110[J] Thermodynamics of Biomolecular Systems (12)
+- Massachusetts Institute of Technology: 20.410[J] Molecular, Cellular, and Tissue Biomechanics
+- Stanford University: PHYSICS 41 Mechanics (4 Units)
+- Stanford University: PHYSICS 41E Mechanics, Concepts, Calculations, and Context (5 Units)
+- Stanford University: PHYSICS 61 Mechanics and Special Relativity (4 Units)
+- The University of Texas at Austin:  Biomedical Engineering, Molecular, Cellular, and Tissue Biomechanics (BSBiomedE) (12)
+- The University of Texas at Austin: BME 344 Biomechanics (3)
+- The University of Texas at Austin: PHY 301 Mechanics
+- Universidad de Santiago de Compostela:  Termodinámica y cinética química (6)
+- Universitat Oberta de Catalunya:  Biomecánica (6)
+- University of California San Diego: BENG 130 Biotechnology Thermodynamics and Kinetics ((4))
+- University of California San Diego: CENG 101A Introductory Fluid Mechanics ((4))
+- University of California San Diego: PHYS 2A Physics—Mechanics ((4))
+- University of California San Diego: PHYS 2C Physics—Fluids, Waves, Thermodynamics, and Optics ((4))
+- University of Florida: EGM 2511 Engineering Mechanics: Statics (3)
+- University of Florida: EGM 3400 Elements of Dynamics (2)
+- University of Florida: EGM 3520 Mechanics of Materials (3)
+- University of Florida: EGN 3353C or CWR 3201 Fluid Mechanics or Hydrodynamics (3-4)
+- University of Florida: EML 3007 Elements of Thermodynamics and Heat Transfer (3)
+
+## Transport, fluids and heat (8 universities, 14 rows)
+
+- Harvard University: ES 123 Fluid Mechanics
+- Massachusetts Institute of Technology: 2.005 Thermal-Fluids Engineering I
+- The University of Texas at Austin: BME 353 Transport Phenomena in Living Systems (3)
+- Universidad Autónoma de Madrid:  Biomembranas, Transporte y Bioenergética (6 ECTS)
+- Universidad de Santiago de Compostela:  Transporte de fluidos y transmisión de calor (6)
+- Universitat Politècnica de Catalunya:  Heat Transfer in Biological Systems (6)
+- Universitat Politècnica de Catalunya:  Mass Transfer in Biological Systems (6)
+- Universitat Politècnica de Catalunya:  Introduction to Fluid Modelling in Bio-Engineering (3)
+- University of California San Diego: BENG 103B Bioengineering Mass Transfer ((4))
+- University of California San Diego: CENG 101A Introductory Fluid Mechanics ((4))
+- University of California San Diego: PHYS 2C Physics—Fluids, Waves, Thermodynamics, and Optics ((4))
+- University of Florida: ABE 3612C Heat and Mass Transfer in Biological Systems (4)
+- University of Florida: EGN 3353C or CWR 3201 Fluid Mechanics or Hydrodynamics (3-4)
+- University of Florida: EML 3007 Elements of Thermodynamics and Heat Transfer (3)
+
+## Linear algebra (7 universities, 12 rows)
+
+- Harvard University: Math 21b Linear Algebra and Differential Equations
+- Johns Hopkins University: AS.110.201 & AS.110.302 Linear Algebra and Differential Equations and Applications
+- Johns Hopkins University: AS.110.212 & AS.110.302 Honors Linear Algebra and Differential Equations and Applications
+- Johns Hopkins University: EN.553.291 Linear Algebra and Differential Equations (4-8)
+- Johns Hopkins University: EN.553.295 & AS.110.302 Linear Algebra for Data Science and Differential Equations and Applications
+- Stanford University: MATH 51 Linear Algebra, Multivariable Calculus, and Modern Applications (5 Units)
+- Stanford University: MATH 53 Differential Equations with Linear Algebra, Fourier Methods, and Modern Applications (5 Units)
+- The University of Texas at Austin: M 427J Differential Equations with Linear Algebra (4)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Álgebra y Cálculo 1 (9 CRED)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Álgebra y Cálculo 2 (9 CRED)
+- Universidad Nacional de Quilmes:  Álgebra y Geometría Analítica (12)
+- University of California San Diego: MATH 18 Linear Algebra ((4))
+
+## Databases (7 universities, 9 rows)
+
+- Johns Hopkins University: EN.605.641 Principles of Database Systems
+- Johns Hopkins University: EN.605.652 Biological Databases and Database Tools
+- Northeastern University: HINF 6220 Database Design, Access, Modeling, and Security
+- Northeastern University: HINF 6220 Database Design, Access, Modeling, and Security
+- The University of Edinburgh: IBMS08013 Database and Software Technology 2 (20 credits)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Bases de Datos (7 CRED)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: DB Databases (6 ECTS)
+- Universidad Politécnica de Madrid: 20504415 Bases de Datos (6)
+- University of California San Diego: BIMM 182 Biological Databases
+
+## Machine learning and AI (7 universities, 10 rows)
+
+- Johns Hopkins University: EN.705.601 Applied Machine Learning
+- New York University, Tandon School of Engineering: BI-GY 7743 Machine Learning and Data Science for Bioinformatics (3)
+- Northeastern University: DA 5030 Introduction to Data Mining/Machine Learning
+- Northeastern University: HINF 5500 Artificial Intelligence and Health Informatics
+- Northeastern University: HINF 5500 Artificial Intelligence and Health Informatics
+- Northeastern University: NNMD 5310 Bioethics in the Age of Artificial Intelligence
+- The University of Edinburgh: IBMS09010 Computational Modelling and Machine Learning 3 (20 credits)
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Aprendizaje Automático para la Extracción de Conocimiento (7 CRED)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: ML Machine Learning (6 ECTS)
+- Universidad Politécnica de Madrid: 20504425 Introducción al Aprendizaje Automático (4)
+
+## Epidemiology and public health (7 universities, 14 rows)
+
+- Johns Hopkins University: PH.120.612 The Chemical Biology of Drugs that Shape Public Health
+- Johns Hopkins University: PH.552.601 Foundational Principles of Public Health (1st & 3rd term) (0.5)
+- Johns Hopkins University: PH.552.602 The Role of Quantitative Methods in Public Health (2nd term) (0.5)
+- Johns Hopkins University: PH.552.606 The Critical Importance of Evidence in Advancing Public Health Knowledge (2nd term) (0.5)
+- Northeastern University: PHTH 5202 Introduction to Epidemiology
+- Northeastern University: PHTH 5210 Biostatistics in Public Health
+- Northeastern University: PHTH 5210 Biostatistics in Public Health (3)
+- Northeastern University: PHTH 5226 Management and Leadership in Public Health and Healthcare
+- Northeastern University: PHTH 5226 Management and Leadership in Public Health and Healthcare
+- Universidad Autónoma de Barcelona: 101901 Principios de Epidemiología, Salud Pública y Bioética (6)
+- Universidad de Buenos Aires: 46. Salud Pública (35 horas)
+- Universidad de Cantabria:  Epidemiología (6)
+- Universitat Internacional de Catalunya:  Epidemiología (3)
+- University of Washington:  general education requirements for the School of Public Health
+
+## Anatomy and histology (6 universities, 11 rows)
+
+- Universidad Autónoma de Barcelona: 101884 Anatomía Patológica (6)
+- Universidad Autónoma de Barcelona: 101894 Histología y Fisiología General (6)
+- Universidad Autónoma de Barcelona: 101895 Histología de Sistemas (6)
+- Universidad Autónoma de Barcelona: 107952 Anatomía Humana (6)
+- Universidad Politécnica de Madrid: 20504124 Biología Celular e Histología (6)
+- Universidad Pompeu Fabra:  Histología Humana (6)
+- Universidad de Barcelona:  Anatomía Humana (6)
+- Universidad de Buenos Aires: 09. Anatomía e Histología (98 horas)
+- Universidad de Cantabria:  Anatomía (6)
+- Universidad de Cantabria:  Biología Celular e Histología (12 (6 Básicos/ 6 Obligatorios))
+- Universidad de Cantabria:  Anatomía Patológica (6)
+
+## Algorithms and data structures (6 universities, 10 rows)
+
+- Johns Hopkins University: EN.605.620 Algorithms for Bioinformatics
+- Johns Hopkins University: EN.605.621 Foundations of Algorithms
+- Johns Hopkins University: EN.605.751 Algorithms for Structural Bioinformatics
+- New York University, Tandon School of Engineering: BI-GY 7453 Algorithms and Data Structures for Bioinformatics (3)
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:198:112 Data Structures ((4))
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Algoritmos y Estructuras de Datos (7 CRED)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: AB Algorithms in Biology (6 ECTS)
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: ADS Algorithms and Data Structures (6 ECTS)
+- University of California San Diego: CSE 100* Advanced Data Structure
+- University of California San Diego: CSE 101 Design and Analysis of Algorithms
+
+## Materials and biomaterials (6 universities, 10 rows)
+
+- The University of Texas at Austin:  Biomaterials/Regenerative Medicine Career Emphasis
+- The University of Texas at Austin: BME 352 Engineering Biomaterials (3)
+- Universidad Politécnica de Madrid: 20504332 Biomateriales (3)
+- Universitat Oberta de Catalunya:  Ingeniería de materiales y biomateriales (6)
+- Universitat Politècnica de Catalunya:  Properties and Applications of Biological Materials (6)
+- University of California San Diego: BENG 158 Biomaterials Laboratory for BTEC
+- University of California San Diego: BENG 186A Principles of Biomaterials Design ((4))
+- University of California San Diego: CHEM 145 Biofuels and Renewable Materials
+- University of Florida: ABE 3652C or CGN 3501C Physical and Rheological Properties of Biological Materials or Civil Engineering Materials (3-4)
+- University of Florida: EGM 3520 Mechanics of Materials (3)
+
+## Signals and systems (5 universities, 6 rows)
+
+- Johns Hopkins University: AS.410.604 Cellular Signal Transduction
+- Johns Hopkins University: EN.580.243 Linear Signals and Systems (2)
+- The University of Texas at Austin: BME 343 Biomedical Engineering Signal and Systems Analysis (3)
+- Universidad Complutense de Madrid: 803459 SEÑALIZACIÓN CELULAR (6.0)
+- Universidad de Barcelona:  Señalización Celular (6)
+- Universidad de Santiago de Compostela:  Señalización celular (6 ECTS)
+
+## Imaging (5 universities, 7 rows)
+
+- Johns Hopkins University:  Imaging and Medical Devices
+- The University of Texas at Austin:  Biomedical Engineering, Biomedical Imaging and Instrumentation (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Engineering, Biomedical Imaging and Instrumentation (BSBiomedE) (6)
+- The University of Texas at Austin:  Biomedical Imaging Career Emphasis
+- Universidad Pompeu Fabra:  Microscopia avanzada y Análisis de imágenes/Advanced Microscopy and Image Analysis (4)
+- Universidad de Cantabria:  Imagen Biomédica y Aplicaciones Terapéuticas (6)
+- Universitat Oberta de Catalunya:  Sistemas de imagen biomédica (6)
+
+## No subject assigned
+
+- Harvard University: PS 12, PHYSICS 15, APMTH 10, APMTH 111, APMTH 115, APMTH 126,CS 50, CS 109, MCB 111, MCB 112, MCB 131, MCB 199 Computational requirement
+- Harvard University: LS 1a (or LPS A) AND LS 1b Foundational courses
+- Harvard University: LS 50 a AND LS 50 b Foundational courses
+- Harvard University: MCB 60 Intermediate biology
+- Harvard University: MCB 63, MCB 65, MCB 66, MCB 68, or MCB/NEURO 80 Intermediate biology
+- Harvard University: LS 100, CHEM 100, CPB 91, and CPB 99 Research
+- Harvard University:  Select one from the following courses:
+- Harvard University:  Tutorial
+- Harvard University:  Upper level natural sciences**
+- Johns Hopkins University: AS.410.696 Bioassay Development
+- Johns Hopkins University: AS.410.692 Biological & Chemical Threat Response & Forensics
+- Johns Hopkins University: PH.120.624 Cancer Biology (4th term)
+- Johns Hopkins University: PH.552.604 Causes and Trends in Morbidity and Mortality (2nd term)
+- Johns Hopkins University: EN.605.656 Computational Drug Discovery,Dev
+- Johns Hopkins University:  Computational Medicine
+- Johns Hopkins University:  Core Courses - Customizable (Concentration in Biodefense)
+- Johns Hopkins University:  Core Courses - Required
+- Johns Hopkins University:  Core Courses Required (Concentration in Biodefense)
+- Johns Hopkins University: PH.552.607 Essentials of Environmental Health (1st term)
+- Johns Hopkins University: PH.552.612 Essentials of One Health (1st term)
+- Johns Hopkins University:  FA3 CREATIVE EXPRESSION
+- Johns Hopkins University:  FA3 or FA4 courses
+- Johns Hopkins University:  FA4 ENGAGEMENT WITH SOCIETY
+- Johns Hopkins University:  FOCUS AREA
+- Johns Hopkins University: PH.120.608 Gene Editing, Therapy and Manipulation (3rd term)
+- Johns Hopkins University: AS.410.630 Gene Therapy
+- Johns Hopkins University: PH.552.611 Globalization and Population Health (2nd & 4th term)
+- Johns Hopkins University: AS.030.101 Introductory Chemistry I
+- Johns Hopkins University: AS.030.102 Introductory Chemistry II
+- Johns Hopkins University: AS.410.733 Library Preparation in Next Generation Sequencing
+- Johns Hopkins University: EN.605.643 Linked Data and the Semantic Web
+- Johns Hopkins University: PH.120.615 Navigating Biomedical Career Paths (Terms 1-4 )
+- Johns Hopkins University: EN.605.647 Neural Networks
+- Johns Hopkins University: AS.410.666 Next Generation DNA Sequencing and Analysis
+- Johns Hopkins University: PH.120.613 Nucleic Acid Chemistry (3rd term)
+- Johns Hopkins University: EN.661.250 Oral Presentations
+- Johns Hopkins University: EN.580.480 & EN.580.481 Precision Care Medicine I and Precision Care Medicine II
+- Johns Hopkins University: PH.552.609 Psychological and Behavioral Factors That Affect A Population's Health (1st & 3rd term)
+- Johns Hopkins University:  Responsible Conduct of Research (CITI)
+- Johns Hopkins University: AS.410.693 Science, Medicine & Policy in Biodefense
+- Johns Hopkins University:  Select at least five of the following courses:
+- Johns Hopkins University: PH.120.872 Special Studies-Current Topics in BMB (pass/fail)
+- Johns Hopkins University: EN.605.755 Systems Biology
+- Johns Hopkins University: PH.552.605 The Science of Primary Secondary and Tertiary Prevention in Population Health (2nd term)
+- Johns Hopkins University: PH.552.610 The Social Determinants of Health (2nd & 4th term)
+- Massachusetts Institute of Technology: 20.330[J] Fields, Forces and Flows in Biological Systems
+- Massachusetts Institute of Technology: 20.430[J] Fields, Forces, and Flows in Biological Systems
+- Massachusetts Institute of Technology: 5.07[J] Introduction to Biological Chemistry
+- Massachusetts Institute of Technology: 5.07[J] Introduction to Biological Chemistry
+- Massachusetts Institute of Technology:  Select one of the following:
+- Massachusetts Institute of Technology:  Select two of the following:
+- Northeastern University: HLTH 5800 AI Across the Health Sciences
+- Northeastern University: HLTH 5800 AI Across the Health Sciences
+- Northeastern University: PHTH 6210 Applied Regression Analysis
+- Northeastern University: DA 5020 Collecting, Storing, and Retrieving Data
+- Northeastern University:  Complete any course for a minimum of 3 semester from the Health Informatics (without concentration) curriculum, that has not been used in previous requirements.
+- Northeastern University:  Complete one of the following:
+- Northeastern University:  Complete one of the following:
+- Northeastern University:  Coursework Pathway
+- Northeastern University: HINF 6205 Creation and Application of Medical Knowledge
+- Northeastern University: HINF 6205 Creation and Application of Medical Knowledge
+- Northeastern University: HINF 6205 Creation and Application of Medical Knowledge
+- Northeastern University:  Culminating Experience
+- Northeastern University:  Data Analytics Concentration
+- Northeastern University: OR 6205 Deterministic Operations Research
+- Northeastern University: HINF 5301 Evaluating Health Technologies
+- Northeastern University: HINF 5301 Evaluating Health Technologies
+- Northeastern University:  Health Informatics
+- Northeastern University:  Health Informatics
+- Northeastern University:  Health Informatics Concentration
+- Northeastern University: HINF 6240 Improving the Patient Experience through Informatics
+- Northeastern University: HINF 6240 Improving the Patient Experience through Informatics
+- Northeastern University: CS 6200 Information Retrieval
+- Northeastern University: HINF 6355 Interoperability Key Standards in Health Informatics
+- Northeastern University: HINF 6355 Interoperability Key Standards in Health Informatics
+- Northeastern University: HINF 6400 Introduction to Health Data Analytics
+- Northeastern University: HINF 5101 Introduction to Health Informatics and Health Information Systems
+- Northeastern University: CS 5520 Mobile Application Development
+- Northeastern University:  Omics Concentration
+- Northeastern University: EESC 6500 Pathways to Professional Success
+- Northeastern University: HINF 6404 Patient Engagement Informatics and Analytics
+- Northeastern University: HINF 6404 Patient Engagement Informatics and Analytics
+- Northeastern University: PHTH 7400 Principles of Population Health 1
+- Northeastern University:  Program Options
+- Northeastern University: HINF 6405 Quantifying the Value of Informatics
+- Northeastern University: HINF 6405 Quantifying the Value of Informatics
+- Northeastern University:  Technical
+- Northeastern University: HINF 5105 The American Healthcare System
+- Northeastern University: HINF 5200 Theoretical Foundations in Personal Health Informatics
+- Northeastern University: HINF 5200 Theoretical Foundations in Personal Health Informatics
+- Northeastern University: HINF 5200 Theoretical Foundations in Personal Health Informatics
+- Northeastern University: CS 5610 Web Development
+- Northeastern University (College of Professional Studies):  Biological Science Concentration, 7 semester hours from a list
+- Northeastern University (College of Professional Studies):  CPS Undergraduate Core Requirements
+- Northeastern University (College of Professional Studies): RGA 3000 Introduction to Safety Science
+- Oregon State University: MB 330 +*DISEASE AND SOCIETY
+- Oregon State University: BI 344 +*DNA, IDENTITIES, AND SOCIETIES
+- Oregon State University: GEOG 333/ENSC 333 +*ENVIRONMENTAL JUSTICE
+- Oregon State University: CH 380 +CHEMISTRY AND ENVIRONMENTAL RACISM
+- Oregon State University: CH 324 QUANTITATIVE ANALYSIS
+- Oregon State University: BB 317 ^SCIENTIFIC THEORY AND PRACTICE
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  Bioscience Policy Concentration
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 01:160:170 Introduction to Experimentation
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:373:231 Introduction to Marketing
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 11:126:383 Nucleotide Sequence Analysis
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences): 10:833:210 Principles of Public Policy
+- Rutgers, The State University of New Jersey (School of Environmental and Biological Sciences):  SEBS core curriculum requirements
+- Stanford University: BIOE 123 Bioengineering Systems Prototyping Lab
+- Stanford University: CHEM 31E Chemical Foundations and 21st Century Problems
+- Stanford University: BIOE 44 Fundamentals for Engineering Biology Lab
+- Stanford University: BIOE 80 Introduction to Bioengineering (Engineering Living Matter)
+- Stanford University: BIOE 102 Physical Biology
+- Stanford University: CHEM 33 Structure and Reactivity of Carbon-Based Molecules
+- Stanford University: BIOE 101 Systems Biology
+- The University of Edinburgh: CHEM08022 Biological Chemistry 1A
+- The University of Edinburgh: CHEM08023 Biological Chemistry 1B
+- The University of Edinburgh: CHEM08030 Biological Chemistry 2
+- The University of Edinburgh:  Biological Chemistry Courses - Level 8
+- The University of Edinburgh:  Biological Chemistry Courses - Level 8
+- The University of Edinburgh:  Biological Sciences Year 3 Specific Courses - FZ
+- The University of Edinburgh:  Biological Sciences Year 3 courses - FZ
+- The University of Edinburgh:  Biological Sciences courses - Level 8
+- The University of Edinburgh: IBMS09008 Biomedical Informatics 3
+- The University of Edinburgh: IBMS08002 Credits Awarded for Taught Courses [Zhejiang University] 1
+- The University of Edinburgh: IBMS08004 Credits Awarded for Taught Courses [Zhejiang University] 2
+- The University of Edinburgh: BILG09010 Developmental Biology 3
+- The University of Edinburgh: BILG09010 Developmental Biology 3
+- The University of Edinburgh: CHEM08020 Environmental Chemistry 2
+- The University of Edinburgh: BITE10001 Enzymology and Biological Production
+- The University of Edinburgh: IBMS10012 Future Perspectives 4
+- The University of Edinburgh: MLBI10009 Gene Expression
+- The University of Edinburgh:  Group A
+- The University of Edinburgh:  Group A
+- The University of Edinburgh:  Group A
+- The University of Edinburgh:  Group A
+- The University of Edinburgh: IBMS08009 Integrated Function of Body Systems 2
+- The University of Edinburgh: IBMS07001 Integrative Biomedical Sciences 1
+- The University of Edinburgh: IBMS09007 Integrative Biomedical Sciences 3
+- The University of Edinburgh: IBMS10003 Integrative Biomedical Sciences 4
+- The University of Edinburgh: IBMS08011 Introduction to Biomedical Informatics 1
+- The University of Edinburgh:  Level 10 courses in Schedules A to R, T and W
+- The University of Edinburgh:  Level 10 courses in Schedules A to R, T and W
+- The University of Edinburgh:  Level 7 and 8 courses in Schedules A to T, W and Y
+- The University of Edinburgh:  Level 7 and 8 courses in Schedules A to T, W and Y
+- The University of Edinburgh:  Level 7 and 8 courses in Schedules A to T, W and Y
+- The University of Edinburgh:  Level 7 and 8 courses in Schedules A to T, W and Y
+- The University of Edinburgh:  Level 8 courses in Schedules A to T, W and Y
+- The University of Edinburgh:  Level 8 courses in Schedules A to T, W and Y
+- The University of Edinburgh:  Level 9 courses in Schedules A to R, T and W
+- The University of Edinburgh:  Level 9 courses in Schedules A to R, T and W
+- The University of Edinburgh: BICH10009 Membrane Biology
+- The University of Edinburgh: BITE10002 Novel Approaches
+- The University of Edinburgh: BILG09022 Pathogen Biology 3
+- The University of Edinburgh: BILG09022 Pathogen Biology 3
+- The University of Edinburgh: BIME09006 Reproductive Biology 3
+- The University of Edinburgh: BICH10007 Structural Biology
+- The University of Edinburgh: BILG09015 Structures and Functions of Proteins 3
+- The University of Edinburgh: BILG09015 Structures and Functions of Proteins 3
+- The University of Edinburgh: BILG09015 Structures and Functions of Proteins 3
+- The University of Edinburgh: BILG08016 The Green Planet 2
+- The University of Edinburgh: BILG08018 The Microbial World 2
+- The University of Texas at Austin:  A transcript-recognized certificate or a transcript-recognized minor
+- The University of Texas at Austin: I 302 Academic Success in the Digital University
+- The University of Texas at Austin: I 372 Career Success in the Digital Organization
+- The University of Texas at Austin: BCH 339J Chemical and Synthetic Biology
+- The University of Texas at Austin:  College Requirements - Natural Sciences
+- The University of Texas at Austin:  Core Curriculum
+- The University of Texas at Austin:  Foreign Language: Beginning-level proficiency coursework, or the equivalent, in a foreign language
+- The University of Texas at Austin: CH 301C Foundations of Chemistry I
+- The University of Texas at Austin: CH 302C Foundations of Chemistry II
+- The University of Texas at Austin:  General University Requirements
+- The University of Texas at Austin:  Hours chosen from:
+- The University of Texas at Austin:  Hours chosen from: (advanced topics)
+- The University of Texas at Austin:  Hours chosen from: Additional science, technology, engineering, and math beyond the University's Core Curriculum
+- The University of Texas at Austin:  Hours chosen from: Upper-division BCH, BIO, CH, C S, INB, MOL, NEU, or SDS (excludes CH 372C and CH 368L)
+- The University of Texas at Austin: CH 204 Introduction to Chemical Practice
+- The University of Texas at Austin: CH 104M Introduction to Chemical Practice I
+- The University of Texas at Austin: CH 104N Introduction to Chemical Practice II
+- The University of Texas at Austin: I 310C Introduction to Cultural Heritage Informatics
+- The University of Texas at Austin: I 310M Introduction to Health Informatics
+- The University of Texas at Austin: I 301 Introduction to Informatics
+- The University of Texas at Austin: I 310S Introduction to Social Informatics
+- The University of Texas at Austin: I 310J Introduction to Social Justice Informatics
+- The University of Texas at Austin:  Nanotechnology Career Emphasis
+- The University of Texas at Austin: BME 311 Network Analysis in Biomedical Engineering
+- The University of Texas at Austin:  Remaining Core Curriculum (42 hours total)
+- The University of Texas at Austin: BCH 368W Supervised Literature Review
+- Universidad Autónoma de Barcelona: 101919 Estructura y Función del Sistema Nervioso
+- Universidad Autónoma de Barcelona: 101916 Estructura y función de biomoléculas
+- Universidad Autónoma de Barcelona: 101915 Metabolismo de Biomoléculas
+- Universidad Autónoma de Barcelona: 101910 Toxicología
+- Universidad Autónoma de Barcelona: 101885 Trabajo de Fin de Grado
+- Universidad Autónoma de Madrid:  Estructura de Macromoléculas
+- Universidad Autónoma de Madrid:  Función de Macromoléculas
+- Universidad Autónoma de Madrid:  Glicobiología
+- Universidad Autónoma de Madrid:  Metabolismo y su Regulación
+- Universidad Autónoma de Madrid:  Virología
+- Universidad Complutense de Madrid: 803463 ENZIMOLOGÍA
+- Universidad Complutense de Madrid: 803465 ESTRUCTURA DE MEMBRANAS BIOLÓGICAS
+- Universidad Complutense de Madrid: 803464 ESTRUCTURA DE PROTEÍNAS Y DE ÁCIDOS NUCLEICOS
+- Universidad Complutense de Madrid: 803476 PROCESOS BIOTECNOLÓGICOS
+- Universidad Complutense de Madrid: 803458 REGULACIÓN DEL METABOLISMO
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Aspectos Legales del Uso de la Información
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Créditos libres
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Epistemología
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Exploración de Datos Multivariados
+- Universidad Nacional de Entre Ríos, Facultad de Ingeniería:  Tesina
+- Universidad Nacional de Quilmes:  Biodepuraciones y Biorremediación
+- Universidad Nacional de Quilmes:  Elementos de Higiene y Seguridad
+- Universidad Nacional de Quilmes:  Lectura y Escritura Académica
+- Universidad Nacional de Quilmes:  Núcleo Complementario Adicional para Ciclo Inicial
+- Universidad Nacional de Quilmes:  Problemas Actuales de Ciencia y Tecnología
+- Universidad Nacional de Quilmes:  Producción de Proteínas Recombinantes
+- Universidad Nacional de Quilmes:  Recuperación y Purificación de Proteínas
+- Universidad Nacional de Quilmes:  Taller de Trabajo Intelectual
+- Universidad Nacional del Litoral:  Operaciones y Procesos Biotecnológicos I
+- Universidad Nacional del Litoral:  Operaciones y Procesos Biotecnológicos II
+- Universidad Nacional del Litoral:  Tesina de Licenciatura
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: DV Data Visualization
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra: NSB Networks and Systems Biology
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra:  Optional credits
+- Universidad Politécnica de Catalunya (coordinating university), Universidad de Barcelona, Universidad Autónoma de Barcelona and Universidad Pompeu Fabra:  Optional credits
+- Universidad Politécnica de Madrid: 20504125 Ampliación de Química
+- Universidad Politécnica de Madrid: 20505084 Conceptos de Biología
+- Universidad Politécnica de Madrid: 20504213 Metabolismo y su Regulación
+- Universidad Politécnica de Madrid: 20504322 Procesos y Productos Biotecnológico (dos grupos)
+- Universidad Politécnica de Madrid: 20504326 Producción Forestal
+- Universidad Politécnica de Madrid: 20504325 Retos en los Cultivos Agrícolas
+- Universidad Politécnica de Madrid: 20504317 Sistemas Informáticos
+- Universidad Politécnica de Madrid: 20504324 Virología (dos grupos)
+- Universidad Pompeu Fabra:  Biomedicina Integrada II
+- Universidad Pompeu Fabra:  Biomedicina Integrada III/Integrated Biomedicine III
+- Universidad Pompeu Fabra:  Biomedicina integrada I
+- Universidad Pompeu Fabra:  Ciencias Básicas II
+- Universidad Pompeu Fabra:  Ciencias básicas I
+- Universidad Pompeu Fabra:  Investigación Biomédica
+- Universidad Pompeu Fabra:  Plan formativo para la inserción profesional/Training plan for professional insertion
+- Universidad de Barcelona:  Análisis Diagnóstico
+- Universidad de Barcelona:  Biomedicina Integrada
+- Universidad de Barcelona:  Herramientas para la Investigación
+- Universidad de Barcelona:  Nutrición
+- Universidad de Buenos Aires:  Ambiente y Salud
+- Universidad de Buenos Aires: 40. Asignatura Electiva de Orientación
+- Universidad de Buenos Aires: 32. Bromatología
+- Universidad de Buenos Aires:  Ciclo de talleres de introducción al rol profesional y científico
+- Universidad de Buenos Aires: 03. Introducción al Conocimiento de la Sociedad y el Estado
+- Universidad de Buenos Aires: 06. Introducción al Pensamiento Científico
+- Universidad de Buenos Aires: 27. Nutrición
+- Universidad de Buenos Aires:  Orientación
+- Universidad de Buenos Aires: 47. Práctica Social Educativa
+- Universidad de Buenos Aires:  TRAMO SEMI-ESTRUCTURADO
+- Universidad de Buenos Aires:  Toxicología Forense
+- Universidad de Buenos Aires: 31. Toxicología y Química Legal
+- Universidad de Buenos Aires: 26. Virología
+- Universidad de Cantabria:  Ciencia en Sociedad, Valores Profesionales y Objetivos de Desarrollo Sostenible
+- Universidad de Cantabria:  Prácticum
+- Universidad de Cantabria:  Transferencia del Conocimiento
+- Universidad de Granada:  Procesos Biotecnológicos Industriales
+- Universidad de Santiago de Compostela:  Biorreactores
+- Universidad de Santiago de Compostela:  Enzimología
+- Universidad de Santiago de Compostela:  Estructura e Ingeniería de las proteínas
+- Universidad de Santiago de Compostela:  Proteómica y metabolómica
+- Universidad de Santiago de Compostela:  Transferencia de materia
+- Universidad de Santiago de Compostela:  Virología
+- Universitat Autònoma de Barcelona: 100961 Biorreactores
+- Universitat Autònoma de Barcelona: 100959 Procesos de Separación y Purificación
+- Universitat Autònoma de Barcelona: 100934 Tecnología del DNA Recombinante
+- Universitat Autònoma de Barcelona: 100951 Virología
+- Universitat Internacional de Catalunya:  Antropología
+- Universitat Internacional de Catalunya:  Biomedicina Integrada I
+- Universitat Internacional de Catalunya:  Biomedicina Integrada II
+- Universitat Internacional de Catalunya:  Biomedicina Integrada III
+- Universitat Internacional de Catalunya:  Emprendimiento e Innovación
+- Universitat Internacional de Catalunya:  Estructura y Función de los Sistemas de Integración: Nervioso y Endocrino
+- Universitat Internacional de Catalunya:  Estructura y Función: Sistema Musculoesquelético
+- Universitat Internacional de Catalunya:  Estructura y Función: Sistemas Cardiovascular, Respiratorio y Renal
+- Universitat Internacional de Catalunya:  Estructura y Función: Sistemas Digestivo y Reproductor
+- Universitat Internacional de Catalunya:  Inmersión a la Biomedicina
+- Universitat Internacional de Catalunya:  Interacción de Biomoléculas
+- Universitat Internacional de Catalunya:  Nutrición
+- Universitat Internacional de Catalunya:  Psicobiología
+- Universitat Internacional de Catalunya:  Toxicología
+- Universitat Oberta de Catalunya:  Biosensores
+- Universitat Oberta de Catalunya:  Ingenieria clínica
+- Universitat Oberta de Catalunya:  Ingenieria computacional
+- Universitat Oberta de Catalunya:  Ingeniería biomédica y tecnología digital
+- Universitat Politècnica de Catalunya:  Aquatic Organism Production
+- Universitat Politècnica de Catalunya:  Biological Treatment of Waste
+- Universitat Politècnica de Catalunya:  Climate and Climate Change in Agri-Food and Biological Systems
+- Universitat Politècnica de Catalunya:  Digital Agro Food and Farming
+- Universitat Politècnica de Catalunya:  Drawing for Engineering
+- Universitat Politècnica de Catalunya:  Earth Sciences
+- Universitat Politècnica de Catalunya:  Energy Systems and Components
+- Universitat Politècnica de Catalunya:  Environmental Bioremediation
+- Universitat Politècnica de Catalunya:  Geomatics
+- Universitat Politècnica de Catalunya:  Hydraulics
+- Universitat Politècnica de Catalunya:  Introduction to Digitalization in Agrofood Industry 4.0
+- Universitat Politècnica de Catalunya:  Life-Cycle Assessment of Products and Processes
+- Universitat Politècnica de Catalunya:  Non-Food Biomass
+- Universitat Politècnica de Catalunya:  Sensors and Digital Mapping in Agriculture and Environmental Sciences
+- Universitat Politècnica de Catalunya:  Waves and Biological Systems
+- Universitat Politècnica de Catalunya:  Work Placement
+- University of California San Diego: CHEM 165 3D Electron Microscopy of Macromolecules
+- University of California San Diego: CHEM 116 Chemical Biology
+- University of California San Diego: BENG 1 Introduction to Bioengineering
+- University of California San Diego: CHEM 142 Introduction to Glycosciences
+- University of California San Diego: CHEM 167 Medicinal Chemistry
+- University of California San Diego: PHYS 2A, 2B, 2C, or 2D and 2BL, 2CL, or 2DL PHYS 2 series
+- University of California San Diego: CHEM 164 Structural Biology of Viruses
+- University of California San Diego: BIMM 114 Virology
+- University of Florida: ABE 3000C Applications in Biological Engineering
+- University of Florida: ENC 1102 Argument and Persuasion
+- University of Florida: ABE 4033 Fundamentals and Applications of Biosensors
+- University of Florida:  Gen Ed Biological Sciences and Physical Sciences; Critical Tracking. Select one:
+- University of Florida: ABE 2012C Introduction to Biological Engineering
+- University of Florida: ABE 3212C Land and Water Resources Engineering
+- University of Florida: ABE 4171 Power and Machines for Biological Systems
+- University of Florida: ABE 4931 Professional Issues in Agricultural and Biological Engineering
+- University of Florida: ABE 4662 Quantification of Biological Processes
+- University of Florida:  Select one:
+- University of Florida:  Select one:
+- University of Florida:  State Core Gen Ed Biological and Physical Sciences; Critical Tracking. Select one:
+- University of Washington:  Completion Requirements
+- University of Washington: HIHIM 409 Disease Concepts for Managers
+- University of Washington: HIHIM 454 Finance Concepts for Healthcare Managers
+- University of Washington: HIHIM 421 Health Information Systems Analysis
+- University of Washington: HIHIM 450 Healthcare Delivery and Policy
+- University of Washington: HIHIM 405/BIOST 405 Introduction to Health Data Analytics
+- University of Washington: HIHIM 470 Legal Concepts for Health Fields
+- University of Washington: HIHIM 461 Professional Development and Networking
+- University of Washington: HIHIM 460 Professional Pathways
