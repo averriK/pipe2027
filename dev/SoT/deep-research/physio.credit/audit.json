@@ -1,0 +1,516 @@
+{
+  "candidate_sha256": "bda9a5b2006bd37718c9a4a0467ac0117ad578ed2911dae33f37f9ae59cf4724",
+  "reviewer": "writer-physio-credit, agente delegado por el coordinador de dev/SoT/deep-research; autor y revisor del mismo candidato",
+  "records": {
+    "contract": {"path": "contract.md", "sha256": "60fe796e1b23334b925c65ee13939b9b07096bf53dedc2e51478ce40e4e35bca"},
+    "provenance": {"path": "provenance.md", "sha256": "684b981bbaccf261bb4775c9529a57a3d6cb52f9aa90ff31c0b5a926e1e8d67b"},
+    "entities": {"path": "candidate.entities.txt", "sha256": "ac81b9e98d99e3d62b4728b4eeb37b8d51a8b53101e2a3362849974452e579eb"},
+    "formal": {"path": "formal.md", "sha256": "b28e85f24136bb643eb94b5720cc274171e917ad45d237b16c041cb3b2ab1d59"}
+  },
+  "baseline": {"path": "baseline.md", "sha256": "b39fb3513c805f0f3df8fd4d3fd9a103324d30b6c5e3cbb0b4ed8f3f021913d5"},
+  "units": [
+    {
+      "text": "::: {.panel-tabset group=\"university\"}",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Apertura del div de pestañas de Quarto; no afirma nada que necesite pasaje."},
+        "contribution": {"verdict": "pass", "evidence": "Sin este cerco el libro no agrupa las universidades en pestañas sincronizadas por group=university y se pierde la navegación por universidad."},
+        "scope": {"verdict": "pass", "evidence": "Estructura que el contrato manda conservar (pestañas por universidad); no trae contenido ajeno al propósito de Credit."},
+        "register": {"verdict": "pass", "evidence": "Sintaxis de Markdown sin prosa; ninguna bandera del informe de entidades cae en esta unidad."},
+        "preservation": {"verdict": "pass", "evidence": "Byte a byte igual a la línea base 1; su cierre es la unidad 32."}
+      }
+    },
+    {
+      "text": "### Harvard",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Nombre de la universidad que imprimen las fuentes de la pestaña: harvard-hes-take-a-course.txt:209 y harvard-cb-program-tbs.txt:23."},
+        "contribution": {"verdict": "pass", "evidence": "Rótulo de la pestaña; sin él no se distingue a qué universidad pertenecen la regla de la escuela y los dos cursos que siguen."},
+        "scope": {"verdict": "pass", "evidence": "Pestaña por universidad, como en el fragmento actual; no agrega títulos propios."},
+        "register": {"verdict": "pass", "evidence": "Nombre propio sin calificación."},
+        "preservation": {"verdict": "pass", "evidence": "Igual a la línea base 3."}
+      }
+    },
+    {
+      "text": "\"Harvard Extension courses are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities.\" [@Harvard2026f] \"Courses are offered at one or more credit levels: undergraduate, graduate, or noncredit, as noted in course descriptions.\" [@Harvard2026c] Undergraduate credit cannot be applied toward an Extension graduate degree [@Harvard2026c].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Primera oración: cita literal de harvard-hes-take-a-course.txt:209. Segunda: cita literal de harvard-hes-credit-level.txt:37. Tercera: paráfrasis de harvard-hes-credit-level.txt:59, 'Courses taken for undergraduate credit cannot be applied toward an Extension graduate degree.', que coincide al normalizar espacios duros. Las tres son reglas de la escuela, no de un curso."},
+        "contribution": {"verdict": "pass", "evidence": "Da lo que la escuela imprime sobre acumular crédito: que sus cursos dan crédito aplicable a certificados y títulos relacionados, que el nivel (undergraduate, graduate o noncredit) se anota en cada curso y que el crédito de grado no sirve para un título de posgrado. La segunda oración hace visible la incertidumbre del nivel de E-65C (H1)."},
+        "scope": {"verdict": "pass", "evidence": "Regla de la unidad dicha una vez por pestaña, al comienzo y sin atribuirla a un curso (PLAN.md:21; H2). No narra la página ni la búsqueda."},
+        "register": {"verdict": "pass", "evidence": "Dos citas textuales y una paráfrasis declarativa. 'cannot' es la prohibición de la fuente; su contracara afirmativa en la fuente es una instrucción en segunda persona, que el registro excluye (hallazgo F-NEG)."},
+        "preservation": {"verdict": "pass", "evidence": "La primera y la tercera oración vienen sin cambio de redacción de las líneas base 11 y 13; sus repeticiones de las líneas base 21 y 23 se quitan sin perder contenido, porque la 21 era paráfrasis de la 11. La segunda oración es nueva, con su pasaje."}
+      }
+    },
+    {
+      "text": "**BIOS E-65C Clinical Anatomy and Physiology I**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Código y título del registro: harvard-cb-e65c.txt:7 y :9."},
+        "contribution": {"verdict": "pass", "evidence": "Identifica el curso al que pertenecen los datos del párrafo siguiente."},
+        "scope": {"verdict": "pass", "evidence": "Nombre del curso en negrita, como manda la estructura."},
+        "register": {"verdict": "pass", "evidence": "Rótulo sin calificación."},
+        "preservation": {"verdict": "pass", "evidence": "Igual a la línea base 5."}
+      }
+    },
+    {
+      "text": "Its course browser record lists programs the course may contribute to, among them the \"Bachelor&rsquo;s Degree Program\" [@Harvard2026d] and the \"Biology Master&rsquo;s Degree Program\" [@Harvard2026d]. The record prints no number of credits and no credit level [@Harvard2026d].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Primera oración: harvard-cb-e65c.txt:74 ('This Course May Contribute to:'), :78 y :79. Segunda: ausencia acotada al registro citado; el grep sin distinción de mayúsculas de 'credit' no da ningún acierto ni en harvard-cb-e65c.txt ni en harvard-cb-e65c.html."},
+        "contribution": {"verdict": "pass", "evidence": "El lector sabe a qué programas puede contribuir el curso y que su registro no imprime créditos ni nivel; con la segunda oración de la unidad 3 queda visible que el nivel, que puede ser noncredit, no está anotado para este curso (H1)."},
+        "scope": {"verdict": "pass", "evidence": "Datos del curso tal como los imprime su registro; la ausencia queda acotada a ese registro y citada (PLAN.md:28-29) y no se convierte en afirmación de inexistencia."},
+        "register": {"verdict": "pass", "evidence": "La negación 'no number of credits and no credit level' sigue, en el mismo párrafo, a la afirmación de lo que el registro sí lista; 'among them' marca la enumeración parcial (hallazgo F-SELECCION-E65C)."},
+        "preservation": {"verdict": "pass", "evidence": "La primera oración es la línea base 9 con el sujeto 'It' cambiado por 'Its course browser record', que acota la página; la segunda reemplaza la línea base 7 y agrega 'no credit level', término de harvard-hes-credit-level.txt:37."}
+      }
+    },
+    {
+      "text": "**BIOS E-163 Human Endocrine Physiology**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "harvard-cb-e163.txt:7 (título) y :9 (código)."},
+        "contribution": {"verdict": "pass", "evidence": "Separa los datos de este curso de los del curso anterior dentro de la pestaña."},
+        "scope": {"verdict": "pass", "evidence": "Rótulo de curso en negrita; sin títulos propios."},
+        "register": {"verdict": "pass", "evidence": "Nombre del curso, sin adjetivos."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 15, intacta."}
+      }
+    },
+    {
+      "text": "\"Credits: 4\" [@Harvard2026j].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cita literal de harvard-cb-e163.txt:19."},
+        "contribution": {"verdict": "pass", "evidence": "Es el número de créditos que imprime el registro de E-163, el dato central de la sección para este curso."},
+        "scope": {"verdict": "pass", "evidence": "Dato del curso, en el bloque del curso."},
+        "register": {"verdict": "pass", "evidence": "Cita textual de un campo, sin verbo valorativo."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 17 sin cambios."}
+      }
+    },
+    {
+      "text": "Programs it may contribute to include the \"Biology Master&rsquo;s Degree Program\" [@Harvard2026j], the \"Bachelor&rsquo;s Degree Program\" [@Harvard2026j] and the \"Topics in Biomedical Science Graduate Certificate\" [@Harvard2026j]. The course browser prints the institution of that certificate as \"Harvard Extension School\" [@Harvard2026k].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Primera oración: harvard-cb-e163.txt:114, :118, :119 y :127. Segunda: harvard-cb-program-tbs.txt:5-7 (nombre del certificado) y :21-23 ('Institution', 'Harvard Extension School'); la clave Harvard2026k ya existe en bib/references.bib."},
+        "contribution": {"verdict": "pass", "evidence": "Nombra el certificado que la línea base dejaba como resto (H3) y muestra la cadena por la que llega la escuela: el registro lista el certificado y es la página del certificado la que imprime la institución (H2). Sin la segunda oración el lector atribuiría a E-163 una escuela que su registro no nombra."},
+        "scope": {"verdict": "pass", "evidence": "La primera oración es dato del curso; la segunda es dato del certificado y no afirma que E-163 sea un curso de la escuela."},
+        "register": {"verdict": "pass", "evidence": "Dos oraciones declarativas con el verbo 'prints' de la página; 'include' marca que la lista de harvard-cb-e163.txt:116-127 tiene otros programas."},
+        "preservation": {"verdict": "pass", "evidence": "Conserva de la línea base 19 los dos programas con sus citas; 'besides the certificate in [@Harvard2026j]' se reemplaza por el nombre del certificado con su cita; la segunda oración es nueva."}
+      }
+    },
+    {
+      "text": "### Johns Hopkins",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "jhu-ep-admission.txt:3 ('Johns Hopkins Engineering for Professionals')."},
+        "contribution": {"verdict": "pass", "evidence": "Abre la pestaña de la segunda universidad."},
+        "scope": {"verdict": "pass", "evidence": "Una pestaña por universidad, sin cambio de estructura."},
+        "register": {"verdict": "pass", "evidence": "Nombre propio."},
+        "preservation": {"verdict": "pass", "evidence": "Igual a la línea base 25."}
+      }
+    },
+    {
+      "text": "**EN.585.601 Physiology for Applied Biomedical Engineering I**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "jhu-ep-abe-courses.txt:15 imprime código y título."},
+        "contribution": {"verdict": "pass", "evidence": "Identifica el curso de esta pestaña."},
+        "scope": {"verdict": "pass", "evidence": "Negrita de curso."},
+        "register": {"verdict": "pass", "evidence": "Sin calificación."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 27, igual."}
+      }
+    },
+    {
+      "text": "3 credits [@JHU2026b].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "jhu-ep-abe-courses.txt:15 ('3 Credits.', con espacios duros normalizados)."},
+        "contribution": {"verdict": "pass", "evidence": "Créditos del curso según el catálogo de la universidad."},
+        "scope": {"verdict": "pass", "evidence": "Dato del curso en su bloque."},
+        "register": {"verdict": "pass", "evidence": "Número y unidad tomados de la fuente."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 29, sin cambio."}
+      }
+    },
+    {
+      "text": "A special student's later credit: \"If you successfully complete graduate classes as a special student and later enroll in a master&rsquo;s degree program at EP, it is possible that these courses will apply to the degree.\" [@JHU2026e]",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cita literal de jhu-ep-admission.txt:52, con espacios duros normalizados."},
+        "contribution": {"verdict": "pass", "evidence": "Dice cuándo lo cursado como special student puede aplicarse a un máster de EP, con el 'it is possible' de la fuente."},
+        "scope": {"verdict": "pass", "evidence": "Regla de la unidad en una pestaña de un solo curso; queda donde estaba porque la auditoría no la señala (duda 1)."},
+        "register": {"verdict": "pass", "evidence": "'you' y 'will' están dentro de la cita textual (hallazgo F-CITAS-JHU); el rótulo inicial no agrega afirmación."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 31 sin cambios."}
+      }
+    },
+    {
+      "text": "### Florida",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "uf-msol-nondegree.txt:3 ('University of Florida')."},
+        "contribution": {"verdict": "pass", "evidence": "Abre la pestaña de Florida, donde la regla de la unidad sube al comienzo."},
+        "scope": {"verdict": "pass", "evidence": "Pestaña por universidad."},
+        "register": {"verdict": "pass", "evidence": "Topónimo de la fuente, sin calificativos."},
+        "preservation": {"verdict": "pass", "evidence": "Igual a la línea base 33."}
+      }
+    },
+    {
+      "text": "\"All courses taken as a non-degree seeking student are credit-bearing.\" [@UF2026c] \"Your official transcript will list coursework, course number, course title and grade received.\" [@UF2026c]",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Las dos oraciones son citas literales de uf-msol-nondegree.txt:379."},
+        "contribution": {"verdict": "pass", "evidence": "El lector sabe que lo cursado en condición non-degree da crédito y figura con su nota en el certificado analítico, base de cualquier transferencia posterior."},
+        "scope": {"verdict": "pass", "evidence": "Regla de la unidad, dicha una vez al comienzo de la pestaña y no bajo un curso (H4)."},
+        "register": {"verdict": "pass", "evidence": "'All', 'Your' y 'will' están dentro de citas textuales de la fuente (hallazgos F-CITAS-UF-ALL y F-CITAS-UF-2P)."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 39 sin cambio de redacción, movida desde el bloque de GMS 6440; la paráfrasis repetida de la línea base 47 se quita (hallazgo H4-repeticion)."}
+      }
+    },
+    {
+      "text": "\"Students taking non-degree coursework in the Graduate Certificate in Medical Physiology program may take up to 4 credit hours in non-degree status.\" [@UF2026c] Students taking non-degree coursework in the programs of a list that includes the Graduate Certificate in Medical Anatomy and Physiology \"may take up to 6 credit hours in non-degree status\" [@UF2026c]. \"These credits will transfer if the student is admitted to the respective graduate program and if a grade of &ldquo;B&rdquo; or higher is earned.\" [@UF2026c]",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Primera oración: cita literal de uf-msol-nondegree.txt:357 (también :423). Segunda: :359 abre la lista y :368 la incluye; la parte entre comillas es literal de :359. Tercera: cita literal de :372."},
+        "contribution": {"verdict": "pass", "evidence": "Identifica los dos destinos que señala la auditoría con sus topes, 4 horas para el certificado de Medical Physiology y 6 para la lista que incluye el de Medical Anatomy and Physiology, y la condición de admisión y nota B; además da a 'These credits' el antecedente que tiene en la fuente (H4)."},
+        "scope": {"verdict": "pass", "evidence": "Reglas de la unidad sobre transferir créditos a programas, dichas una vez; ningún tope queda atribuido a un curso."},
+        "register": {"verdict": "pass", "evidence": "'includes' marca que la lista tiene otros programas; 'will' está dentro de la cita de :372; sin comparación ni valoración."},
+        "preservation": {"verdict": "pass", "evidence": "La tercera oración es la línea base 41 sin cambio; la primera y la segunda son nuevas y conservan sujeto, tope y condición de la fuente."}
+      }
+    },
+    {
+      "text": "**GMS 6440 Fundamentals of Medical Physiology**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "uf-gms6440-syllabus.md:1, que imprime código y título separados por una barra."},
+        "contribution": {"verdict": "pass", "evidence": "Encabeza el dato de horas de crédito del primer curso de Florida."},
+        "scope": {"verdict": "pass", "evidence": "Negrita de curso, debajo de la regla de la unidad."},
+        "register": {"verdict": "pass", "evidence": "Rótulo literal."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 35, igual."}
+      }
+    },
+    {
+      "text": "\"Credit Hours: 1\" [@UF2026d].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cita literal de uf-gms6440-syllabus.md:13."},
+        "contribution": {"verdict": "pass", "evidence": "Horas de crédito que imprime el programa de GMS 6440."},
+        "scope": {"verdict": "pass", "evidence": "Dato del curso; la regla non-degree que antes lo seguía quedó al comienzo de la pestaña."},
+        "register": {"verdict": "pass", "evidence": "Cita textual de un campo del programa."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 37 sin cambio."}
+      }
+    },
+    {
+      "text": "**GMS 6474 Medical Cardiovascular and Muscle Physiology**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "uf-gms6474-syllabus.md:1."},
+        "contribution": {"verdict": "pass", "evidence": "Encabeza el segundo curso de Florida."},
+        "scope": {"verdict": "pass", "evidence": "Rótulo de curso."},
+        "register": {"verdict": "pass", "evidence": "Título tal como lo imprime el programa."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 43 sin modificación."}
+      }
+    },
+    {
+      "text": "\"Credit Hours: 3\" [@UF2026h].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cita literal de uf-gms6474-syllabus.md:13."},
+        "contribution": {"verdict": "pass", "evidence": "Horas de crédito de GMS 6474; es lo que queda del bloque una vez quitada la regla repetida."},
+        "scope": {"verdict": "pass", "evidence": "Solo el dato del curso."},
+        "register": {"verdict": "pass", "evidence": "Campo citado tal cual."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 45; la línea base 47 que lo seguía se quita (H4)."}
+      }
+    },
+    {
+      "text": "### UC San Diego",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "ucsd-academic-information.txt:21 ('UC San Diego Division of Extended Studies')."},
+        "contribution": {"verdict": "pass", "evidence": "Abre la pestaña de UC San Diego."},
+        "scope": {"verdict": "pass", "evidence": "Pestaña sin cambio."},
+        "register": {"verdict": "pass", "evidence": "Nombre institucional."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 49."}
+      }
+    },
+    {
+      "text": "**BIOL-X403.40 Human Physiology**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "ucsd-biol-x40340.txt:7 y :9."},
+        "contribution": {"verdict": "pass", "evidence": "Identifica el curso de Extended Studies."},
+        "scope": {"verdict": "pass", "evidence": "Negrita de curso, igual que en las demás pestañas."},
+        "register": {"verdict": "pass", "evidence": "Código y título de la fuente."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 51."}
+      }
+    },
+    {
+      "text": "\"4.50 units\" [@UCSD2026a]. \"Credit transfer is determined by the receiving institution.\" [@UCSD2026a]",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "'4.50 units' en ucsd-biol-x40340.txt:61 y la oración de transferencia en :35, las dos en la página del curso."},
+        "contribution": {"verdict": "pass", "evidence": "Unidades del curso y quién decide la transferencia del crédito."},
+        "scope": {"verdict": "pass", "evidence": "Lo que imprime la página del curso."},
+        "register": {"verdict": "pass", "evidence": "Dos citas textuales."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 53, sin tocar."}
+      }
+    },
+    {
+      "text": "Extended Studies credit \"may lead to the award of a formal certificate by UC San Diego Division of Extended Studies or be applied toward an academic degree or professional credential, subject to the approval of the receiving institution(s)\" [@UCSD2026b].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cita literal de ucsd-academic-information.txt:21 (también :55, la regla de los cursos 400-499); el sujeto 'Extended Studies credit' resume 'Credit earned in Extended Studies courses'."},
+        "contribution": {"verdict": "pass", "evidence": "Destinos posibles del crédito (certificado de Extended Studies, título o credencial) y la aprobación de la institución receptora."},
+        "scope": {"verdict": "pass", "evidence": "Regla de la unidad en una pestaña de un curso; la auditoría no la señala."},
+        "register": {"verdict": "pass", "evidence": "Paráfrasis mínima del sujeto y cita textual."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 55 sin cambio."}
+      }
+    },
+    {
+      "text": "### UCLA",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "ucla-physci-xl3.txt:89 ('UCLA General Education')."},
+        "contribution": {"verdict": "pass", "evidence": "Abre la pestaña de UCLA."},
+        "scope": {"verdict": "pass", "evidence": "Estructura conservada."},
+        "register": {"verdict": "pass", "evidence": "Sigla institucional de la fuente."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 57."}
+      }
+    },
+    {
+      "text": "**PHYSCI XL 3 Introduction to Human Physiology**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "ucla-physci-xl3.txt:1 (título) y :3 (código)."},
+        "contribution": {"verdict": "pass", "evidence": "Nombra el curso de la pestaña UCLA."},
+        "scope": {"verdict": "pass", "evidence": "Curso en negrita."},
+        "register": {"verdict": "pass", "evidence": "Literal de la página."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 59."}
+      }
+    },
+    {
+      "text": "Units \"5.0\" [@UCLA2026c]. \"Transferable for UC credit.\" [@UCLA2026c] \"Fulfills in part the UCLA General Education requirement for Life Sciences. Not open for credit to Physiological Science majors.\" [@UCLA2026c]",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "'Units' y '5.0' en ucla-physci-xl3.txt:23-25; 'Transferable for UC credit.' en :49; la oración de Educación General y la exclusión en :89, comprobadas contra la fuente (H5)."},
+        "contribution": {"verdict": "pass", "evidence": "Unidades, transferibilidad y la excepción para los estudiantes de Physiological Science, que queda junto a la regla como pide la auditoría."},
+        "scope": {"verdict": "pass", "evidence": "Datos que imprime la página del curso."},
+        "register": {"verdict": "pass", "evidence": "'Not' está dentro de la cita y contrapuesto a la regla de transferencia que lo precede."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 61 sin cambio; hallazgo H5 retenido."}
+      }
+    },
+    {
+      "text": "### Oregon State",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "osu-ecampus-ap-micro.txt:119 ('Oregon State')."},
+        "contribution": {"verdict": "pass", "evidence": "Abre la pestaña final del conjunto."},
+        "scope": {"verdict": "pass", "evidence": "Pestaña conservada."},
+        "register": {"verdict": "pass", "evidence": "Nombre de la universidad."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 63."}
+      }
+    },
+    {
+      "text": "**BI 254 Principles of Human Anatomy and Physiology**",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "osu-ecampus-bi254.txt:134."},
+        "contribution": {"verdict": "pass", "evidence": "Identifica el curso de Ecampus."},
+        "scope": {"verdict": "pass", "evidence": "Negrita del curso."},
+        "register": {"verdict": "pass", "evidence": "Título de la ficha del curso."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 65."}
+      }
+    },
+    {
+      "text": "5 credits: \"BI 254 &ndash; Principles of Human Anatomy and Physiology (5)\" [@OSU2026a; @OSU2026c].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "osu-ecampus-bi254.txt:134 y osu-ecampus-ap-micro.txt:33 imprimen la línea; 'Coursework (15 credits)' en :29, con los tres cursos de '(5)' en :33-35, sostiene la lectura de '(5)' como créditos."},
+        "contribution": {"verdict": "pass", "evidence": "Créditos de BI 254."},
+        "scope": {"verdict": "pass", "evidence": "Dato del curso."},
+        "register": {"verdict": "pass", "evidence": "'&ndash;' es entidad ASCII; sin valoración."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 67 sin cambio."}
+      }
+    },
+    {
+      "text": "\"Once you complete the microcredential in principles of human anatomy and physiology online, you can apply the 15 credits you earn directly toward Oregon State&rsquo;s online bachelor&rsquo;s degree in kinesiology.\" [@OSU2026c]",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cita literal de osu-ecampus-ap-micro.txt:119."},
+        "contribution": {"verdict": "pass", "evidence": "Destino de los 15 créditos de la microcredencial: el bachelor's online en kinesiology."},
+        "scope": {"verdict": "pass", "evidence": "Regla de la microcredencial que incluye BI 254 (osu-ecampus-ap-micro.txt:33)."},
+        "register": {"verdict": "pass", "evidence": "'you' dentro de la cita textual (hallazgo F-CITAS-OSU-MICRO)."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 69."}
+      }
+    },
+    {
+      "text": "As a nondegree student \"you can earn college credit without pursuing an OSU degree\" [@OSU2026d].",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "osu-ecampus-nondegree.txt:126 (sección 'Nondegree students') y :128 (cita literal)."},
+        "contribution": {"verdict": "pass", "evidence": "Dice que la condición nondegree da crédito universitario sin seguir un título de OSU."},
+        "scope": {"verdict": "pass", "evidence": "Regla de la unidad; la auditoría no la señala."},
+        "register": {"verdict": "pass", "evidence": "'you' y 'without' dentro de la cita (hallazgo F-CITAS-OSU-NONDEGREE)."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 71."}
+      }
+    },
+    {
+      "text": ":::",
+      "checks": {
+        "support": {"verdict": "pass", "evidence": "Cierre del div abierto en la unidad 1; sin proposición."},
+        "contribution": {"verdict": "pass", "evidence": "Cierra el conjunto de pestañas; sin él el resto del capítulo quedaría dentro de la última pestaña."},
+        "scope": {"verdict": "pass", "evidence": "Estructura del fragmento."},
+        "register": {"verdict": "pass", "evidence": "Sintaxis, sin prosa."},
+        "preservation": {"verdict": "pass", "evidence": "Línea base 73."}
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "fragment": "The course page prints no number of credits.",
+      "rule": "support",
+      "diagnosis": "Ausencia sin cita ni página acotada (page-audit/FINDINGS.md:16 y :39, hallazgos 2 y 6): el curso tiene varias páginas y la oración no dice cuál ni la cita; tampoco hace visible que la escuela ofrece también la modalidad noncredit, de modo que el nivel de E-65C queda incierto. Además la negación precedía a lo que el registro sí imprime.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "The record prints no number of credits and no credit level [@Harvard2026d].",
+        "evidence": "Reemplazada por la segunda oración de la unidad 5, acotada al registro del course browser y citada con Harvard2026d; la sostiene el grep de 'credit' sin aciertos en harvard-cb-e65c.txt y harvard-cb-e65c.html. La oración anterior del mismo párrafo (harvard-cb-e65c.txt:74, :78, :79) dice lo que el registro sí lista. La incertidumbre queda visible con la cita de harvard-hes-credit-level.txt:37 al comienzo de la pestaña. Releída en contexto: el párrafo de E-65C y el de la escuela se leen juntos sin afirmar el nivel del curso.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H2-ubicacion",
+      "fragment": "[@Harvard2026d].\n\n\"Harvard Extension courses are credit-bearing",
+      "rule": "scope",
+      "diagnosis": "La regla de Harvard Extension School estaba en el bloque de BIOS E-65C (líneas base 11 y 13) y se leía como dato del curso (hallazgos 2 y 7).",
+      "resolution": {
+        "action": "revise",
+        "replacement": "### Harvard\n\n\"Harvard Extension courses are credit-bearing",
+        "evidence": "La cita de harvard-hes-take-a-course.txt:209 y la regla de harvard-hes-credit-level.txt:59 suben al comienzo de la pestaña Harvard, antes del primer curso, una sola vez (PLAN.md:21). Releída la pestaña completa: ningún bloque de curso contiene una regla de la escuela.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H2-repeticion-E163",
+      "fragment": "The Extension School states that its courses",
+      "rule": "contribution",
+      "diagnosis": "Segunda vez de la misma regla de la escuela, ahora bajo BIOS E-163, cuyo registro no nombra la escuela (hallazgos 2 y 7).",
+      "resolution": {
+        "action": "remove",
+        "evidence": "Oración quitada; su contenido es el de la cita de la unidad 3. La reserva sobre la escuela de E-163 queda en la oración nueva de la unidad 8: la institución la imprime la página del certificado (harvard-cb-program-tbs.txt:21-23), no el registro del curso. Releído el bloque de E-163.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H2-repeticion-grado",
+      "fragment": "Undergraduate credit cannot be applied toward an Extension graduate degree [@Harvard2026c].\n\n### Johns Hopkins",
+      "rule": "contribution",
+      "diagnosis": "Repetición de la regla de crédito de grado al final del bloque de E-163 (línea base 23).",
+      "resolution": {
+        "action": "remove",
+        "evidence": "Quitada la segunda aparición; la regla queda una vez en la unidad 3 con la misma redacción y cita. Releído el paso de la pestaña Harvard a la de Johns Hopkins: ahora lo precede la oración de la cadena del certificado.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H3",
+      "fragment": "besides the certificate in [@Harvard2026j]",
+      "rule": "support",
+      "diagnosis": "Resto de transcripción: 'the certificate in' sin nombre y seguido de una clave (hallazgo 8).",
+      "resolution": {
+        "action": "revise",
+        "replacement": "and the \"Topics in Biomedical Science Graduate Certificate\" [@Harvard2026j]",
+        "evidence": "El nombre sale de harvard-cb-e163.txt:127, en la lista que abre la línea 114. Releída la oración: los tres programas llevan su cita y 'include' marca la enumeración parcial.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H4-ubicacion",
+      "fragment": "\"Credit Hours: 1\" [@UF2026d].\n\n\"All courses taken as a non-degree seeking student",
+      "rule": "scope",
+      "diagnosis": "La regla non-degree de la unidad estaba en el bloque de GMS 6440 (líneas base 39 y 41) y se repetía en el de GMS 6474 (hallazgo 7).",
+      "resolution": {
+        "action": "revise",
+        "replacement": "### Florida\n\n\"All courses taken as a non-degree seeking student are credit-bearing.\"",
+        "evidence": "Las citas de uf-msol-nondegree.txt:379 y :372 suben al comienzo de la pestaña Florida; los bloques de curso quedan con sus horas de crédito (uf-gms6440-syllabus.md:13; uf-gms6474-syllabus.md:13). Releída la pestaña.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H4-repeticion",
+      "fragment": "Non-degree courses \"are credit-bearing\" [@UF2026c]; the transcript lists the course [@UF2026c]; credits transfer on admission to the program with a grade of B or higher [@UF2026c].",
+      "rule": "contribution",
+      "diagnosis": "Paráfrasis repetida de la regla non-degree bajo GMS 6474 (línea base 47); además 'the transcript lists the course' atribuye al curso una regla general.",
+      "resolution": {
+        "action": "remove",
+        "evidence": "Quitada; sus tres proposiciones están una vez en las unidades 14 y 15 con citas textuales de uf-msol-nondegree.txt:372 y :379. Releído el bloque de GMS 6474.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H4-topes",
+      "fragment": "grade received.\" [@UF2026c]\n\n\"These credits will transfer",
+      "rule": "support",
+      "diagnosis": "Faltaban los topes de 4 y 6 horas en condición non-degree con sus destinos, y 'These credits' quedaba sin el antecedente que tiene en la fuente (hallazgo 3; uf-msol-nondegree.txt:357-372).",
+      "resolution": {
+        "action": "revise",
+        "replacement": "may take up to 6 credit hours in non-degree status\" [@UF2026c]. \"These credits will transfer",
+        "evidence": "Agregadas antes de la condición de transferencia la cita de uf-msol-nondegree.txt:357 (tope 4, Graduate Certificate in Medical Physiology) y la oración sobre la lista de :359 que incluye el Graduate Certificate in Medical Anatomy and Physiology (:368), con cita literal del tope 6. Releído el párrafo: los dos destinos, sus topes y la condición de admisión y nota B quedan juntos.",
+        "verified": true
+      }
+    },
+    {
+      "id": "H5",
+      "fragment": "\"Transferable for UC credit.\" [@UCLA2026c] \"Fulfills in part the UCLA General Education requirement for Life Sciences. Not open for credit to Physiological Science majors.\" [@UCLA2026c]",
+      "rule": "support",
+      "diagnosis": "La auditoría pide comprobar contra la fuente la exclusión de PHYSCI XL 3 para Physiological Science y conservarla junto a la regla de transferencia (hallazgo 3).",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Comprobada: 'Transferable for UC credit.' en ucla-physci-xl3.txt:49 y la exclusión literal en :89. La excepción ya sigue a la regla en la misma línea; no hay nada que cambiar. Releída la línea en su pestaña.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-NEG",
+      "fragment": "Undergraduate credit cannot be applied toward an Extension graduate degree [@Harvard2026c].",
+      "rule": "register",
+      "diagnosis": "Negación sin afirmación contrapuesta en la misma oración.",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Es la prohibición que imprime harvard-hes-credit-level.txt:59; la contracara afirmativa de la fuente ('register for graduate credit in any course that you intend to apply toward that degree') es una instrucción en segunda persona, que el registro excluye. La negación es técnicamente necesaria porque su contenido es la condición sobre el crédito. Releída en la unidad 3.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-SELECCION-E65C",
+      "fragment": "among them the \"Bachelor&rsquo;s Degree Program\" [@Harvard2026d] and the \"Biology Master&rsquo;s Degree Program\" [@Harvard2026d]",
+      "rule": "scope",
+      "diagnosis": "Selección de dos programas de la lista del registro (harvard-cb-e65c.txt:76-88), heredada de la línea base 9.",
+      "resolution": {
+        "action": "retain",
+        "evidence": "'among them' marca la enumeración como parcial y cada programa nombrado está en harvard-cb-e65c.txt:78-79; la auditoría de página no la señala y el estado limita la corrección a lo que señala. Queda como duda para el owner, junto con el certificado que el registro también lista (:88). Releída en la unidad 5.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-CITAS-JHU",
+      "fragment": "\"If you successfully complete graduate classes as a special student",
+      "rule": "register",
+      "diagnosis": "Segunda persona y 'will' en el texto entregado (banderas del informe de entidades).",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Cita textual de jhu-ep-admission.txt:52; la segunda persona es de la fuente, no del texto, y cambiarla alteraría la cita. Releída en la unidad 12.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-CITAS-UF-ALL",
+      "fragment": "\"All courses taken as a non-degree seeking student are credit-bearing.\"",
+      "rule": "register",
+      "diagnosis": "Cuantificador universal 'All' (bandera del informe de entidades).",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Cita textual de uf-msol-nondegree.txt:379; el cuantificador es de la fuente y delimita la regla a lo cursado como non-degree. Releída en la unidad 14.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-CITAS-UF-2P",
+      "fragment": "\"Your official transcript will list coursework, course number, course title and grade received.\"",
+      "rule": "register",
+      "diagnosis": "Segunda persona y 'will' (banderas del informe de entidades).",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Cita textual de uf-msol-nondegree.txt:379; la voz es de la fuente. Releída en la unidad 14, después de la regla de crédito que la precede.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-CITAS-OSU-MICRO",
+      "fragment": "\"Once you complete the microcredential in principles of human anatomy and physiology online, you can apply the 15 credits you earn",
+      "rule": "register",
+      "diagnosis": "Segunda persona (bandera del informe de entidades).",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Cita textual de osu-ecampus-ap-micro.txt:119; la segunda persona es de la página de la microcredencial. Releída en la unidad 30.",
+        "verified": true
+      }
+    },
+    {
+      "id": "F-CITAS-OSU-NONDEGREE",
+      "fragment": "\"you can earn college credit without pursuing an OSU degree\"",
+      "rule": "register",
+      "diagnosis": "Segunda persona y 'without' (banderas del informe de entidades).",
+      "resolution": {
+        "action": "retain",
+        "evidence": "Cita textual de osu-ecampus-nondegree.txt:128; 'without pursuing an OSU degree' es el contenido de la regla nondegree. Releída en la unidad 31.",
+        "verified": true
+      }
+    }
+  ]
+}
