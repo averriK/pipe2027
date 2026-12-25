@@ -8,6 +8,8 @@ bibliography:
 toc-title: Contents
 chapters:
 - index.qmd
+- _book/bio.qmd
+- _book/cs.qmd
 - _book/physio.qmd
 - _book/references.qmd
 ---

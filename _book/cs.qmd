@@ -1,0 +1,5 @@
+# CS Programs
+
+## Computer Science {#sec-cs-programs}
+
+{{< include /_chapters/cs.programs.md >}}

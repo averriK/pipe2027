@@ -4,4 +4,4 @@ title: "# Remote Study Plan {.unnumbered}"
 
 This book records the university courses that can be taken at a distance with credit toward a degree, by subject, with their enrollment, their requirements, their syllabus and their bibliography as the source pages print them.
 
-Its first chapter covers physiology.
+Its first two chapters cover degree programs and its third covers physiology.
