@@ -1,0 +1,13 @@
+# Routes
+
+## Open {#sec-routes-open}
+
+{{< include /_chapters/routes.open.md >}}
+
+## Graduate {#sec-routes-graduate}
+
+{{< include /_chapters/routes.graduate.md >}}
+
+## Degrees {#sec-routes-degrees}
+
+{{< include /_chapters/routes.degrees.md >}}

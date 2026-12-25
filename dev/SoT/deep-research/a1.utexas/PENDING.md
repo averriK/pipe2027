@@ -1,0 +1,3 @@
+- Arizona State University, School of Molecular Sciences online programs, CHM 237 organic chemistry lab, in person at the ASU Tempe Campus in Arizona [@ASU2026c]
+- Arizona State University, School of Molecular Sciences online programs, CHM 238 organic chemistry lab, in person at the ASU Tempe Campus in Arizona [@ASU2026c]
+- Arizona State University, School of Molecular Sciences online programs, BCH 467 biochemistry lab, in person at the ASU Tempe Campus in Arizona [@ASU2026c]

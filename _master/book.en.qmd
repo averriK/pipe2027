@@ -10,6 +10,8 @@ chapters:
 - index.qmd
 - _book/bio.qmd
 - _book/cs.qmd
+- _book/routes.qmd
+- _book/biochem.qmd
 - _book/physio.qmd
 - _book/references.qmd
 ---

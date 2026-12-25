@@ -1,0 +1,22 @@
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X116 Cell Biology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 29).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X121 Molecular Cell Biology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 29).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X143 Genetics — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 31).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, INTEGBI X109 Mammalian Systemic Physiology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 33).
+- Berkeley, UC Berkeley Extension open enrollment in online XB courses, MCELLBI XB32 Introduction to Human Physiology — no source naming the course (kb/A1/berkeley.md, line 33).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X475 Pathophysiology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 34).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, STAT X471 Introduction to Biostatistics — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 35).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X110 Immunology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 36).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X15A (general biology) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, INTEGBI X15B (general biology) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, CHEM X36A (organic chemistry) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, CHEM X36B (organic chemistry) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38).
+- Edinburgh, Postgraduate Professional Development, BIME11108 Advanced Human Anatomy 1 — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 29).
+- Edinburgh, Postgraduate Professional Development, BIME11109 Advanced Human Anatomy 2 — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 29).
+- Edinburgh, Postgraduate Professional Development, BIME11110 Imaging — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, lines 30 and 42).
+- Edinburgh, Postgraduate Professional Development, BIME11156 Artificial Organs — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, lines 31 and 42).
+- Edinburgh, Postgraduate Professional Development, HEIN11039 Introduction to statistics in health and social care — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 32).
+- Edinburgh, Postgraduate Professional Development, PUHR11064 Statistical Modelling for Epidemiology — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 32).
+- Edinburgh, Postgraduate Professional Development, BIME11103 Fundamentals of Human Anatomy 1 — not offered in 2026/27 (kb/A1/edinburgh.md, lines 42 and 54, N6).
+- Edinburgh, Postgraduate Professional Development, Fundamentals of Human Anatomy 2 — not offered in 2026/27, individual course link missing (kb/A1/edinburgh.md, lines 42 and 54, N6).
+- Edinburgh, Postgraduate Professional Development, Embryology — not offered in 2026/27, individual course link missing (kb/A1/edinburgh.md, lines 42 and 54, N6).
+- Edinburgh, Postgraduate Professional Development, Neuroanatomy — not offered in 2026/27, individual course link missing (kb/A1/edinburgh.md, lines 42 and 54, N6).

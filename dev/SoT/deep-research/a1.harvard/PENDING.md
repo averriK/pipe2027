@@ -1,0 +1,12 @@
+- Harvard — Harvard Extension School course registration — BIOS E-207 Forensic Pathology — on campus only (`kb/A1/harvard.md:59`).
+- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 7A Cell and Molecular Biology — missing course source (`kb/A1/ucla.md:28`).
+- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 7B Genetics, Evolution and Ecology — missing course source (`kb/A1/ucla.md:28`).
+- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 7C Physiology and Human Biology (lectures) — missing course source (`kb/A1/ucla.md:28`).
+- UCLA — UCLA Extension open enrollment in XL courses — MCD BIO XL 100 Introduction to Cell Biology — missing course source (`kb/A1/ucla.md:29`).
+- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 107 Genetics — missing course source (`kb/A1/ucla.md:31`).
+- UCLA — UCLA Extension open enrollment in XL courses — CHEM XL 14C Structure of Organic Molecules — missing course source, laboratory in person (`kb/A1/ucla.md:32`).
+- UCLA — UCLA Extension open enrollment in XL courses — CHEM XL 14D Organic Reactions and Pharmaceuticals — missing course source, laboratory in person (`kb/A1/ucla.md:32`).
+- UCLA — UCLA Extension open enrollment in XL courses — PHYSCI XL 13 Introduction to Human Anatomy — missing course source (`kb/A1/ucla.md:33`).
+- UCLA — UCLA Extension open enrollment in X 400 courses — PATH X 405 Histology for the Health Sciences: Basic Tissues of the Body — missing course source, delivery format and degree use of credit, not offered in the quarter reviewed (`kb/A1/ucla.md:35`).
+- UCLA — UCLA Extension open enrollment in X 400 courses — PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body — missing course source and degree use of credit (`kb/A1/ucla.md:36`).
+- UCLA — UCLA Extension open enrollment in XL courses — STATS XL 13 Introduction to Statistical Methods for Life and Health Sciences — missing course source (`kb/A1/ucla.md:37`).

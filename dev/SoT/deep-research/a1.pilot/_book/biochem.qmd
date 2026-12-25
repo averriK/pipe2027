@@ -1,0 +1,5 @@
+# Biochemistry
+
+## Courses {#sec-biochem-courses}
+
+{{< include /_chapters/biochem.courses.md >}}

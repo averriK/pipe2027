@@ -1,0 +1,2 @@
+- Johns Hopkins University, subject unlabeled, EN.585.615 Mathematical Methods, catalogue description: "solution of ordinary differential equations using the Laplace transformation, Fourier series and integrals, solution of partial differential equations" [@JHU2026b]
+- Johns Hopkins University, subject unlabeled, EN.605.205 Molecular Biology for Computer Scientists (undergraduate level), catalogue description: "designed for students who seek to take bioinformatics courses but lack prerequisites in the biological sciences" [@JHU2026n]

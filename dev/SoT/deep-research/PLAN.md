@@ -20,7 +20,8 @@ Lo que el owner pidió por materia: "que universidades ofrecen esos cursos, que 
 | Planes de carrera en el libro, sin commitear | 48 |
 | Programas de referencia en `main` | 54 |
 
-- El libro tiene tres capítulos: `Bio Programs` y `CS Programs` (48 planes, listas de materias con cita) y `Physiology` (8 cursos de 6 universidades).
+- Este inventario es anterior al paso 1. Después, el primer lote sumó al libro `Routes` y `Biochemistry`, y nueve lotes volcaron las 25 fichas a las carpetas `dev/SoT/deep-research/a1.*`, todavía sin unir (sección 7).
+- Antes del paso 1 el libro tenía tres capítulos: `Bio Programs` y `CS Programs` (48 planes, listas de materias con cita) y `Physiology` (8 cursos de 6 universidades).
 - `kb/A1/` nombra cursos de 25 universidades para las 19 materias, con código, título y créditos, y las reglas de cada vía con cita textual. Nada de eso está en los capítulos de materia.
 - Un curso nombrado en `kb/A1/` no es todavía una opción que se pueda tomar. Las fichas traen cursos solo presenciales (Harvard BIOS E-207), cursos cuya entrega a distancia en cada período no se verificó (Columbia), secciones cerradas a externos (Illinois), materias cuya inscripción suelta no se leyó (UOC) y filas sin página propia del curso (UCLA, Berkeley, Penn).
 - Programas: en Fisiología, leído el 2026-12-24, hay temas semana por semana en 1 curso de 10 (Florida GMS 6474), objetivos y fechas en 1 (GMS 6440), la parte pública en 3 (Harvard), nada en 3 (UCLA, UC San Diego, Oregon State) y 2 publicados por Johns Hopkins sin abrir (decisión D1).
@@ -29,7 +30,17 @@ Lo que el owner pidió por materia: "que universidades ofrecen esos cursos, que 
 
 ## 2. Forma del libro
 
-Orden de capítulos en `_master/book.en.qmd`: `index.qmd`, `Bio Programs`, `CS Programs`, `Routes`, los capítulos de materia, `References`.
+**Un solo libro, en partes.** Owner, 2026-12-25: "vamosc on un libro. conpartes, supongo porque se complicar ala division mas adelante", y "lo interesante es poder agregar en el futoro otros grupos, adeas de BIO y CS". La información tiene tres llaves, cada dato vive una sola vez bajo la suya, y cada llave es una parte del libro:
+
+- `Programs` (qué estudiar): un capítulo por familia de carreras. Hoy son `Bio Programs` y `CS Programs`. Una familia nueva agrega su capítulo (`_book/<familia>.qmd` con sus fragmentos `_chapters/<familia>.<contenido>.md`) y nada más cambia de lugar.
+- `Routes` (cómo se entra): por universidad. Sirve a todas las familias; una universidad nueva agrega su pestaña.
+- `Subjects` (qué contiene cada materia y quién la dicta): un capítulo por materia. Una materia no pertenece a una familia: su sección `Requirement` dirá qué planes de cualquier familia la piden.
+
+Una cuarta parte posible, el recorrido del owner (qué eligió, en qué se inscribió, qué cursó), está en su pedido de origen y no tiene forma todavía: se le pregunta antes de crearla. Es la primera candidata a libro aparte.
+
+Orden en `_master/book.en.qmd`: `index.qmd`, la parte `Programs`, la parte `Routes`, la parte `Subjects`, `References`. Los títulos de las partes son propuesta del coordinador y el owner los ve en el render. El modelo es el master del libro `sha`, `/Users/averrik/Cloud/github/reports/sha/_master/book.en.qmd`, que declara cada parte dentro de `chapters` con `part:` y su propia lista `chapters:`. Este repositorio no se renderizó todavía con partes: se comprueba en el primer render; si falla, los capítulos van en el orden de las partes sin declararlas y se le dice al owner.
+
+Enlaces. El owner eligió la alternativa en que "los cursos de los programas etan hiperlinkeados como secciones a los otros capitulos". Dentro del libro se enlaza a las anclas `sec-<archivo>-<contenido>`. Hoy no hay ningún enlace entre capítulos y la forma exacta (referencia cruzada `@sec-...` o enlace `[texto](#sec-...)`) no está probada: se prueba con un enlace en el primer render y se usa la que el render resuelve y comprueba. Un enlace solo puede caer en una sección: las pestañas no tienen dirección propia (en el HTML son `tabset-1-1`). Enlazar cada curso de un plan con su materia exige asignarle materia, que es trabajo del paso 4. Para que dividir el libro más adelante cueste poco: cada dato bajo una sola llave, nombres de archivo por llave y ningún enlace escrito como ruta de archivo.
 
 **Capítulo `Routes`:** cómo se entra a cursar en cada universidad. Secciones `Open` (vías que no piden título previo), `Graduate` (vías que lo piden) y `Degrees` (títulos que se completan a distancia). En cada sección, una pestaña por universidad y, bajo el nombre de cada vía en negrita, solo las condiciones que deciden si se puede cursar y usar el crédito: admisión, cursar desde el exterior, idioma, inscripción, exámenes, parte presencial, topes y reconocimiento del crédito. Salen de las tablas `Evidence` y `Limits` de la ficha, un bullet por condición con su cita textual y su clave. Lo demás de `Evidence` (218 filas en total) no se imprime. Estas reglas viven acá y no se repiten en los capítulos de materia.
 
@@ -70,11 +81,12 @@ Bibliografía: `bib/references.bib`, entradas `@online` con clave `<Universidad>
 ## 3. Decisiones que esperan la palabra del owner
 
 - **D1. Navegador en los hosts que rechazaron la descarga automática.** El 2026-12-24 autorizó leer con navegador las páginas públicas que se arman con JavaScript. No dijo si eso alcanza a los hosts que rechazaron la descarga simple (`ep.jhu.edu`, `apps.ep.jhu.edu`, `advanced.jhu.edu`, `nursing.jhu.edu`, `online.stanford.edu`, `cvn.columbia.edu`, `courses.dce.harvard.edu`, `queensu.ca`, Open University). El modo automático de la sesión bloqueó `apps.ep.jhu.edu`. Sin su palabra se usan solo las fuentes que responden (`e-catalogue.jhu.edu`, `coursebrowser.dce.harvard.edu`, `bulletin.columbia.edu`) y esos programas quedan sin leer.
+- **Respondidas el 2026-12-25:** D2 (sí: `Routes` y las mismas tres secciones en cada capítulo de materia, con `Physiology` llevado a esa forma) y D6 (los datos entran al libro como borrador identificado en la portada; el owner lee una muestra por tipo de texto, una sola vez, cuando el primer capítulo esté completo, y Codex audita el resto contra esas muestras). Su texto queda abajo como referencia.
 - **D2. Estructura.** Las reglas de cada vía una sola vez en `Routes` y las mismas secciones en todos los capítulos de materia. `Physiology` pasa a esa forma: sus secciones `Credit` y `Enrollment` se disuelven sin perder ningún dato propio de un curso ni sus condiciones, que pasan a `Courses`.
 - **D3. Lista de capítulos,** después de ver las materias de las dos familias que quedan sin eje.
 - **D4. Copias de las fuentes.** Un zip por unidad en `evidence/`, fuera de Git, como eligió para Fisiología; el estado cita ruta y SHA-256.
 - **D5. Programas que solo se dan a inscriptos.** Armar la lista por universidad es parte del trabajo. Pedirlos lo decide el owner; el agente no envía mensajes ni usa sus datos.
-- **D6. Recopilación y redacción.** El skill `writing` pide contrato, espécimen aceptado y auditoría antes de integrar prosa, y el candidato de `Credit` no fue aceptado. La propuesta: la recopilación entra a los fragmentos como datos (bullets de un hecho con su cita, temas y libros transcritos), el libro se renderiza identificado como borrador en su portada, y la redacción con el procedimiento de `writing` se hace por capítulo cuando su contenido esté completo. Si el owner no autoriza ese modo, la recopilación no entra al libro hasta pasar por el procedimiento editorial.
+- **D6. Recopilación y redacción.** El owner fijó el 2026-12-25 quién hace cada cosa (sección 5). Queda por decidir: (a) si los datos recopilados (bullets de un hecho con su cita, temas y libros transcritos) entran a los fragmentos del libro como borrador identificado en la portada antes de la redacción, o quedan fuera del libro hasta redactarse; (b) si el owner lee y acepta un espécimen por tipo de texto, como pide el skill `writing`, o la auditoría de Codex reemplaza esa lectura.
 - **D7. Cursos con crédito cuyo destino académico no está documentado.** La propuesta es conservarlos como `Candidates`, separados de las opciones confirmadas, y no descartarlos.
 - Siguen pidiendo su palabra cada vez: commit, push, borrar `kb/A1/`, y Medical Informatics en los capítulos de carreras.
 
@@ -92,8 +104,8 @@ Sin investigación nueva y sin descargas. Lo que entra queda marcado en el estad
 - **Pendientes:** todo curso o fila que no se publica va a `dev/SoT/deep-research/PENDING.md`, una línea por curso con universidad, vía, código y título como los da la ficha, y qué le falta (fuente propia, modalidad, inscripción por esa vía, destino del crédito). El paso 2 recibe los publicados y los pendientes.
 - **`Physiology`:** se le agregan en `Courses` las universidades y cursos de `kb/A1/` que todavía no tiene. Sus otras secciones no se tocan en este paso.
 - **Cierre del paso:** cada curso y cada pendiente queda reconciliado con su institución y su vía. Las 27 vías de las dos primeras secciones de `options.md` son la primera prioridad del paso 2; se listan las demás (Southern California, Case Western Reserve, Maryland, UT Arlington, UF EDGE y las que pidan admisión a una carrera), cada una con su lugar en la cola o el motivo por el que se excluye. Y se entrega la lista de materias de las dos familias sin eje, para D3.
-- **Hecho es:** `ngr render --manifest manifest.json --only book` termina con "manifest complete"; ninguna cita sin resolver en `html/book.en/`; ninguna línea de tabla (`^|`) ni bullet anidado en los fragmentos nuevos; cada curso de las 25 fichas, con o sin código, en tablas o en párrafos, está en un fragmento o en `PENDING.md`; cada clave citada existe en `bib/references.bib`.
-- **Primer lote medido:** `Routes` de Harvard y de UCLA, y las diez filas de Bioquímica. Se dice el costo esperado antes de empezar, se mide al terminar y se espera la palabra del owner.
+- **Hecho es:** `ngr render --manifest manifest.json --only book` termina con "manifest complete"; ninguna cita sin resolver en `html/book.en/`; ninguna línea de tabla (`^|`) ni bullet anidado en los fragmentos nuevos; cada curso de las 25 fichas, con o sin código, en tablas, en párrafos o en la tabla de descripciones, está en un fragmento, en `PENDING.md`, en `UNASSIGNED.md` o en la lista de los que la propia ficha descarta; cada clave citada existe en `bib/references.bib`.
+- **Primer lote medido:** `Routes` de Harvard y de UCLA, y las diez filas de Bioquímica. Se dice el costo esperado antes de empezar, se mide al terminar y se espera la palabra del owner. Hecho el 2026-12-25: lo compiló un subagente de Codex por 81.813 tokens y el coordinador lo integró y lo renderizó; cinco de las diez filas entraron y seis cursos quedaron en `PENDING.md`. El detalle y lo que sigue están en el estado.
 - **Costo:** hipótesis de 10 millones de tokens procesados para el paso. La única medición parecida es el pase por guion de los capítulos de carreras, 13,4 millones.
 
 ### Paso 2. Ficha, programa y libros, por vía
@@ -145,6 +157,7 @@ Con los pasos 1 y 2 hechos se cuenta, por materia, cuántas opciones confirmadas
 
 ## 5. Reglas de ejecución
 
+- **Quién ejecuta** (owner, 2026-12-25: "los subagentes para redactar deben ser claude fable y auditados por codex, los de research pueden se codex y recopilados por claude"; después "si usas subagentes, que sean codex 5.6 max, no fable"; y, al aviso de que Codex no tiene un "5.6", "opus 5.6 max"). Los subagentes de Claude son Opus 5.6 con esfuerzo máximo (herramienta Agent, modelo `opus`, esfuerzo `max`), nunca Fable. Redactan la prosa y recopilan; Codex audita la redacción antes de integrarla y puede hacer investigación que Claude recopila. Codex corre con `codex exec` y el modelo y el esfuerzo de su configuración (`gpt-6.3-astra`, `max`). Nadie audita lo que él mismo produjo. Los subagentes dejan sus archivos candidatos en la carpeta de su delegación, y el coordinador los integra al libro y comprueba el render. Cada delegación pasa por `join` y `maylaunch`.
 - **Una unidad chica por sesión o agente.** La sesión lee el estado, la sección de su paso en este plan y los archivos de su lote. No lee los `FINDINGS.md` de los hijos cerrados, ni los otros capítulos, ni los datos crudos del commit `1c4ce1f` salvo que su paso los nombre.
 - **Costo.** Antes de empezar se le dice al owner el costo esperado. Al terminar el primer lote de cada paso se mide en la transcripción de la sesión y se le informa: llamadas, tokens de entrada, lecturas de caché, cursos trabajados y programas recuperados. Extracción, investigación y verificación se miden por separado. Si pasa del doble de lo esperado, se para y se le dice por qué. El total de la sección 6 se recalcula con cada medición.
 - **Citas.** Un hecho es lo que una fuente imprime. Todo bullet lleva su clave. No se corren auditorías masivas.
@@ -164,12 +177,99 @@ Son hipótesis sin calibrar, en millones de tokens procesados. Ninguna tiene una
 
 Suma de las hipótesis: 95 a 165. Mediciones anteriores: ocho cursos de Fisiología en un contexto, 39,9 (98,8 % lectura de caché); pasada editorial de una sección, 11,97; 47 planes de carrera por guion, 13,4; primera carrera a mano, 4,84. Las tres estimaciones anteriores quedaron cortas entre 3 y 6 veces. Los tokens procesados no dan directamente el costo en dinero.
 
-## 7. Handoff
+## 7. Relevo
 
-- El handoff es `dev/SoT/deep-research/STATE.md`: trae las reglas del owner con sus palabras, lo que no se repite y el `Next`.
-- Este plan, el estado, la auditoría y los capítulos de carreras entran a Git con el commit del 2026-12-25 en la rama `dev`, hecho con la palabra del owner. Las copias de `evidence/` quedan fuera de Git y solo en esta máquina: un agente que arranque en otra copia del repositorio no las recibe, y las páginas de Fisiología se bajan otra vez.
-- La auditoría de Codex está cerrada y no se repite.
+Este plan y `dev/SoT/deep-research/STATE.md` son todo el relevo. Quien lo toma no tiene la conversación ni la memoria de la sesión anterior, y puede no tener sus archivos temporales. Lo que no está escrito en el repositorio no se supone: se le pregunta al owner. Codex hizo una lectura en frío de esta sección el 2026-12-25 (`dev/SoT/deep-research/handoff-audit/FINDINGS.md`, once hallazgos); lo que sigue ya los incorpora y esa lectura no se repite.
 
-Mensaje de arranque:
+### 7.1 Lectura obligatoria, en este orden y antes de cualquier acción
 
-> Leé `dev/SoT/deep-research/STATE.md` y `dev/SoT/deep-research/PLAN.md` de este repositorio. Ejecutá el paso que indica el `Next` del estado, empezando por su primer lote medido. Las decisiones D1 a D7 del plan siguen abiertas salvo las que el estado registre como respondidas: no las resuelvas por tu cuenta. Decime el costo esperado antes de empezar y el costo medido al terminar ese lote, y esperá mi palabra para seguir. No hagas commit ni push sin mi palabra.
+1. Las reglas globales del owner: `/Users/averrik/.claude/CLAUDE.md`. Si el contexto de la sesión ya las trae (empiezan con "Operating rules"), valen esas. Si el archivo no existe, o el catálogo de skills no responde (`python3 -B ~/.claude/lifecycle/catalog.py --cwd .`, corrido desde el repositorio), se para y se le dice al owner: sin eso no hay forma aprobada de trabajar acá.
+2. El skill `continuity`: se trae con el comando que imprime el catálogo y se leen su `SKILL.md` y su `references/coordination.md`.
+3. `dev/SoT/deep-research/STATE.md`, entero. Manda sobre este plan en reglas, no-repetir y `Next`.
+4. Este plan, entero. La sección 1 es un inventario anterior al paso 1. La sección 8 reúne las reglas del owner que vivían en la memoria de la sesión anterior.
+5. `dev/SoT/deep-research/a1.rules.md`, entero: las reglas y la forma del volcado.
+6. La política de nombres, `/Users/averrik/Cloud/github/reports/README.md` sección 4, y el master con partes que sirve de modelo, `/Users/averrik/Cloud/github/reports/sha/_master/book.en.qmd`.
+7. El libro como está: `_master/book.en.qmd`, `index.qmd`, `_book/routes.qmd`, `_book/biochem.qmd`, `_chapters/routes.open.md` y `_chapters/biochem.courses.md` (la forma que siguen los capítulos nuevos), y una ficha de muestra, `kb/A1/harvard.md`, con `kb/A1/options.md`.
+8. Los estados de los nueve lotes, `dev/SoT/deep-research/a1.<nombre>/STATE.md` (jhu, harvard, utexas, stanford, columbia, queens, case, brandeis, oregon): traen el recuento por ficha y las dudas de cada uno. Y `dev/SoT/deep-research/handoff-audit/FINDINGS.md`.
+9. Antes de cada acción, el skill que la gobierna: `ngr` con su `references/render.md` antes de renderizar; `code` y `bash` antes de cualquier guion, incluidos los temporales; `git` antes de un commit; `writing` antes de escribir prosa; `maintenance` antes de escribir `DONE`.
+
+No se lee, salvo que una tarea lo nombre: los `FINDINGS.md` de los otros hijos cerrados, las otras carpetas de `dev/SoT/deep-research/`, los datos crudos del commit `1c4ce1f`.
+
+### 7.2 Comprobaciones de arranque
+
+- `git status -sb` y `git log --oneline -3` en la rama `dev`. El commit del relevo, posterior a `043f3e0`, trae los capítulos `Routes` y `Biochemistry`, `dev/SoT/deep-research/a1.rules.md`, las carpetas `dev/SoT/deep-research/a1.*`, `dev/SoT/deep-research/PENDING.md`, `dev/SoT/deep-research/handoff-audit/`, este plan y el estado. Si esos archivos no están, la sesión no está en la copia correcta del repositorio: se para y se le dice al owner.
+- El estado valida: `python3 -B ~/.claude/lifecycle/continuity.py --root . --state dev/SoT/deep-research/STATE.md`.
+- Ninguna otra sesión trabaja en esta copia. Al 2026-12-25 el estado no lista delegaciones en curso y los nueve lotes y la lectura en frío están en `DONE` y cerrados con `join`. Si `Delegations` lista alguna, si algún estado hijo `a1.*` no dice `DONE`, o si corre un `codex exec` sobre este repositorio (`pgrep -fl 'codex exec'`), otra sesión sigue trabajando acá: la nueva no ejecuta nada y se lo dice al owner. Es regla del estado: "mientras esta sesión tenga una delegación en curso, una segunda sesión sobre la misma copia de trabajo no ejecuta nada".
+- Una sola sesión escribe el estado y el libro. La sesión anterior no escribe más en el repositorio después del relevo.
+
+### 7.3 Tareas, en orden
+
+**A. Cierre del paso 1: unir los nueve lotes.** El `join` de los nueve ya está hecho y no se repite. Se unen solo las nueve carpetas de 7.1; `a1.pilot` ya está integrado en el libro.
+
+1. Cotejo de cada lote contra sus fichas, antes de unir.
+   - Unidad: por ficha, vía y código, o título cuando no hay código. Se cuentan por separado las filas de la ficha, los cursos y las apariciones: una fila puede traer varios cursos, un curso puede ir a dos capítulos, y un mismo código puede estar publicado por una vía y pendiente por otra (BIOE 432, por Illinois Online y por Grainger). UOC tiene 17 candidatos en 11 bullets y Harvard 21 entradas para 20 códigos. Cuentan los cursos nombrados en párrafos y los que solo aparecen en la tabla de descripciones (`kb/A1/jhu.md:82-83`).
+   - Destinos admitidos de cada curso: un fragmento, como publicado o como candidato; `PENDING.md`; `UNASSIGNED.md`; ya presente en el libro (Bioquímica del primer lote, `Physiology`); o descartado por la propia ficha, que se lista aparte con su línea (por ejemplo ME 389M en `kb/A1/utexas.md:44`). Ningún curso queda sin destino ni con dos.
+   - Citas: cada dato se comprueba con el pasaje y la clave que lo respaldan. Un bullet puede llevar más de una clave, por ejemplo una para el curso y otra para la modalidad (BIOL 5341, `kb/A1/utexas.md:37`), y la fuente puede ser la de la tabla o la de la vía: una clave no se rechaza por no coincidir con la URL de la fila. La lectura en frío ya comprobó que las 103 entradas nuevas y las 175 de `bib/references.bib` no repiten claves ni URL, y que las 121 claves citadas resuelven; queda el cotejo del contenido.
+   - Sección de cada vía: `Graduate` es para las vías que piden título previo. Donde la ficha solo dice el nivel y no si pide título (UF EDGE en `kb/A1/uf.md:12`, Johns Hopkins Bloomberg en `kb/A1/jhu.md:12`), la clasificación queda pendiente: se lista para el owner y no se decide.
+   - Los cursos bajo `Candidates` siguen como borrador hasta la decisión D7.
+   - Sin líneas de tabla (`^|`) ni bullets anidados.
+   - Se lee entero al menos un lote contra sus fichas, para lo que un `grep` no ve: condiciones mal rotuladas, candidato o confirmado, omisiones. Codex compiló los lotes y por eso no los audita. Lo que no cierre se corrige a mano en el candidato o va a `PENDING.md`, y se le informa al owner.
+2. Unión. Cada lote trae en su `_chapters/` solo bloques de pestaña (`### <Etiqueta>` y su contenido); son 117 archivos. Por cada nombre de fragmento se juntan los bloques de los nueve lotes entre `::: {.panel-tabset group="university"}` y `:::`. Los de `routes.open.md`, `routes.graduate.md` y `routes.degrees.md` se suman a los de Harvard y UCLA que ya están en `_chapters/`. En `_chapters/physio.courses.md` ya tienen pestaña Harvard, Johns Hopkins, Florida, UC San Diego, UCLA y Oregon State: los bloques de vía nuevos de esas universidades entran dentro de su pestaña, sin reescribir los cursos que ya están; las demás universidades suman su pestaña. Los `physio.syllabus.md` de los lotes (jhu, columbia, queens, case) no se integran en este paso, porque las otras secciones de `Physiology` no se tocan. Una pestaña por institución en cada fragmento: se comprueba archivo por archivo, no en el total. La etiqueta que el libro ya usa prevalece aunque pase de dos palabras (`UC San Diego`). Orden de las pestañas: alfabético por etiqueta, propuesta de la sesión anterior que el owner ve en el render.
+3. Callers. Catorce nuevos, `_book/<archivo>.qmd`, con la forma de `_book/biochem.qmd`: `# <Título>`, `## Courses {#sec-<archivo>-courses}` con su include y, si hay fragmento, `## Syllabus {#sec-<archivo>-syllabus}`. Títulos y nombres de archivo: la lista "Capítulos de materia" de `a1.rules.md`. `Biochemistry` y `Physiology` ya tienen caller.
+4. Bibliografía y listas, antes de tocar el master. A `bib/references.bib` se le agregan los `references.add.bib` de los nueve lotes. `dev/SoT/deep-research/PENDING.md` se reordena con un encabezado por universidad: debajo, sus líneas con la vía, el código, el título, la fuente y el motivo como los da cada lote, aunque los lotes usen formatos distintos; las seis líneas del primer lote, hoy bajo `# Biochemistry`, pasan a su universidad; las líneas sin vía comprobada (`a1.utexas/PENDING.md:1-3`) lo dicen; y un encabezado aparte lista las cuatro descripciones de `Physiology` que quedan diferidas. Los `UNASSIGNED.md` (siete registros, en jhu, columbia, queens y oregon) se reúnen en `dev/SoT/deep-research/UNASSIGNED.md` con el motivo y las citas que traen.
+5. Master con partes, como dice la sección 2 y con la forma del master de `sha`. Un enlace de prueba entre dos capítulos. `index.qmd` ya describe el borrador y el orden; se comprueba después del render.
+6. Render con `ngr render --manifest manifest.json --only book` y las comprobaciones de "Hecho es" del paso 1 (sección 4). Aunque el render termine bien, se mira el producto: los capítulos presentes, el índice lateral con sus partes, las pestañas y el destino real del enlace de prueba.
+7. Costo. Los tokens de Codex están en `Effects` del estado: 81.813 del primer lote, 627.030 de los nueve lotes y 165.025 de la lectura en frío. El costo propio de la sesión se mide en su transcripción, el archivo `.jsonl` más reciente de `~/.claude/projects/-Users-averrik-Cloud-github-var-pipe2027/`; si la sesión no lo encuentra, dice que esa parte quedó sin medir.
+
+**B. Listas que cierran el paso 1, para las decisiones del owner.**
+
+- Las filas sin asignar: `dev/SoT/deep-research/UNASSIGNED.md`.
+- Las materias de las dos familias que quedan sin eje, para D3, en `dev/SoT/deep-research/AXES.md`. La regla es del owner (2026-12-23, en el estado): un capítulo es un eje temático que reúne uno o más cursos muy relacionados ("no queremos un capitulo de Biologia ing y otro capitulo de microbiologia"), y la unidad del libro es la materia, entre 40 y 80, no cada título de curso. Se agrupan por materia común los bullets de `_chapters/bio.*.md` y `_chapters/cs.programs.md` (1.663). Las alternativas y los cupos de optativas sin materia (`_chapters/bio.engineering.md:28-30`, `_chapters/cs.programs.md:50-66`) se cuentan aparte y no se fuerzan a una materia. Por cada materia propuesta: en cuántos planes aparece y dos o tres bullets de ejemplo con archivo y línea. Las dudas se conservan para D3. Es clasificación y no prosa: antes de hacerla se le dice al owner quién la hace y cuánto cuesta.
+- La cola de vías del paso 2, en `dev/SoT/deep-research/QUEUE.md`. Se cruzan las 60 filas de las tablas `## Routes` de las fichas con las prioridades de `kb/A1/options.md`, cuyas filas agrupan vías (Arizona State y Washington traen dos cada una): se conservan las subopciones, y cada una de las 60 queda con su lugar en la cola o con el motivo por el que se excluye. Criterios del owner (pedido de origen, 2026-12-22, en el estado): viajar a rendir exámenes no es un impedimento, y que no se sepa el arancel no excluye una vía.
+
+**C. Informe al owner y espera.** Qué entró por capítulo, qué quedó pendiente y por qué, las vías con clasificación pendiente, el costo medido y el libro renderizado entero. No se le pide aceptar secciones sueltas. Se espera su palabra.
+
+**D. Después, con su palabra y en este orden.** `Physiology` a la forma común (D2 está respondida: sus secciones `Credit` y `Enrollment` se disuelven, las reglas de vía pasan a `Routes` y los datos de cada curso a `Courses`, sin perder ninguno). El primer lote medido del paso 2, ocho cursos de Harvard Extension, que necesita D4 para las copias. El resto de este plan.
+
+### 7.4 Lo que espera la palabra del owner
+
+- D1, D3, D4, D5 y D7 (sección 3).
+- La sección de las vías cuya ficha no dice si piden título previo (UF EDGE, Johns Hopkins Bloomberg).
+- Los títulos de las partes y el orden de las pestañas, que ve en el render.
+- La cuarta parte, con su recorrido.
+- Cada commit y cada push. Medical Informatics en los capítulos de carreras. Borrar `kb/A1/` y las carpetas de los hijos cerrados.
+
+### 7.5 Lo que no viaja con el repositorio
+
+- `evidence/` está fuera de Git y solo en esta máquina.
+- Los registros de las corridas de Codex estaban en un directorio temporal de la sesión anterior; sus cifras de tokens están en el estado.
+- La auditoría de Codex del plan (`dev/SoT/deep-research/scale-audit/`) y la lectura en frío del relevo están cerradas y no se repiten.
+
+### 7.6 Mensaje de arranque
+
+> Tomás el relevo de un trabajo en este repositorio (`/Users/averrik/Cloud/github/var/pipe2027`, rama `dev`). No tenés la conversación ni la memoria de la sesión anterior: todo lo que necesitás está escrito en el repositorio y tenés que leerlo antes de actuar.
+>
+> 1. Leé entero `dev/SoT/deep-research/PLAN.md`. Su sección 7 es el relevo: hacé completa y en su orden la lectura obligatoria de 7.1 (reglas globales, skills, estado, reglas del volcado, política de nombres, el libro como está, los estados de los nueve lotes) y las comprobaciones de 7.2.
+> 2. No describas, planees ni cambies nada que no hayas leído en esta sesión. Si algo que el plan nombra no está, o contradice lo que ves, pará y decímelo. Si el estado lista delegaciones en curso, no ejecutes nada y avisame.
+> 3. Cuando termines de leer, decime en pocas líneas qué leíste, qué encontraste distinto de lo que dice el plan y cuánto esperás que cueste la tarea A de 7.3.
+> 4. Hacé las tareas de 7.3 en su orden: A (cerrar el paso 1: cotejar y unir los nueve lotes de Codex, callers, bibliografía, master con partes, render), B (las listas para mis decisiones) y C (el informe con el costo medido). Después esperá mi palabra.
+> 5. Si usás subagentes, nunca Fable: Codex con `codex exec`, o Claude Opus 5.6 con esfuerzo máximo. Antes de lanzarlos decime cuál, para qué y cuánto esperás que cueste.
+> 6. No resuelvas por tu cuenta las decisiones que el plan lista como abiertas en 7.4. No hagas commit ni push sin mi palabra.
+> 7. Respondeme en español, breve, sin tablas con texto en las celdas.
+
+## 8. Reglas del owner que vivían en la memoria de la sesión anterior
+
+Son correcciones suyas, con sus palabras y su fecha. Lo marcado como lectura es interpretación de la sesión anterior, no palabra suya.
+
+- **Para qué es el libro** (2026-12-22 a 2026-12-24). Lo va a usar varios años, mientras estudia Computer Science en UNCUYO, como base de conocimiento para consultar con oracle y como mapa para decidir qué estudiar antes que dónde. "la clave es estudiar localmetne computer science, y mientras tomo esa carrera, tomar cursos que aporten a una maestria/grado de ingenieria biomedica, biotecnologia, bioinformatica". "entender que estudiar, antes que donde. cuales son mas teconologicas, cuales mas informaticas, cuales mas medicas, cuales mas biologicas". Un "mapa interactivo que me permita ir seleccionando cursos, inscribiendome, tomando los cursos", el programa de cada curso y los cinco libros clave de cada curso en una colección de Zotero llamada BioPlan. Cada trabajo se juzga por si le deja elegir, inscribirse y comparar cursos a distancia con crédito. Su plan local de UNCUYO no se investiga: lo aporta él.
+- **Solo cursos con crédito** (2026-12-24): "Coursera esta prohibido. se rquieren cursos concreditos para carreras de grado y posgrado o certificaciones oficoals, que luego permitan aspirar a un titulo. las unversidades ofrecen cursos a distancia en regimentes full o parcial. si incluiste coursera esta mal". Lectura: edX, los certificados HMX y OpenCourseWare caen en la misma prohibición como opción para cursar. No se amplía el alcance por una frase de un ejemplo: se pregunta.
+- **Nada inferido** (2026-12-23): "esta prohibido inferirencia. cada curso, cada nota, cada parrafo debe tener una cita".
+- **Contenido antes que revisión** (2026-12-24): "no puedo opinar. te falta el 90% de las cosas que te pedi", y antes "faltan los programas de cada curso. falta informacion de cada curso basica". No se le pide leer, aceptar o elegir sobre una página mientras le falte lo que pidió: se junta el contenido o se dice qué no se puede conseguir y por qué. Se le muestran páginas enteras.
+- **Sin sobretrabajo, contextos chicos, costo dicho antes** (2026-12-23 a 2026-12-25): "como se que lo que estas armando no es un masivo overkill?"; "que es la aluciancion overkill que hiciste de fisiologia??? coo es posiblq que te tomo tantos tokens?"; "nohagas overkill". Antes de lanzar un subagente se le dice el costo esperado. Un agente, una unidad chica, con un encargo corto. Se mide la primera unidad antes de escalar. El producto se dimensiona a lo que pidió, no a lo que se puede juntar.
+- **Quién ejecuta** (2026-12-25): está en la sección 5. Ningún subagente es Fable.
+- **Títulos breves** (2026-12-24): "debes auditar los titulos del documento. tienen metadata. estas explciando ene l titulo el contenido. los titulos llevan otras estrucutras . otros tiempos verbles. son mas breves. mucha prosa en el titulo esta prohibido". Un título es una frase nominal breve que nombra su objeto, como en el libro `sha` (`/Users/averrik/Cloud/github/reports/sha/_book/`): sin metadata, sin explicar el contenido, sin verbos. El caller de `_book/` lleva el título del capítulo y los `##`; los fragmentos de `_chapters/` no llevan títulos.
+- **Nombres cortos** (2026-12-22 a 2026-12-24): "porque usas metdata en los nombres ridiculos de folders? porque no A1 o bio?"; "A2? yo invente cualquier nombre para que dejes de alucinar y ahora lo tomas textual? ... acaso no tienes una politica de namming de sha?". Los nombres de carpetas, archivos y claves salen de la política de `/Users/averrik/Cloud/github/reports/README.md`, sección 4: una o dos palabras cortas que dicen qué es la cosa (`bio`, `cs`). `A1` fue un nombre arbitrario: no se extiende en serie. No se le pregunta lo que la política responde.
+- **Sin tablas con texto** (2026-12-23): "no queremos tablas en donde las celdas tengan texto. preferimos bullets, o parrafos. las talas son para numeros o referencias con texto muy breve, pocas palabas o simples palabras y no mas de una o dos columnas si llevan texto. evitalas". Lectura: vale también para las respuestas en el chat. Bullets solo para listas reales y de un nivel.
+- **Skills de código antes de cualquier guion o nombre** (2026-12-22): "no leiste code ni r no datatal.e inventas nombres idiotas". Antes de escribir un guion, también los temporales, o de proponer un nombre, se traen y se leen `code` y el skill del lenguaje. Si un cambio de texto exacto alcanza, se edita el archivo y no se escribe un guion.
+- **Auditar "con codex"** quiere decir correr la CLI de Codex con el modelo de su configuración.
+- **Datos personales:** ningún pedido a un servicio externo lleva su nombre, su correo ni datos del proyecto.
