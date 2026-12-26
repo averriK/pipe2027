@@ -15,6 +15,11 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+# The script reads downloaded pages and runs with -I, which leaves its own folder out of
+# the import path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from block import composeCourse  # noqa: E402
+
 ROOT = Path(sys.argv[1])
 LOT = ROOT / sys.argv[2]
 COPIES = ROOT / sys.argv[3]
@@ -115,7 +120,7 @@ def main():
             continue
         DATA = readSubject(slug)
         Facts = ([("Description", x) for x in DATA["description"]] + [("Prerequisites", x) for x in DATA["prerequisites"]]
-                 + [("Counts toward", x) for x in [DATA["program"]] + DATA["certificate"]]
+                 + [("Credit", x) for x in [DATA["program"]] + DATA["certificate"]]
                  + [("Objectives", x) for x in DATA["objectives"]] + [("Topic", x) for x in DATA["contents"]])
         if any('"' in x for _, x in Facts):
             raise SystemExit(f"{slug}: a field holds a straight quote")
@@ -127,7 +132,7 @@ def main():
         key, head, term = Keys[DATA["url"]], DATA["title"], f"Inicio {DATA['start']}"
         print(head, "|", DATA["program"], "|", term, "|", {label: sum(x == label for x, _ in Facts) for label in dict(Facts)}, "|", key)
 
-        Block = [f"**{head}**", ""] + [f'- {label} ({term}): "{value}" [@{key}]' for label, value in Facts]
+        Block = composeCourse(head, [(label, term, f'"{value}" [@{key}]') for label, value in Facts])
         for stem in stems.split(","):
             Blocks.setdefault(f"{stem}.courses.{UNIV}.md", [f"**{ROUTE}**", ""]).append(
                 f"- {head}, {re.match(PROGRAM, DATA['program']).group(1)}, {DATA['mode']}, {term} [@{key}]")

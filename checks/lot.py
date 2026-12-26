@@ -43,7 +43,7 @@ def main():
             OUT = []
             if s.startswith(("|", "#", ":::")) or re.match(r"\s+[-*+] ", s):
                 OUT.append("FORM")
-            if s.startswith("- ") and not re.search(r"\[@[^\]]+\]$", s):
+            if (s.startswith("- ") or '"' in s) and not re.search(r"\[@[^\]]+\]$", s):
                 OUT.append("NO-KEY")
             Keys = [k for k, _ in re.findall(KEY, s)]
             OUT += [f"KEY {k} defined {Defined.count(k)} times" for k in Keys if Defined.count(k) != 1]

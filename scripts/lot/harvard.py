@@ -16,6 +16,11 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+# The script reads downloaded pages and runs with -I, which leaves its own folder out of
+# the import path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from block import composeCourse  # noqa: E402
+
 ROOT = Path(sys.argv[1])
 LOT = ROOT / sys.argv[2]
 COPIES = ROOT / sys.argv[3]
@@ -128,13 +133,14 @@ def main():
         offer = ", ".join(f"{x['option']} ({x['term']})" for x in Offered) if len(Offered) > 1 else "".join(f"{x['option']}, {x['term']}" for x in Offered)
         cites = "; ".join("@" + x["key"] for x in Offered)
         Pending += [f"- {head} — credits, level and participation option, {x['term']} — not printed in the pages read — {x['url']}" for x in Sections if x not in Offered]
-        Block = [f"**{head}**", ""]
+        Facts = []
         for x in Sections:
-            Facts = [("Description", x["description"]), ("Prerequisites", x["Prerequisites"]), ("Meetings", x["Meeting Info"]),
-                     ("Meetings", x["Notes"].removesuffix(TAIL)), ("Sections and laboratories", x["Additional Time Commitments"])]
-            Block += [f'- {label} ({x["term"]}): "{value}" [@{x["key"]}]' for label, value in Facts if value]
+            Values = [("Description", x["description"]), ("Prerequisites", x["Prerequisites"]), ("Meetings", x["Meeting Info"]),
+                      ("Meetings", x["Notes"].removesuffix(TAIL)), ("Sections and laboratories", x["Additional Time Commitments"])]
+            Facts += [(label, x["term"], f'"{value}" [@{x["key"]}]') for label, value in Values if value]
             Pending.append(f"- {head} — syllabus (objectives, examinations, grading, workload, topics), {x['term']} — JavaScript page not read — {x['syllabus']}")
             Pending.append(f"- {head} — books, {x['term']} — not printed in the pages read — {x['url']}")
+        Block = composeCourse(head, Facts)
         for stem in stems.split(","):
             if Offered:
                 Blocks.setdefault(f"{stem}.courses.{UNIV}.md", [f"**{ROUTE}**", ""]).append(

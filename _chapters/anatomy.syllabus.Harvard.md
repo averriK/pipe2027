@@ -1,56 +1,91 @@
 **BIOS E-65c Clinical Anatomy and Physiology I**
 
-- Description (Fall Term 2026): "This course is an immersive introduction to human anatomy and physiology from a clinical perspective. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to assess and diagnose pathologies of the respiratory, cardiovascular, nervous, and musculoskeletal systems in the fall semester course." [@Harvard2026d]
-- Prerequisites (Fall Term 2026): "BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx." [@Harvard2026d]
-- Meetings (Fall Term 2026): "W 6:30pm - 8:30pm (8/31 - 12/19)" [@Harvard2026d]
-- Meetings (Fall Term 2026): "This course meets via web conference. Students must attend and participate at the scheduled meeting time." [@Harvard2026d]
-- Sections and laboratories (Fall Term 2026): "Optional sections Thursdays, 7-9 pm." [@Harvard2026d]
-- Meetings (Fall Term 2026): "Class meetings take place over Zoom." [@Harvard2026ar]
-- Sections and laboratories (Fall Term 2026): "Each body system has a laboratory packet of clinical questions and anatomy review problems which may be completed asynchronously and collaboratively." [@Harvard2026ar]
-- Objectives (Fall Term 2026): "Clinical Anatomy and Physiology aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient." [@Harvard2026ar]
-- Examinations (Fall Term 2026): "Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization." [@Harvard2026ar]
-- Examinations (Fall Term 2026): "Subject quizzes make up the remainder of the grade and are administered after each subject lectures are completed. The highest score of two attempts is recorded." [@Harvard2026ar]
-- Grading (Fall Term 2026): "0% Skills Check (will contribute to attendance grade)" [@Harvard2026ar]
-- Grading (Fall Term 2026): "10% Class Participation/Attendance" [@Harvard2026ar]
-- Grading (Fall Term 2026): "25% Subject Quizzes" [@Harvard2026ar]
-- Grading (Fall Term 2026): "15% Lab Assignments" [@Harvard2026ar]
-- Grading (Fall Term 2026): "15% Exam I (tissues, terminology, bones, and muscle)" [@Harvard2026ar]
-- Grading (Fall Term 2026): "15% Exam II (nervous and respiratory systems)" [@Harvard2026ar]
-- Grading (Fall Term 2026): "20%* Final Exam (cumulative, including cardiovascular system)" [@Harvard2026ar]
-- Grading (Fall Term 2026): "Graduate students will complete an additional clinical case presentation which is worth 10% of their grade, and their final exam score is also worth 10%." [@Harvard2026ar]
-- Syllabus access (Fall Term 2026): "Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 1: Cells, Tissues, and Membranes" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 2: Terminology, Tests, and Bones" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 3: Muscle" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 4: Central Nervous System" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 5: Peripheral Nervous System" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 6: Respiratory System" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 7: Blood and Clotting" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Quiz 8: Heart and Vessels" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Lab 1: Epithelia" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Lab 2: Anatomic Terminology" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Lab 3: Musculoskeletal System" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Lab 4: Nervous System" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Lab 5: Respiratory System" [@Harvard2026ar]
-- Topic (Fall Term 2026): "Lab 6: Cardiovascular System" [@Harvard2026ar]
+"This course is an immersive introduction to human anatomy and physiology from a clinical perspective. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to assess and diagnose pathologies of the respiratory, cardiovascular, nervous, and musculoskeletal systems in the fall semester course." [@Harvard2026d]
+
+"BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx." [@Harvard2026d]
+
+"W 6:30pm - 8:30pm (8/31 - 12/19)" [@Harvard2026d]
+
+"This course meets via web conference. Students must attend and participate at the scheduled meeting time." [@Harvard2026d]
+
+"Optional sections Thursdays, 7-9 pm." [@Harvard2026d]
+
+"Class meetings take place over Zoom." [@Harvard2026ar]
+
+"Each body system has a laboratory packet of clinical questions and anatomy review problems which may be completed asynchronously and collaboratively." [@Harvard2026ar]
+
+Objectives
+
+- "Clinical Anatomy and Physiology aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient." [@Harvard2026ar]
+
+Examinations
+
+- "Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization." [@Harvard2026ar]
+- "Subject quizzes make up the remainder of the grade and are administered after each subject lectures are completed. The highest score of two attempts is recorded." [@Harvard2026ar]
+
+Grading
+
+- "0% Skills Check (will contribute to attendance grade)" [@Harvard2026ar]
+- "10% Class Participation/Attendance" [@Harvard2026ar]
+- "25% Subject Quizzes" [@Harvard2026ar]
+- "15% Lab Assignments" [@Harvard2026ar]
+- "15% Exam I (tissues, terminology, bones, and muscle)" [@Harvard2026ar]
+- "15% Exam II (nervous and respiratory systems)" [@Harvard2026ar]
+- "20%* Final Exam (cumulative, including cardiovascular system)" [@Harvard2026ar]
+- "Graduate students will complete an additional clinical case presentation which is worth 10% of their grade, and their final exam score is also worth 10%." [@Harvard2026ar]
+
+"Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026ar]
+
+Topics
+
+- "Quiz 1: Cells, Tissues, and Membranes" [@Harvard2026ar]
+- "Quiz 2: Terminology, Tests, and Bones" [@Harvard2026ar]
+- "Quiz 3: Muscle" [@Harvard2026ar]
+- "Quiz 4: Central Nervous System" [@Harvard2026ar]
+- "Quiz 5: Peripheral Nervous System" [@Harvard2026ar]
+- "Quiz 6: Respiratory System" [@Harvard2026ar]
+- "Quiz 7: Blood and Clotting" [@Harvard2026ar]
+- "Quiz 8: Heart and Vessels" [@Harvard2026ar]
+- "Lab 1: Epithelia" [@Harvard2026ar]
+- "Lab 2: Anatomic Terminology" [@Harvard2026ar]
+- "Lab 3: Musculoskeletal System" [@Harvard2026ar]
+- "Lab 4: Nervous System" [@Harvard2026ar]
+- "Lab 5: Respiratory System" [@Harvard2026ar]
+- "Lab 6: Cardiovascular System" [@Harvard2026ar]
 
 **BIOS E-65d Clinical Anatomy and Physiology II**
 
-- Description (Spring Term 2027): "This course is a continuation of BIOS E-65c. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to understand the immune, digestive, renal, endocrine, and reproductive systems. Knowledge of the respiratory, cardiovascular, nervous, and musculoskeletal systems is assumed." [@Harvard2026af]
-- Prerequisites (Spring Term 2027): "BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx, BIOS E-65c, algebra, and introductory geometry." [@Harvard2026af]
-- Meetings (Spring Term 2027): "W 6:30pm - 8:30pm (1/25 - 5/15)" [@Harvard2026af]
-- Meetings (Spring Term 2027): "This course meets via web conference. Students must attend and participate at the scheduled meeting time." [@Harvard2026af]
-- Sections and laboratories (Spring Term 2027): "Optional sections to be arranged." [@Harvard2026af]
-- Meetings (Spring Term 2027): "Class meetings take place over Zoom." [@Harvard2026as]
-- Sections and laboratories (Spring Term 2027): "Each body system includes a lab: a packet of clinical questions and anatomy review problems may be completed asynchronously and collaboratively." [@Harvard2026as]
-- Objectives (Spring Term 2027): "This semester, we will cover immunology, the digestive system, renal anatomy and physiology, the reproductive system, and finish with endocrinology." [@Harvard2026as]
-- Objectives (Spring Term 2027): "aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient." [@Harvard2026as]
-- Examinations (Spring Term 2027): "Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization." [@Harvard2026as]
-- Examinations (Spring Term 2027): "Subject quizzes make up the remainder of the grade and are administered after each module is completed." [@Harvard2026as]
-- Grading (Spring Term 2027): "10% Class Participation (attendance surveys)" [@Harvard2026as]
-- Grading (Spring Term 2027): "25% Lab Assignments" [@Harvard2026as]
-- Grading (Spring Term 2027): "25% Subject Quizzes" [@Harvard2026as]
-- Grading (Spring Term 2027): "20% Midterm Exams" [@Harvard2026as]
-- Grading (Spring Term 2027): "20% Final Exam/Graduate Student Project" [@Harvard2026as]
-- Grading (Spring Term 2027): "Graduate students will present an original clinical vignette as a group assignment worth 10% of their grade. The Final Exam for graduate students will be worth 10% of their course grade." [@Harvard2026as]
-- Syllabus access (Spring Term 2027): "Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026as]
+"This course is a continuation of BIOS E-65c. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to understand the immune, digestive, renal, endocrine, and reproductive systems. Knowledge of the respiratory, cardiovascular, nervous, and musculoskeletal systems is assumed." [@Harvard2026af]
+
+"BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx, BIOS E-65c, algebra, and introductory geometry." [@Harvard2026af]
+
+"W 6:30pm - 8:30pm (1/25 - 5/15)" [@Harvard2026af]
+
+"This course meets via web conference. Students must attend and participate at the scheduled meeting time." [@Harvard2026af]
+
+"Optional sections to be arranged." [@Harvard2026af]
+
+"Class meetings take place over Zoom." [@Harvard2026as]
+
+"Each body system includes a lab: a packet of clinical questions and anatomy review problems may be completed asynchronously and collaboratively." [@Harvard2026as]
+
+Objectives
+
+- "This semester, we will cover immunology, the digestive system, renal anatomy and physiology, the reproductive system, and finish with endocrinology." [@Harvard2026as]
+- "aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient." [@Harvard2026as]
+
+Examinations
+
+- "Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization." [@Harvard2026as]
+- "Subject quizzes make up the remainder of the grade and are administered after each module is completed." [@Harvard2026as]
+
+Grading
+
+- "10% Class Participation (attendance surveys)" [@Harvard2026as]
+- "25% Lab Assignments" [@Harvard2026as]
+- "25% Subject Quizzes" [@Harvard2026as]
+- "20% Midterm Exams" [@Harvard2026as]
+- "20% Final Exam/Graduate Student Project" [@Harvard2026as]
+- "Graduate students will present an original clinical vignette as a group assignment worth 10% of their grade. The Final Exam for graduate students will be worth 10% of their course grade." [@Harvard2026as]
+
+"Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026as]
