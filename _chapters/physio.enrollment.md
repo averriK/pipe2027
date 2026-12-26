@@ -66,7 +66,7 @@ Minimum: "A Bachelor of Arts (BA) or Bachelor of Science (BS) degree from one of
 
 How, at <https://distance.physiology.med.ufl.edu/apply/non-degree/>: "Step One: Application Intent Form" [@UF2026e], "Step Two: Non-Degree Application" [@UF2026e], "Step Three: Register for Courses" [@UF2026e]. "*You must submit this application again if you wish to take courses in subsequent semesters." [@UF2026e]
 
-The apply page lists the option "Non-Degree Seeking Student in Medical Sciences" [@UF2026f] with "- 6 credits" [@UF2026f], "- Entirely online" [@UF2026f] and "- Tuition: Up to $3,300 plus fees" [@UF2026f].
+The apply page lists the option "Non-Degree Seeking Student in Medical Sciences" [@UF2026f] with "6 credits" [@UF2026f], "Entirely online" [@UF2026f] and "Tuition: Up to $3,300 plus fees" [@UF2026f].
 
 Availability: "Fall, Spring, and Summer" [@UF2026a].
 
@@ -80,7 +80,7 @@ BA or BS requirement [@UF2026c]; no application fee for non-degree students [@UF
 
 Three steps at <https://distance.physiology.med.ufl.edu/apply/non-degree/> [@UF2026e], repeated each semester [@UF2026e].
 
-Apply page option "Non-Degree Seeking Student in Medical Sciences" [@UF2026f]: "- 6 credits" [@UF2026f], "- Entirely online" [@UF2026f], "- Tuition: Up to $3,300 plus fees" [@UF2026f].
+Apply page option "Non-Degree Seeking Student in Medical Sciences" [@UF2026f]: "6 credits" [@UF2026f], "Entirely online" [@UF2026f], "Tuition: Up to $3,300 plus fees" [@UF2026f].
 
 Availability: "Fall, Spring, and Summer" [@UF2026g].
 

@@ -3,3 +3,7 @@
 ## Courses {#sec-biotech-courses}
 
 {{< include /_chapters/biotech.courses.md >}}
+
+## Syllabus {#sec-biotech-syllabus}
+
+{{< include /_chapters/biotech.syllabus.md >}}

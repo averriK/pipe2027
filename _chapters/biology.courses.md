@@ -19,12 +19,12 @@
 
 **Harvard Extension School course registration**
 
-- BIOS E-1ax, 3 credits, undergraduate, live online [@Harvard2026t]
-- BIOS E-1bx, 3 credits, undergraduate, live online [@Harvard2026t]
-- BIOS E-1axl, 1 credit, undergraduate, simulated laboratory [@Harvard2026t]
-- BIOS E-1bxl, 1 credit, undergraduate, simulated laboratory [@Harvard2026t]
-- BIOS E-16 Cell Biology, 4 credits, undergraduate or graduate, live online [@Harvard2026t]
-- BIOS E-12 Principles and Techniques of Molecular Biology, 4 credits, undergraduate or graduate, live online with an asynchronous option [@Harvard2026t]
+- BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture), Credits: 3, Undergraduate, Online Synchronous, Fall Term 2026 [@Harvard2026w]
+- BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture), Credits: 3, Undergraduate, Online Synchronous, Spring Term 2027 [@Harvard2026y]
+- BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab), Credits: 1, Undergraduate, Online Synchronous, Fall Term 2026 [@Harvard2026x]
+- BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab), Credits: 1, Undergraduate, Online Synchronous, Spring Term 2027 [@Harvard2026z]
+- BIOS E-16 Cell Biology, Credits: 4, Graduate, Noncredit, Undergraduate, Online Synchronous, Aug 31 to Dec 19 [@Harvard2026aa]
+- BIOS E-12 Principles and Techniques of Molecular Biology, Credits: 4, Graduate, Noncredit, Undergraduate, Online Asynchronous or Online Synchronous, Spring Term 2027 [@Harvard2026ab]
 
 ### Johns Hopkins
 

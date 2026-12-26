@@ -14,7 +14,7 @@
 
 **Harvard Extension School course registration**
 
-- BIOS E-68 Systems Biology, 4 credits, undergraduate or graduate, online or on campus [@Harvard2026t]
+- BIOS E-68 Systems Biology, Credits: 4, Graduate, Noncredit, Undergraduate, On Campus, Online Asynchronous or Online Synchronous, Spring Term 2027 [@Harvard2026ak]
 
 ### Johns Hopkins
 

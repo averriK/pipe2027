@@ -118,7 +118,7 @@ The course record itself names no school.
 
 **Harvard Extension School course registration**
 
-- BIOS E-65d Clinical Anatomy and Physiology II, 4 credits, undergraduate or graduate, live online [@Harvard2026t]
+- BIOS E-65d Clinical Anatomy and Physiology II, Credits: 4, Graduate, Undergraduate, Online Synchronous, Spring Term 2027 [@Harvard2026af]
 
 ### Johns Hopkins
 
@@ -130,7 +130,7 @@ The course record itself names no school.
 
 The tuition page names "graduate (600-level and higher) courses" [@JHU2026d].
 
-**Delivery.** Under "The following programs can be completed fully online:" [@JHU2026a] the list includes "- Applied Biomedical Engineering" [@JHU2026a].
+**Delivery.** Under "The following programs can be completed fully online:" [@JHU2026a] the list includes "Applied Biomedical Engineering" [@JHU2026a].
 
 The course description names its media: "using video lectures, virtual reality, readings, computer simulations, and literature-based research" [@JHU2026b].
 

@@ -20,7 +20,7 @@
 
 **Harvard Extension School course registration**
 
-- BIOS E-162b Human Pathophysiology II, 4 credits, undergraduate or graduate, asynchronous online option [@Harvard2026t]
+- BIOS E-162b Human Pathophysiology II, Credits: 4, Graduate, Noncredit, Undergraduate, Online Asynchronous or Online Synchronous, Fall Term 2026 [@Harvard2026ag]
 
 ### Johns Hopkins
 

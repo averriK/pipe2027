@@ -3,3 +3,7 @@
 ## Courses {#sec-orgchem-courses}
 
 {{< include /_chapters/orgchem.courses.md >}}
+
+## Syllabus {#sec-orgchem-syllabus}
+
+{{< include /_chapters/orgchem.syllabus.md >}}
