@@ -51,12 +51,8 @@ bibliography:
 toc-title: Contents
 chapters:
 - index.book.bio.en.qmd
-- part: "Programs"
-  chapters:
-  - _book/bio.qmd
-- part: "Routes"
-  chapters:
-  - _book/routes.qmd
+- _book/bio.qmd
+- _book/routes.qmd
 - part: "Subjects"
   chapters:
   - _book/biology.qmd

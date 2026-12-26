@@ -1,5 +1,5 @@
 ---
-title: "Remote CS Study Plan"
+title: "Computer Science (CS)"
 lang: en
 language: styles/_language-en.yml
 bibliography:
@@ -35,12 +35,8 @@ bibliography:
 toc-title: Contents
 chapters:
 - index.book.cs.en.qmd
-- part: "Programs"
-  chapters:
-  - _book/cs.qmd
-- part: "Routes"
-  chapters:
-  - _book/routes.qmd
+- _book/cs.qmd
+- _book/routes.qmd
 - part: "Subjects"
   chapters:
   - _book/programming.qmd

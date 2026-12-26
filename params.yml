@@ -92,7 +92,6 @@ params:
     chapters:
     - key: bio
       title: Bio Programs
-      part: Programs
       books:
       - book
       - bio
@@ -107,16 +106,13 @@ params:
         title: Related Programs
     - key: cs
       title: CS Programs
-      part: Programs
       books:
       - book
       - cs
       sections:
       - key: programs
-        title: Computer Science
     - key: routes
       title: Routes
-      part: Routes
       books:
       - book
       - bio

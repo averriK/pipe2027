@@ -7,9 +7,11 @@
 #
 #   Rscript scripts/setup/chapters.R
 #
-# A master keeps the entries it lists outside its parts (its cover and its
-# references page) and the bibliographies that belong to no university. It
-# takes its parts from the registry, and bib/<university>.bib for each
+# A master keeps the entries it lists outside the registry (its cover before
+# the chapters and its references page after them) and the bibliographies that
+# belong to no university. It takes its chapters from the registry, in that
+# order: a chapter without a part is an entry of its own and consecutive
+# chapters of one part share its entry. It takes bib/<university>.bib for each
 # university whose keys the blocks of its chapters cite.
 base::library(package = "data.table", character.only = TRUE)
 root <- normalizePath(here::here())
@@ -50,16 +52,17 @@ for (Entry in Filter(function(x) identical(x$profile, "book"), Entries)) {
   LINES <- readLines(FILE, encoding = "UTF-8")
   Mine <- Filter(function(x) Entry$alias %in% x$books, Book$chapters)
   Keys <- vapply(Mine, `[[`, character(1L), "key")
-  Parts <- vapply(Mine, `[[`, character(1L), "part")
+  Parts <- vapply(Mine, function(x) if (is.null(x$part)) NA_character_ else x$part, character(1L))
 
   IDX <- .listRows(LINES, "chapters", FILE)
   OLD <- grep("^- ", LINES[IDX], value = TRUE)
-  PART <- startsWith(OLD, "- part:")
-  if (!any(PART)) stop(FILE, ": the master needs a part entry, which separates its cover from its closing pages.", call. = FALSE)
-  AUX <- unlist(lapply(unique(Parts), function(part) c(
-    paste0("- part: \"", part, "\""), "  chapters:", paste0("  - _book/", Keys[Parts == part], ".qmd")
-  )))
-  LINES <- c(LINES[seq_len(IDX[1L] - 1L)], OLD[cumsum(PART) == 0L], AUX, OLD[rev(cumsum(rev(PART))) == 0L], LINES[-seq_len(max(IDX))])
+  MASK <- startsWith(OLD, "- part:") | OLD %chin% paste0("- _book/", vapply(Book$chapters, `[[`, character(1L), "key"), ".qmd")
+  if (!any(MASK)) stop(FILE, ": the master needs an entry of the registry (a part or a chapter), which separates its cover from its closing pages.", call. = FALSE)
+  AUX <- unlist(lapply(split(seq_along(Keys), rleid(Parts)), function(i) {
+    if (is.na(Parts[i[1L]])) return(paste0("- _book/", Keys[i], ".qmd"))
+    c(paste0("- part: \"", Parts[i[1L]], "\""), "  chapters:", paste0("  - _book/", Keys[i], ".qmd"))
+  }), use.names = FALSE)
+  LINES <- c(LINES[seq_len(IDX[1L] - 1L)], OLD[cumsum(MASK) == 0L], AUX, OLD[!MASK & cumsum(MASK) > 0L], LINES[-seq_len(max(IDX))])
 
   IDX <- .listRows(LINES, "bibliography", FILE)
   AUX <- paste0("- bib/", Universities$key, ".bib")
