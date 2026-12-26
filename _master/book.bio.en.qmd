@@ -1,0 +1,36 @@
+---
+title: "Remote Bio Study Plan"
+lang: en
+language: styles/_language-en.yml
+bibliography:
+- bib/verri.bib
+- bib/references.bib
+toc-title: Contents
+chapters:
+- index.book.bio.en.qmd
+- part: "Programs"
+  chapters:
+  - _book/bio.qmd
+- part: "Routes"
+  chapters:
+  - _book/routes.qmd
+- part: "Subjects"
+  chapters:
+  - _book/biology.qmd
+  - _book/biochem.qmd
+  - _book/genetics.qmd
+  - _book/orgchem.qmd
+  - _book/anatomy.qmd
+  - _book/physio.qmd
+  - _book/histopath.qmd
+  - _book/biostat.qmd
+  - _book/biomech.qmd
+  - _book/biomat.qmd
+  - _book/instrum.qmd
+  - _book/signals.qmd
+  - _book/transport.qmd
+  - _book/bioinf.qmd
+  - _book/sysbio.qmd
+  - _book/biotech.qmd
+- _book/references.qmd
+---

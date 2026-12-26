@@ -1,0 +1,18 @@
+---
+title: "Remote CS Study Plan"
+lang: en
+language: styles/_language-en.yml
+bibliography:
+- bib/verri.bib
+- bib/references.bib
+toc-title: Contents
+chapters:
+- index.book.cs.en.qmd
+- part: "Programs"
+  chapters:
+  - _book/cs.qmd
+- part: "Routes"
+  chapters:
+  - _book/routes.qmd
+- _book/references.qmd
+---
