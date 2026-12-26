@@ -1,0 +1,5 @@
+# Biotechnology
+
+## Courses {#sec-biotech-courses}
+
+{{< include /_chapters/biotech.courses.md >}}

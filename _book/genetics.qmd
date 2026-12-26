@@ -1,0 +1,9 @@
+# Genetics
+
+## Courses {#sec-genetics-courses}
+
+{{< include /_chapters/genetics.courses.md >}}
+
+## Syllabus {#sec-genetics-syllabus}
+
+{{< include /_chapters/genetics.syllabus.md >}}

@@ -1,0 +1,5 @@
+# Instrumentation
+
+## Courses {#sec-instrum-courses}
+
+{{< include /_chapters/instrum.courses.md >}}

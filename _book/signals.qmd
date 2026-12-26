@@ -1,0 +1,5 @@
+# Signals and Imaging
+
+## Courses {#sec-signals-courses}
+
+{{< include /_chapters/signals.courses.md >}}

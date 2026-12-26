@@ -1,0 +1,9 @@
+# Systems Biology
+
+## Courses {#sec-sysbio-courses}
+
+{{< include /_chapters/sysbio.courses.md >}}
+
+## Syllabus {#sec-sysbio-syllabus}
+
+{{< include /_chapters/sysbio.syllabus.md >}}

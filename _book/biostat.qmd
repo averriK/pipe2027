@@ -1,0 +1,9 @@
+# Biostatistics
+
+## Courses {#sec-biostat-courses}
+
+{{< include /_chapters/biostat.courses.md >}}
+
+## Syllabus {#sec-biostat-syllabus}
+
+{{< include /_chapters/biostat.syllabus.md >}}

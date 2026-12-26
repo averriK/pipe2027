@@ -1,0 +1,5 @@
+# Organic Chemistry
+
+## Courses {#sec-orgchem-courses}
+
+{{< include /_chapters/orgchem.courses.md >}}

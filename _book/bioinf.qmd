@@ -1,0 +1,9 @@
+# Bioinformatics
+
+## Courses {#sec-bioinf-courses}
+
+{{< include /_chapters/bioinf.courses.md >}}
+
+## Syllabus {#sec-bioinf-syllabus}
+
+{{< include /_chapters/bioinf.syllabus.md >}}

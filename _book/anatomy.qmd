@@ -1,0 +1,9 @@
+# Anatomy
+
+## Courses {#sec-anatomy-courses}
+
+{{< include /_chapters/anatomy.courses.md >}}
+
+## Syllabus {#sec-anatomy-syllabus}
+
+{{< include /_chapters/anatomy.syllabus.md >}}

@@ -1,0 +1,9 @@
+# Biology
+
+## Courses {#sec-biology-courses}
+
+{{< include /_chapters/biology.courses.md >}}
+
+## Syllabus {#sec-biology-syllabus}
+
+{{< include /_chapters/biology.syllabus.md >}}

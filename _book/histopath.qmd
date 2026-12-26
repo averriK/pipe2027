@@ -1,0 +1,9 @@
+# Histology and Pathology
+
+## Courses {#sec-histopath-courses}
+
+{{< include /_chapters/histopath.courses.md >}}
+
+## Syllabus {#sec-histopath-syllabus}
+
+{{< include /_chapters/histopath.syllabus.md >}}
