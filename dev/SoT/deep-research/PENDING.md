@@ -10,19 +10,13 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## Berkeley
 
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X116 Cell Biology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 29). Locator: `us-life-sciences/FINDINGS.md:158,331,358`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X121 Molecular Cell Biology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 29). Locator: `us-life-sciences/FINDINGS.md:160`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X143 Genetics — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 31). Locator: `us-bioinfo-biotech/FINDINGS.md:390`; `us-life-sciences/FINDINGS.md:159,333`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, INTEGBI X109 Mammalian Systemic Physiology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 33). Locator: `us-life-sciences/FINDINGS.md:153,336,358`.
-- Berkeley, UC Berkeley Extension open enrollment in online XB courses, MCELLBI XB32 Introduction to Human Physiology — no source naming the course (kb/A1/berkeley.md, line 33). Locator: `us-life-sciences/FINDINGS.md:154,336,360`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X475 Pathophysiology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 34). Locator: `us-life-sciences/FINDINGS.md:166,338`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, STAT X471 Introduction to Biostatistics — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 35). Locator: `us-life-sciences/FINDINGS.md:164,339,359`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X110 Immunology — course source and use of credit toward a degree unconfirmed (kb/A1/berkeley.md, line 36). Locator: `us-life-sciences/FINDINGS.md:167`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X15A (general biology) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38). Locator: `us-life-sciences/FINDINGS.md:156,330`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, INTEGBI X15B (general biology) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38). Locator: `us-life-sciences/FINDINGS.md:157,330`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, CHEM X36A (organic chemistry) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38). Locator: `us-life-sciences/FINDINGS.md:162,334`.
-- Berkeley, UC Berkeley Extension open enrollment in online X courses, CHEM X36B (organic chemistry) — classroom sections only, no source naming the course (kb/A1/berkeley.md, line 38). Locator: `us-life-sciences/FINDINGS.md:163`.
-- UC Berkeley Extension, open enrollment in online credit courses with prefix X — MCELLBI X115A Biochemistry — missing course source (L12 covers INTEGBI X104, `kb/A1/berkeley.md:30,54`). Locator: `us-life-sciences/FINDINGS.md:150,332,358`.
+- Berkeley, UC Berkeley Extension open enrollment in online XB courses, MCELLBI XB32 Introduction to Human Physiology — its page lists no online section (read 2026-12-26).
+- Berkeley, UC Berkeley Extension open enrollment in online X courses, MCELLBI X15A General Biology I, INTEGBI X15B General Biology II, CHEM X36A Organic Chemistry I and CHEM X36B Organic Chemistry II — their pages list classroom sections only (read 2026-12-26).
+- The other nine courses of the earlier list, INTEGBI X104 among them, entered the book with lot `berkeley.extension.1` on 2026-12-26; what their pages do not print (objectives, grading, workload and topics; books for three of them) and the sections left out are in `dev/SoT/deep-research/berkeley.extension.1/PENDING.md`.
+
+## Columbia
+
+- Columbia, nondegree courses of Columbia Video Network (CVN), BMCH E4500 Biological Transport and Rate Processes — No page read prints this course: it is absent from the Biomedical Engineering catalogue the book cited for it (`Columbia2026b`) and from the Chemical Engineering catalogue read on 2026-12-26 (copy in `evidence/columbia.cvn/`); the ficha lists it without a source of its own (`kb/A1/columbia.md:41`). Removed from `Transport` on 2026-12-26.
 
 ## Edinburgh
 
@@ -52,16 +46,9 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## Oregon State
 
-- Oregon State University, Nondegree enrollment in Ecampus courses, BI 204 Introductory Biology I (laboratory kit) — Missing course or table citation and degree use of credit. Locator: `us-life-sciences/FINDINGS.md:89,247,250`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, BB 314 Cell and Molecular Biology — Missing course or table citation and degree use of credit. Locator: `us-life-sciences/FINDINGS.md:251,331,366`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, BI 311 Genetics — Missing course or table citation and degree use of credit. Locator: `us-life-sciences/FINDINGS.md:89,250,333`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, CH 331 Organic Chemistry — Missing course citation and degree use of credit. The L81 quotation identifies only the laboratory. Locator: `us-life-sciences/FINDINGS.md:254,334,366`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, BI 255 Principles of Human Anatomy and Physiology — Missing course or table citation and degree use of credit. Locator: `us-life-sciences/FINDINGS.md:89,248,335`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, BI 256 Principles of Human Anatomy and Physiology — Missing course or table citation and degree use of credit. Locator: `us-life-sciences/FINDINGS.md:89,249,335`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, BHS 329 Mechanisms of Disease: Introduction to General Pathology (restricted by major and class standing) — Missing course citation, nondegree eligibility and degree use of credit. Locator: `us-life-sciences/FINDINGS.md:89,255,338`.
-- Oregon State University, Nondegree enrollment in Ecampus courses, CH 337 organic chemistry laboratory — In person only at the Corvallis or Bend campus (L81). Locator: `us-life-sciences/FINDINGS.md:46,254,417`.
-- Oregon State University Ecampus, nondegree enrollment — BB 450 General Biochemistry — missing course source (L80 cited for faculty, `kb/A1/oregonstate.md:17,28,46`). Locator: `us-life-sciences/FINDINGS.md:252,253,332`.
-- Oregon State University Ecampus, nondegree enrollment — BB 451 General Biochemistry — missing course source (L80 cited for faculty, `kb/A1/oregonstate.md:17,28,46`). Locator: `us-life-sciences/FINDINGS.md:253,332,366`.
+- Oregon State University, Nondegree enrollment in Ecampus courses, BI 254 Principles of Human Anatomy and Physiology — in the book in the earlier form of Physiology; its pass to the common form is pending.
+- Oregon State University, Nondegree enrollment in Ecampus courses, CH 337 organic chemistry laboratory — the Ecampus schedule shows no course at its address ("Course information not available", read 2026-12-26); the ficha has it in person only.
+- The other nine courses of the earlier list entered the book with lot `oregon.ecampus.1` on 2026-12-26; their syllabus is in Canvas for registered students, and what was left out is in `dev/SoT/deep-research/oregon.ecampus.1/PENDING.md`.
 
 ## Penn
 
@@ -87,53 +74,21 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## UC San Diego
 
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.48 General Biology with Lab — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:225,330,528`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.64 General Biology II with Lab (laboratory kit at home) — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:226,330,529`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.58 Cell and Molecular Biology — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:223,331,526`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.99 Cell and Molecular Biology Lab — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:224,331,527`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.38 Genetics — Verify the course source and whether the credit counts toward a degree. Locator: `us-bioinfo-biotech/FINDINGS.md:265,286`; `us-life-sciences/FINDINGS.md:222,333,525`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — CHEM-X400.10 Organic Chemistry I — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:227,334,530`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — CHEM-X400.11 Organic Chemistry II — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:228,334,531`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — CHEM-X400.12 Organic Chemistry Laboratory — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:229,334,532`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.66 Human Anatomy — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:219,335,522`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — FPM-X406.84 Human Anatomy with Lab (dissection kit) — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:220,335,523`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.68 Human Physiology with Lab — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:218,336,521`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — FPM-X406.17 Pathophysiology of Human Disease — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:231,338,434`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X404.05 Biostatistics — Verify the course source and whether the credit counts toward a degree. Locator: `us-life-sciences/FINDINGS.md:230,339,533`.
-- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X402.36 Bioinformatics Fundamentals, of the Applied Bioinformatics Certificate — Verify the course source and whether the credit counts toward a degree. Locator: `us-bioinfo-biotech/FINDINGS.md:121,258,299`.
-- UC San Diego, Division of Extended Studies, open enrollment in online courses of the 400 series — BIOL-X403.57 Biochemistry — missing course source (L57 cited for fees, `kb/A1/ucsd.md:31,44,51`). Locator: `us-life-sciences/FINDINGS.md:216,332,519`.
+- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — BIOL-X403.40 Human Physiology — in the book in the earlier form of Physiology; its pass to the common form is pending.
+- University of California San Diego — Extended Studies, open enrollment in online 400-series courses — FPM-X406.17 Pathophysiology of Human Disease — its page lists no session (read 2026-12-26).
+- The fifteen courses of the earlier list entered the book with lot `ucsd.extended.1` on 2026-12-26; what their pages do not print (examinations, grading and workload), the sessions with enrollment closed and the texts left out are in `dev/SoT/deep-research/ucsd.extended.1/PENDING.md`.
 
 ## UCLA
 
-- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 7A Cell and Molecular Biology — missing course source (`kb/A1/ucla.md:28`). Locator: `us-life-sciences/FINDINGS.md:182,183,189`.
-- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 7B Genetics, Evolution and Ecology — missing course source (`kb/A1/ucla.md:28`). Locator: `us-life-sciences/FINDINGS.md:183,184,333`.
-- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 7C Physiology and Human Biology (lectures) — missing course source (`kb/A1/ucla.md:28`). Locator: `us-life-sciences/FINDINGS.md:184,190,336`.
-- UCLA — UCLA Extension open enrollment in XL courses — MCD BIO XL 100 Introduction to Cell Biology — missing course source (`kb/A1/ucla.md:29`). Locator: `us-life-sciences/FINDINGS.md:191,331,362`.
-- UCLA — UCLA Extension open enrollment in XL courses — LIFESCI XL 107 Genetics — missing course source (`kb/A1/ucla.md:31`). Locator: `us-life-sciences/FINDINGS.md:190,333,362`.
-- UCLA — UCLA Extension open enrollment in XL courses — CHEM XL 14C Structure of Organic Molecules — missing course source, laboratory in person (`kb/A1/ucla.md:32`). Locator: `us-life-sciences/FINDINGS.md:186,187,190`.
-- UCLA — UCLA Extension open enrollment in XL courses — CHEM XL 14D Organic Reactions and Pharmaceuticals — missing course source, laboratory in person (`kb/A1/ucla.md:32`). Locator: `us-life-sciences/FINDINGS.md:187,189,500`.
-- UCLA — UCLA Extension open enrollment in XL courses — PHYSCI XL 13 Introduction to Human Anatomy — missing course source (`kb/A1/ucla.md:33`). Locator: `us-life-sciences/FINDINGS.md:193,335,362`.
-- UCLA — UCLA Extension open enrollment in X 400 courses — PATH X 405 Histology for the Health Sciences: Basic Tissues of the Body — missing course source, delivery format and degree use of credit, not offered in the quarter reviewed (`kb/A1/ucla.md:35`). Locator: `us-life-sciences/FINDINGS.md:195,337,415`.
-- UCLA — UCLA Extension open enrollment in X 400 courses — PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body — missing course source and degree use of credit (`kb/A1/ucla.md:36`). Locator: `us-life-sciences/FINDINGS.md:197,338,363`.
-- UCLA — UCLA Extension open enrollment in XL courses — STATS XL 13 Introduction to Statistical Methods for Life and Health Sciences — missing course source (`kb/A1/ucla.md:37`). Locator: `us-life-sciences/FINDINGS.md:198,339,362`.
-- UCLA Extension, open enrollment in courses numbered XL — CHEM XL 153A Biochemistry: Introduction to Structure, Enzymes and Metabolism — missing course source (L54 covers PATH X 406, `kb/A1/ucla.md:30,35,50`). Locator: `us-life-sciences/FINDINGS.md:189,332,362`.
+- UCLA — UCLA Extension open enrollment in X 400 courses — PATH X 405 Histology for the Health Sciences: Basic Tissues of the Body — its page lists no distance section in the terms it shows (read 2026-12-26; `dev/SoT/deep-research/ucla.extension.1/PENDING.md`).
+- UCLA — UCLA Extension open enrollment in XL courses — PHYSCI XL 3 Introduction to Human Physiology — in the book in the earlier form of Physiology; its pass to the common form is pending.
+- The other eleven courses of the earlier list entered the book with lot `ucla.extension.1` on 2026-12-26, and PATH X 406 was verified with it; what their pages do not print (grading, workload and topics; books for some of them) is in `dev/SoT/deep-research/ucla.extension.1/PENDING.md`.
 
 ## UIUC
 
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 424 Preclinical Molecular Imaging — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:37`). Locator: `us-bme/FINDINGS.md:83,241,312`; `us-bioinfo-biotech/FINDINGS.md:296`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 483 Biomed Computed Imaging System — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:37`). Locator: `us-bme/FINDINGS.md:86,89,361`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 484 Statistical Analysis of Biomedical Images — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:37`). Locator: `us-bme/FINDINGS.md:87,361`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 486 Applied Deep Learning for Biomedical Imaging — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:37`). Locator: `us-bme/FINDINGS.md:89,361`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 580 Foundations of Imaging Science — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:37`). Locator: `us-bme/FINDINGS.md:94,361`.
-- UIUC, Online M.Eng. in Bioengineering, BIOE 571 Biological Measurement I — Missing course source for the section restricted to M.Eng. students (`kb/A1/uiuc.md:38`). Locator: `us-bme/FINDINGS.md:92,93,240`; `us-bioinfo-biotech/FINDINGS.md:220`.
-- UIUC, Online M.Eng. in Bioengineering, BIOE 572 Biological Measurement II — Missing course source for the section restricted to M.Eng. students (`kb/A1/uiuc.md:38`). Locator: `us-bme/FINDINGS.md:93,293,361`; `us-bioinfo-biotech/FINDINGS.md:220,295,432`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 476 Tissue Engineering — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:39`). Locator: `us-bme/FINDINGS.md:85,239,361`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 432 Systems Biology: Uncovering Design Principles of Biological Networks — Missing source for the Grainger listing (`kb/A1/uiuc.md:40`). The Illinois Online section is listed separately (`kb/A1/uiuc.md:49`). Locator: `us-bme/FINDINGS.md:84,245,361`; `us-bioinfo-biotech/FINDINGS.md:14,214,222`.
-- UIUC, Grainger Engineering Online, non-degree registration, BIOE 487 Stem Cell Bioengineering — Missing source for this listing and confirmation of non-degree enrollment (`kb/A1/uiuc.md:41`). Locator: `us-bme/FINDINGS.md:90,246,361`.
-- UIUC, Illinois Online, campus-wide non-degree registration, CPSC 567 Bioinformatics and Systems Biology — Section closed to non-degree students. Missing an eligible enrollment route (`kb/A1/uiuc.md:51`). Locator: `us-bioinfo-biotech/FINDINGS.md:215,222,299`.
-- UIUC, Illinois Online, campus-wide non-degree registration, ANSC 542 Applied Bioinformatics — Section closed to non-degree students. Missing an eligible enrollment route (`kb/A1/uiuc.md:51`). Locator: `us-bioinfo-biotech/FINDINGS.md:216,222,299`.
-- UIUC, Illinois Online, campus-wide non-degree registration, IB 533 Human Genome & Bioinformatics — Section closed to non-degree students. Missing an eligible enrollment route (`kb/A1/uiuc.md:51`). Locator: `us-bioinfo-biotech/FINDINGS.md:217,222,299`.
-- UIUC, Illinois Online, campus-wide non-degree registration, CHBE 513 Advanced Transport Phenomena — Section closed to non-degree students. Missing an eligible enrollment route (`kb/A1/uiuc.md:52`). Locator: `us-bioinfo-biotech/FINDINGS.md:224,297`.
+- UIUC, Illinois Online, BIOE 424 Preclinical Molecular Imaging, BIOE 483 Biomed Computed Imaging System, BIOE 571 Biological Measurement I and BIOE 476 Tissue Engineering — the course search lists no online section of a term that has not ended (asked 2026-12-26).
+- UIUC, Illinois Online, CPSC 567 Bioinformatics and Systems Biology, ANSC 542 Applied Bioinformatics, IB 533 Human Genome & Bioinformatics and CHBE 513 Advanced Transport Phenomena — their online section is closed to non-degree students (course search asked 2026-12-26).
+- The other courses of the earlier list (BIOE 432, 484, 486, 487, 572 and 580) and HK 209 entered the book with lot `illinois.online.1` on 2026-12-26; their section pages print no prerequisites, grading, topics or books (`dev/SoT/deep-research/illinois.online.1/PENDING.md`). Whether the Grainger Engineering Online listing admits non-degree students to them was not read.
 
 ## Physiology descriptions
 

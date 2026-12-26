@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation, 3 units, graduate, distance learning [@Stanford2026e; @Stanford2026f]
+- BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation, 3 units, graduate, in person, distance learning [@Stanford2026l; @Stanford2026f]

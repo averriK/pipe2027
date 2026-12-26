@@ -2,5 +2,5 @@
 
 **Candidates**
 
-- EN.585.708 Biomaterials, 3 credits, graduate [@JHU2026b]
-- EN.515.607 Introductory Biomaterials, 3 credits, graduate [@JHU2026q]
+- EN.585.708 Biomaterials, 3 Credits [@JHU2026ck]
+- EN.515.607 Introductory Biomaterials, 3 Credits [@JHU2026cl]

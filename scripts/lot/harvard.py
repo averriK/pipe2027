@@ -7,19 +7,16 @@ plain text, and writes, for the distance sections that carry the course's own co
 candidate blocks in the form of route.rules.md. One attempt per URL: a URL already in
 index.tsv is not requested again.
 """
-import hashlib
 import html
 import re
-import subprocess
 import sys
-import time
-from datetime import datetime, timezone
 from pathlib import Path
 
 # The script reads downloaded pages and runs with -I, which leaves its own folder out of
 # the import path.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from block import composeCourse  # noqa: E402
+from copies import YEAR, bibEntry, fetch, nextSuffix, readCopy, readIndex, readKeys, writeLot  # noqa: E402
 
 ROOT = Path(sys.argv[1])
 LOT = ROOT / sys.argv[2]
@@ -30,36 +27,18 @@ HOST = "https://coursebrowser.dce.harvard.edu/course/"
 # The key of the university in params.yml: it names its blocks, its bibliography file
 # and, with the year, its citation keys.
 UNIV = "Harvard"
+AUTHOR = "Harvard University"
 ROUTE = "Harvard Extension School course registration"
 LABELS = ["Term", "Part of Term", "Format", "Credit Status", "Section Status", "Meeting Info", "Deadlines",
           "Additional Time Commitments", "Prerequisites", "Notes", "Syllabus"]
 BUTTONS = ["View Course Details", "Begin Registration"]
 TAIL = " See minimum technology requirements."
-PAUSE = 2
 MAXN = 8
-
-
-def fetch(slug, Index):
-    """Returns the HTTP status of the page of `slug`, requesting it only if index.tsv lacks it."""
-    url = HOST + slug + "/"
-    if url not in Index:
-        FILE = COPIES / "raw" / f"coursebrowser.{slug}.html"
-        time.sleep(PAUSE)
-        OUT = subprocess.run(["curl", "-sS", "-L", "--max-time", "60", "-o", str(FILE), "-w", "%{http_code}\t%{url_effective}", url],
-                             capture_output=True, text=True, check=True).stdout
-        DATA = FILE.read_bytes()
-        s = "\t".join([datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), url, OUT, f"raw/{FILE.name}", str(len(DATA)), hashlib.sha256(DATA).hexdigest()])
-        with open(COPIES / "index.tsv", "a", encoding="utf-8") as stream:
-            stream.write(s + "\n")
-        # Without --sandbox pandoc requests the iframes of the page from their own hosts.
-        subprocess.run(["pandoc", "--sandbox", "-f", "html", "-t", "plain", "--wrap=none", str(FILE), "-o", str(COPIES / "text" / f"coursebrowser.{slug}.txt")], check=True)
-        Index[url] = OUT.split("\t")[0]
-    return Index[url]
 
 
 def readSection(slug):
     """Returns what the saved page of `slug` prints for the section it shows."""
-    text = (COPIES / "text" / f"coursebrowser.{slug}.txt").read_text(encoding="utf-8")
+    text, page = readCopy(COPIES, f"coursebrowser.{slug}.html")
     Lines = [s.strip() for s in text.split("\n") if s.strip()]
     i = Lines.index("/ Courses")
     OUT = {"url": HOST + slug + "/", "title": Lines[i + 2], "code": Lines[i + 3], "crn": Lines[i + 5].removeprefix("CRN "),
@@ -71,7 +50,6 @@ def readSection(slug):
     OUT["option"] = next((s.removeprefix("Participation Option: ") for s in Lines if s.startswith("Participation Option: ")), "")
     Row = next((s for s in Lines if s.startswith(OUT["crn"] + " ")), "")
     OUT["term"] = OUT["Term"] or re.split(r"\s{2,}", Row)[-1]
-    page = (COPIES / "raw" / f"coursebrowser.{slug}.html").read_text(encoding="utf-8")
     OUT["page"] = html.unescape(re.search(r"<title>(.*?)</title>", page, flags=re.S).group(1)).strip()
     OUT["syllabus"] = next(iter(re.findall(r'href="(https://harvard\.simplesyllabus\.com/[^"]+)"', page)), OUT["url"])
     if re.search(r"(?i)textbook|isbn|required text", text):
@@ -79,23 +57,9 @@ def readSection(slug):
     return OUT
 
 
-def nextSuffix(s):
-    n = sum((ord(x) - 96) * 26 ** k for k, x in enumerate(reversed(s))) + 1
-    OUT = ""
-    while n:
-        n, r = divmod(n - 1, 26)
-        OUT = chr(97 + r) + OUT
-    return OUT
-
-
 def main():
-    Index = {}
-    for s in (COPIES / "index.tsv").read_text(encoding="utf-8").splitlines():
-        Fields = s.split("\t")
-        Index[Fields[1]] = Fields[2]
-    Entries = re.findall(r"^@\w+\{(\w+),.*?^\s*url\s*=\s*\{(.*?)\}", (ROOT / "bib" / f"{UNIV}.bib").read_text(encoding="utf-8"), flags=re.M | re.S)
-    Keys = {url: key for key, url in Entries}
-    suffix = max((key.removeprefix(f"{UNIV}2026") for key, _ in Entries if key.startswith(f"{UNIV}2026")), key=lambda s: (len(s), s))
+    Index = readIndex(COPIES)
+    Keys, suffix = readKeys(ROOT, UNIV)
 
     Blocks, Pending, Added, Requested = {}, [], [], []
     for s in COURSES.read_text(encoding="utf-8").splitlines():
@@ -104,7 +68,7 @@ def main():
         Sections = []
         for n in range(1, MAXN + 1):
             name = slug if n == 1 else f"{slug}-{n}"
-            status = fetch(name, Index)
+            status = fetch(COPIES, Index, f"{HOST}{name}/", f"coursebrowser.{name}.html")[0]
             Requested.append(f"{code}\tsection page\t{HOST}{name}/\t{status}")
             if status != "200":
                 break
@@ -123,9 +87,8 @@ def main():
         for x in Sections:
             if x["url"] not in Keys:
                 suffix = nextSuffix(suffix)
-                Keys[x["url"]] = f"{UNIV}2026{suffix}"
-                Added.append("@online{%s,\n  author  = {{Harvard University}},\n  title   = {{%s}},\n  url     = {%s},\n  urldate = {%s}\n}" % (
-                    Keys[x["url"]], x["page"], x["url"], datetime.now(timezone.utc).strftime("%Y-%m-%d")))
+                Keys[x["url"]] = f"{UNIV}{YEAR}{suffix}"
+                Added.append(bibEntry(Keys[x["url"]], AUTHOR, x["page"], x["url"], Index[x["url"]][2]))
             x["key"] = Keys[x["url"]]
             print(code, x["code"], "CRN", x["crn"], "|", x["term"], "|", x["option"], "|", x["key"])
 
@@ -148,12 +111,7 @@ def main():
             Lines = Blocks.setdefault(f"{stem}.syllabus.{UNIV}.md", [])
             Lines += ([""] if Lines else []) + Block
 
-    (LOT / "_chapters").mkdir(parents=True, exist_ok=True)
-    for name, Lines in Blocks.items():
-        (LOT / "_chapters" / name).write_text("\n".join(Lines) + "\n", encoding="utf-8")
-    (LOT / "references.add.bib").write_text("\n\n".join(Added) + "\n", encoding="utf-8")
-    (LOT / "PENDING.md").write_text("\n".join(Pending) + "\n", encoding="utf-8")
-    (LOT / "urls.tsv").write_text("\n".join(Requested) + "\n", encoding="utf-8")
+    writeLot(LOT, Blocks, Added, Pending, Requested)
     print("blocks", len(Blocks), "| new keys", len(Added), "| pending", len(Pending), "| requests", len(Requested))
 
 

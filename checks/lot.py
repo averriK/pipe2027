@@ -24,6 +24,10 @@ def flat(s):
     return " ".join(s.split())
 
 
+def isPrinted(x, Pages):
+    return any(x.lower() in text.lower() for text in Pages.values())
+
+
 def main():
     Candidates = {FILE.name: FILE.read_text(encoding="utf-8") for FILE in sorted((LOT / "_chapters").glob("*.md"))}
     Bibs = sorted({ROOT / "bib" / f"{x}.bib" for text in Candidates.values() for _, x in re.findall(KEY, text)})
@@ -56,12 +60,14 @@ def main():
             OUT += [f"QUOTE not in {k}: {x[:70]}" for x in Quotes for k, text in Pages.items() if x not in text]
 
             if s.startswith("- ") and not Quotes:
-                LIST = re.split(r", | \(|\)", re.sub(r"\s*\[@[^\]]+\]$", "", s[2:]))
-                code = " ".join(LIST[0].split()[:2])
-                LIST = [code, LIST[0][len(code):].strip()] + LIST[1:]
-                LIST = [x.strip() for x in LIST if x.strip()]
-                Counts["elements"] += len(LIST)
-                OUT += [f"ELEMENT in no page: {x}" for x in LIST if not any(x.lower() in text.lower() for text in Pages.values())]
+                head, *LIST = [x.strip() for x in re.split(r", | \(|\)", re.sub(r"\s*\[@[^\]]+\]$", "", s[2:])) if x.strip()]
+                Words = head.split()
+                # A page prints the code and the title apart, and a code has one to four words.
+                Cuts = [(" ".join(Words[:k]), " ".join(Words[k:])) for k in range(1, min(len(Words), 5))]
+                if not (isPrinted(head, Pages) or any(isPrinted(code, Pages) and isPrinted(title, Pages) for code, title in Cuts)):
+                    OUT.append(f"ELEMENT in no page: {head}")
+                OUT += [f"ELEMENT in no page: {x}" for x in LIST if not isPrinted(x, Pages)]
+                Counts["elements"] += 1 + len(LIST)
 
             Counts["failures"] += len(OUT)
             for x in OUT:

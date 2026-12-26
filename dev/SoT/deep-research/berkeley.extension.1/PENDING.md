@@ -1,0 +1,48 @@
+- INTEGBI X104 General Human Anatomy — section 118 (Jan 19 to May 04) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41331
+- INTEGBI X104 General Human Anatomy — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41331
+- INTEGBI X104 General Human Anatomy — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41331
+- MCELLBI X116 Cell Biology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41571
+- MCELLBI X116 Cell Biology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41571
+- MCELLBI X116 Cell Biology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41571
+- MCELLBI X116 Cell Biology — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41571
+- MCELLBI X116 Cell Biology — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41571
+- MCELLBI X121 Molecular Cell Biology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41572
+- MCELLBI X121 Molecular Cell Biology — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41572
+- MCELLBI X121 Molecular Cell Biology — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41572
+- MCELLBI X121 Molecular Cell Biology — books — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41572
+- MCELLBI X143 Genetics — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41578
+- MCELLBI X143 Genetics — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41578
+- MCELLBI X143 Genetics — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41578
+- MCELLBI X143 Genetics — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41578
+- INTEGBI X109 Mammalian Systemic Physiology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41333
+- INTEGBI X109 Mammalian Systemic Physiology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41333
+- INTEGBI X109 Mammalian Systemic Physiology — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41333
+- MCELLBI XB32 Introduction to Human Physiology — section 128 (Jan 21 to May 06) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41622
+- MCELLBI XB32 Introduction to Human Physiology — online section — not offered in the sections the page lists — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41622
+- MCELLBI X475 Pathophysiology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=30483385
+- MCELLBI X475 Pathophysiology — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=30483385
+- STAT X471 Introduction to Biostatistics — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=102150486
+- STAT X471 Introduction to Biostatistics — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=102150486
+- STAT X471 Introduction to Biostatistics — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=102150486
+- STAT X471 Introduction to Biostatistics — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=102150486
+- MCELLBI X110 Immunology — section 130 (Jan 25 to May 17) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X110 Immunology — books — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569
+- MCELLBI X15A General Biology I — section 088 (Jan 19 to May 04) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41580
+- MCELLBI X15A General Biology I — online section — not offered in the sections the page lists — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41580
+- INTEGBI X15B General Biology II — section 081 (Jan 19 to May 04) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41335
+- INTEGBI X15B General Biology II — online section — not offered in the sections the page lists — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41335
+- CHEM X36A Organic Chemistry I — section 093 (Jan 21 to May 06) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=40428
+- CHEM X36A Organic Chemistry I — online section — not offered in the sections the page lists — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=40428
+- CHEM X36B Organic Chemistry II — section 080 (Jan 19 to May 04) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=40429
+- CHEM X36B Organic Chemistry II — section 079 (Jan 26 to May 11) — left out: Classroom — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=40429
+- CHEM X36B Organic Chemistry II — online section — not offered in the sections the page lists — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=40429
+- MCELLBI X115A Biochemistry — Meetings — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41570
+- MCELLBI X115A Biochemistry — Mandatory — the text is not in the text copy as it is and was left out — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41570
+- MCELLBI X115A Biochemistry — syllabus: objectives, grading, workload and topics — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41570
+- MCELLBI X115A Biochemistry — books — not printed in the pages read — https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41570

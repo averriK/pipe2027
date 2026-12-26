@@ -6,19 +6,16 @@ route's evidence folder with its line in index.tsv and its plain text, and write
 candidate blocks in the form of route.rules.md. One attempt per URL: a URL already in
 index.tsv is not requested again.
 """
-import hashlib
 import html
 import re
-import subprocess
 import sys
-import time
-from datetime import datetime, timezone
 from pathlib import Path
 
 # The script reads downloaded pages and runs with -I, which leaves its own folder out of
 # the import path.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from block import composeCourse  # noqa: E402
+from copies import YEAR, bibEntry, fetch, nextSuffix, readCopy, readIndex, readKeys, writeLot  # noqa: E402
 
 ROOT = Path(sys.argv[1])
 LOT = ROOT / sys.argv[2]
@@ -34,23 +31,6 @@ ROUTE = "Asignaturas libres"
 TITLE = "Asignatura online de "
 PROGRAM = r"Esta asignatura pertenece (?:al|a la|a los|a las) (.+)"
 ITEM = r"^(-|\d+\.)\s+"
-PAUSE = 2
-
-
-def fetch(slug, Index):
-    """Returns the HTTP status, the final URL and the date of the page of `slug`, requesting it only if index.tsv lacks it."""
-    url = HOST + slug
-    if url not in Index:
-        FILE = COPIES / "raw" / f"asignatura-{slug}.html"
-        time.sleep(PAUSE)
-        OUT = subprocess.run(["curl", "-sS", "-L", "--max-time", "60", "-o", str(FILE), "-w", "%{http_code}\t%{url_effective}", url],
-                             capture_output=True, text=True, check=True).stdout
-        DATA = FILE.read_bytes()
-        t = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        with open(COPIES / "index.tsv", "a", encoding="utf-8") as stream:
-            stream.write("\t".join([t, url, OUT, f"raw/{FILE.name}", str(len(DATA)), hashlib.sha256(DATA).hexdigest()]) + "\n")
-        Index[url] = (*OUT.split("\t"), t[:10])
-    return Index[url]
 
 
 def section(Lines, head, stops):
@@ -68,13 +48,8 @@ def listItems(Lines):
 
 
 def readSubject(slug):
-    """Writes the plain text of the saved page of `slug` and returns what it prints for the subject."""
-    page = (COPIES / "raw" / f"asignatura-{slug}.html").read_text(encoding="utf-8")
-    # pandoc writes bold in capitals and italics between underscores, which would alter a
-    # quote; without --sandbox it requests the iframes of the page from their own hosts.
-    subprocess.run(["pandoc", "--sandbox", "-f", "html", "-t", "plain", "--wrap=none", "-o", str(COPIES / "text" / f"asignatura-{slug}.txt")],
-                   input=re.sub(r"</?(strong|b|em|i)(\s[^>]*)?>", "", page), text=True, check=True)
-    text = (COPIES / "text" / f"asignatura-{slug}.txt").read_text(encoding="utf-8")
+    """Returns what the saved page of `slug` prints for the subject."""
+    text, page = readCopy(COPIES, f"asignatura-{slug}.html")
     Lines = [s.strip() for s in text.split("\n") if s.strip()]
     i = Lines.index("Presentación")
     j = next(k for k in range(i, len(Lines)) if re.match(PROGRAM, Lines[k]))
@@ -90,28 +65,14 @@ def readSubject(slug):
             "brochure": next(iter(re.findall(r'href="([^"]*\.brochure\.pdf)"', page)), "")}
 
 
-def nextSuffix(s):
-    n = sum((ord(x) - 96) * 26 ** k for k, x in enumerate(reversed(s))) + 1
-    OUT = ""
-    while n:
-        n, r = divmod(n - 1, 26)
-        OUT = chr(97 + r) + OUT
-    return OUT
-
-
 def main():
-    Index = {}
-    for s in (COPIES / "index.tsv").read_text(encoding="utf-8").splitlines():
-        Fields = s.split("\t")
-        Index[Fields[1]] = (Fields[2], Fields[3], Fields[0][:10])
-    Entries = re.findall(r"^@\w+\{(\w+),.*?^\s*url\s*=\s*\{(.*?)\}", (ROOT / "bib" / f"{UNIV}.bib").read_text(encoding="utf-8"), flags=re.M | re.S)
-    Keys = {url: key for key, url in Entries}
-    suffix = max((key.removeprefix(f"{UNIV}2026") for key, _ in Entries if key.startswith(f"{UNIV}2026")), key=lambda s: (len(s), s))
+    Index = readIndex(COPIES)
+    Keys, suffix = readKeys(ROOT, UNIV)
 
     Blocks, Pending, Added, Requested = {}, [], [], []
     for s in COURSES.read_text(encoding="utf-8").splitlines():
         stems, slug = s.split("\t")
-        status, final, date = fetch(slug, Index)
+        status, final, date = fetch(COPIES, Index, HOST + slug, f"asignatura-{slug}.html")
         Requested.append(f"{slug}\tsubject page\t{HOST}{slug}\t{status}\t{final}")
         # A subject without a page of its own answers with the page the site redirects to.
         if status != "200" or final != HOST + slug:
@@ -126,9 +87,8 @@ def main():
             raise SystemExit(f"{slug}: a field holds a straight quote")
         if DATA["url"] not in Keys:
             suffix = nextSuffix(suffix)
-            Keys[DATA["url"]] = f"{UNIV}2026{suffix}"
-            Added.append("@online{%s,\n  author  = {{%s}},\n  title   = {{%s}},\n  url     = {%s},\n  urldate = {%s}\n}" % (
-                Keys[DATA["url"]], AUTHOR, DATA["page"], DATA["url"], date))
+            Keys[DATA["url"]] = f"{UNIV}{YEAR}{suffix}"
+            Added.append(bibEntry(Keys[DATA["url"]], AUTHOR, DATA["page"], DATA["url"], date))
         key, head, term = Keys[DATA["url"]], DATA["title"], f"Inicio {DATA['start']}"
         print(head, "|", DATA["program"], "|", term, "|", {label: sum(x == label for x, _ in Facts) for label in dict(Facts)}, "|", key)
 
@@ -143,12 +103,7 @@ def main():
         if DATA["brochure"]:
             Pending.append(f"- {head} — programme in PDF, {term} — not read — {DATA['brochure']}")
 
-    (LOT / "_chapters").mkdir(parents=True, exist_ok=True)
-    for name, Lines in Blocks.items():
-        (LOT / "_chapters" / name).write_text("\n".join(Lines) + "\n", encoding="utf-8")
-    (LOT / "references.add.bib").write_text("\n\n".join(Added) + "\n", encoding="utf-8")
-    (LOT / "PENDING.md").write_text("\n".join(Pending) + "\n", encoding="utf-8")
-    (LOT / "urls.tsv").write_text("\n".join(Requested) + "\n", encoding="utf-8")
+    writeLot(LOT, Blocks, Added, Pending, Requested)
     print("blocks", len(Blocks), "| new keys", len(Added), "| pending", len(Pending), "| requests", len(Requested))
 
 

@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- EN.545.604 Transport Phenomena in Practice, 3 credits, graduate [@JHU2026p]
+- EN.545.604 Transport Phenomena in Practice, 3 Credits [@JHU2026di]

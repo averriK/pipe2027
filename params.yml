@@ -135,6 +135,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: biochem
       title: Biochemistry
       part: Subjects
@@ -146,6 +148,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: genetics
       title: Genetics
       part: Subjects
@@ -157,6 +161,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: orgchem
       title: Organic Chemistry
       part: Subjects
@@ -168,6 +174,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: anatomy
       title: Anatomy
       part: Subjects
@@ -179,6 +187,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: physio
       title: Physiology
       part: Subjects
@@ -207,6 +217,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: biostat
       title: Biostatistics
       part: Subjects
@@ -218,6 +230,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: biomech
       title: Biomechanics
       part: Subjects
@@ -227,6 +241,8 @@ params:
       sections:
       - key: courses
         title: Courses
+      - key: syllabus
+        title: Syllabus
     - key: biomat
       title: Biomaterials
       part: Subjects
@@ -236,6 +252,8 @@ params:
       sections:
       - key: courses
         title: Courses
+      - key: syllabus
+        title: Syllabus
     - key: instrum
       title: Instrumentation
       part: Subjects
@@ -256,6 +274,8 @@ params:
       sections:
       - key: courses
         title: Courses
+      - key: syllabus
+        title: Syllabus
     - key: transport
       title: Transport
       part: Subjects
@@ -265,6 +285,8 @@ params:
       sections:
       - key: courses
         title: Courses
+      - key: syllabus
+        title: Syllabus
     - key: bioinf
       title: Bioinformatics
       part: Subjects
@@ -276,6 +298,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: sysbio
       title: Systems Biology
       part: Subjects

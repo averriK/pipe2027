@@ -8,7 +8,8 @@ printed, on a line of its own, only when the course has facts of more than one.
 from itertools import groupby
 
 LISTS = {"Objectives": "Objectives", "Examinations": "Examinations", "Grading": "Grading", "Topic": "Topics",
-         "Required": "Required", "Recommended": "Recommended", "Optional": "Optional", "Listed": "Listed"}
+         "Required": "Required", "Mandatory": "Mandatory", "Recommended": "Recommended", "Optional": "Optional", "Listed": "Listed",
+         "Resources": "Resources"}
 
 
 def composeCourse(head, Facts):
@@ -16,7 +17,8 @@ def composeCourse(head, Facts):
     Periods = list(dict.fromkeys(period for _, period, _ in Facts))
     OUT = [f"**{head}**"]
     for period in Periods:
-        if len(Periods) > 1:
+        # A fact that holds for every period carries none.
+        if period and len([x for x in Periods if x]) > 1:
             OUT += ["", period]
         Group = [(label, text) for label, x, text in Facts if x == period]
         for label, Items in groupby(Group, key=lambda x: x[0]):

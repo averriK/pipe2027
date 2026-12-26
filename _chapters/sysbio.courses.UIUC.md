@@ -1,3 +1,3 @@
 **Illinois Online, campus-wide non-degree registration**
 
-- BIOE 432 Systems Biology, 3 undergraduate hours or 4 graduate hours, online in spring 2027 [@UIUC2026f; @UIUC2026g]
+- BIOE 432 Systems Biology, Credit Hours: 4.000, Delivery Method: Online, Term: Spring 2027 - Urbana-Champaign, Part of Term: 1: Full Term [@UIUC2026f]

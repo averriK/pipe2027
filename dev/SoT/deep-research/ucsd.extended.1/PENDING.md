@@ -1,0 +1,64 @@
+- BIOL-X403.48 General Biology with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/general-biology-with-lab-biol-x403-48
+- BIOL-X403.48 General Biology with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/general-biology-with-lab-biol-x403-48
+- BIOL-X403.48 General Biology with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/general-biology-with-lab-biol-x403-48
+- BIOL-X403.48 General Biology with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/general-biology-with-lab-biol-x403-48
+- BIOL-X403.48 General Biology with Lab — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/general-biology-with-lab-biol-x403-48
+- BIOL-X403.64 General Biology II with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/general-biology-ii-with-lab-biol-x403-64
+- BIOL-X403.64 General Biology II with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/general-biology-ii-with-lab-biol-x403-64
+- BIOL-X403.64 General Biology II with Lab — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/general-biology-ii-with-lab-biol-x403-64
+- BIOL-X403.58 Cell and Molecular Biology — session 11/9/2026 - 2/1/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-biol-x403-58
+- BIOL-X403.58 Cell and Molecular Biology — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-biol-x403-58
+- BIOL-X403.99 Cell and Molecular Biology Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-lab-biol-x403-99
+- BIOL-X403.99 Cell and Molecular Biology Lab — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-lab-biol-x403-99
+- BIOL-X403.99 Cell and Molecular Biology Lab — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-lab-biol-x403-99
+- BIOL-X403.38 Genetics — session 11/2/2026 - 1/25/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/genetics-biol-x403-38
+- BIOL-X403.38 Genetics — session 12/7/2026 - 2/28/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/genetics-biol-x403-38
+- BIOL-X403.38 Genetics — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/genetics-biol-x403-38
+- CHEM-X400.10 Organic Chemistry I — session 12/7/2026 - 2/20/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-i-chem-x400-10
+- CHEM-X400.10 Organic Chemistry I — session 1/11/2027 - 3/27/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-i-chem-x400-10
+- CHEM-X400.10 Organic Chemistry I — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/organic-chemistry-i-chem-x400-10
+- CHEM-X400.11 Organic Chemistry II — session 1/11/2027 - 3/27/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-ii-chem-x400-11
+- CHEM-X400.11 Organic Chemistry II — session 1/11/2027 - 3/27/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-ii-chem-x400-11
+- CHEM-X400.11 Organic Chemistry II — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/organic-chemistry-ii-chem-x400-11
+- CHEM-X400.12 Organic Chemistry Laboratory — session 12/7/2026 - 2/14/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-laboratory-chem-x400-12
+- CHEM-X400.12 Organic Chemistry Laboratory — session 1/11/2027 - 3/13/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-laboratory-chem-x400-12
+- CHEM-X400.12 Organic Chemistry Laboratory — session 2/8/2027 - 4/10/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/organic-chemistry-laboratory-chem-x400-12
+- CHEM-X400.12 Organic Chemistry Laboratory — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/organic-chemistry-laboratory-chem-x400-12
+- BIOL-X403.66 Human Anatomy — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/human-anatomy-biol-x403-66
+- BIOL-X403.66 Human Anatomy — session 1/11/2027 - 3/28/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/human-anatomy-biol-x403-66
+- BIOL-X403.66 Human Anatomy — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/human-anatomy-biol-x403-66
+- FPM-X406.84 Human Anatomy with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — session 1/11/2027 - 3/28/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — session 3/22/2027 - 6/13/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — session 4/5/2027 - 6/20/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — session 6/7/2027 - 8/21/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- FPM-X406.84 Human Anatomy with Lab — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84
+- BIOL-X403.68 Human Physiology with Lab — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/human-physiology-with-lab-biol-x403-68
+- BIOL-X403.68 Human Physiology with Lab — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/human-physiology-with-lab-biol-x403-68
+- FPM-X406.17 Pathophysiology of Human Disease — sessions — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/pathophysiology-of-human-disease-fpm-x406-17
+- FPM-X406.17 Pathophysiology of Human Disease — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/pathophysiology-of-human-disease-fpm-x406-17
+- FPM-X406.17 Pathophysiology of Human Disease — books — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/pathophysiology-of-human-disease-fpm-x406-17
+- BIOL-X404.05 Biostatistics — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biostatistics-biol-x404-05
+- BIOL-X404.05 Biostatistics — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biostatistics-biol-x404-05
+- BIOL-X404.05 Biostatistics — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biostatistics-biol-x404-05
+- BIOL-X404.05 Biostatistics — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/biostatistics-biol-x404-05
+- BIOL-X402.36 Bioinformatics Fundamentals — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/bioinformatics-fundamentals-biol-x402-36
+- BIOL-X402.36 Bioinformatics Fundamentals — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/bioinformatics-fundamentals-biol-x402-36
+- BIOL-X403.57 Biochemistry — Description — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — Objectives — the text is not in the text copy as it is and was left out — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — session 12/14/2026 - 3/8/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — session 1/4/2027 - 3/22/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — session 1/4/2027 - 3/22/2027 — enrollment closed — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57
+- BIOL-X403.57 Biochemistry — syllabus: examinations, grading and workload — not printed in the pages read — https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57

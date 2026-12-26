@@ -1,0 +1,22 @@
+- HK 209 Introduction to Biostatistics — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76635/
+- HK 209 Introduction to Biostatistics — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76635/
+- BIOE 432 Systems Biology — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-77246/
+- BIOE 432 Systems Biology — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-77246/
+- BIOE 424 — online section open to non-degree students — the course search lists 0 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=BIOE&IsOnline=true
+- BIOE 483 — online section open to non-degree students — the course search lists 0 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=BIOE&IsOnline=true
+- BIOE 484 Stat Analys Biomed Images — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76030/
+- BIOE 484 Stat Analys Biomed Images — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76030/
+- BIOE 486 Appl Deep Learn Biomed Imaging — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76031/
+- BIOE 486 Appl Deep Learn Biomed Imaging — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76031/
+- BIOE 580 Foundations of Imaging Science — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-77093/
+- BIOE 580 Foundations of Imaging Science — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-77093/
+- BIOE 571 — online section open to non-degree students — the course search lists 0 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=BIOE&IsOnline=true
+- BIOE 572 Biological Measurement II — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-71999/
+- BIOE 572 Biological Measurement II — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-71999/
+- BIOE 476 — online section open to non-degree students — the course search lists 0 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=BIOE&IsOnline=true
+- BIOE 487 Stem Cell Bioengineering — syllabus: prerequisites, objectives, examinations, grading, workload and topics — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76882/
+- BIOE 487 Stem Cell Bioengineering — books — not printed in the pages read — https://online.illinois.edu/online-courses/section/120271-76882/
+- CPSC 567 — online section open to non-degree students — the course search lists 1 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=CPSC&IsOnline=true
+- ANSC 542 — online section open to non-degree students — the course search lists 1 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=ANSC&IsOnline=true
+- IB 533 — online section open to non-degree students — the course search lists 1 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=IB&IsOnline=true
+- CHBE 513 — online section open to non-degree students — the course search lists 1 section(s) of a term that has not ended, none open to non-degree students — https://api.citl.illinois.edu/catalog/api/course-search/sections?Subj=CHBE&IsOnline=true
