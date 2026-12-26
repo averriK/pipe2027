@@ -78,9 +78,11 @@ chapters:
   - _book/theory.qmd
   - _book/architecture.qmd
   - _book/os.qmd
+  - _book/networks.qmd
   - _book/databases.qmd
   - _book/software.qmd
   - _book/security.qmd
+  - _book/data.qmd
   - _book/ai.qmd
 - _book/references.qmd
 ---

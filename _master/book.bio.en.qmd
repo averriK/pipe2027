@@ -1,5 +1,5 @@
 ---
-title: "Remote Bio Study Plan"
+title: "Bioengineering & BioTechnology (BIO)"
 lang: en
 language: styles/_language-en.yml
 bibliography:

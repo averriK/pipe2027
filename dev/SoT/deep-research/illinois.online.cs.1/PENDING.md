@@ -1,0 +1,41 @@
+- CS 411 Database Systems — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS411DS3-120271
+- CS 411 Database Systems — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS411DS3-120271
+- CS 412 Introduction to Data Mining — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS412DS3-120271
+- CS 412 Introduction to Data Mining — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS412DS3-120271
+- STAT 420 Methods of Applied Statistics — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/STAT420MCS-120271
+- STAT 420 Methods of Applied Statistics — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/STAT420MCS-120271
+- CS 598 Advanced Bayesian Modeling — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS598DSO-120271
+- CS 598 Advanced Bayesian Modeling — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS598DSO-120271
+- CS 427 Software Engineering I — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS427DS3-120271
+- CS 427 Software Engineering I — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS427DS3-120271
+- CS 435 Cloud Networking — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS435DSO-120271
+- CS 435 Cloud Networking — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS435DSO-120271
+- CS 440 Artificial Intelligence — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS440DS3-120271
+- CS 440 Artificial Intelligence — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS440DS3-120271
+- CS 441 Applied Machine Learning — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS441DS3-120271
+- CS 441 Applied Machine Learning — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS441DS3-120271
+- CS 442 Trustworthy Machine Learning — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS442DSO-120271
+- CS 442 Trustworthy Machine Learning — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS442DSO-120271
+- CS 446 Machine Learning — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS446DS3-120271
+- CS 446 Machine Learning — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS446DS3-120271
+- CS 447 Natural Language Processing — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS447DS3-120271
+- CS 447 Natural Language Processing — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS447DS3-120271
+- CS 498 Building AI Agents — section BZ3 of Spring 2027 — left out: E1 — https://grainger.illinois.edu/academics/online/courses/profile/CS498BZ3-120271
+- CS 498 Building AI Agents — section BZ4 of Spring 2027 — left out: E1 — https://grainger.illinois.edu/academics/online/courses/profile/CS498BZ4-120271
+- CS 498 Intro to Generative AI — section ZD3 of Spring 2027 — left out: E2 — https://grainger.illinois.edu/academics/online/courses/profile/CS498ZD3-120271
+- CS 498 Intro to Generative AI — section ZD4 of Spring 2027 — left out: E2 — https://grainger.illinois.edu/academics/online/courses/profile/CS498ZD4-120271
+- CS 461 Computer Security I — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS461DSO-120271
+- CS 461 Computer Security I — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS461DSO-120271
+- CS 463 Computer Security II — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS463DS3-120271
+- CS 463 Computer Security II — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS463DS3-120271
+- CS 425 Distributed Systems — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS425DS3-120271
+- CS 425 Distributed Systems — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS425DS3-120271
+- CS 437 Topics in Internet of Things — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS437DSO-120271
+- CS 437 Topics in Internet of Things — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS437DSO-120271
+- CS 445 Computational Photography — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS445DS3-120271
+- CS 445 Computational Photography — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS445DS3-120271
+- CS 498 Cloud Computing Applications — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS498CDS-120271
+- CS 498 Cloud Computing Applications — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS498CDS-120271
+- CS 591 CS Colloquium — syllabus: objectives, meeting times, examinations, grading and topics (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS591CSO-120271
+- CS 591 CS Colloquium — books (Spring 2027) — not printed in the pages read — https://grainger.illinois.edu/academics/online/courses/profile/CS591CSO-120271
+- CS 598 Quantum Computing — section QC2 of Spring 2027 — left out: E1 — https://grainger.illinois.edu/academics/online/courses/profile/CS598QC2-120271

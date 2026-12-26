@@ -1,0 +1,58 @@
+list	list	https://www.uclaextension.edu/computer-science	200
+list	list	https://www.uclaextension.edu/computer-science?page=1	200
+list	list	https://www.uclaextension.edu/computer-science?page=2	200
+list	list	https://www.uclaextension.edu/computer-science?page=3	200
+list	list	https://www.uclaextension.edu/computer-science?page=4	200
+list	list	https://www.uclaextension.edu/computer-science?page=5	200
+list	list	https://www.uclaextension.edu/computer-science?page=6	200
+list	list	https://www.uclaextension.edu/computer-science?page=7	200
+list	list	https://www.uclaextension.edu/computer-science?page=8	200
+list	list	https://www.uclaextension.edu/computer-science?page=9	200
+list	list	https://www.uclaextension.edu/computer-science?page=10	200
+list	list	https://www.uclaextension.edu/computer-science?page=11	200
+list	list	https://www.uclaextension.edu/computer-science?page=12	200
+list	list	https://www.uclaextension.edu/computer-science?page=13	200
+list	list	https://www.uclaextension.edu/computer-science?page=14	200
+list	list	https://www.uclaextension.edu/computer-science?page=15	200
+COM SCI X 414.20	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/fundamentals-software-development-and	200
+COM SCI X 418.85A	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/java-programming-i-com-sci-x-41885a	200
+COM SCI X 418.100	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/java-programming-ii-com-sci-x-418100	200
+COM SCI X 418.104B	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/python-programming-i-com-sci-x-418104b	200
+COM SCI X 418.105	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/python-programming-ii-exploratory-statistics	200
+COM SCI X 418.88B	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/javascript-com-sci-x-41888b	200
+COM SCI XL 30	course	https://www.uclaextension.edu/computer-science/course/principles-and-practices-computing-com-sci-xl-30	200
+COM SCI XL 31	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/introduction-computer-science-i-com-sci-xl	200
+COM SCI XL 32	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/introduction-computer-science-ii-com-sci	200
+COM SCI X 414.4	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/data-structures-and-algorithms-software	200
+COM SCI X 414.61	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/introduction-sql-com-sci-x-41461	200
+COM SCI X 414.65	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/advanced-structured-query-language-sql-syntax	200
+COM SCI X 450.3	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/large-scale-data-management-com-sci-x-4503	200
+COM SCI X 450.51	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/data-modeling-and-datastore-design-com-sci-x	200
+COM SCI X 430.1	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/ai-powered-software-development-com-sci-x-4301	200
+COM SCI X 440	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/systems-analysis-fundamentals-com-sci-x-440	200
+COM SCI X 420.00	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/ai-cybersecurity-theory-and-practice-com-sci-x-42000	200
+COM SCI X 420.1	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/fundamentals-cybersecurity-com-sci-x-4201	200
+COM SCI X 420.3	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/information-systems-infrastructure-security	200
+COM SCI X 420.5	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/network-operating-system-and-database-security-com	200
+COM SCI X 420.8	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/cybersecurity-lab-offensive-tools-com-sci-x-4208	200
+COM SCI X 420.9	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/cybersecurity-lab-defensive-tools-com-sci-x-4209	200
+COM SCI X 450.00	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/data-science-fundamentals-com-sci-x-45000	200
+COM SCI X 450.1	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/introduction-data-science-com-sci-x-4501	200
+COM SCI X 450.2	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/exploratory-data-analysis-and-visualization	200
+COM SCI X 450.7	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/predictive-analytics-and-model-engineering	200
+COM SCI X 450.48	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/data-science-capstone-com-sci-x-45048	200
+COM SCI X 470.1	course	https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/introduction-data-engineering-com-sci-x-4701	200
+COM SCI XL 161	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/fundamentals-artificial-intelligence-com-sci-xl-161	200
+COM SCI X 450.4	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/machine-learning-using-python-com-sci-x-4504	200
+COM SCI X 450.41	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/machine-learning-using-r-com-sci-x-45041	200
+COM SCI X 450.42	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/deep-learning-com-sci-x-45042	200
+COM SCI X 450.43	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/machine-learning-system-design-com-sci-x-45043	200
+COM SCI X 450.44	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/trustworthy-machine-learning-com-sci-x-45044	200
+COM SCI X 450.45	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/computer-vision-ai-powered-image-understanding-com-sci	200
+COM SCI X 450.46	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/large-language-models-com-sci-x-45046	200
+COM SCI X 450.47	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/natural-language-processing-com-sci-x-45047	200
+COM SCI X 455	course	https://www.uclaextension.edu/computer-science/machine-learning-ai/course/building-generative-ai-applications-python-com-sci-x	200
+COM SCI X 414.41	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/full-stack-web-development-com-sci-x-41441	200
+COM SCI X 418.2	course	https://www.uclaextension.edu/computer-science/software-development-programming/course/ios-app-development-swift-com-sci-x-4182	200
+COM SCI X 460.1	course	https://www.uclaextension.edu/computer-science/network-cybersecurity/course/architecting-cloud-solutions-using-aws-com-sci-x-4601	200
+COM SCI X 460.100	course	https://www.uclaextension.edu/computer-science/course/computer-science-internship-com-sci-x-460100	200

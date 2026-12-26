@@ -1,16 +1,16 @@
-	CSCI E-101
-	CSCI E-102
-	CSCI E-103
+data	CSCI E-101
+data	CSCI E-102
+data	CSCI E-103
 ai	CSCI E-104
-	CSCI E-106
-	CSCI E-108
-	CSCI E-109A
-	CSCI E-109B
+data	CSCI E-106
+data	CSCI E-108
+data	CSCI E-109A
+data	CSCI E-109B
 programming	CSCI E-10A
 programming	CSCI E-10B
 ai,security	CSCI E-11
-	CSCI E-115
-	CSCI E-116
+data	CSCI E-115
+data	CSCI E-116
 security	CSCI E-117
 	CSCI E-12
 algorithms	CSCI E-120
@@ -19,7 +19,7 @@ algorithms	CSCI E-124
 	CSCI E-138
 	CSCI E-142
 	CSCI E-144
-	CSCI E-145
+networks	CSCI E-145
 security	CSCI E-147A
 security	CSCI E-149A
 	CSCI E-150
@@ -27,14 +27,14 @@ databases	CSCI E-151
 security	CSCI E-155
 	CSCI E-158
 security	CSCI E-159
-	CSCI E-161
+data	CSCI E-161
 	CSCI E-176
 security	CSCI E-177
 	CSCI E-178
 	CSCI E-184
 	CSCI E-185
 	CSCI E-188
-	CSCI E-192
+data	CSCI E-192
 	CSCI E-1B
 discrete	CSCI E-20
 	CSCI E-205
@@ -51,7 +51,7 @@ security	CSCI E-288
 algorithms	CSCI E-300
 	CSCI E-31
 	CSCI E-34
-	CSCI E-40
+networks	CSCI E-40
 	CSCI E-497
 	CSCI E-499AB
 programming	CSCI E-50
@@ -67,7 +67,7 @@ databases	CSCI E-59
 programming	CSCI E-7
 ai	CSCI E-80
 ai	CSCI E-82
-	CSCI E-83
+data	CSCI E-83
 	CSCI E-87
 	CSCI E-88C
 ai	CSCI E-89
@@ -80,3 +80,4 @@ software	CSCI E-97
 ai	DGMD E-17
 	DGMD E-28
 	DGMD E-43
+theory	CSCI E-120

@@ -1,0 +1,3 @@
+- Diseño y programación orientada al objeto — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-programacion-orientada-objeto
+- Diseño y programación orientada al objeto — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-programacion-orientada-objeto
+- Diseño y programación orientada al objeto — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-programacion-orientada-objeto.brochure.pdf

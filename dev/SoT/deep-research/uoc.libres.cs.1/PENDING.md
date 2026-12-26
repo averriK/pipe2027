@@ -1,0 +1,69 @@
+- Pensamiento computacional para aprender a programar — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-pensamiento-computacional-programar
+- Pensamiento computacional para aprender a programar — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-pensamiento-computacional-programar
+- Pensamiento computacional para aprender a programar — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-pensamiento-computacional-programar.brochure.pdf
+- Fundamentos de programación para la ingeniería, en C — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-programacion-c
+- Fundamentos de programación para la ingeniería, en C — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-programacion-c
+- Fundamentos de programación para la ingeniería, en C — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-programacion-c.brochure.pdf
+- Programación en C para iniciados en la programación — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-practicas-programacion
+- Programación en C para iniciados en la programación — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-practicas-programacion
+- Programación en C para iniciados en la programación — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-practicas-programacion.brochure.pdf
+- Programación en Python para iniciados en la programación — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-avanzada-python
+- Programación en Python para iniciados en la programación — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-avanzada-python
+- Programación en Python para iniciados en la programación — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-avanzada-python.brochure.pdf
+- Lógica — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-logica
+- Lógica — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-logica
+- Lógica — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-logica.brochure.pdf
+- Fundamentos de computadores — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-computadores
+- Fundamentos de computadores — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-computadores
+- Fundamentos de computadores — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-computadores.brochure.pdf
+- Estructura de computadores — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estructura-computadores
+- Estructura de computadores — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estructura-computadores
+- Estructura de computadores — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estructura-computadores.brochure.pdf
+- arquitectura-computadores — subject page — HTTP 200, final URL https://www.uoc.edu/es/estudios/formacion-continua — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-arquitectura-computadores
+- Sistemas operativos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-sistemas-operativos
+- Sistemas operativos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-sistemas-operativos
+- Sistemas operativos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-sistemas-operativos.brochure.pdf
+- Administración de redes y sistemas operativos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-administracion-redes-sistemas-operativos
+- Administración de redes y sistemas operativos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-administracion-redes-sistemas-operativos
+- Administración de redes y sistemas operativos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-administracion-redes-sistemas-operativos.brochure.pdf
+- Fundamentos de redes y arquitecturas — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-redes-arquitecturas
+- Fundamentos de redes y arquitecturas — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-redes-arquitecturas
+- Fundamentos de redes y arquitecturas — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-redes-arquitecturas.brochure.pdf
+- Diseño de redes de computadores — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-redes-computadores
+- Diseño de redes de computadores — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-redes-computadores
+- Diseño de redes de computadores — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-redes-computadores.brochure.pdf
+- Uso de bases de datos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-uso-bases-datos
+- Uso de bases de datos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-uso-bases-datos
+- Uso de bases de datos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-uso-bases-datos.brochure.pdf
+- Diseño de bases de datos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-base-datos
+- Diseño de bases de datos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-base-datos
+- Diseño de bases de datos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-base-datos.brochure.pdf
+- Ingeniería del Software — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software
+- Ingeniería del Software — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software
+- Ingeniería del Software — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software.brochure.pdf
+- ingenieria-requisitos — subject page — HTTP 200, final URL https://www.uoc.edu/es/estudios/formacion-continua — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-requisitos
+- Ing. del software de componentes y sistemas distribuidos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software-sistemas-distribuidos
+- Ing. del software de componentes y sistemas distribuidos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software-sistemas-distribuidos
+- Ing. del software de componentes y sistemas distribuidos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software-sistemas-distribuidos.brochure.pdf
+- Fundamentos de ciberseguridad — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-ciberseguridad
+- Fundamentos de ciberseguridad — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-ciberseguridad
+- Fundamentos de ciberseguridad — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-ciberseguridad.brochure.pdf
+- Criptografía — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-criptografia
+- Criptografía — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-criptografia
+- Criptografía — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-criptografia.brochure.pdf
+- Seguridad en redes de computadores — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-seguridad-redes-computadores
+- Seguridad en redes de computadores — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-seguridad-redes-computadores
+- Seguridad en redes de computadores — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-seguridad-redes-computadores.brochure.pdf
+- sistemas-gestion-seguridad — subject page — HTTP 200, final URL https://www.uoc.edu/es/estudios/formacion-continua — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-sistemas-gestion-seguridad
+- Fundamentos de programación para la ciencia de datos, en Python — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-phyton-data-science
+- Fundamentos de programación para la ciencia de datos, en Python — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-phyton-data-science
+- Fundamentos de programación para la ciencia de datos, en Python — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-phyton-data-science.brochure.pdf
+- Minería de datos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-mineria-datos
+- Minería de datos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-mineria-datos
+- Minería de datos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-mineria-datos.brochure.pdf
+- Inteligencia artificial — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-inteligencia-artificial
+- Inteligencia artificial — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-inteligencia-artificial
+- Inteligencia artificial — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-inteligencia-artificial.brochure.pdf
+- aprendizaje computacional — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-aprendizaje-computacional
+- aprendizaje computacional — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-aprendizaje-computacional
+- aprendizaje computacional — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-aprendizaje-computacional.brochure.pdf
