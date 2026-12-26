@@ -1,0 +1,6 @@
+- BMI 5330 Introduction to Bioinformatics — term, format, prerequisites, objectives, grading, topics and books — not printed in the page read — https://catalog.uth.edu/biomedical-informatics/course-descriptions/
+- BMI 5332 Statistical Analysis of Genomic Data — term, format, prerequisites, objectives, grading, topics and books — not printed in the page read — https://catalog.uth.edu/biomedical-informatics/course-descriptions/
+- BMI 6332 Genomics and Precision Medicine — term, format, prerequisites, objectives, grading, topics and books — not printed in the page read — https://catalog.uth.edu/biomedical-informatics/course-descriptions/
+- BMI 5352 Statistical Methods in Biomedical Informatics — term, format, prerequisites, objectives, grading, topics and books — not printed in the page read — https://catalog.uth.edu/biomedical-informatics/course-descriptions/
+- BMI 6331 Medical Imaging and Signal Pattern Recognition — term, format, prerequisites, objectives, grading, topics and books — not printed in the page read — https://catalog.uth.edu/biomedical-informatics/course-descriptions/
+- BMI 5333 Systems Medicine: Principles and Practice — term, format, prerequisites, objectives, grading, topics and books — not printed in the page read — https://catalog.uth.edu/biomedical-informatics/course-descriptions/
