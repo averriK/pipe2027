@@ -10,7 +10,8 @@ PROJECT <- normalizePath(ARGS[1L], mustWork = TRUE)
 COPIES <- ARGS[2L]
 base::library(package = "data.table", character.only = TRUE)
 AGENT <- "sources-check (R; libcurl)"
-PAUSE <- 2
+# Seconds between requests: e-catalogue.jhu.edu left a request unfinished at 2.
+PAUSE <- 6
 TOKEN <- "\"[^\"]+\"|\\[[^\\]]*@[^\\]]*\\]"
 KEY <- "(?<=@)[\\w:.-]+"
 
