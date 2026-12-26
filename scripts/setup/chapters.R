@@ -1,0 +1,69 @@
+# The callers of _book/ and the chapter and bibliography lists of the book
+# masters, written from the registry of params.yml and the blocks of
+# _chapters/. Quarto builds the navigation of a book from its unexecuted
+# sources, so a chapter gets its sidebar entry only from its own file with a
+# static heading, listed by each master that carries it. Run from the project
+# root after a change of params.book or a block that cites a new university:
+#
+#   Rscript scripts/setup/chapters.R
+#
+# A master keeps the entries it lists outside its parts (its cover and its
+# references page) and the bibliographies that belong to no university. It
+# takes its parts from the registry, and bib/<university>.bib for each
+# university whose keys the blocks of its chapters cite.
+base::library(package = "data.table", character.only = TRUE)
+root <- normalizePath(here::here())
+Book <- yaml::read_yaml(file.path(root, "params.yml"))$params$book
+Universities <- rbindlist(Book$universities)
+# A citation key is the key of its university, the year and letters.
+PREFIX <- "(?<=@)[A-Za-z]+(?=[0-9]{4})"
+
+Blocks <- data.table(file = list.files(file.path(root, "_chapters"), pattern = "\\.md$"))
+Blocks[, chapter := tstrsplit(file, ".", fixed = TRUE, keep = 1L)]
+AUX <- Blocks[!chapter %chin% vapply(Book$chapters, `[[`, character(1L), "key"), file]
+if (length(AUX)) stop("chapters: block of a chapter that params.book.chapters does not list: ", paste(AUX, collapse = ", "), ".", call. = FALSE)
+Blocks[, cited := lapply(file.path(root, "_chapters", file), function(path) {
+  AUX <- readLines(path, encoding = "UTF-8")
+  unique(unlist(regmatches(AUX, gregexpr(PREFIX, AUX, perl = TRUE))))
+})]
+
+for (Chapter in Book$chapters) {
+  writeLines(c(
+    "```{r}", "#| include: false", "root <- normalizePath(here::here())",
+    "source(file.path(root, \"scripts\", \"setup\", \"book.R\"))", "```", "",
+    paste("#", Chapter$title), "",
+    "```{r}", "#| results: asis", paste0(".printChapter(\"", Chapter$key, "\", Book, root)"), "```"
+  ), con = file.path(root, "_book", paste0(Chapter$key, ".qmd")), useBytes = TRUE)
+}
+
+# The entries of a top-level list of the front matter run from the line after
+# its key to the next top-level key.
+.listRows <- function(lines, key, file) {
+  IDX <- which(lines == paste0(key, ":"))
+  if (length(IDX) != 1L) stop(file, ": the master needs one top-level line ", key, ":.", call. = FALSE)
+  IDX + seq_len(which(!grepl("^(- | )", lines[-seq_len(IDX)]))[1L] - 1L)
+}
+
+Entries <- jsonlite::read_json(file.path(root, "manifest.json"))$artifacts
+for (Entry in Filter(function(x) identical(x$profile, "book"), Entries)) {
+  FILE <- file.path(root, Entry$renderSource)
+  LINES <- readLines(FILE, encoding = "UTF-8")
+  Mine <- Filter(function(x) Entry$alias %in% x$books, Book$chapters)
+  Keys <- vapply(Mine, `[[`, character(1L), "key")
+  Parts <- vapply(Mine, `[[`, character(1L), "part")
+
+  IDX <- .listRows(LINES, "chapters", FILE)
+  OLD <- grep("^- ", LINES[IDX], value = TRUE)
+  PART <- startsWith(OLD, "- part:")
+  if (!any(PART)) stop(FILE, ": the master needs a part entry, which separates its cover from its closing pages.", call. = FALSE)
+  AUX <- unlist(lapply(unique(Parts), function(part) c(
+    paste0("- part: \"", part, "\""), "  chapters:", paste0("  - _book/", Keys[Parts == part], ".qmd")
+  )))
+  LINES <- c(LINES[seq_len(IDX[1L] - 1L)], OLD[cumsum(PART) == 0L], AUX, OLD[rev(cumsum(rev(PART))) == 0L], LINES[-seq_len(max(IDX))])
+
+  IDX <- .listRows(LINES, "bibliography", FILE)
+  AUX <- paste0("- bib/", Universities$key, ".bib")
+  Cited <- unique(unlist(Blocks[chapter %chin% Keys, cited]))
+  LINES <- c(LINES[seq_len(IDX[1L] - 1L)], setdiff(LINES[IDX], AUX), AUX[Universities$key %chin% Cited], LINES[-seq_len(max(IDX))])
+  writeLines(LINES, con = FILE, useBytes = TRUE)
+}

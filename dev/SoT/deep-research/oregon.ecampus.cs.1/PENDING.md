@@ -1,0 +1,31 @@
+- CS 161 Introduction to Computer Science I — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs161.detail.txt
+- CS 161 Introduction to Computer Science I — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs161.detail.txt
+- CS 161 Introduction to Computer Science I — titles of the course materials (W27) — registered students only: "See Canvas And/Or Instructor For Course Materials - No Cost" — evidence/oregon.ecampus/text/cs161.bookstore.txt
+- CS 161 Introduction to Computer Science I — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__161__400
+- CS 225 Discrete Structures in Computer Science — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs225.detail.txt
+- CS 225 Discrete Structures in Computer Science — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs225.detail.txt
+- CS 225 Discrete Structures in Computer Science — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__225__400
+- CS 261 Data Structures — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs261.detail.txt
+- CS 261 Data Structures — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs261.detail.txt
+- CS 261 Data Structures — titles of the course materials (W27) — registered students only: "See Canvas And/Or Instructor For Course Materials - No Cost" — evidence/oregon.ecampus/text/cs261.bookstore.txt
+- CS 261 Data Structures — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__261__400
+- CS 271 Computer Architecture and Assembly Language — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs271.detail.txt
+- CS 271 Computer Architecture and Assembly Language — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs271.detail.txt
+- CS 271 Computer Architecture and Assembly Language — titles of the course materials (W27) — registered students only: "See Canvas And/Or Instructor For Course Materials - No Cost" — evidence/oregon.ecampus/text/cs271.bookstore.txt
+- CS 271 Computer Architecture and Assembly Language — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__271__400
+- CS 325 Analysis of Algorithms — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs325.detail.txt
+- CS 325 Analysis of Algorithms — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs325.detail.txt
+- CS 325 Analysis of Algorithms — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__325__400
+- CS 340 Introduction to Databases — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs340.detail.txt
+- CS 340 Introduction to Databases — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs340.detail.txt
+- CS 340 Introduction to Databases — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__340__400
+- CS 361 Software Engineering I — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs361.detail.txt
+- CS 361 Software Engineering I — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs361.detail.txt
+- CS 361 Software Engineering I — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__361__400
+- CS 374 Operating Systems I — syllabus: objectives, meetings, grading and topics (W27, Sp27) — registered students only: "Syllabus: Available in Canvas to students enrolled in this course." — evidence/oregon.ecampus/text/cs374.detail.txt
+- CS 374 Operating Systems I — class hours and total workload — not printed in the pages read — evidence/oregon.ecampus/text/cs374.detail.txt
+- CS 374 Operating Systems I — titles of the course materials (W27) — registered students only: "See Canvas And/Or Instructor For Course Materials - No Cost" — evidence/oregon.ecampus/text/cs374.bookstore.txt
+- CS 374 Operating Systems I — booklist for Sp27 — not printed in the pages read — https://osubeaverstore.verbacompare.com/comparison?id=2027-Spring__CS__374__400
+- CS 464 Open Source Software — W27 section 400, printed with the status Cancelled — not offered in W27 — evidence/oregon.ecampus/text/cs.list.txt
+- CS, the 71 courses of the list — level, undergraduate or graduate — not printed in the pages read — evidence/oregon.ecampus/text/cs.list.txt
+- Nondegree enrollment in Ecampus courses — conditions for CS classes on the EECS "Non-Degree Students webpage" that the FAQ links — not printed in the pages read — https://engineering.oregonstate.edu/EECS/MyEECS/non-degree-students

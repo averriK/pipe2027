@@ -1,0 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
+# Artificial Intelligence
+
+```{r}
+#| results: asis
+.printChapter("ai", Book, root)
+```

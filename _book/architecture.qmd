@@ -1,0 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
+# Computer Architecture
+
+```{r}
+#| results: asis
+.printChapter("architecture", Book, root)
+```

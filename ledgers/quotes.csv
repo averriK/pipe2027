@@ -1,415 +1,706 @@
 file,line,key,found,quote
-anatomy.syllabus.md,5,Harvard2026t,,Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them
-bio.engineering.md,69,JHU2026h,TRUE,At least 18 credits are required for the Focus Areas
-bio.engineering.md,71,JHU2026h,TRUE,Biomedical Data Science involves the analysis of large-scale biomedical datasets to understand how living systems function.
-bio.engineering.md,72,JHU2026h,TRUE,"Computational Medicine aims to advance health care by developing computational models of disease, personalizing these models using data from patients, and applying these models to improve the diagnosis and treatment of disease."
-bio.engineering.md,73,JHU2026h,TRUE,"Genomics and Systems Biology connects the information in our genome and epigenome to the function of biological systems, from cells to tissues and organs."
-bio.engineering.md,74,JHU2026h,TRUE,Imaging and Medical Devices involves the measurement of spatiotemporal distributions over scales ranging from molecules and cells to organs and whole populations.
-bio.engineering.md,75,JHU2026h,TRUE,Immunoengineering harnesses the power of the immune system to treat diseases such as cancer and promote tissue regeneration and healing.
-bio.engineering.md,76,JHU2026h,TRUE,"Neuroengineering comprises fundamental, experimental, computational, theoretical, and quantitative research aimed at understanding and augmenting brain function in health and disease across multiple spatiotemporal scales."
-bio.engineering.md,77,JHU2026h,TRUE,"Translational Cell and Tissue Engineering develops and translates advanced technologies to enhance or restore function at the molecular, cellular, and tissue levels."
-bio.engineering.md,79,JHU2026h,TRUE,Elective courses to reach 129 credits
-bioinf.syllabus.md,5,Harvard2026t,,Programming is not the focus of the course
-bioinf.syllabus.md,9,Stanford2026e,FALSE,This is a graduate level introduction to bioinformatics and computational biology. This is a programming class in Python with substantial programming required.
-bioinf.syllabus.md,13,UTHealth2026b,,"It covers a wide variety of topics in bioinformatics, including but not limited to genome analysis, transcription profiling, protein structure and proteomics."
-biology.syllabus.md,5,CWRU2026b,TRUE,Cellular and molecular fundamentals for graduate students with little or no prior biology background.
-biology.syllabus.md,9,Harvard2026t,,The series complies with the current medical school requirements for one year of introductory biology.
-biostat.syllabus.md,5,Harvard2026t,,"Elementary probability theory, basic concepts of statistical inference, regression and correlation methods, and sample size estimation are covered."
-genetics.courses.md,51,Stanford2026e,FALSE,World Wide Web
-genetics.syllabus.md,5,Harvard2026t,,"bacterial and viral genetics, Mendelian genetics, mutation and DNA repair, forensic DNA technology, chromosome structure and function, genomics, and population and evolutionary genetics."
-histopath.syllabus.md,5,Edinburgh2026e,TRUE,This course is designed to introduce students to the microscopic structure of tissues and organs.
-histopath.syllabus.md,9,Queens2026a,,An introduction to pathology and molecular medicine.
-histopath.syllabus.md,13,UTArlington2026c,TRUE,"Students will learn about basic histological techniques used in slide preparation, four basic tissue types and types of tissue, followed by the survey of microscopic images of all organ systems."
-physio.bibliography.md,23,UF2026d,,## Recommended Materials
-physio.bibliography.md,23,UF2026d,,"BERNE & LEVY PHYSIOLOGY, UPDATED EDITION ISBN: 9780323393942 Authors: BRUCE M. KOEPPEN & BRUCE A. STANTON Publisher: ELSEVIER Edition: 7TH"
-physio.bibliography.md,27,UF2026h,,## Recommended Materials
-physio.bibliography.md,29,UF2026h,,Cardiovascular Physiology ISBN: 9781260026116 Authors: David E. Mohrman; Lois Jane Heller Publisher: McGraw-Hill Publication Date: 2018 Edition: 9th
-physio.bibliography.md,30,UF2026h,,"BERNE & LEVY PHYSIOLOGY, UPDATED EDITION ISBN: 9780323393942 Authors: BRUCE M. KOEPPEN & BRUCE A. STANTON Publisher: ELSEVIER Edition: 7TH"
-physio.bibliography.md,36,UCSD2026a,TRUE,"Human Physiology 16th by Stuart Fox, Krista Rompolski ISBN / ASIN: 9781264354726"
-physio.bibliography.md,42,UCLA2026c,TRUE,&copy;2012 Pearson
-physio.bibliography.md,42,UCLA2026c,TRUE,Book: Human Anatomy and Physiology
-physio.bibliography.md,42,UCLA2026c,TRUE,Course Requirements
-physio.bibliography.md,42,UCLA2026c,TRUE,ISBN 9780321743268
-physio.bibliography.md,48,OSU2026a,TRUE,Find textbooks for BI 254 at the OSU Beaver Store (current term only).
-physio.courses.md,39,UF2026a,TRUE,COLLEGE of MEDICINE
-physio.courses.md,39,UF2026a,TRUE,Medical Sciences Online
-physio.courses.md,41,UF2026b,TRUE,Graduate Certificate in Medical Anatomy and Physiology
-physio.courses.md,41,UF2026b,TRUE,Students can choose to take GMS 6440 (1 credit) and a minimum of two additional courses (totaling at least 5 credits) listed below.
-physio.courses.md,43,UF2026c,TRUE,must take GMS6440: Fundamentals of Medical Physiology (1 credit) prior to other courses
-physio.courses.md,45,UF2026a,TRUE,Each recorded lecture lasts between 20 and 30 min.
-physio.courses.md,45,UF2026a,TRUE,"This is a self-paced course that is offered in the spring, fall and summer."
-physio.courses.md,47,UF2026d,,Recorded video lectures with PowerPoint presentations will be provided on the course website.
-physio.courses.md,49,UF2026d,,Final exams must be scheduled at least 72 hours prior to the due date.
-physio.courses.md,49,UF2026d,,ProctorU scheduling
-physio.courses.md,51,UF2026d,,Problem Sets: 35% Final Exam: 45%
-physio.courses.md,51,UF2026d,,Research Assignments: 20%
-physio.courses.md,55,UF2026d,,Problem Set 1: May 24 Problem Set 2: June 7 Problem Set 3: June 14 Problem Set 4: June 28 Problem Set 5: July 12 Research Assignment: July 26 Final Exam: August 2
-physio.courses.md,61,UF2026g,TRUE,COLLEGE of MEDICINE
-physio.courses.md,61,UF2026g,TRUE,Medical Sciences Online
-physio.courses.md,63,UF2026b,TRUE,GMS 6474 &ndash; Medical Cardiovascular and Muscle Physiology 3
-physio.courses.md,63,UF2026b,TRUE,Graduate Certificate in Medical Anatomy and Physiology
-physio.courses.md,65,UF2026h,,Most recorded lectures lasts between 20 and 30 min.
-physio.courses.md,65,UF2026g,TRUE,"This is a self-paced course that is offered in the spring, fall and summer."
-physio.courses.md,67,UF2026h,,Students will be evaluated with eleven (11) open-book problem sets and two (2) closed-book exams.
-physio.courses.md,67,UF2026h,,"Topics are grouped into modules with lectures, discussion prompts, and problem sets."
-physio.courses.md,69,UF2026h,,"It will be monitored by ProctorU, a UF-approved proctoring service allowing remote exams while ensuring academic integrity."
-physio.courses.md,69,UF2026h,,The midterm and final exams consists of multiple-choice questions covering lecture material.
-physio.courses.md,71,UF2026h,,Exams must be scheduled and started no later than 8:00 PM EST on the respective due date.
-physio.courses.md,75,UF2026h,,| 5/17/26 | Problem Set 1 |  |  |
-physio.courses.md,75,UF2026h,,| 8/6/26 | Final Exam | Exam |
-physio.courses.md,91,Harvard2026a,TRUE,this Harvard Extension course
-physio.courses.md,95,Harvard2026d,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
-physio.courses.md,97,Harvard2026d,TRUE,"Optional sections Thursdays, 7-9 pm."
-physio.courses.md,97,Harvard2026d,TRUE,W 6:30pm - 8:30pm (8/31 - 12/19)
-physio.courses.md,101,Harvard2026j,TRUE,Harvard Division of Continuing Education Course Browser
-physio.courses.md,103,Harvard2026k,TRUE,Harvard Extension School
-physio.courses.md,103,Harvard2026j,TRUE,Topics in Biomedical Science Graduate Certificate
-physio.courses.md,107,Harvard2026j,TRUE,"Graduate, Noncredit, Undergraduate"
-physio.courses.md,109,Harvard2026j,TRUE,Flexible Attendance Web Conference
-physio.courses.md,109,Harvard2026j,TRUE,Participation Option: Online Asynchronous or Online Synchronous
-physio.courses.md,111,Harvard2026j,TRUE,"In online asynchronous courses, you are not required to attend class at a particular time. Instead you can complete the course work on your own schedule each week."
-physio.courses.md,113,Harvard2026j,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously.
-physio.courses.md,115,Harvard2026j,TRUE,Full Term
-physio.courses.md,115,Harvard2026j,TRUE,W 6:30pm - 8:30pm (1/25 - 5/15)
-physio.courses.md,117,Harvard2026j,TRUE,Optional sections to be arranged.
-physio.courses.md,127,JHU2026a,TRUE,Johns Hopkins Engineering for Professionals (JHEP)
-physio.courses.md,127,JHU2026b,TRUE,part-time Applied Biomedical Engineering program
-physio.courses.md,129,JHU2026c,TRUE,Select two of the following to demonstrate biology/physiology proficiency:
-physio.courses.md,131,JHU2026d,TRUE,graduate (600-level and higher) courses
-physio.courses.md,133,JHU2026a,TRUE,Applied Biomedical Engineering
-physio.courses.md,133,JHU2026a,TRUE,The following programs can be completed fully online:
-physio.courses.md,135,JHU2026b,TRUE,"using video lectures, virtual reality, readings, computer simulations, and literature-based research"
-physio.courses.md,164,OSU2026b,TRUE,Available via Ecampus
-physio.courses.md,164,OSU2026a,TRUE,Oregon State University Ecampus &bull; Degrees Online
-physio.courses.md,168,OSU2026b,TRUE,Available via Ecampus
-physio.courses.md,170,OSU2026c,TRUE,All microcredential courses follow the same term schedule as on-campus courses and are not self-paced.
-physio.courses.md,170,OSU2026c,TRUE,All microcredentials are delivered online and some microcredentials may be offered on campus.
-physio.courses.md,174,OSU2026c,TRUE,follow OSU&rsquo;s quarterly term calendar
-physio.courses.md,188,UCSD2026a,TRUE,UC San Diego Division of Extended Studies
-physio.courses.md,190,UCSD2026a,TRUE,BIOL-X403.40
-physio.courses.md,190,UCSD2026b,TRUE,"credit-bearing post-baccalaureate, professional-level courses"
-physio.courses.md,192,UCSD2026a,TRUE,"This course is offered in an online asynchronous format. There are no set meeting times, however, students follow a weekly schedule and there will be deadlines to meet in terms of course requirements. This course cannot be completed at an accelerated rate."
-physio.courses.md,194,UCSD2026a,TRUE,This course is entirely web-based and to be completed asynchronously between the published course start and end dates. Synchronous attendance is NOT required.
-physio.courses.md,198,UCSD2026a,TRUE,No information available at this time.
-physio.courses.md,206,UCLA2026b,TRUE,These courses are equivalent to undergraduate courses offered by the UCLA regular session. All XL courses are transferable for unit and subject credit toward the bachelors degree at all campuses of the University of California.
-physio.courses.md,206,UCLA2026b,TRUE,XL 1 to XL 199
-physio.courses.md,208,UCLA2026c,TRUE,Live Online
-physio.courses.md,208,UCLA2026c,TRUE,Remote Classroom
-physio.courses.md,208,UCLA2026c,TRUE,"Tuesday, Wednesday 7:00PM - 10:00PM PT"
-physio.courses.md,210,UCLA2026c,TRUE,As few as 11 weeks
-physio.courses.md,210,UCLA2026c,TRUE,"Tuesday, Wednesday 7:00PM - 10:00PM PT"
-physio.credit.md,9,Harvard2026d,TRUE,Bachelor&rsquo;s Degree Program
-physio.credit.md,9,Harvard2026d,TRUE,Biology Master&rsquo;s Degree Program
-physio.credit.md,11,Harvard2026f,TRUE,"Harvard Extension courses are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities."
-physio.credit.md,17,Harvard2026j,TRUE,Credits: 4
-physio.credit.md,19,Harvard2026j,TRUE,Bachelor&rsquo;s Degree Program
-physio.credit.md,19,Harvard2026j,TRUE,Biology Master&rsquo;s Degree Program
-physio.credit.md,21,Harvard2026f,TRUE,"are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities"
-physio.credit.md,31,JHU2026e,TRUE,"If you successfully complete graduate classes as a special student and later enroll in a master&rsquo;s degree program at EP, it is possible that these courses will apply to the degree."
-physio.credit.md,37,UF2026d,,Credit Hours: 1
-physio.credit.md,39,UF2026c,TRUE,All courses taken as a non-degree seeking student are credit-bearing.
-physio.credit.md,39,UF2026c,TRUE,"Your official transcript will list coursework, course number, course title and grade received."
-physio.credit.md,41,UF2026c,TRUE,These credits will transfer if the student is admitted to the respective graduate program and if a grade of &ldquo;B&rdquo; or higher is earned.
-physio.credit.md,45,UF2026h,,Credit Hours: 3
-physio.credit.md,47,UF2026c,TRUE,are credit-bearing
-physio.credit.md,53,UCSD2026a,TRUE,4.50 units
-physio.credit.md,53,UCSD2026a,TRUE,Credit transfer is determined by the receiving institution.
-physio.credit.md,55,UCSD2026b,TRUE,"may lead to the award of a formal certificate by UC San Diego Division of Extended Studies or be applied toward an academic degree or professional credential, subject to the approval of the receiving institution(s)"
-physio.credit.md,61,UCLA2026c,TRUE,5.0
-physio.credit.md,61,UCLA2026c,TRUE,Fulfills in part the UCLA General Education requirement for Life Sciences. Not open for credit to Physiological Science majors.
-physio.credit.md,61,UCLA2026c,TRUE,Transferable for UC credit.
-physio.credit.md,67,OSU2026a,TRUE,BI 254 &ndash; Principles of Human Anatomy and Physiology (5)
-physio.credit.md,67,OSU2026c,TRUE,BI 254 &ndash; Principles of Human Anatomy and Physiology (5)
-physio.credit.md,69,OSU2026c,TRUE,"Once you complete the microcredential in principles of human anatomy and physiology online, you can apply the 15 credits you earn directly toward Oregon State&rsquo;s online bachelor&rsquo;s degree in kinesiology."
-physio.credit.md,71,OSU2026d,TRUE,you can earn college credit without pursuing an OSU degree
-physio.enrollment.md,7,Harvard2026g,TRUE,There is no application required to enroll in classes at Harvard Extension School.
-physio.enrollment.md,13,Harvard2026i,TRUE,"You can take individual Harvard courses online from anywhere in the world, or on campus if you are in the U.S. on a visa that permits part-time study."
-physio.enrollment.md,15,Harvard2026d,TRUE,Fall Term 2026
-physio.enrollment.md,15,Harvard2026d,TRUE,W 6:30pm - 8:30pm (8/31 - 12/19)
-physio.enrollment.md,17,Harvard2026f,TRUE,2026&ndash;27 Tuition for 4-Credit Courses
-physio.enrollment.md,17,Harvard2026f,TRUE,"Graduate        $3,580 ($860 per credit)"
-physio.enrollment.md,17,Harvard2026f,TRUE,"Undergraduate   $2,260 ($540 per credit)"
-physio.enrollment.md,19,Harvard2026d,TRUE,BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx.
-physio.enrollment.md,23,Harvard2026j,TRUE,"Harvard Extension School Spring 2027 course registration open through January 19, 2027."
-physio.enrollment.md,23,Harvard2026j,TRUE,Spring Term 2027
-physio.enrollment.md,25,Harvard2026g,TRUE,"5. Register for Your Course: Nov. 5, 2026 &ndash; Jan. 19, 2027"
-physio.enrollment.md,25,Harvard2026g,TRUE,"If you register on or before January 7, 2027, you must pay your balance in full by January 7, 2027, the payment deadline."
-physio.enrollment.md,29,Harvard2026i,TRUE,from anywhere in the world
-physio.enrollment.md,31,Harvard2026j,TRUE,"For the 2026-27 school year, tuition per course is as follows:"
-physio.enrollment.md,33,Harvard2026j,TRUE,"BIOS E-1a and BIOS E-1b (offered previously), BIOS E-1ax and BIOS E-1bx, or introductory physiology."
-physio.enrollment.md,39,JHU2026e,TRUE,Special students are non-degree seeking students who take courses at Johns Hopkins Engineering for Professionals.
-physio.enrollment.md,41,JHU2026e,TRUE,"a bachelor&rsquo;s degree from a regionally accredited college or university (or a graduate degree in a technical discipline), or in the last year of undergraduate study;"
-physio.enrollment.md,41,JHU2026e,TRUE,an application form submitted online; and
-physio.enrollment.md,43,JHU2026f,TRUE,"Before registering for any engineering classes, each student must apply as a degree or certificate candidate or as a Special Student and must submit appropriate application materials for review."
-physio.enrollment.md,45,JHU2026e,TRUE,All international applicants must submit proof of their proficiency in English via the Test of English as a Foreign Language (TOEFL) or the International English Language Testing System (IELTS) before they can be offered admission.
-physio.enrollment.md,45,JHU2026e,TRUE,may pursue this program
-physio.enrollment.md,53,JHU2026b,TRUE,Prerequisite(s): ***Mechanical Engineering students only: Must complete core course first (EN.535.641 Mathematical Methods for Engineers).
-physio.enrollment.md,55,JHU2026c,TRUE,"Applicants (degree seeking and special student) must meet the general requirements for admission to graduate study, as outlined in the Admission Requirements section."
-physio.enrollment.md,61,UF2026c,TRUE,Students taking non-degree coursework in the Graduate Certificate in Medical Physiology program may take up to 4 credit hours in non-degree status.
-physio.enrollment.md,63,UF2026c,TRUE,A Bachelor of Arts (BA) or Bachelor of Science (BS) degree from one of the institutional accreditors (or international equivalent)
-physio.enrollment.md,63,UF2026c,TRUE,no application fee for non-degree seeking students.
-physio.enrollment.md,65,UF2026c,TRUE,All international applicants will be required to provide English Proficiency Test Scores and meet the minimum score requirements.
-physio.enrollment.md,67,UF2026e,TRUE,*You must submit this application again if you wish to take courses in subsequent semesters.
-physio.enrollment.md,67,UF2026e,TRUE,Step One: Application Intent Form
-physio.enrollment.md,67,UF2026e,TRUE,Step Three: Register for Courses
-physio.enrollment.md,67,UF2026e,TRUE,Step Two: Non-Degree Application
-physio.enrollment.md,69,UF2026f,TRUE,6 credits
-physio.enrollment.md,69,UF2026f,TRUE,Entirely online
-physio.enrollment.md,69,UF2026f,TRUE,Non-Degree Seeking Student in Medical Sciences
-physio.enrollment.md,69,UF2026f,TRUE,"Tuition: Up to $3,300 plus fees"
-physio.enrollment.md,71,UF2026a,TRUE,"Fall, Spring, and Summer"
-physio.enrollment.md,73,UF2026a,TRUE,A minimum undergraduate GPA = 2.0 is required for admission.
-physio.enrollment.md,73,UF2026a,TRUE,"This course requires a BA or BS and a strong science foundation with at least 5 full semester courses related to biology, chemistry and/or physics."
-physio.enrollment.md,77,UF2026c,TRUE,Graduate Certificate in Medical Anatomy and Physiology
-physio.enrollment.md,77,UF2026c,TRUE,Students taking non-degree coursework in the following programs may take up to 6 credit hours in non-degree status:
-physio.enrollment.md,83,UF2026f,TRUE,6 credits
-physio.enrollment.md,83,UF2026f,TRUE,Entirely online
-physio.enrollment.md,83,UF2026f,TRUE,Non-Degree Seeking Student in Medical Sciences
-physio.enrollment.md,83,UF2026f,TRUE,"Tuition: Up to $3,300 plus fees"
-physio.enrollment.md,85,UF2026g,TRUE,"Fall, Spring, and Summer"
-physio.enrollment.md,87,UF2026g,TRUE,Co-enrollment or prior passing grade in GMS 6440 is required for enrollment in this class.
-physio.enrollment.md,89,UF2026g,TRUE,A minimum undergraduate GPA = 2.0 is required for admission.
-physio.enrollment.md,89,UF2026g,TRUE,"This course requires a BA or BS and a strong science foundation with at least 5 full semester courses related to biology, chemistry and/or physics."
-physio.enrollment.md,95,UCSD2026a,TRUE,1/11/2027 - 3/27/2027 Online $895
-physio.enrollment.md,95,UCSD2026a,TRUE,2/1/2027 - 4/17/2027 Online $895
-physio.enrollment.md,95,UCSD2026a,TRUE,2/22/2027 - 5/8/2027 Online $895
-physio.enrollment.md,95,UCSD2026a,TRUE,3/1/2027 - 5/15/2027 Online $895
-physio.enrollment.md,95,UCSD2026a,TRUE,3/22/2027 - 6/5/2027 Online $895
-physio.enrollment.md,97,UCSD2026a,TRUE,01/18/2027
-physio.enrollment.md,97,UCSD2026a,TRUE,EL00007853
-physio.enrollment.md,99,UCSD2026a,TRUE,add to cart
-physio.enrollment.md,101,UCSD2026c,TRUE,"Flexible Enrollment: Enrollment is open to everyone on a first-come, first-served basis, meaning anyone can go to the website to enroll once a seat is open, but you are first to know!"
-physio.enrollment.md,103,UCSD2026c,TRUE,Many Extended Studies courses require an advanced level of English-language proficiency as demonstrated by one of the following:
-physio.enrollment.md,105,UCSD2026a,TRUE,You will have access to your online course on the published start date OR 1 business day after your enrollment is confirmed if you enroll on or after the published start date.
-physio.enrollment.md,107,UCSD2026a,TRUE,"Students interested in this course with a lab component, please enroll in BIOL40368 - Human Physiology with Lab"
-physio.enrollment.md,109,UCSD2026a,TRUE,Basic knowledge of chemistry and cell biology is required to be successful in this course.
-physio.enrollment.md,115,UCLA2026a,TRUE,"Many of the courses we offer are open enrollment, meaning no admission decision is necessary for you to enroll."
-physio.enrollment.md,117,UCLA2026a,TRUE,Browse Courses Open for Enrollment and click enroll on your selected course(s) to add them to your Shopping Cart.
-physio.enrollment.md,121,UCLA2026c,TRUE,"$1,320.00"
-physio.enrollment.md,121,UCLA2026c,TRUE,411028
-physio.enrollment.md,121,UCLA2026c,TRUE,January 5 - March 16
-physio.enrollment.md,121,UCLA2026c,TRUE,Winter 2027 Schedule
-physio.enrollment.md,123,UCLA2026c,TRUE,Enrollment limited to 21 students.
-physio.enrollment.md,123,UCLA2026c,TRUE,"Visitors not permitted. Enrollment deadline: January 10, 2027 11:59:59 PM PST. Internet access required."
-physio.enrollment.md,125,UCLA2026c,TRUE,Enrollment is typically reserved for adult students 18 years of age and older.
-physio.enrollment.md,125,UCLA2026c,TRUE,Enrollment/class participation contingent on signing a liability waiver form.
-physio.enrollment.md,127,UCLA2026c,TRUE,"Refunds only available from November 02, 2026 to January 17, 2027"
-physio.enrollment.md,135,OSU2026c,TRUE,"The three online courses in the human anatomy and physiology microcredential must be taken sequentially. BI 254 is only offered in fall term, BI 255 is only offered in winter term and BI 256 is only offered in spring term."
-physio.enrollment.md,137,OSU2026d,TRUE,Oregon State admits new students in each of our four quarterly terms.
-physio.enrollment.md,137,OSU2026d,TRUE,Your application is considered complete only when Oregon State has received your online application and payment of the application fee.
-physio.enrollment.md,139,OSU2026d,TRUE,Fall 2027         Sept. 8          Sept. 29
-physio.enrollment.md,139,OSU2026d,TRUE,Term              Final deadline   Classes start
-physio.enrollment.md,141,OSU2026a,TRUE,Individual BI 254 course data is not available at this time. Please check back later.
-physio.enrollment.md,145,OSU2026a,TRUE,This course may be subject to Enforced Prerequisites that restrict registration into the course.
-physio.syllabus.md,9,Harvard2026d,TRUE,"Using real-life clinical scenarios, students use their newfound basic science knowledge to assess and diagnose pathologies of the respiratory, cardiovascular, nervous, and musculoskeletal systems in the fall semester course."
-physio.syllabus.md,11,Harvard2026a,TRUE,"the respiratory, cardiovascular, digestive, nervous, endocrine, urinary, immune, and musculoskeletal systems"
-physio.syllabus.md,17,Harvard2026j,TRUE,"Initial lectures describe the nature of different hormones and how they exert their actions. Subsequent lectures explore how hormones regulate body functions including growth and reproduction, thyroid and metabolism, calcium and bones, nutrition, and salt/fluid balance."
-physio.syllabus.md,25,JHU2026b,TRUE,"A quantitative, model-oriented approach to physiology systems is stressed."
-physio.syllabus.md,25,JHU2026b,TRUE,"students will learn about basic cell structure and function membrane transport mechanisms, electrical properties of excitable tissue, muscular tissue (skeletal, smooth, and cardiac), the cardiovascular system, and the respiratory system."
-physio.syllabus.md,31,UF2026d,,"After successfully completing this course, students will be able to:"
-physio.syllabus.md,33,UF2026d,,"Understand the basics of human physiology, anatomy and common disease in each organ system."
-physio.syllabus.md,34,UF2026d,,Understand the normal functions of ion channels and transporters at a level required for an understanding of
-physio.syllabus.md,34,UF2026d,,clinical medicine.
-physio.syllabus.md,35,UF2026d,,Understand membrane potentials.
-physio.syllabus.md,36,UF2026d,,Understand the physiology of body fluids and their control mechanisms.
-physio.syllabus.md,37,UF2026d,,Understand the autonomic nervous system.
-physio.syllabus.md,38,UF2026d,,Understand how physiological processes can be manipulated genetically.
-physio.syllabus.md,39,UF2026d,,Demonstrate the ability to apply physiological principles of clinical and basic science relevancy by multiple choice
-physio.syllabus.md,39,UF2026d,,"examinations, workshops, and quiz exercises."
-physio.syllabus.md,43,UF2026h,,"Table outlining course schedule; includes weekly topics, assignments, and due dates."
-physio.syllabus.md,65,UCSD2026a,TRUE,"Topics include the following systems: nervous, endocrine, muscular, cardiovascular, immune, respiratory, urinary, digestive and reproductive."
-physio.syllabus.md,67,UCSD2026a,TRUE,What you'll learn
-physio.syllabus.md,69,UCSD2026a,TRUE,Describe the functional roles of the organs that constitute each of the body systems
-physio.syllabus.md,70,UCSD2026a,TRUE,"Identify the structural-functional relationships of various cells, organs and systems within the human body"
-physio.syllabus.md,71,UCSD2026a,TRUE,Explain the foundational concepts that guide the functioning and regulation of the major organ systems
-physio.syllabus.md,72,UCSD2026a,TRUE,Discuss the relationships between the different body systems
-physio.syllabus.md,73,UCSD2026a,TRUE,Describe common pathologies that affect different organ systems
-physio.syllabus.md,74,UCSD2026a,TRUE,Synthesize and integrate knowledge to explain the molecular basis of diseases
-physio.syllabus.md,82,UCLA2026c,TRUE,This course provides students with an understanding of the human body and its organization--from molecular to cellular to tissues and organs--and how component parts function in an integrated manner to permit life as we know it.
-physio.syllabus.md,84,UCLA2026c,TRUE,Develop a consciousness of learned material for abductive reasoning of physiology
-physio.syllabus.md,84,UCLA2026c,TRUE,Organize physiological concepts into a logical spectrum
-physio.syllabus.md,84,UCLA2026c,TRUE,What you can learn.
-physio.syllabus.md,92,OSU2026b,TRUE,"First of a three-term series. Explores the fundamental concepts of biology as they apply to human anatomy and physiology and examines the structures, functions, and regulatory mechanisms involved in the skeletal, muscular and integumentary systems."
-physio.syllabus.md,94,OSU2026b,TRUE,"Second of a three-term series. Explores the structures, functions and regulatory mechanisms involved in the nervous, endocrine and reproductive systems."
-physio.syllabus.md,94,OSU2026b,TRUE,"Third of a three-term series. Explores the structures, functions, and regulatory mechanisms involved in the cardiovascular, respiratory, urinary and digestive systems."
-physio.syllabus.md,96,OSU2026e,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
-routes.degrees.md,7,Brandeis2026d,,"A four-year bachelor's degree from a regionally accredited U.S. institution, or equivalent, is required."
-routes.degrees.md,8,Brandeis2026c,,the division offers all programs completely online
-routes.degrees.md,9,Brandeis2026b,,you must complete undergraduate-level coursework in:
-routes.degrees.md,10,Brandeis2026b,,Credits earned through the following certificates count toward the MS in Bioinformatics online program
-routes.degrees.md,16,CWRU2026a,TRUE,The BME department offers the Master of Science in Biomedical Engineering entirely online.
-routes.degrees.md,17,CWRU2026c,TRUE,"cumulative GPA of 3.0 or higher, or a class rank in the top third of your graduating class"
-routes.degrees.md,18,CWRU2026b,TRUE,"four semesters of math (including differential equations), two semesters of physics (including electromagnetics), two semesters of chemistry and one programming course"
-routes.degrees.md,19,CWRU2026c,TRUE,"The Department of Biomedical Engineering sets higher minimums: 100 on the TOEFL, 7.0 on the IELTS and 68 on the PTE Academic."
-routes.degrees.md,20,CWRU2026c,TRUE,"Because the online engineering master's programs are delivered entirely online, they don't qualify for an I-20 visa."
-routes.degrees.md,26,Columbia2026a,TRUE,"The M.S. is a coursework-based master's, which requires 30 credits of online coursework."
-routes.degrees.md,32,Edinburgh2026f,TRUE,An online degree from the University of Edinburgh is academically equivalent to an on-campus postgraduate degree and involves the same level of work overall.
-routes.degrees.md,38,Harvard2026r,TRUE,"You complete 2 or 3 admission courses, all of which are offered online and count toward your degree."
-routes.degrees.md,39,Harvard2026r,TRUE,"Each program includes a required on-campus component, which varies by degree program and ranges from two weekends to three weeks."
-routes.degrees.md,40,Harvard2026s,TRUE,the ability to travel to the U.S. is a requirement for undergraduate and graduate degree program admission.
-routes.degrees.md,46,JHU2026a,TRUE,Applied Biomedical Engineering
-routes.degrees.md,46,JHU2026a,TRUE,The following programs can be completed fully online:
-routes.degrees.md,47,JHU2026c,TRUE,calculus-based physics
-routes.degrees.md,47,JHU2026c,TRUE,chemistry
-routes.degrees.md,47,JHU2026c,TRUE,"mathematics, through ordinary differential equations"
-routes.degrees.md,47,JHU2026c,TRUE,"one semester/term of a programming language (e.g., Python, Java, MatLab)"
-routes.degrees.md,48,JHU2026c,TRUE,EN.580.xxx courses are offered during the day through the full-time Department of Biomedical Engineering at the Homewood Campus or at the School of Medicine
-routes.degrees.md,49,JHU2026c,TRUE,Ten courses must be completed within five years
-routes.degrees.md,53,JHU2026i,TRUE,Must be completed onsite or blended format
-routes.degrees.md,59,UMD2026d,TRUE,"A bachelor's degree, GPA of 3.0 or better, in a STEM field from an accredited institution."
-routes.degrees.md,60,UMD2026e,TRUE,"No GRE is required for admission, and no thesis or research is required to complete your degree."
-routes.degrees.md,61,UMD2026a,TRUE,This program is currently offered 100% online.
-routes.degrees.md,67,Northeastern2026c,TRUE,Our online format allows students to participate in the program anywhere in the world
-routes.degrees.md,68,Northeastern2026c,TRUE,You'll graduate with the same degree as your in-person peers.
-routes.degrees.md,69,Northeastern2026b,TRUE,32 total semester hours required
-routes.degrees.md,75,NYU2026b,TRUE,"Earn the same credentials as in-person formats, but with the flexibility of online learning."
-routes.degrees.md,76,NYU2026a,TRUE,The program requires the completion of 30 credits
-routes.degrees.md,82,OU2026c,,A degree is worth 360 credits.
-routes.degrees.md,88,Purdue2026b,TRUE,This degree requires 30 credit hours of graduate-level coursework.
-routes.degrees.md,89,Purdue2026c,TRUE,"No, all courses are not available every term."
-routes.degrees.md,90,Purdue2026c,TRUE,Exams may require a proctor (virtual or in-person depending on the faculty).
-routes.degrees.md,96,Stanford2026f,TRUE,Currently all of the curriculum content is available for fully-remote access.
-routes.degrees.md,97,Stanford2026d,TRUE,45 units are required for the MS.
-routes.degrees.md,103,UIUC2026c,TRUE,"For the online M.Eng. program, all of the classes can be completed remotely without any on-campus component."
-routes.degrees.md,104,UIUC2026b,TRUE,Degrees and transcripts never distinguish between local and online degree delivery as it is the same program.
-routes.degrees.md,110,UOC2026a,TRUE,Matrícula flexible: no se requiere matricularse de un número mínimo de créditos.
-routes.degrees.md,114,UOC2026b,TRUE,A tu ritmo. Matrícula semestral sin mínimo de asignaturas
-routes.degrees.md,120,SouthernCalifornia2026b,TRUE,This program is also available online to professional engineers through DEN@Viterbi.
-routes.degrees.md,121,SouthernCalifornia2026a,TRUE,All applicants interested in pursuing their graduate degree online must be approved by DEN@Viterbi to pursue their program from outside of the United States.
-routes.degrees.md,122,SouthernCalifornia2026c,TRUE,"Students can view the courses live, or later at their convenience. Lectures are archived for the entire semester."
-routes.degrees.md,123,SouthernCalifornia2026a,TRUE,"DEN@Viterbi requires that all examinations are proctored by your employer (learning managers, etc.), or through USC-approved proctoring centers."
-routes.degrees.md,129,UTArlington2026b,TRUE,The Master of Science in Biology Non-Thesis option is 100% online and asynchronous.
-routes.degrees.md,135,UTAustin2026m,TRUE,Our programs do not offer visa status.
-routes.degrees.md,141,UW2026a,TRUE,"International students may be admitted to the program, but are still not eligible for F-1 visas for travel to and residence in the United States."
-routes.degrees.md,142,UW2026a,TRUE,Core courses have one live lecture (synchronous) for two hours from 5:30-7:30pm PST and one pre-recorded lecture (asynchronous) each week.
-routes.graduate.md,7,Brandeis2026a,,"At Brandeis Online, you can take a course without officially enrolling in a degree program."
-routes.graduate.md,8,Brandeis2026c,,"entry points at the beginning of each of the five standard 8-week sessions (August, October, January, March, and June)"
-routes.graduate.md,14,Columbia2026a,TRUE,"Any of the CVN courses listed on the CVN website may be taken as a nondegree course, provided that the student has met the prerequisites for that course."
-routes.graduate.md,15,Columbia2026a,TRUE,"Students who have earned an undergraduate degree in engineering, mathematics, or a related field may earn up to six credits."
-routes.graduate.md,16,Columbia2026a,TRUE,"The application requires a minimum cumulative undergraduate GPA of 3.0, a resume/CV, a 250-word personal/professional statement, and unofficial transcripts from every university attended."
-routes.graduate.md,17,Columbia2026a,TRUE,Up to six credits earned as a nondegree student may be applied toward the M.S. course requirements.
-routes.graduate.md,23,Edinburgh2026d,TRUE,"These courses are always delivered online, so you can choose to study from anywhere in the world"
-routes.graduate.md,24,Edinburgh2026d,TRUE,You can take a maximum of 50 credits worth of courses over two years.
-routes.graduate.md,25,Edinburgh2026d,TRUE,"You will build up academic credit as you study, which you can put towards a higher award in the future."
-routes.graduate.md,31,UF2026c,TRUE,may take up to 6 credit hours in non-degree status
-routes.graduate.md,35,UF2026k,TRUE,Any UF EDGE online course can also be taken as an individual class without being part of a degree or certificate program.
-routes.graduate.md,36,UF2026k,TRUE,You can complete up to three qualifying courses as a non-degree seeking student and have them later transferred (pending departmental approval) to count towards your master's degree
-routes.graduate.md,42,Harvard2026b,TRUE,All graduate certificates may be completed entirely through online education.
-routes.graduate.md,43,Harvard2026q,TRUE,Complete the four certificate courses for graduate credit.
-routes.graduate.md,49,JHU2026e,TRUE,"they may take courses under the Special Student (i.e., non-degree-seeking) designation if they have met program and course prerequisites"
-routes.graduate.md,50,JHU2026e,TRUE,"a bachelor's degree from a regionally accredited college or university (or a graduate degree in a technical discipline), or in the last year of undergraduate study"
-routes.graduate.md,51,JHU2026e,TRUE,Admitted students typically have earned a grade point average of at least 3.0 on a 4.0 scale (B or above) in the latter half of their undergraduate studies
-routes.graduate.md,52,JHU2026a,TRUE,"Delivered asynchronously, our online courses also include live synchronous time with the course instructor(s) and fellow students"
-routes.graduate.md,53,JHU2026f,TRUE,courses numbered xxx.1xx through xxx.5xx are undergraduate level and will not confer graduate credit
-routes.graduate.md,54,JHU2026e,TRUE,"If you successfully complete graduate classes as a special student and later enroll in a master's degree program at EP, it is possible that these courses will apply to the degree"
-routes.graduate.md,58,JHU2026s,TRUE,"A non-degree-seeking or special student is one who would be eligible for admission as a degree or certificate candidate to the chosen program, but who is not interested in pursuing the credential"
-routes.graduate.md,59,JHU2026s,TRUE,Permitted to take up to four courses
-routes.graduate.md,60,JHU2026s,TRUE,Required to reapply to become degree-seeking (acceptance not guaranteed)
-routes.graduate.md,61,JHU2026t,TRUE,sections 80 to 89 and 800 to 899 are offered online
-routes.graduate.md,65,JHU2026v,TRUE,Most international students are advised to consider certificate programs that can be completed online from their country of residence
-routes.graduate.md,66,JHU2026w,TRUE,Non-degree students are not eligible to register interdivisionally
-routes.graduate.md,67,JHU2026v,TRUE,up to 16 term credits taken as a non-degree student may later be applied to a Bloomberg School degree program
-routes.graduate.md,73,Northeastern2026f,TRUE,Have received a bachelor's degree or equivalent from an accredited college or university
-routes.graduate.md,74,Northeastern2026d,TRUE,"Special students are nondegree students taking courses, not to exceed 12 semester hours, while not admitted to a specific program."
-routes.graduate.md,80,NYU2026c,TRUE,"individuals from other universities wishing to transfer credit back to their university, but who do not want to earn a degree."
-routes.graduate.md,81,NYU2026e,,Applicants who are not enrolled in a graduate program elsewhere are required to submit a transcript which indicates completion of a bachelor's degree with a minimum GPA of 3.0.
-routes.graduate.md,82,NYU2026c,TRUE,"Visiting students are granted a nine credit-hour maximum total (generally three courses), and may take up to six credit hours maximum per semester."
-routes.graduate.md,83,NYU2026e,,"Students wishing to continue studies after 9 credits must submit a formal application for admission, and admission is never guaranteed."
-routes.graduate.md,89,Purdue2026a,TRUE,"If you wish to take a graduate-level engineering course without being formally admitted to an advanced degree program, you may do so under non-degree admission status."
-routes.graduate.md,90,Purdue2026a,TRUE,You must hold a bachelor's degree and have the necessary background for any courses you wish to take.
-routes.graduate.md,91,Purdue2026a,TRUE,Students are permitted to take up to 12 credits in the non-degree status.
-routes.graduate.md,92,Purdue2026a,TRUE,Students in non-degree status will receive official Purdue academic credit for courses as an online graduate student in the College of Engineering.
-routes.graduate.md,98,Stanford2026g,TRUE,"applicants must hold a U.S. bachelor's degree (or international equivalent), earn an undergraduate GPA of 3.0 or better, and demonstrate sufficient academic preparation for the desired course(s)."
-routes.graduate.md,99,Stanford2026c,TRUE,Qualified individuals may pursue graduate and professional certificates or take individual graduate and professional courses through the Stanford Engineering Center for Global and Online Education.
-routes.graduate.md,100,Stanford2026g,TRUE,The Non-Degree Option (NDO) makes it possible for qualified working professionals to enroll in Stanford graduate-level classes on a course-by-course basis.
-routes.graduate.md,101,Stanford2026h,TRUE,Only select courses are offered through Stanford Online and there are limitations as to which quarter it is offered.
-routes.graduate.md,102,Stanford2026g,TRUE,students enrolled in courses through NDO are expected to complete courses entirely online.
-routes.graduate.md,103,Stanford2026g,TRUE,students must maintain a B or better and an average GPA of 3.0.
-routes.graduate.md,104,Stanford2026c,TRUE,Non-matriculated students receive academic credit for courses satisfactorily completed and may obtain an official transcript.
-routes.graduate.md,105,Stanford2026c,TRUE,should not anticipate special priority because of work completed as a non-matriculated student.
-routes.graduate.md,106,Stanford2026g,TRUE,"Up to 18 units of coursework taken through NDO may be applied toward the master's degree requirements at Stanford, if the student later applies and is admitted to the Honors Cooperative Program or full-time MS program."
-routes.graduate.md,110,Stanford2026f,TRUE,A bachelor's degree with a 3.0 (B) grade point average or better.
-routes.graduate.md,111,Stanford2026f,TRUE,All of the coursework is on-line; no time at Stanford is required.
-routes.graduate.md,112,Stanford2026f,TRUE,Up to 18 units of academic credit from relevant Certificate programs may apply upon acceptance into the degree program.
-routes.graduate.md,118,UTAustin2026n,TRUE,Prospective students interested in a single course option are required to have earned a degree related to their program of interest and hold a 3.0 GPA to be eligible for enrollment.
-routes.graduate.md,119,UTAustin2026n,TRUE,Non-degree students enroll in the same courses as graduate program students without having to pay an additional fee or commit to a full degree or certificate program.
-routes.graduate.md,120,UTAustin2026n,TRUE,"Up to 6 credit hours earned as a non-degree student can be applied to the master's degree program, so long as a student is accepted and in good academic standing."
-routes.graduate.md,126,UTHealth2026c,,International applicants are still eligible to apply for SBMI programs and can be enrolled at a distance.
-routes.graduate.md,127,UTHealth2026a,,can complete a maximum of 9 semester credit hours and must maintain a 3.0/4.0 grade point average.
-routes.graduate.md,128,UTHealth2026d,,"graded exams and quizzes will require the use of Proctorio, an online proctoring software."
-routes.graduate.md,129,UTHealth2026a,,The coursework completed as a Non-Degree Seeking Student is at the graduate level. A transcript showing graduate credits may be obtained from the Registrar's Office.
-routes.graduate.md,130,UTHealth2026a,,A non‐degree student is not eligible to receive a certificate or degree.
-routes.graduate.md,136,UW2026f,TRUE,Hold a baccalaureate degree from a regionally accredited college or university in the U.S. or its equivalent from a foreign institution.
-routes.graduate.md,137,UW2026f,TRUE,International students seeking admission to a GNM program will not be eligible to receive an F-1 visa I-20 or the J-1 DS-2019 from the University of Washington.
-routes.graduate.md,138,UW2026b,TRUE,International candidates are not eligible to apply for Graduate Non-Matriculated (GNM) status.
-routes.graduate.md,139,UW2026e,TRUE,"Because this offering is 100% online, no visa is required and international students are welcome to apply."
-routes.graduate.md,140,UW2026d,TRUE,"To use these credits, you must obtain graduate nonmatriculated status before you register for the first course of the certificate program."
-routes.graduate.md,141,UW2026e,TRUE,Students must receive a grade of at least 2.7 in each course and an overall GPA of 3.0 in the program.
-routes.open.md,7,ASU2026a,TRUE,A nondegree student takes individual courses without pursuing a full degree program at ASU. Nondegree students can study at the undergraduate or graduate level.
-routes.open.md,11,ASU2026b,TRUE,You only pay the $400 course cost if you pass
-routes.open.md,17,Berkeley2026d,TRUE,"UC Berkeley Extension courses are open to the general public, unless otherwise indicated."
-routes.open.md,18,Berkeley2026b,TRUE,Take online programs and courses from anywhere in the world! Receive a Berkeley-quality education from the comfort of your home—no visa or application required.
-routes.open.md,19,Berkeley2026c,TRUE,X Prefix: A credit course that originates at UC Berkeley Extension.
-routes.open.md,23,Berkeley2026c,TRUE,"equivalent to the UC Berkeley campus course with the same content, title, number and credit value"
-routes.open.md,29,Columbia2026c,TRUE,The OPEN Program is a remote online non-degree program. Students in the OPEN program can only enroll in Columbia Nursing OPEN courses.
-routes.open.md,35,UF2026j,TRUE,Eligible students are those enrolled in a Distance Learning Degree Program at the University of Florida and those students with Nondegree Enrollment Status.
-routes.open.md,39,UF2026l,TRUE,These courses can be taken for undergraduate or graduate credit and require a non-degree application.
-routes.open.md,45,Harvard2026g,TRUE,There is no application required to enroll in classes at Harvard Extension School.
-routes.open.md,46,Harvard2026g,TRUE,"Courses are offered at one or more credit levels: undergraduate, graduate, or noncredit, as noted in course descriptions."
-routes.open.md,47,Harvard2026h,TRUE,students must be at least 15 years of age at the time of registration and must ordinarily possess a high school diploma or equivalent.
-routes.open.md,48,Harvard2026h,TRUE,students must be at least 18 years of age at the time of registration and must ordinarily possess an undergraduate degree from an accredited U.S. institution or the international equivalent.
-routes.open.md,49,Harvard2026p,TRUE,"If your native language is not English, you must first provide proof of English proficiency before enrolling in any Extension School course"
-routes.open.md,50,Harvard2026i,TRUE,"You can take individual Harvard courses online from anywhere in the world, or on campus if you are in the U.S. on a visa that permits part-time study."
-routes.open.md,51,Harvard2026i,TRUE,"Live online courses require you to participate at the scheduled ET meeting times, which, depending on your location, may fall in the early morning, late evening, or overnight."
-routes.open.md,52,Harvard2026h,TRUE,One credit is equivalent to one semester hour. Full-time enrollment is 16 credits per term
-routes.open.md,53,Harvard2026e,TRUE,"A final exam, paper, or project is required in all courses."
-routes.open.md,54,Harvard2026e,TRUE,students participating online must work with the Distance Exams team to arrange for a Qualified Proctor in their local area to sit the exam.
-routes.open.md,55,Harvard2026b,TRUE,you may request an official transcript.
-routes.open.md,56,Harvard2026f,TRUE,"Harvard Extension courses are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities."
-routes.open.md,57,Harvard2026c,TRUE,Courses taken for undergraduate credit cannot be applied toward an Extension graduate degree.
-routes.open.md,58,Harvard2026v,TRUE,Note that SEAS does not allow coursework taken at the Extension School to count toward our graduate degrees.
-routes.open.md,62,Harvard2026u,TRUE,Courses that count for Harvard College degree credit have been reviewed and approved by the corresponding department or concentration in FAS or SEAS
-routes.open.md,68,JHU2026m,TRUE,All students who enroll in these courses are enrolled as non-degree seeking students with the School of Nursing
-routes.open.md,69,JHU2026m,TRUE,"Virtual labs are accepted at Hopkins Nursing, but not everywhere"
-routes.open.md,73,JHU2026e,TRUE,must be a currently enrolled full-time or part-time undergraduate or graduate student at a non-JHU institution
-routes.open.md,79,OU2026a,,There are no formal entry requirements to study this module.
-routes.open.md,80,OU2026b,,You can study this module on its own or use the credits you gain towards an Open University qualification.
-routes.open.md,81,OU2026b,,Laboratory schools are not part of this module
-routes.open.md,87,OSU2026g,TRUE,You may apply for nondegree enrollment to take classes without pursuing a degree at Oregon State.
-routes.open.md,88,OSU2026d,TRUE,you can earn college credit without pursuing an OSU degree
-routes.open.md,89,OSU2026h,TRUE,"the required organic chemistry lab, CH 337, is only available in person at the Corvallis or Bend campus"
-routes.open.md,95,Penn2026a,TRUE,"Whether you already have an associate degree, a bachelor's degree, or a high school diploma or GED, Penn LPS Online certificates and courses are available to you."
-routes.open.md,96,Penn2026c,TRUE,You have the option to apply to take individual science foundation courses without committing to the entire online certificate
-routes.open.md,97,Penn2026d,TRUE,those who have had no prior exposure to college-level science
-routes.open.md,98,Penn2026b,TRUE,usually converted to a four-semester-hour course
-routes.open.md,104,Queens2026b,,consider applying for admission to take individual courses from the program as an online student.
-routes.open.md,105,Queens2026b,,You can apply as a non-degree interest student and take up to two courses per term.
-routes.open.md,106,Queens2026d,,The exam will be completed remotely on your computer using OnQ along with a proctoring platform.
-routes.open.md,107,Queens2026c,,a cumulative average of 3.0 (B)
-routes.open.md,113,UCSD2026c,TRUE,"Enrollment is open to everyone on a first-come, first-served basis"
-routes.open.md,114,UCSD2026o,,"Extended Studies courses and programs are open to all persons, regardless of citizenship or immigration status. The tuition is the same for all students."
-routes.open.md,115,UCSD2026o,,UC San Diego Extended Studies is not a degree granting institution
-routes.open.md,121,UCLA2026a,TRUE,"Many of the courses we offer are open enrollment, meaning no admission decision is necessary for you to enroll."
-routes.open.md,122,UCLA2026d,TRUE,No F-1 visa is required.
-routes.open.md,123,UCLA2026d,TRUE,Submit the Online International Programs application and pay the $500 program fee.
-routes.open.md,124,UCLA2026b,TRUE,equivalent to undergraduate courses offered by the UCLA regular session
-routes.open.md,128,UCLA2026b,TRUE,post-baccalaureate credit-bearing courses
-routes.open.md,134,UIUC2026a,TRUE,You do not need to be admitted to a degree or certificate program in order to enroll in an online course.
-routes.open.md,135,UIUC2026a,TRUE,"Students with or without a bachelor's degree may register for online courses as non-degree students, subject to university policies and requirements."
-routes.open.md,136,UIUC2026a,TRUE,Students are also responsible for determining if they have the required course prerequisites prior to registering.
-routes.open.md,137,UIUC2026a,TRUE,"In some cases, departments may request additional information before approving a registration."
-routes.open.md,138,UIUC2026a,TRUE,"Up to 12 hours of University of Illinois credit, taken prior to being admitted, will transfer into a degree program with departmental approval."
-routes.open.md,142,UIUC2026d,TRUE,"you are considered a non-degree student, and may register in off-campus, site-based and online course sections as a non-degree student."
-routes.open.md,143,UIUC2026d,TRUE,Non-degree students are not permitted to register in more than three off-campus site-based or online courses at any one time.
-routes.open.md,144,UIUC2026d,TRUE,Cohort-based courses are closed to non-degree students except by approval from the department offering the course section(s).
-routes.open.md,145,UIUC2026e,TRUE,"Examinations can be administered on campus in Urbana-Champaign, at the U of I Chicago campus, or off-campus in your local area."
-routes.open.md,146,UIUC2026d,TRUE,Credit earned on non-degree status is not applicable to a degree except after admission and by successful petition for application of such credit to the degree.
-routes.open.md,152,UOC2026c,TRUE,Cursa libremente asignaturas de grados y másteres universitarios de la UOC.
-routes.open.md,153,UOC2026c,TRUE,sin requisitos de acceso ni ningún compromiso de continuidad
-routes.open.md,159,UTAustin2026g,TRUE,UT Austin admission is not required to register and earn credit.
-routes.open.md,160,UTAustin2026j,TRUE,"These courses are flexible, open-enrollment versions of courses available at The University of Texas at Austin."
-routes.open.md,161,UTAustin2026i,TRUE,"Students in self-paced courses are required to use Honorlock, an online proctoring system, to take exams."
-routes.open.md,162,UTAustin2026g,TRUE,Credit is transferable and courses appear on an official university transcript.
-routes.open.md,163,UTAustin2026k,TRUE,Semester courses record as Extension credit. Self-paced online courses record as Correspondence credit.
-routes.open.md,164,UTAustin2026g,TRUE,"UEX does not grant degrees, but courses can count towards degree programs."
-sysbio.syllabus.md,5,Stanford2026e,FALSE,This is a graduate level introduction to bioinformatics and computational biology. This is a programming class in Python with substantial programming required.
+algorithms.bibliography.OSU.md,3,OSU2026v,FALSE,See Canvas And/Or Instructor For Course Materials - No Cost
+algorithms.bibliography.OSU.md,7,OSU2026x,FALSE,"Algorithms - N/A @ Bookstore - Print Book Only Avail For Purchase Via Amazon by Erickson. Independently Published, 2019. (ISBN: 9781792644832)."
+algorithms.bibliography.OSU.md,8,OSU2026x,FALSE,"Intro To Algorithms by Cormen. Mit Press, 4th Edition, 2022. (ISBN: 9780262046305)."
+algorithms.bibliography.OSU.md,9,OSU2026x,FALSE,ERICKSON FREE EBOOK LINK: https://jeffe.cs.illinois.edu/teaching/algorithms/
+algorithms.syllabus.OSU.md,3,OSU2026m,TRUE,"Abstract data types, dynamic arrays, linked lists, trees and graphs, binary search trees, hash tables, storage management, complexity analysis of data structures."
+algorithms.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: (CS 162 with C or better or CS 162H with C or better or CS 165 with C or better) and (CS 225 [C] or MTH 231 [C] or MTH 231H [C])
+algorithms.syllabus.OSU.md,5,OSU2026m,TRUE,Enforced Prereqs: (CS 162 [C] or CS 162H [C] or CS 165 [C] ) and (CS 225 [C] or MTH 231 [C] or MTH 231H [C] )
+algorithms.syllabus.OSU.md,6,OSU2026m,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+algorithms.syllabus.OSU.md,7,OSU2026m,TRUE,Online proctored exams are required.
+algorithms.syllabus.OSU.md,8,OSU2026m,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+algorithms.syllabus.OSU.md,12,OSU2026o,TRUE,"Recurrence relations, combinatorics, recursive algorithms, proofs of correctness."
+algorithms.syllabus.OSU.md,13,OSU2026j,TRUE,Prerequisite: CS 261 with C or better or CS 261H with C or better and (CS 225 [C] or MTH 231 [C] or MTH 231H [C])
+algorithms.syllabus.OSU.md,14,OSU2026o,TRUE,Enforced Prereqs: CS 261 [C] or CS 261H [C] and (CS 225 [C] or MTH 231 [C] or MTH 231H [C] )
+algorithms.syllabus.OSU.md,15,OSU2026o,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+algorithms.syllabus.OSU.md,16,OSU2026o,TRUE,Online proctored exams are required.
+algorithms.syllabus.OSU.md,17,OSU2026o,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+anatomy.syllabus.Harvard.md,3,Harvard2026d,TRUE,"This course is an immersive introduction to human anatomy and physiology from a clinical perspective. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to assess and diagnose pathologies of the respiratory, cardiovascular, nervous, and musculoskeletal systems in the fall semester course."
+anatomy.syllabus.Harvard.md,4,Harvard2026d,TRUE,BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx.
+anatomy.syllabus.Harvard.md,5,Harvard2026d,TRUE,W 6:30pm - 8:30pm (8/31 - 12/19)
+anatomy.syllabus.Harvard.md,6,Harvard2026d,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+anatomy.syllabus.Harvard.md,7,Harvard2026d,TRUE,"Optional sections Thursdays, 7-9 pm."
+anatomy.syllabus.Harvard.md,8,Harvard2026ar,,Class meetings take place over Zoom.
+anatomy.syllabus.Harvard.md,9,Harvard2026ar,,Each body system has a laboratory packet of clinical questions and anatomy review problems which may be completed asynchronously and collaboratively.
+anatomy.syllabus.Harvard.md,10,Harvard2026ar,,Clinical Anatomy and Physiology aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient.
+anatomy.syllabus.Harvard.md,11,Harvard2026ar,,"Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization."
+anatomy.syllabus.Harvard.md,12,Harvard2026ar,,Subject quizzes make up the remainder of the grade and are administered after each subject lectures are completed. The highest score of two attempts is recorded.
+anatomy.syllabus.Harvard.md,13,Harvard2026ar,,0% Skills Check (will contribute to attendance grade)
+anatomy.syllabus.Harvard.md,14,Harvard2026ar,,10% Class Participation/Attendance
+anatomy.syllabus.Harvard.md,15,Harvard2026ar,,25% Subject Quizzes
+anatomy.syllabus.Harvard.md,16,Harvard2026ar,,15% Lab Assignments
+anatomy.syllabus.Harvard.md,17,Harvard2026ar,,"15% Exam I (tissues, terminology, bones, and muscle)"
+anatomy.syllabus.Harvard.md,18,Harvard2026ar,,15% Exam II (nervous and respiratory systems)
+anatomy.syllabus.Harvard.md,19,Harvard2026ar,,"20%* Final Exam (cumulative, including cardiovascular system)"
+anatomy.syllabus.Harvard.md,20,Harvard2026ar,,"Graduate students will complete an additional clinical case presentation which is worth 10% of their grade, and their final exam score is also worth 10%."
+anatomy.syllabus.Harvard.md,21,Harvard2026ar,,Full syllabus displayed to registered students only (HarvardKey login required)
+anatomy.syllabus.Harvard.md,22,Harvard2026ar,,"Quiz 1: Cells, Tissues, and Membranes"
+anatomy.syllabus.Harvard.md,23,Harvard2026ar,,"Quiz 2: Terminology, Tests, and Bones"
+anatomy.syllabus.Harvard.md,24,Harvard2026ar,,Quiz 3: Muscle
+anatomy.syllabus.Harvard.md,25,Harvard2026ar,,Quiz 4: Central Nervous System
+anatomy.syllabus.Harvard.md,26,Harvard2026ar,,Quiz 5: Peripheral Nervous System
+anatomy.syllabus.Harvard.md,27,Harvard2026ar,,Quiz 6: Respiratory System
+anatomy.syllabus.Harvard.md,28,Harvard2026ar,,Quiz 7: Blood and Clotting
+anatomy.syllabus.Harvard.md,29,Harvard2026ar,,Quiz 8: Heart and Vessels
+anatomy.syllabus.Harvard.md,30,Harvard2026ar,,Lab 1: Epithelia
+anatomy.syllabus.Harvard.md,31,Harvard2026ar,,Lab 2: Anatomic Terminology
+anatomy.syllabus.Harvard.md,32,Harvard2026ar,,Lab 3: Musculoskeletal System
+anatomy.syllabus.Harvard.md,33,Harvard2026ar,,Lab 4: Nervous System
+anatomy.syllabus.Harvard.md,34,Harvard2026ar,,Lab 5: Respiratory System
+anatomy.syllabus.Harvard.md,35,Harvard2026ar,,Lab 6: Cardiovascular System
+anatomy.syllabus.Harvard.md,39,Harvard2026af,TRUE,"This course is a continuation of BIOS E-65c. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to understand the immune, digestive, renal, endocrine, and reproductive systems. Knowledge of the respiratory, cardiovascular, nervous, and musculoskeletal systems is assumed."
+anatomy.syllabus.Harvard.md,40,Harvard2026af,TRUE,"BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx, BIOS E-65c, algebra, and introductory geometry."
+anatomy.syllabus.Harvard.md,41,Harvard2026af,TRUE,W 6:30pm - 8:30pm (1/25 - 5/15)
+anatomy.syllabus.Harvard.md,42,Harvard2026af,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+anatomy.syllabus.Harvard.md,43,Harvard2026af,TRUE,Optional sections to be arranged.
+anatomy.syllabus.Harvard.md,44,Harvard2026as,,Class meetings take place over Zoom.
+anatomy.syllabus.Harvard.md,45,Harvard2026as,,Each body system includes a lab: a packet of clinical questions and anatomy review problems may be completed asynchronously and collaboratively.
+anatomy.syllabus.Harvard.md,46,Harvard2026as,,"This semester, we will cover immunology, the digestive system, renal anatomy and physiology, the reproductive system, and finish with endocrinology."
+anatomy.syllabus.Harvard.md,47,Harvard2026as,,aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient.
+anatomy.syllabus.Harvard.md,48,Harvard2026as,,"Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization."
+anatomy.syllabus.Harvard.md,49,Harvard2026as,,Subject quizzes make up the remainder of the grade and are administered after each module is completed.
+anatomy.syllabus.Harvard.md,50,Harvard2026as,,10% Class Participation (attendance surveys)
+anatomy.syllabus.Harvard.md,51,Harvard2026as,,25% Lab Assignments
+anatomy.syllabus.Harvard.md,52,Harvard2026as,,25% Subject Quizzes
+anatomy.syllabus.Harvard.md,53,Harvard2026as,,20% Midterm Exams
+anatomy.syllabus.Harvard.md,54,Harvard2026as,,20% Final Exam/Graduate Student Project
+anatomy.syllabus.Harvard.md,55,Harvard2026as,,Graduate students will present an original clinical vignette as a group assignment worth 10% of their grade. The Final Exam for graduate students will be worth 10% of their course grade.
+anatomy.syllabus.Harvard.md,56,Harvard2026as,,Full syllabus displayed to registered students only (HarvardKey login required)
+architecture.bibliography.OSU.md,3,OSU2026w,FALSE,See Canvas And/Or Instructor For Course Materials - No Cost
+architecture.syllabus.OSU.md,3,OSU2026n,TRUE,"Introduces functional organization and operation of digital computers. Coverage of assembly language; addressing, stacks, argument passing, arithmetic operations, decisions, macros, modularization, linkers, and debuggers."
+architecture.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: CS 151 with C or better or CS 161 with C or better or CS 165 with C or better or ENGR 103 with C or better or ENGR 103H with C or better
+architecture.syllabus.OSU.md,5,OSU2026n,TRUE,Enforced Prereqs: CS 151 [C] or CS 161 [C] or CS 165 [C] or ENGR 103 [C] or ENGR 103H [C]
+architecture.syllabus.OSU.md,6,OSU2026n,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+architecture.syllabus.OSU.md,7,OSU2026n,TRUE,Online proctored exams are required.
+architecture.syllabus.OSU.md,8,OSU2026n,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+bio.engineering.JHU.md,65,JHU2026h,TRUE,At least 18 credits are required for the Focus Areas
+bio.engineering.JHU.md,67,JHU2026h,TRUE,Biomedical Data Science involves the analysis of large-scale biomedical datasets to understand how living systems function.
+bio.engineering.JHU.md,68,JHU2026h,TRUE,"Computational Medicine aims to advance health care by developing computational models of disease, personalizing these models using data from patients, and applying these models to improve the diagnosis and treatment of disease."
+bio.engineering.JHU.md,69,JHU2026h,TRUE,"Genomics and Systems Biology connects the information in our genome and epigenome to the function of biological systems, from cells to tissues and organs."
+bio.engineering.JHU.md,70,JHU2026h,TRUE,Imaging and Medical Devices involves the measurement of spatiotemporal distributions over scales ranging from molecules and cells to organs and whole populations.
+bio.engineering.JHU.md,71,JHU2026h,TRUE,Immunoengineering harnesses the power of the immune system to treat diseases such as cancer and promote tissue regeneration and healing.
+bio.engineering.JHU.md,72,JHU2026h,TRUE,"Neuroengineering comprises fundamental, experimental, computational, theoretical, and quantitative research aimed at understanding and augmenting brain function in health and disease across multiple spatiotemporal scales."
+bio.engineering.JHU.md,73,JHU2026h,TRUE,"Translational Cell and Tissue Engineering develops and translates advanced technologies to enhance or restore function at the molecular, cellular, and tissue levels."
+bio.engineering.JHU.md,75,JHU2026h,TRUE,Elective courses to reach 129 credits
+biochem.syllabus.Harvard.md,3,Harvard2026ad,TRUE,"This course provides an overview of the main aspects of biochemistry by relating molecular interactions to their effects on the organism as a whole, especially as related to human biology. The organization of macromolecules is addressed through a discussion of their hierarchical structure and a study of their assembly into complexes responsible for specific biological processes. Topics addressing protein function include enzyme kinetics, the characterization of major metabolic pathways, and their interconnection into tightly regulated networks."
+biochem.syllabus.Harvard.md,3,Harvard2026ae,TRUE,"This course provides an overview of the main aspects of biochemistry by relating molecular interactions to their effects on the organism as a whole, especially as related to human biology. The organization of macromolecules is addressed through a discussion of their hierarchical structure and a study of their assembly into complexes responsible for specific biological processes. Topics addressing protein function include enzyme kinetics, the characterization of major metabolic pathways, and their interconnection into tightly regulated networks."
+biochem.syllabus.Harvard.md,4,Harvard2026ad,TRUE,Introductory biology and chemistry.
+biochem.syllabus.Harvard.md,4,Harvard2026ae,TRUE,Introductory biology and chemistry.
+biochem.syllabus.Harvard.md,5,Harvard2026ad,TRUE,F 6:00pm - 8:00pm (8/31 - 12/19)
+biochem.syllabus.Harvard.md,6,Harvard2026ad,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biochem.syllabus.Harvard.md,7,Harvard2026ae,TRUE,F 5:30pm - 7:30pm (1/25 - 5/15)
+biochem.syllabus.Harvard.md,8,Harvard2026ae,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day.
+biochem.syllabus.Harvard.md,9,Harvard2026ad,TRUE,"Required sections for graduate-credit students, optional sections for undergraduate-credit students to be arranged."
+biochem.syllabus.Harvard.md,9,Harvard2026ae,TRUE,"Required sections for graduate-credit students, optional sections for undergraduate-credit students to be arranged."
+bioinf.syllabus.Harvard.md,3,Harvard2026al,TRUE,"This course is designed to cover an introductory level overview of bioinformatics. It covers commonly used bioinformatics tools and algorithms as well as standard formats, with the focus on DNA/RNA sequence and sequencing data analysis. The topics include sequence alignment, motif detection, conservation analysis, Markov models, short-read sequencing data alignment, variant detection and visualization, peak calling, clustering methods, standard formats, random access tools, and performance analysis. Web-based tools and databases are also covered. Pipeline development frameworks and cloud-based approaches are discussed briefly. This course does not include artificial intelligence or machine learning techniques or theoretical analysis of algorithms. Programming is not the focus of the course, but students are welcome to apply their programming skills to the course material."
+bioinf.syllabus.Harvard.md,4,Harvard2026al,TRUE,"Basic knowledge of molecular biology (DNA, RNA, and protein) required. Knowledge in genomics and epigenetics a plus but not required. Statistics and programming skills a plus but not required."
+bioinf.syllabus.Harvard.md,5,Harvard2026al,TRUE,Th 7:40pm - 9:40pm (8/31 - 12/19)
+bioinf.syllabus.Harvard.md,6,Harvard2026al,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day.
+bioinf.syllabus.Harvard.md,7,Harvard2026al,TRUE,Optional sections to be arranged.
+bioinf.syllabus.Harvard.md,11,Harvard2026am,TRUE,"With breakthroughs in biotechnology such as high-throughput and inexpensive DNA sequencing, we are collecting vast amounts of data that will be analyzed for years to come. The details of this data reveal basic information such as gene and protein structures and may lead us to major discoveries like gene-disease associations. This course teaches the bioinformatics skills used in academic, biotech, and pharmaceutical laboratories for analyzing individual DNA and protein sequences. This is not a programming course. Classes consist of lecture and extensive hands-on work using mainstream web-based bioinformatics tools. Students learn how to evaluate data sources and choose the correct paths to solutions. Throughout the semester, interesting biological questions are addressed by analyzing sequences, searching databases, using sophisticated software, and interpreting results. Upon completion of the course, students have extensive skills with sequence analysis tools and are prepared for their own laboratory projects or bioinformatics software creation."
+bioinf.syllabus.Harvard.md,12,Harvard2026am,TRUE,"Fundamental knowledge of molecular biology (DNA, RNA, protein) and genomics required. More advanced knowledge a definite plus. No programming skills required."
+bioinf.syllabus.Harvard.md,13,Harvard2026am,TRUE,W 7:40pm - 9:40pm (1/25 - 5/15)
+bioinf.syllabus.Harvard.md,14,Harvard2026am,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+bioinf.syllabus.Harvard.md,18,Harvard2026an,TRUE,"This course provides an overview of human and comparative genomic studies, genomic architecture, numerical and structural variations, and regulatory mechanisms of the genome. The course topics include current and novel practices in genome interrogations, global copy number variation (CNV) assessment, sequencing, and data analysis. This course cultivates an understanding of functional genomics and genomic malfunction, genome-wide association studies (GWAS), and the new field of personal genomics, along with discussions on social and ethical impacts resulting from advances in genomics studies."
+bioinf.syllabus.Harvard.md,19,Harvard2026an,TRUE,"BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx, or the equivalent. CHEM E-1a and CHEM E-1b (offered previously) or CHEM E-1ax and CHEM E-1bx, or the equivalent."
+bioinf.syllabus.Harvard.md,20,Harvard2026an,TRUE,T 6:30pm - 8:30pm (1/25 - 5/15)
+bioinf.syllabus.Harvard.md,21,Harvard2026an,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day.
+bioinf.syllabus.Harvard.md,25,Harvard2026ao,TRUE,"The completion of several genome projects, including the Human Genome Project, has further fostered a systems-based approach to biology. The goal is to determine how all the genes in a genome act and how their products interact to produce a functional organism. Proteomics seeks to identify and to characterize all the proteins synthesized in a cell or a tissue. Based on this information, one can then try to understand how individual proteins or protein collectives function within an organism. The first half of the course focuses on current methodology used to analyze and identify proteins. This includes protein electrophoresis, chromatography, mass spectrometry, and protein database analysis. The second half of the course focuses on case studies derived from the current scientific literature. This includes comparisons between healthy and diseased tissues, new approaches to analyze metabolic pathways, and the comprehensive analysis of protein-protein interactions in different cell types."
+bioinf.syllabus.Harvard.md,26,Harvard2026ao,TRUE,"BIOS E-1a (offered previously), BIOS E-1ax, or the equivalent. BIOS E-12 recommended."
+bioinf.syllabus.Harvard.md,27,Harvard2026ao,TRUE,M 5:40pm - 7:40pm (8/31 - 12/19)
+bioinf.syllabus.Harvard.md,28,Harvard2026ao,TRUE,"Students can attend in person on campus, participate live online at the time the class meets via web conference, or watch the recorded video asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day."
+bioinf.syllabus.Harvard.md,29,Harvard2026ao,TRUE,"Required sections Thursdays, 7-8 pm."
+bioinf.syllabus.Stanford.md,1,Stanford2026e,FALSE,This is a graduate level introduction to bioinformatics and computational biology. This is a programming class in Python with substantial programming required.
+bioinf.syllabus.UTHealth.md,1,UTHealth2026b,,"It covers a wide variety of topics in bioinformatics, including but not limited to genome analysis, transcription profiling, protein structure and proteomics."
+biology.syllabus.CWRU.md,1,CWRU2026b,TRUE,Cellular and molecular fundamentals for graduate students with little or no prior biology background.
+biology.syllabus.Harvard.md,3,Harvard2026w,TRUE,"This course is the first half of a year-long introductory series focused on the principles of cellular biology (BIOS E-1ax) and organismic biology (BIOS E-1bx). Topics include molecular biology, energy, metabolism, and genetics. The series complies with the current medical school requirements for one year of introductory biology. This course does not include a lab; students who need a biology lab should enroll concurrently in BIOS E-1axl."
+biology.syllabus.Harvard.md,4,Harvard2026w,TRUE,MW 6:00pm - 8:00pm (8/31 - 12/19)
+biology.syllabus.Harvard.md,5,Harvard2026w,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biology.syllabus.Harvard.md,9,Harvard2026y,TRUE,"This course is the second half of a year-long introductory series focused on the principles of cellular biology (BIOS E-1ax) and organismic biology (BIOS E-1bx). This course builds on the foundation established in BIOS E-1ax and introduces students to fundamental principles in anatomy and physiology, evolution, and ecology. The series fulfills current medical school requirements for one year of introductory biology. This course does not include a lab; students who need a biology lab should enroll concurrently in BIOS E-1bxl."
+biology.syllabus.Harvard.md,10,Harvard2026y,TRUE,BIOS E-1ax or the equivalent. Introductory algebra.
+biology.syllabus.Harvard.md,11,Harvard2026y,TRUE,MW 6:00pm - 8:00pm (1/25 - 5/15)
+biology.syllabus.Harvard.md,12,Harvard2026y,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biology.syllabus.Harvard.md,16,Harvard2026x,TRUE,"The course allows students to gain familiarity with laboratory techniques and apparatus, and to apply their knowledge of concepts from BIOS E-1ax in an actual laboratory situation."
+biology.syllabus.Harvard.md,17,Harvard2026x,TRUE,This laboratory course is only open to students who are concurrently enrolled in BIOS E-1ax or who have previously completed a comparable introductory course in cell and molecular biology. Prospective students who do not plan to concurrently enroll in BIOS E-1ax should contact the course instructor to ensure that the necessary prerequisites are met.
+biology.syllabus.Harvard.md,18,Harvard2026x,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biology.syllabus.Harvard.md,19,Harvard2026x,TRUE,"Labs meet roughly every other week Mondays, 6-9 pm. Other times may be available pending enrollment and student interest. See course syllabus for details."
+biology.syllabus.Harvard.md,23,Harvard2026z,TRUE,"The course allows students to gain familiarity with laboratory techniques and data analysis, and to apply their knowledge of concepts from BIOS E-1bx in simulated laboratory scenarios."
+biology.syllabus.Harvard.md,24,Harvard2026z,TRUE,This laboratory course is only open to students who are concurrently enrolled in BIOS E-1bx or who have previously completed a comparable introductory course in organismic and evolutionary biology. Prospective students who do not plan to concurrently enroll in BIOS E-1bx should contact the course instructor to ensure that the necessary prerequisites are met.
+biology.syllabus.Harvard.md,25,Harvard2026z,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biology.syllabus.Harvard.md,26,Harvard2026z,TRUE,"Labs meet roughly every other week Mondays, 6-9 pm. Other times may be available pending enrollment and student interest. See course syllabus for details."
+biology.syllabus.Harvard.md,30,Harvard2026aa,TRUE,"This course provides an overview of cell biology, focusing on the fundamental structures and functions of cells, the basic unit of life. Students learn about the various components of cells, how cells are organized within multicellular organisms, and how they interact with their environment. The course also explores cutting-edge technologies that have enhanced our understanding of cell biology and their applications in medicine, health, and disease treatment. Real-world examples are used to demonstrate the relevance of cellular biology to human health, disease, biotechnology, and other fields."
+biology.syllabus.Harvard.md,31,Harvard2026aa,TRUE,"BIOS E-1a (offered previously), BIOS E-1ax, or the equivalent."
+biology.syllabus.Harvard.md,32,Harvard2026aa,TRUE,T 6:30pm - 8:30pm (8/31 - 12/19)
+biology.syllabus.Harvard.md,33,Harvard2026aa,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biology.syllabus.Harvard.md,37,Harvard2026ab,TRUE,"The course addresses both the fundamental principles and techniques of molecular biology. Students gain an in-depth knowledge of nucleic acid structure, molecular genetics, and the biochemistry of transcription and protein synthesis. Other topics include how mechanisms of gene regulation play a role in retroviral pathogenesis and embryonic development. Each lecture directly relates molecular biology to current laboratory techniques. Virtual laboratory sessions, using LabXchange, a free Harvard educational platform are included, These virtual laboratory sessions provide students with a broad exposure to several important techniques in molecular biology. Virtual experiments include current approaches to mutation analysis, protein interaction assays, and recombinant cDNA cloning by PCR."
+biology.syllabus.Harvard.md,38,Harvard2026ab,TRUE,"BIOS E-1a (offered previously), BIOS E-1ax, or the equivalent."
+biology.syllabus.Harvard.md,39,Harvard2026ab,TRUE,Th 6:30pm - 8:30pm (1/25 - 5/15)
+biology.syllabus.Harvard.md,40,Harvard2026ab,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day.
+biology.syllabus.Harvard.md,41,Harvard2026ab,TRUE,"Required sections Tuesdays, 7:40-9:40 pm."
+biostat.syllabus.Harvard.md,3,Harvard2026aj,TRUE,"This course is an introduction to statistical methods used in biological and medical research. Elementary probability theory, basic concepts of statistical inference, regression and correlation methods, and sample size estimation are covered. Emphasis on applications to medical problems. Students may count one of the following courses toward a degree or certificate, but not more than one: MGMT E-104, STAT E-100, STAT E-101 (offered previously), STAT E-102, or STAT E-104."
+biostat.syllabus.Harvard.md,4,Harvard2026aj,TRUE,High school algebra.
+biostat.syllabus.Harvard.md,5,Harvard2026aj,TRUE,W 6:30pm - 8:30pm (1/25 - 5/15)
+biostat.syllabus.Harvard.md,6,Harvard2026aj,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day.
+biostat.syllabus.Harvard.md,7,Harvard2026aj,TRUE,Optional sections to be arranged.
+biotech.syllabus.Harvard.md,3,Harvard2026ap,TRUE,"CRISPR is a recent gene-editing technology providing an efficient, effective, and precise solution to genetic engineering with applications in the health care, biotechnology, and agriculture industries. CRISPR has a promising potential to transform diseases treatments, contribute to food security, or even aid biofuel production. Using real-world case studies, the course illustrates CRISPR's potential to cure inherited genetic disorders, to treat infectious diseases such as HIV, and to advance the fight against cancer. When applicable, the impact and possibilities of the outcomes of CRISPR's applications on the health-care industry are discussed. The course also discusses the applications of CRISPR in the biotechnology industry and their roles in the development of disease-resistant cultivars, improving food yields, and allowing biofuels to become a viable alternative energy source."
+biotech.syllabus.Harvard.md,4,Harvard2026ap,TRUE,"BIOS E-1a (offered previously), BIOS E-1ax, or the equivalent."
+biotech.syllabus.Harvard.md,5,Harvard2026ap,TRUE,M 7:40pm - 9:40pm (1/25 - 5/15)
+biotech.syllabus.Harvard.md,6,Harvard2026ap,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+biotech.syllabus.Harvard.md,10,Harvard2026aq,TRUE,"This course examines the scientific, technological, and commercial foundations underlying emerging therapeutic modalities that are transforming modern biotechnology. Students explore major classes of therapeutics, including protein biologics, cell and gene therapies, and RNA-based medicines through a unified framework encompassing mechanism of action, molecular design, delivery systems, clinical translation, and real-world constraints. Using case-based learning, the course traces how innovative technologies emerge from academia or industry, progress through development, and ultimately reach patients. Emphasis is placed on understanding how delivery, manufacturability, and scalability determine the success or failure of therapeutic platforms. Students analyze real-world biotechnology companies, compare therapeutic modalities, and develop the ability to critically assess emerging technologies. By the end of the course, students apply a structured framework to evaluate and design novel therapeutic approaches grounded in scientific feasibility and unmet medical need."
+biotech.syllabus.Harvard.md,11,Harvard2026aq,TRUE,Background in introductory biology and chemistry.
+biotech.syllabus.Harvard.md,12,Harvard2026aq,TRUE,M 7:40pm - 9:40pm (8/31 - 12/19)
+biotech.syllabus.Harvard.md,13,Harvard2026aq,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+databases.bibliography.OSU.md,3,OSU2026y,FALSE,No Course Materials Required
+databases.syllabus.OSU.md,3,OSU2026p,TRUE,"Emphasizes design and implementation of relational databases, including data modeling with ER or UML, diagrams, relational schema, SQL queries, relational algebra, user interfaces, and administration."
+databases.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: CS 261 with C or better or CS 261H with C or better
+databases.syllabus.OSU.md,5,OSU2026p,TRUE,Enforced Prereqs: CS 261 [C] or CS 261H [C]
+databases.syllabus.OSU.md,6,OSU2026p,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+databases.syllabus.OSU.md,7,OSU2026p,TRUE,Online proctored exams are required.
+databases.syllabus.OSU.md,8,OSU2026p,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+discrete.bibliography.OSU.md,3,OSU2026u,FALSE,"Discrete Math & Its Appl (Loose-Leaf) by Rosen. Mc Graw Hill Education, 8th Edition, 2018. (ISBN: 9781259731280)."
+discrete.bibliography.OSU.md,4,OSU2026u,FALSE,"Discrete Math & Its Appl Ebook (180 Days) by Rosen. Mc Graw Hill Higher Education (Us), 8th Edition, 2018. (ISBN: 9781259731709)."
+discrete.bibliography.OSU.md,5,OSU2026u,FALSE,"Discrete Mathematics W/Appl Ebook (180 Days) by Epp. Cengage Learning Us, 5th Edition, 2019. (ISBN: 9798214341712)."
+discrete.syllabus.OSU.md,3,OSU2026l,TRUE,"An introduction to the discrete mathematics of computer science, including logic, set and set operations, methods of proof, recursive definitions, combinatorics, and graph theory."
+discrete.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: MTH 111 with C or better or MTH 111Z with C or better or MTH 112 (may be taken concurrently) with C or better or MTH 112Z (may be taken concurrently) with C or better or Math Placement Test with a score of 24 or Math Placement - ALEKS with a score of 061
+discrete.syllabus.OSU.md,5,OSU2026l,TRUE,Enforced Prereqs: MTH 111 [C] or MTH 111Z [C] or MTH 112* [C] or MTH 112Z* [C] or Placement Test MPT(24) or Placement Test MPAL(061)
+discrete.syllabus.OSU.md,6,OSU2026l,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+discrete.syllabus.OSU.md,7,OSU2026l,TRUE,Online proctored exams are required.
+discrete.syllabus.OSU.md,8,OSU2026l,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+genetics.courses.Stanford.md,5,Stanford2026e,FALSE,World Wide Web
+genetics.syllabus.Harvard.md,3,Harvard2026ac,TRUE,"This is a general course in genetics providing a broad view of gene action from the molecular to the population levels, with emphasis on eukaryotes. Topics include bacterial and viral genetics, Mendelian genetics, mutation and DNA repair, forensic DNA technology, chromosome structure and function, genomics, and population and evolutionary genetics. The course also covers legal, ethical, and policy considerations for use of genetic technology."
+genetics.syllabus.Harvard.md,4,Harvard2026ac,TRUE,"BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx, or the equivalent; CHEM E-1a and CHEM E-1b (offered previously) or CHEM E-1ax and CHEM E-1bx, or the equivalent; and MATH E-8."
+genetics.syllabus.Harvard.md,5,Harvard2026ac,TRUE,M 5:30pm - 7:30pm (1/25 - 5/15)
+genetics.syllabus.Harvard.md,6,Harvard2026ac,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+genetics.syllabus.Harvard.md,7,Harvard2026ac,TRUE,"Required sections for graduate-credit students Mondays, 7:40-8:40 pm."
+histopath.syllabus.Edinburgh.md,1,Edinburgh2026e,TRUE,This course is designed to introduce students to the microscopic structure of tissues and organs.
+histopath.syllabus.Harvard.md,3,Harvard2026ag,TRUE,"This course provides an integrated, systems-based examination of disease mechanisms affecting the human nervous, endocrine, gastrointestinal, and reproductive systems. The course emphasizes shared biological pathways of pathogenesis including genetic and epigenetic regulation, immune-mediated injury, neoplasia, metabolic dysregulation, and impaired tissue repair, and examines how these processes contribute to multisystem disease. Key thematic areas address clinically relevant disease processes such as pain, stress and sleep disorders, spinal cord injury, and obesity-related complications, with an emphasis on whole-body physiological consequences. Please note that BIOS E-162a, offered in alternate years, is not a prerequisite for this course."
+histopath.syllabus.Harvard.md,4,Harvard2026ag,TRUE,"Prior coursework in human or animal physiology is recommended, but not required."
+histopath.syllabus.Harvard.md,5,Harvard2026ag,TRUE,M 5:30pm - 7:30pm (8/31 - 12/19)
+histopath.syllabus.Harvard.md,6,Harvard2026ag,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day.
+histopath.syllabus.Harvard.md,7,Harvard2026ag,TRUE,"Optional sections Wednesdays, 5:30-7:30 pm"
+histopath.syllabus.Queens.md,1,Queens2026a,,An introduction to pathology and molecular medicine.
+histopath.syllabus.UTArlington.md,1,UTArlington2026c,TRUE,"Students will learn about basic histological techniques used in slide preparation, four basic tissue types and types of tissue, followed by the survey of microscopic images of all organ systems."
+orgchem.syllabus.Harvard.md,3,Harvard2026ah,TRUE,"This course is an introduction to organic chemistry with an emphasis on structure and bonding, reaction mechanisms, stereochemistry, and chemical reactivity. Many of the major classes of organic compounds are covered, including alkenes, alkyl halides, alcohols, aldehydes, ketones, and carboxylic acid derivatives. Students who succeed in this course are well prepared for more advanced organic chemistry courses as well as the MCAT/DAT/GRE exams. This course does not include a lab."
+orgchem.syllabus.Harvard.md,4,Harvard2026ah,TRUE,"One year of general chemistry, such as CHEM E-1ax and CHEM E-1bx, with grades of B-minus or higher."
+orgchem.syllabus.Harvard.md,5,Harvard2026ah,TRUE,Th 6:00pm - 9:00pm (8/31 - 12/19)
+orgchem.syllabus.Harvard.md,6,Harvard2026ah,TRUE,"This course meets via web conference. Students must attend and participate at the scheduled meeting time. See minimum technology requirements. Students in this course, other sections of CHEM E-17X, and in CHEM E-17L may interact with one another, for example, in Canvas or labs. Accordingly, when students participate in the live sessions, they may do so alongside students in other sections. If students participate in a way that causes them to appear in recordings of the class, those recordings may be shown to students enrolled in the other courses."
+orgchem.syllabus.Harvard.md,10,Harvard2026ai,TRUE,"This second-semester organic chemistry course focuses on organic reactions within living systems. Emphasis is placed on the arrow-pushing reaction mechanisms of enzymes and cofactors in several critical biological processes and pathways, as well as in the biosynthesis of natural products. This course does not include a laboratory component."
+orgchem.syllabus.Harvard.md,11,Harvard2026ai,TRUE,CHEM E-17 or equivalent preparation in organic chemistry. Basic knowledge of biology can be helpful.
+orgchem.syllabus.Harvard.md,12,Harvard2026ai,TRUE,Th 6:00pm - 8:00pm (1/25 - 5/15)
+orgchem.syllabus.Harvard.md,13,Harvard2026ai,TRUE,"This course meets via web conference. Students must attend and participate at the scheduled meeting time. See minimum technology requirements. Students in this course and other sections of CHEM E-27X may interact with one another, for example, in Canvas or in live sessions. Accordingly, when students participate in the live sessions, they may do so alongside students in other sections. If students participate in a way that causes them to appear in recordings of the class, those recordings may be shown to students enrolled in the other course."
+os.bibliography.OSU.md,3,OSU2026aa,FALSE,See Canvas And/Or Instructor For Course Materials - No Cost
+os.syllabus.OSU.md,3,OSU2026r,TRUE,"Introduces operating systems using UNIX as the case study. Emphasizes system calls and utilities, fundamentals of processes, and interprocess communication."
+os.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: (CS 261 with C or better or CS 261H with C or better) and CS 274 [C] and (CS 271 [C] or ECE 204 [C] or ECE 271 [C])
+os.syllabus.OSU.md,5,OSU2026r,TRUE,Enforced Prereqs: (CS 261 [C] or CS 261H [C] ) and CS 274 [C] and (CS 271 [C] or ECE 204 [C] or ECE 271 [C] )
+os.syllabus.OSU.md,6,OSU2026r,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+os.syllabus.OSU.md,7,OSU2026r,TRUE,Online proctored exams are required.
+os.syllabus.OSU.md,8,OSU2026r,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+physio.bibliography.OSU.md,3,OSU2026a,TRUE,Find textbooks for BI 254 at the OSU Beaver Store (current term only).
+physio.bibliography.UCLA.md,3,UCLA2026c,TRUE,&copy;2012 Pearson
+physio.bibliography.UCLA.md,3,UCLA2026c,TRUE,Book: Human Anatomy and Physiology
+physio.bibliography.UCLA.md,3,UCLA2026c,TRUE,Course Requirements
+physio.bibliography.UCLA.md,3,UCLA2026c,TRUE,ISBN 9780321743268
+physio.bibliography.UCSD.md,3,UCSD2026a,TRUE,"Human Physiology 16th by Stuart Fox, Krista Rompolski ISBN / ASIN: 9781264354726"
+physio.bibliography.UF.md,3,UF2026d,,## Recommended Materials
+physio.bibliography.UF.md,3,UF2026d,,"BERNE & LEVY PHYSIOLOGY, UPDATED EDITION ISBN: 9780323393942 Authors: BRUCE M. KOEPPEN & BRUCE A. STANTON Publisher: ELSEVIER Edition: 7TH"
+physio.bibliography.UF.md,7,UF2026h,,## Recommended Materials
+physio.bibliography.UF.md,9,UF2026h,,Cardiovascular Physiology ISBN: 9781260026116 Authors: David E. Mohrman; Lois Jane Heller Publisher: McGraw-Hill Publication Date: 2018 Edition: 9th
+physio.bibliography.UF.md,10,UF2026h,,"BERNE & LEVY PHYSIOLOGY, UPDATED EDITION ISBN: 9780323393942 Authors: BRUCE M. KOEPPEN & BRUCE A. STANTON Publisher: ELSEVIER Edition: 7TH"
+physio.courses.Harvard.md,3,Harvard2026a,TRUE,this Harvard Extension course
+physio.courses.Harvard.md,7,Harvard2026d,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+physio.courses.Harvard.md,9,Harvard2026d,TRUE,"Optional sections Thursdays, 7-9 pm."
+physio.courses.Harvard.md,9,Harvard2026d,TRUE,W 6:30pm - 8:30pm (8/31 - 12/19)
+physio.courses.Harvard.md,13,Harvard2026j,TRUE,Harvard Division of Continuing Education Course Browser
+physio.courses.Harvard.md,15,Harvard2026k,TRUE,Harvard Extension School
+physio.courses.Harvard.md,15,Harvard2026j,TRUE,Topics in Biomedical Science Graduate Certificate
+physio.courses.Harvard.md,19,Harvard2026j,TRUE,"Graduate, Noncredit, Undergraduate"
+physio.courses.Harvard.md,21,Harvard2026j,TRUE,Flexible Attendance Web Conference
+physio.courses.Harvard.md,21,Harvard2026j,TRUE,Participation Option: Online Asynchronous or Online Synchronous
+physio.courses.Harvard.md,23,Harvard2026j,TRUE,"In online asynchronous courses, you are not required to attend class at a particular time. Instead you can complete the course work on your own schedule each week."
+physio.courses.Harvard.md,25,Harvard2026j,TRUE,This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously.
+physio.courses.Harvard.md,27,Harvard2026j,TRUE,Full Term
+physio.courses.Harvard.md,27,Harvard2026j,TRUE,W 6:30pm - 8:30pm (1/25 - 5/15)
+physio.courses.Harvard.md,29,Harvard2026j,TRUE,Optional sections to be arranged.
+physio.courses.JHU.md,3,JHU2026a,TRUE,Johns Hopkins Engineering for Professionals (JHEP)
+physio.courses.JHU.md,3,JHU2026b,TRUE,part-time Applied Biomedical Engineering program
+physio.courses.JHU.md,5,JHU2026c,TRUE,Select two of the following to demonstrate biology/physiology proficiency:
+physio.courses.JHU.md,7,JHU2026d,TRUE,graduate (600-level and higher) courses
+physio.courses.JHU.md,9,JHU2026a,TRUE,Applied Biomedical Engineering
+physio.courses.JHU.md,9,JHU2026a,TRUE,The following programs can be completed fully online:
+physio.courses.JHU.md,11,JHU2026b,TRUE,"using video lectures, virtual reality, readings, computer simulations, and literature-based research"
+physio.courses.OSU.md,3,OSU2026b,TRUE,Available via Ecampus
+physio.courses.OSU.md,3,OSU2026a,TRUE,Oregon State University Ecampus &bull; Degrees Online
+physio.courses.OSU.md,7,OSU2026b,TRUE,Available via Ecampus
+physio.courses.OSU.md,9,OSU2026c,TRUE,All microcredential courses follow the same term schedule as on-campus courses and are not self-paced.
+physio.courses.OSU.md,9,OSU2026c,TRUE,All microcredentials are delivered online and some microcredentials may be offered on campus.
+physio.courses.OSU.md,13,OSU2026c,TRUE,follow OSU&rsquo;s quarterly term calendar
+physio.courses.UCLA.md,5,UCLA2026b,TRUE,These courses are equivalent to undergraduate courses offered by the UCLA regular session. All XL courses are transferable for unit and subject credit toward the bachelors degree at all campuses of the University of California.
+physio.courses.UCLA.md,5,UCLA2026b,TRUE,XL 1 to XL 199
+physio.courses.UCLA.md,7,UCLA2026c,TRUE,Live Online
+physio.courses.UCLA.md,7,UCLA2026c,TRUE,Remote Classroom
+physio.courses.UCLA.md,7,UCLA2026c,TRUE,"Tuesday, Wednesday 7:00PM - 10:00PM PT"
+physio.courses.UCLA.md,9,UCLA2026c,TRUE,As few as 11 weeks
+physio.courses.UCLA.md,9,UCLA2026c,TRUE,"Tuesday, Wednesday 7:00PM - 10:00PM PT"
+physio.courses.UCSD.md,3,UCSD2026a,TRUE,UC San Diego Division of Extended Studies
+physio.courses.UCSD.md,5,UCSD2026a,TRUE,BIOL-X403.40
+physio.courses.UCSD.md,5,UCSD2026b,TRUE,"credit-bearing post-baccalaureate, professional-level courses"
+physio.courses.UCSD.md,7,UCSD2026a,TRUE,"This course is offered in an online asynchronous format. There are no set meeting times, however, students follow a weekly schedule and there will be deadlines to meet in terms of course requirements. This course cannot be completed at an accelerated rate."
+physio.courses.UCSD.md,9,UCSD2026a,TRUE,This course is entirely web-based and to be completed asynchronously between the published course start and end dates. Synchronous attendance is NOT required.
+physio.courses.UCSD.md,13,UCSD2026a,TRUE,No information available at this time.
+physio.courses.UF.md,3,UF2026a,TRUE,COLLEGE of MEDICINE
+physio.courses.UF.md,3,UF2026a,TRUE,Medical Sciences Online
+physio.courses.UF.md,5,UF2026b,TRUE,Graduate Certificate in Medical Anatomy and Physiology
+physio.courses.UF.md,5,UF2026b,TRUE,Students can choose to take GMS 6440 (1 credit) and a minimum of two additional courses (totaling at least 5 credits) listed below.
+physio.courses.UF.md,7,UF2026c,TRUE,must take GMS6440: Fundamentals of Medical Physiology (1 credit) prior to other courses
+physio.courses.UF.md,9,UF2026a,TRUE,Each recorded lecture lasts between 20 and 30 min.
+physio.courses.UF.md,9,UF2026a,TRUE,"This is a self-paced course that is offered in the spring, fall and summer."
+physio.courses.UF.md,11,UF2026d,,Recorded video lectures with PowerPoint presentations will be provided on the course website.
+physio.courses.UF.md,13,UF2026d,,Final exams must be scheduled at least 72 hours prior to the due date.
+physio.courses.UF.md,13,UF2026d,,ProctorU scheduling
+physio.courses.UF.md,15,UF2026d,,Problem Sets: 35% Final Exam: 45%
+physio.courses.UF.md,15,UF2026d,,Research Assignments: 20%
+physio.courses.UF.md,19,UF2026d,,Problem Set 1: May 24 Problem Set 2: June 7 Problem Set 3: June 14 Problem Set 4: June 28 Problem Set 5: July 12 Research Assignment: July 26 Final Exam: August 2
+physio.courses.UF.md,25,UF2026g,TRUE,COLLEGE of MEDICINE
+physio.courses.UF.md,25,UF2026g,TRUE,Medical Sciences Online
+physio.courses.UF.md,27,UF2026b,TRUE,GMS 6474 &ndash; Medical Cardiovascular and Muscle Physiology 3
+physio.courses.UF.md,27,UF2026b,TRUE,Graduate Certificate in Medical Anatomy and Physiology
+physio.courses.UF.md,29,UF2026h,,Most recorded lectures lasts between 20 and 30 min.
+physio.courses.UF.md,29,UF2026g,TRUE,"This is a self-paced course that is offered in the spring, fall and summer."
+physio.courses.UF.md,31,UF2026h,,Students will be evaluated with eleven (11) open-book problem sets and two (2) closed-book exams.
+physio.courses.UF.md,31,UF2026h,,"Topics are grouped into modules with lectures, discussion prompts, and problem sets."
+physio.courses.UF.md,33,UF2026h,,"It will be monitored by ProctorU, a UF-approved proctoring service allowing remote exams while ensuring academic integrity."
+physio.courses.UF.md,33,UF2026h,,The midterm and final exams consists of multiple-choice questions covering lecture material.
+physio.courses.UF.md,35,UF2026h,,Exams must be scheduled and started no later than 8:00 PM EST on the respective due date.
+physio.courses.UF.md,39,UF2026h,,| 5/17/26 | Problem Set 1 |  |  |
+physio.courses.UF.md,39,UF2026h,,| 8/6/26 | Final Exam | Exam |
+physio.credit.Harvard.md,5,Harvard2026d,TRUE,Bachelor&rsquo;s Degree Program
+physio.credit.Harvard.md,5,Harvard2026d,TRUE,Biology Master&rsquo;s Degree Program
+physio.credit.Harvard.md,7,Harvard2026f,TRUE,"Harvard Extension courses are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities."
+physio.credit.Harvard.md,13,Harvard2026j,TRUE,Credits: 4
+physio.credit.Harvard.md,15,Harvard2026j,TRUE,Bachelor&rsquo;s Degree Program
+physio.credit.Harvard.md,15,Harvard2026j,TRUE,Biology Master&rsquo;s Degree Program
+physio.credit.Harvard.md,17,Harvard2026f,TRUE,"are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities"
+physio.credit.JHU.md,5,JHU2026e,TRUE,"If you successfully complete graduate classes as a special student and later enroll in a master&rsquo;s degree program at EP, it is possible that these courses will apply to the degree."
+physio.credit.OSU.md,3,OSU2026a,TRUE,BI 254 &ndash; Principles of Human Anatomy and Physiology (5)
+physio.credit.OSU.md,3,OSU2026c,TRUE,BI 254 &ndash; Principles of Human Anatomy and Physiology (5)
+physio.credit.OSU.md,5,OSU2026c,TRUE,"Once you complete the microcredential in principles of human anatomy and physiology online, you can apply the 15 credits you earn directly toward Oregon State&rsquo;s online bachelor&rsquo;s degree in kinesiology."
+physio.credit.OSU.md,7,OSU2026d,TRUE,you can earn college credit without pursuing an OSU degree
+physio.credit.UCLA.md,3,UCLA2026c,TRUE,5.0
+physio.credit.UCLA.md,3,UCLA2026c,TRUE,Fulfills in part the UCLA General Education requirement for Life Sciences. Not open for credit to Physiological Science majors.
+physio.credit.UCLA.md,3,UCLA2026c,TRUE,Transferable for UC credit.
+physio.credit.UCSD.md,3,UCSD2026a,TRUE,4.50 units
+physio.credit.UCSD.md,3,UCSD2026a,TRUE,Credit transfer is determined by the receiving institution.
+physio.credit.UCSD.md,5,UCSD2026b,TRUE,"may lead to the award of a formal certificate by UC San Diego Division of Extended Studies or be applied toward an academic degree or professional credential, subject to the approval of the receiving institution(s)"
+physio.credit.UF.md,3,UF2026d,,Credit Hours: 1
+physio.credit.UF.md,5,UF2026c,TRUE,All courses taken as a non-degree seeking student are credit-bearing.
+physio.credit.UF.md,5,UF2026c,TRUE,"Your official transcript will list coursework, course number, course title and grade received."
+physio.credit.UF.md,7,UF2026c,TRUE,These credits will transfer if the student is admitted to the respective graduate program and if a grade of &ldquo;B&rdquo; or higher is earned.
+physio.credit.UF.md,11,UF2026h,,Credit Hours: 3
+physio.credit.UF.md,13,UF2026c,TRUE,are credit-bearing
+physio.enrollment.Harvard.md,3,Harvard2026g,TRUE,There is no application required to enroll in classes at Harvard Extension School.
+physio.enrollment.Harvard.md,9,Harvard2026i,TRUE,"You can take individual Harvard courses online from anywhere in the world, or on campus if you are in the U.S. on a visa that permits part-time study."
+physio.enrollment.Harvard.md,11,Harvard2026d,TRUE,Fall Term 2026
+physio.enrollment.Harvard.md,11,Harvard2026d,TRUE,W 6:30pm - 8:30pm (8/31 - 12/19)
+physio.enrollment.Harvard.md,13,Harvard2026f,TRUE,2026&ndash;27 Tuition for 4-Credit Courses
+physio.enrollment.Harvard.md,13,Harvard2026f,TRUE,"Graduate        $3,580 ($860 per credit)"
+physio.enrollment.Harvard.md,13,Harvard2026f,TRUE,"Undergraduate   $2,260 ($540 per credit)"
+physio.enrollment.Harvard.md,15,Harvard2026d,TRUE,BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx.
+physio.enrollment.Harvard.md,19,Harvard2026j,TRUE,"Harvard Extension School Spring 2027 course registration open through January 19, 2027."
+physio.enrollment.Harvard.md,19,Harvard2026j,TRUE,Spring Term 2027
+physio.enrollment.Harvard.md,21,Harvard2026g,TRUE,"5. Register for Your Course: Nov. 5, 2026 &ndash; Jan. 19, 2027"
+physio.enrollment.Harvard.md,21,Harvard2026g,TRUE,"If you register on or before January 7, 2027, you must pay your balance in full by January 7, 2027, the payment deadline."
+physio.enrollment.Harvard.md,25,Harvard2026i,TRUE,from anywhere in the world
+physio.enrollment.Harvard.md,27,Harvard2026j,TRUE,"For the 2026-27 school year, tuition per course is as follows:"
+physio.enrollment.Harvard.md,29,Harvard2026j,TRUE,"BIOS E-1a and BIOS E-1b (offered previously), BIOS E-1ax and BIOS E-1bx, or introductory physiology."
+physio.enrollment.JHU.md,3,JHU2026e,TRUE,Special students are non-degree seeking students who take courses at Johns Hopkins Engineering for Professionals.
+physio.enrollment.JHU.md,5,JHU2026e,TRUE,"a bachelor&rsquo;s degree from a regionally accredited college or university (or a graduate degree in a technical discipline), or in the last year of undergraduate study;"
+physio.enrollment.JHU.md,5,JHU2026e,TRUE,an application form submitted online; and
+physio.enrollment.JHU.md,7,JHU2026f,TRUE,"Before registering for any engineering classes, each student must apply as a degree or certificate candidate or as a Special Student and must submit appropriate application materials for review."
+physio.enrollment.JHU.md,9,JHU2026e,TRUE,All international applicants must submit proof of their proficiency in English via the Test of English as a Foreign Language (TOEFL) or the International English Language Testing System (IELTS) before they can be offered admission.
+physio.enrollment.JHU.md,9,JHU2026e,TRUE,may pursue this program
+physio.enrollment.JHU.md,17,JHU2026b,TRUE,Prerequisite(s): ***Mechanical Engineering students only: Must complete core course first (EN.535.641 Mathematical Methods for Engineers).
+physio.enrollment.JHU.md,19,JHU2026c,TRUE,"Applicants (degree seeking and special student) must meet the general requirements for admission to graduate study, as outlined in the Admission Requirements section."
+physio.enrollment.OSU.md,3,OSU2026c,TRUE,"The three online courses in the human anatomy and physiology microcredential must be taken sequentially. BI 254 is only offered in fall term, BI 255 is only offered in winter term and BI 256 is only offered in spring term."
+physio.enrollment.OSU.md,5,OSU2026d,TRUE,Oregon State admits new students in each of our four quarterly terms.
+physio.enrollment.OSU.md,5,OSU2026d,TRUE,Your application is considered complete only when Oregon State has received your online application and payment of the application fee.
+physio.enrollment.OSU.md,7,OSU2026d,TRUE,Fall 2027         Sept. 8          Sept. 29
+physio.enrollment.OSU.md,7,OSU2026d,TRUE,Term              Final deadline   Classes start
+physio.enrollment.OSU.md,9,OSU2026a,TRUE,Individual BI 254 course data is not available at this time. Please check back later.
+physio.enrollment.OSU.md,13,OSU2026a,TRUE,This course may be subject to Enforced Prerequisites that restrict registration into the course.
+physio.enrollment.UCLA.md,3,UCLA2026a,TRUE,"Many of the courses we offer are open enrollment, meaning no admission decision is necessary for you to enroll."
+physio.enrollment.UCLA.md,5,UCLA2026a,TRUE,Browse Courses Open for Enrollment and click enroll on your selected course(s) to add them to your Shopping Cart.
+physio.enrollment.UCLA.md,9,UCLA2026c,TRUE,"$1,320.00"
+physio.enrollment.UCLA.md,9,UCLA2026c,TRUE,411028
+physio.enrollment.UCLA.md,9,UCLA2026c,TRUE,January 5 - March 16
+physio.enrollment.UCLA.md,9,UCLA2026c,TRUE,Winter 2027 Schedule
+physio.enrollment.UCLA.md,11,UCLA2026c,TRUE,Enrollment limited to 21 students.
+physio.enrollment.UCLA.md,11,UCLA2026c,TRUE,"Visitors not permitted. Enrollment deadline: January 10, 2027 11:59:59 PM PST. Internet access required."
+physio.enrollment.UCLA.md,13,UCLA2026c,TRUE,Enrollment is typically reserved for adult students 18 years of age and older.
+physio.enrollment.UCLA.md,13,UCLA2026c,TRUE,Enrollment/class participation contingent on signing a liability waiver form.
+physio.enrollment.UCLA.md,15,UCLA2026c,TRUE,"Refunds only available from November 02, 2026 to January 17, 2027"
+physio.enrollment.UCSD.md,3,UCSD2026a,TRUE,1/11/2027 - 3/27/2027 Online $895
+physio.enrollment.UCSD.md,3,UCSD2026a,TRUE,2/1/2027 - 4/17/2027 Online $895
+physio.enrollment.UCSD.md,3,UCSD2026a,TRUE,2/22/2027 - 5/8/2027 Online $895
+physio.enrollment.UCSD.md,3,UCSD2026a,TRUE,3/1/2027 - 5/15/2027 Online $895
+physio.enrollment.UCSD.md,3,UCSD2026a,TRUE,3/22/2027 - 6/5/2027 Online $895
+physio.enrollment.UCSD.md,5,UCSD2026a,TRUE,01/18/2027
+physio.enrollment.UCSD.md,5,UCSD2026a,TRUE,EL00007853
+physio.enrollment.UCSD.md,7,UCSD2026a,TRUE,add to cart
+physio.enrollment.UCSD.md,9,UCSD2026c,TRUE,"Flexible Enrollment: Enrollment is open to everyone on a first-come, first-served basis, meaning anyone can go to the website to enroll once a seat is open, but you are first to know!"
+physio.enrollment.UCSD.md,11,UCSD2026c,TRUE,Many Extended Studies courses require an advanced level of English-language proficiency as demonstrated by one of the following:
+physio.enrollment.UCSD.md,13,UCSD2026a,TRUE,You will have access to your online course on the published start date OR 1 business day after your enrollment is confirmed if you enroll on or after the published start date.
+physio.enrollment.UCSD.md,15,UCSD2026a,TRUE,"Students interested in this course with a lab component, please enroll in BIOL40368 - Human Physiology with Lab"
+physio.enrollment.UCSD.md,17,UCSD2026a,TRUE,Basic knowledge of chemistry and cell biology is required to be successful in this course.
+physio.enrollment.UF.md,3,UF2026c,TRUE,Students taking non-degree coursework in the Graduate Certificate in Medical Physiology program may take up to 4 credit hours in non-degree status.
+physio.enrollment.UF.md,5,UF2026c,TRUE,A Bachelor of Arts (BA) or Bachelor of Science (BS) degree from one of the institutional accreditors (or international equivalent)
+physio.enrollment.UF.md,5,UF2026c,TRUE,no application fee for non-degree seeking students.
+physio.enrollment.UF.md,7,UF2026c,TRUE,All international applicants will be required to provide English Proficiency Test Scores and meet the minimum score requirements.
+physio.enrollment.UF.md,9,UF2026e,TRUE,*You must submit this application again if you wish to take courses in subsequent semesters.
+physio.enrollment.UF.md,9,UF2026e,TRUE,Step One: Application Intent Form
+physio.enrollment.UF.md,9,UF2026e,TRUE,Step Three: Register for Courses
+physio.enrollment.UF.md,9,UF2026e,TRUE,Step Two: Non-Degree Application
+physio.enrollment.UF.md,11,UF2026f,TRUE,6 credits
+physio.enrollment.UF.md,11,UF2026f,TRUE,Entirely online
+physio.enrollment.UF.md,11,UF2026f,TRUE,Non-Degree Seeking Student in Medical Sciences
+physio.enrollment.UF.md,11,UF2026f,TRUE,"Tuition: Up to $3,300 plus fees"
+physio.enrollment.UF.md,13,UF2026a,TRUE,"Fall, Spring, and Summer"
+physio.enrollment.UF.md,15,UF2026a,TRUE,A minimum undergraduate GPA = 2.0 is required for admission.
+physio.enrollment.UF.md,15,UF2026a,TRUE,"This course requires a BA or BS and a strong science foundation with at least 5 full semester courses related to biology, chemistry and/or physics."
+physio.enrollment.UF.md,19,UF2026c,TRUE,Graduate Certificate in Medical Anatomy and Physiology
+physio.enrollment.UF.md,19,UF2026c,TRUE,Students taking non-degree coursework in the following programs may take up to 6 credit hours in non-degree status:
+physio.enrollment.UF.md,25,UF2026f,TRUE,6 credits
+physio.enrollment.UF.md,25,UF2026f,TRUE,Entirely online
+physio.enrollment.UF.md,25,UF2026f,TRUE,Non-Degree Seeking Student in Medical Sciences
+physio.enrollment.UF.md,25,UF2026f,TRUE,"Tuition: Up to $3,300 plus fees"
+physio.enrollment.UF.md,27,UF2026g,TRUE,"Fall, Spring, and Summer"
+physio.enrollment.UF.md,29,UF2026g,TRUE,Co-enrollment or prior passing grade in GMS 6440 is required for enrollment in this class.
+physio.enrollment.UF.md,31,UF2026g,TRUE,A minimum undergraduate GPA = 2.0 is required for admission.
+physio.enrollment.UF.md,31,UF2026g,TRUE,"This course requires a BA or BS and a strong science foundation with at least 5 full semester courses related to biology, chemistry and/or physics."
+physio.syllabus.Harvard.md,3,Harvard2026d,TRUE,"This course is an immersive introduction to human anatomy and physiology from a clinical perspective. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to assess and diagnose pathologies of the respiratory, cardiovascular, nervous, and musculoskeletal systems in the fall semester course."
+physio.syllabus.Harvard.md,4,Harvard2026d,TRUE,BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx.
+physio.syllabus.Harvard.md,5,Harvard2026d,TRUE,W 6:30pm - 8:30pm (8/31 - 12/19)
+physio.syllabus.Harvard.md,6,Harvard2026d,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+physio.syllabus.Harvard.md,7,Harvard2026d,TRUE,"Optional sections Thursdays, 7-9 pm."
+physio.syllabus.Harvard.md,8,Harvard2026a,TRUE,"the respiratory, cardiovascular, digestive, nervous, endocrine, urinary, immune, and musculoskeletal systems"
+physio.syllabus.Harvard.md,9,Harvard2026ar,,Class meetings take place over Zoom.
+physio.syllabus.Harvard.md,10,Harvard2026ar,,Each body system has a laboratory packet of clinical questions and anatomy review problems which may be completed asynchronously and collaboratively.
+physio.syllabus.Harvard.md,11,Harvard2026ar,,Clinical Anatomy and Physiology aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient.
+physio.syllabus.Harvard.md,12,Harvard2026ar,,"Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization."
+physio.syllabus.Harvard.md,13,Harvard2026ar,,Subject quizzes make up the remainder of the grade and are administered after each subject lectures are completed. The highest score of two attempts is recorded.
+physio.syllabus.Harvard.md,14,Harvard2026ar,,0% Skills Check (will contribute to attendance grade)
+physio.syllabus.Harvard.md,15,Harvard2026ar,,10% Class Participation/Attendance
+physio.syllabus.Harvard.md,16,Harvard2026ar,,25% Subject Quizzes
+physio.syllabus.Harvard.md,17,Harvard2026ar,,15% Lab Assignments
+physio.syllabus.Harvard.md,18,Harvard2026ar,,"15% Exam I (tissues, terminology, bones, and muscle)"
+physio.syllabus.Harvard.md,19,Harvard2026ar,,15% Exam II (nervous and respiratory systems)
+physio.syllabus.Harvard.md,20,Harvard2026ar,,"20%* Final Exam (cumulative, including cardiovascular system)"
+physio.syllabus.Harvard.md,21,Harvard2026ar,,"Graduate students will complete an additional clinical case presentation which is worth 10% of their grade, and their final exam score is also worth 10%."
+physio.syllabus.Harvard.md,22,Harvard2026ar,,Full syllabus displayed to registered students only (HarvardKey login required)
+physio.syllabus.Harvard.md,23,Harvard2026ar,,"Quiz 1: Cells, Tissues, and Membranes"
+physio.syllabus.Harvard.md,24,Harvard2026ar,,"Quiz 2: Terminology, Tests, and Bones"
+physio.syllabus.Harvard.md,25,Harvard2026ar,,Quiz 3: Muscle
+physio.syllabus.Harvard.md,26,Harvard2026ar,,Quiz 4: Central Nervous System
+physio.syllabus.Harvard.md,27,Harvard2026ar,,Quiz 5: Peripheral Nervous System
+physio.syllabus.Harvard.md,28,Harvard2026ar,,Quiz 6: Respiratory System
+physio.syllabus.Harvard.md,29,Harvard2026ar,,Quiz 7: Blood and Clotting
+physio.syllabus.Harvard.md,30,Harvard2026ar,,Quiz 8: Heart and Vessels
+physio.syllabus.Harvard.md,31,Harvard2026ar,,Lab 1: Epithelia
+physio.syllabus.Harvard.md,32,Harvard2026ar,,Lab 2: Anatomic Terminology
+physio.syllabus.Harvard.md,33,Harvard2026ar,,Lab 3: Musculoskeletal System
+physio.syllabus.Harvard.md,34,Harvard2026ar,,Lab 4: Nervous System
+physio.syllabus.Harvard.md,35,Harvard2026ar,,Lab 5: Respiratory System
+physio.syllabus.Harvard.md,36,Harvard2026ar,,Lab 6: Cardiovascular System
+physio.syllabus.Harvard.md,40,Harvard2026af,TRUE,"This course is a continuation of BIOS E-65c. Students gain a functional understanding of the systems of the body and the structure and function of the tissues that comprise them. Using real-life clinical scenarios, students use their newfound basic science knowledge to understand the immune, digestive, renal, endocrine, and reproductive systems. Knowledge of the respiratory, cardiovascular, nervous, and musculoskeletal systems is assumed."
+physio.syllabus.Harvard.md,41,Harvard2026af,TRUE,"BIOS E-1a and BIOS E-1b (offered previously) or BIOS E-1ax and BIOS E-1bx, BIOS E-65c, algebra, and introductory geometry."
+physio.syllabus.Harvard.md,42,Harvard2026af,TRUE,W 6:30pm - 8:30pm (1/25 - 5/15)
+physio.syllabus.Harvard.md,43,Harvard2026af,TRUE,This course meets via web conference. Students must attend and participate at the scheduled meeting time.
+physio.syllabus.Harvard.md,44,Harvard2026af,TRUE,Optional sections to be arranged.
+physio.syllabus.Harvard.md,45,Harvard2026as,,Class meetings take place over Zoom.
+physio.syllabus.Harvard.md,46,Harvard2026as,,Each body system includes a lab: a packet of clinical questions and anatomy review problems may be completed asynchronously and collaboratively.
+physio.syllabus.Harvard.md,47,Harvard2026as,,"This semester, we will cover immunology, the digestive system, renal anatomy and physiology, the reproductive system, and finish with endocrinology."
+physio.syllabus.Harvard.md,48,Harvard2026as,,aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient.
+physio.syllabus.Harvard.md,49,Harvard2026as,,"Two subject midterm exams and a final cumulative exam are open book, open note, and not proctored as understanding is favored over memorization."
+physio.syllabus.Harvard.md,50,Harvard2026as,,Subject quizzes make up the remainder of the grade and are administered after each module is completed.
+physio.syllabus.Harvard.md,51,Harvard2026as,,10% Class Participation (attendance surveys)
+physio.syllabus.Harvard.md,52,Harvard2026as,,25% Lab Assignments
+physio.syllabus.Harvard.md,53,Harvard2026as,,25% Subject Quizzes
+physio.syllabus.Harvard.md,54,Harvard2026as,,20% Midterm Exams
+physio.syllabus.Harvard.md,55,Harvard2026as,,20% Final Exam/Graduate Student Project
+physio.syllabus.Harvard.md,56,Harvard2026as,,Graduate students will present an original clinical vignette as a group assignment worth 10% of their grade. The Final Exam for graduate students will be worth 10% of their course grade.
+physio.syllabus.Harvard.md,57,Harvard2026as,,Full syllabus displayed to registered students only (HarvardKey login required)
+physio.syllabus.Harvard.md,61,Harvard2026at,,"Initial lectures describe the nature of different hormones and how they exert their actions. Subsequent lectures explore how hormones regulate body functions including growth and reproduction, thyroid and metabolism, calcium and bones, nutrition, and salt/fluid balance. Clinical examples from both health and disease as well as evolutionary and historical perspectives are used liberally to illustrate points. We also explore how this physiology can be used to understand and treat diverse medical disorders such as diabetes, infertility, abnormal sexual differentiation and puberty, and osteoporosis."
+physio.syllabus.Harvard.md,62,Harvard2026at,,"BIOS E-1a and BIOS E-1b (offered previously), BIOS E-1ax and BIOS E-1bx, or introductory physiology."
+physio.syllabus.Harvard.md,63,Harvard2026at,,"This is a flexible attendance course, which means you can choose to: (1) attend class live over Zoom (synchronous option); or (2) watch the class recording afterward (asynchronous option). You do not need to commit to the same mode of attendance for the whole semester."
+physio.syllabus.Harvard.md,64,Harvard2026at,,Understand fundamental knowledge of what hormones are and how they work to influence body functions.
+physio.syllabus.Harvard.md,65,Harvard2026at,,Become comfortable with the physiology of each endocrine system.
+physio.syllabus.Harvard.md,66,Harvard2026at,,Be able to work through how each endocrine system functions in real life situations.
+physio.syllabus.Harvard.md,67,Harvard2026at,,Understand how endocrine systems work together and in conjunction with the autonomic nervous system to regulate body processes.
+physio.syllabus.Harvard.md,68,Harvard2026at,,Be able to apply the physiologic knowledge to design hormone therapies for specific situations.
+physio.syllabus.Harvard.md,69,Harvard2026at,,Foster formulation of questions and develop reasoning skills.
+physio.syllabus.Harvard.md,70,Harvard2026at,,0% Skills Check
+physio.syllabus.Harvard.md,71,Harvard2026at,,1% Completing bio sketch on Canvas
+physio.syllabus.Harvard.md,72,Harvard2026at,,15% Open book quizzes (lowest scored quiz will be omitted)
+physio.syllabus.Harvard.md,73,Harvard2026at,,9% Class Participation
+physio.syllabus.Harvard.md,74,Harvard2026at,,5% Completing 10/12 lecture surveys
+physio.syllabus.Harvard.md,75,Harvard2026at,,10% Group Projects
+physio.syllabus.Harvard.md,76,Harvard2026at,,27% (22% for graduate students) Midterm
+physio.syllabus.Harvard.md,77,Harvard2026at,,33% (28% for graduate students) Final Exam
+physio.syllabus.Harvard.md,78,Harvard2026at,,10% Graduate paper (for graduate students only)
+physio.syllabus.Harvard.md,79,Harvard2026at,,Full syllabus displayed to registered students only (HarvardKey login required)
+physio.syllabus.JHU.md,5,JHU2026b,TRUE,"A quantitative, model-oriented approach to physiology systems is stressed."
+physio.syllabus.JHU.md,5,JHU2026b,TRUE,"students will learn about basic cell structure and function membrane transport mechanisms, electrical properties of excitable tissue, muscular tissue (skeletal, smooth, and cardiac), the cardiovascular system, and the respiratory system."
+physio.syllabus.OSU.md,5,OSU2026b,TRUE,"First of a three-term series. Explores the fundamental concepts of biology as they apply to human anatomy and physiology and examines the structures, functions, and regulatory mechanisms involved in the skeletal, muscular and integumentary systems."
+physio.syllabus.OSU.md,7,OSU2026b,TRUE,"Second of a three-term series. Explores the structures, functions and regulatory mechanisms involved in the nervous, endocrine and reproductive systems."
+physio.syllabus.OSU.md,7,OSU2026b,TRUE,"Third of a three-term series. Explores the structures, functions, and regulatory mechanisms involved in the cardiovascular, respiratory, urinary and digestive systems."
+physio.syllabus.OSU.md,9,OSU2026e,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+physio.syllabus.UCLA.md,5,UCLA2026c,TRUE,This course provides students with an understanding of the human body and its organization--from molecular to cellular to tissues and organs--and how component parts function in an integrated manner to permit life as we know it.
+physio.syllabus.UCLA.md,7,UCLA2026c,TRUE,Develop a consciousness of learned material for abductive reasoning of physiology
+physio.syllabus.UCLA.md,7,UCLA2026c,TRUE,Organize physiological concepts into a logical spectrum
+physio.syllabus.UCLA.md,7,UCLA2026c,TRUE,What you can learn.
+physio.syllabus.UCSD.md,5,UCSD2026a,TRUE,"Topics include the following systems: nervous, endocrine, muscular, cardiovascular, immune, respiratory, urinary, digestive and reproductive."
+physio.syllabus.UCSD.md,7,UCSD2026a,TRUE,What you'll learn
+physio.syllabus.UCSD.md,9,UCSD2026a,TRUE,Describe the functional roles of the organs that constitute each of the body systems
+physio.syllabus.UCSD.md,10,UCSD2026a,TRUE,"Identify the structural-functional relationships of various cells, organs and systems within the human body"
+physio.syllabus.UCSD.md,11,UCSD2026a,TRUE,Explain the foundational concepts that guide the functioning and regulation of the major organ systems
+physio.syllabus.UCSD.md,12,UCSD2026a,TRUE,Discuss the relationships between the different body systems
+physio.syllabus.UCSD.md,13,UCSD2026a,TRUE,Describe common pathologies that affect different organ systems
+physio.syllabus.UCSD.md,14,UCSD2026a,TRUE,Synthesize and integrate knowledge to explain the molecular basis of diseases
+physio.syllabus.UF.md,3,UF2026d,,"After successfully completing this course, students will be able to:"
+physio.syllabus.UF.md,5,UF2026d,,"Understand the basics of human physiology, anatomy and common disease in each organ system."
+physio.syllabus.UF.md,6,UF2026d,,Understand the normal functions of ion channels and transporters at a level required for an understanding of
+physio.syllabus.UF.md,6,UF2026d,,clinical medicine.
+physio.syllabus.UF.md,7,UF2026d,,Understand membrane potentials.
+physio.syllabus.UF.md,8,UF2026d,,Understand the physiology of body fluids and their control mechanisms.
+physio.syllabus.UF.md,9,UF2026d,,Understand the autonomic nervous system.
+physio.syllabus.UF.md,10,UF2026d,,Understand how physiological processes can be manipulated genetically.
+physio.syllabus.UF.md,11,UF2026d,,Demonstrate the ability to apply physiological principles of clinical and basic science relevancy by multiple choice
+physio.syllabus.UF.md,11,UF2026d,,"examinations, workshops, and quiz exercises."
+physio.syllabus.UF.md,15,UF2026h,,"Table outlining course schedule; includes weekly topics, assignments, and due dates."
+programming.bibliography.OSU.md,3,OSU2026t,FALSE,See Canvas And/Or Instructor For Course Materials - No Cost
+programming.syllabus.OSU.md,3,OSU2026k,TRUE,"Overview of fundamental concepts of computer science. Introduction to problem solving, software engineering, and object-oriented programming. Includes algorithm design and program development."
+programming.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: MTH 112 (may be taken concurrently) with C or better or MTH 112Z (may be taken concurrently) with C or better or Math Placement Test with a score of 33 or Math Placement - ALEKS with a score of 061
+programming.syllabus.OSU.md,5,OSU2026k,TRUE,Enforced Prereqs: MTH 112* [C] or MTH 112Z* [C] or Placement Test MPT(33) or Placement Test MPAL(061)
+programming.syllabus.OSU.md,6,OSU2026k,TRUE,Online proctored exams are required.
+programming.syllabus.OSU.md,7,OSU2026k,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+routes.degrees.Brandeis.md,3,Brandeis2026d,,"A four-year bachelor's degree from a regionally accredited U.S. institution, or equivalent, is required."
+routes.degrees.Brandeis.md,4,Brandeis2026c,,the division offers all programs completely online
+routes.degrees.Brandeis.md,5,Brandeis2026b,,you must complete undergraduate-level coursework in:
+routes.degrees.Brandeis.md,6,Brandeis2026b,,Credits earned through the following certificates count toward the MS in Bioinformatics online program
+routes.degrees.CWRU.md,3,CWRU2026a,TRUE,The BME department offers the Master of Science in Biomedical Engineering entirely online.
+routes.degrees.CWRU.md,4,CWRU2026c,TRUE,"cumulative GPA of 3.0 or higher, or a class rank in the top third of your graduating class"
+routes.degrees.CWRU.md,5,CWRU2026b,TRUE,"four semesters of math (including differential equations), two semesters of physics (including electromagnetics), two semesters of chemistry and one programming course"
+routes.degrees.CWRU.md,6,CWRU2026c,TRUE,"The Department of Biomedical Engineering sets higher minimums: 100 on the TOEFL, 7.0 on the IELTS and 68 on the PTE Academic."
+routes.degrees.CWRU.md,7,CWRU2026c,TRUE,"Because the online engineering master's programs are delivered entirely online, they don't qualify for an I-20 visa."
+routes.degrees.Columbia.md,3,Columbia2026a,TRUE,"The M.S. is a coursework-based master's, which requires 30 credits of online coursework."
+routes.degrees.Edinburgh.md,3,Edinburgh2026f,TRUE,An online degree from the University of Edinburgh is academically equivalent to an on-campus postgraduate degree and involves the same level of work overall.
+routes.degrees.Harvard.md,3,Harvard2026r,TRUE,"You complete 2 or 3 admission courses, all of which are offered online and count toward your degree."
+routes.degrees.Harvard.md,4,Harvard2026r,TRUE,"Each program includes a required on-campus component, which varies by degree program and ranges from two weekends to three weeks."
+routes.degrees.Harvard.md,5,Harvard2026s,TRUE,the ability to travel to the U.S. is a requirement for undergraduate and graduate degree program admission.
+routes.degrees.JHU.md,3,JHU2026a,TRUE,Applied Biomedical Engineering
+routes.degrees.JHU.md,3,JHU2026a,TRUE,The following programs can be completed fully online:
+routes.degrees.JHU.md,4,JHU2026c,TRUE,calculus-based physics
+routes.degrees.JHU.md,4,JHU2026c,TRUE,chemistry
+routes.degrees.JHU.md,4,JHU2026c,TRUE,"mathematics, through ordinary differential equations"
+routes.degrees.JHU.md,4,JHU2026c,TRUE,"one semester/term of a programming language (e.g., Python, Java, MatLab)"
+routes.degrees.JHU.md,5,JHU2026c,TRUE,EN.580.xxx courses are offered during the day through the full-time Department of Biomedical Engineering at the Homewood Campus or at the School of Medicine
+routes.degrees.JHU.md,6,JHU2026c,TRUE,Ten courses must be completed within five years
+routes.degrees.JHU.md,10,JHU2026i,TRUE,Must be completed onsite or blended format
+routes.degrees.NYU.md,3,NYU2026b,TRUE,"Earn the same credentials as in-person formats, but with the flexibility of online learning."
+routes.degrees.NYU.md,4,NYU2026a,TRUE,The program requires the completion of 30 credits
+routes.degrees.Northeastern.md,3,Northeastern2026c,TRUE,Our online format allows students to participate in the program anywhere in the world
+routes.degrees.Northeastern.md,4,Northeastern2026c,TRUE,You'll graduate with the same degree as your in-person peers.
+routes.degrees.Northeastern.md,5,Northeastern2026b,TRUE,32 total semester hours required
+routes.degrees.OU.md,3,OU2026c,,A degree is worth 360 credits.
+routes.degrees.Purdue.md,3,Purdue2026b,TRUE,This degree requires 30 credit hours of graduate-level coursework.
+routes.degrees.Purdue.md,4,Purdue2026c,TRUE,"No, all courses are not available every term."
+routes.degrees.Purdue.md,5,Purdue2026c,TRUE,Exams may require a proctor (virtual or in-person depending on the faculty).
+routes.degrees.SouthernCalifornia.md,3,SouthernCalifornia2026b,TRUE,This program is also available online to professional engineers through DEN@Viterbi.
+routes.degrees.SouthernCalifornia.md,4,SouthernCalifornia2026a,TRUE,All applicants interested in pursuing their graduate degree online must be approved by DEN@Viterbi to pursue their program from outside of the United States.
+routes.degrees.SouthernCalifornia.md,5,SouthernCalifornia2026c,TRUE,"Students can view the courses live, or later at their convenience. Lectures are archived for the entire semester."
+routes.degrees.SouthernCalifornia.md,6,SouthernCalifornia2026a,TRUE,"DEN@Viterbi requires that all examinations are proctored by your employer (learning managers, etc.), or through USC-approved proctoring centers."
+routes.degrees.Stanford.md,3,Stanford2026f,TRUE,Currently all of the curriculum content is available for fully-remote access.
+routes.degrees.Stanford.md,4,Stanford2026d,TRUE,45 units are required for the MS.
+routes.degrees.UIUC.md,3,UIUC2026c,TRUE,"For the online M.Eng. program, all of the classes can be completed remotely without any on-campus component."
+routes.degrees.UIUC.md,4,UIUC2026b,TRUE,Degrees and transcripts never distinguish between local and online degree delivery as it is the same program.
+routes.degrees.UMD.md,3,UMD2026d,TRUE,"A bachelor's degree, GPA of 3.0 or better, in a STEM field from an accredited institution."
+routes.degrees.UMD.md,4,UMD2026e,TRUE,"No GRE is required for admission, and no thesis or research is required to complete your degree."
+routes.degrees.UMD.md,5,UMD2026a,TRUE,This program is currently offered 100% online.
+routes.degrees.UOC.md,3,UOC2026a,TRUE,Matrícula flexible: no se requiere matricularse de un número mínimo de créditos.
+routes.degrees.UOC.md,7,UOC2026b,TRUE,A tu ritmo. Matrícula semestral sin mínimo de asignaturas
+routes.degrees.UTArlington.md,3,UTArlington2026b,TRUE,The Master of Science in Biology Non-Thesis option is 100% online and asynchronous.
+routes.degrees.UTAustin.md,3,UTAustin2026m,TRUE,Our programs do not offer visa status.
+routes.degrees.UW.md,3,UW2026a,TRUE,"International students may be admitted to the program, but are still not eligible for F-1 visas for travel to and residence in the United States."
+routes.degrees.UW.md,4,UW2026a,TRUE,Core courses have one live lecture (synchronous) for two hours from 5:30-7:30pm PST and one pre-recorded lecture (asynchronous) each week.
+routes.graduate.Brandeis.md,3,Brandeis2026a,,"At Brandeis Online, you can take a course without officially enrolling in a degree program."
+routes.graduate.Brandeis.md,4,Brandeis2026c,,"entry points at the beginning of each of the five standard 8-week sessions (August, October, January, March, and June)"
+routes.graduate.Columbia.md,3,Columbia2026a,TRUE,"Any of the CVN courses listed on the CVN website may be taken as a nondegree course, provided that the student has met the prerequisites for that course."
+routes.graduate.Columbia.md,4,Columbia2026a,TRUE,"Students who have earned an undergraduate degree in engineering, mathematics, or a related field may earn up to six credits."
+routes.graduate.Columbia.md,5,Columbia2026a,TRUE,"The application requires a minimum cumulative undergraduate GPA of 3.0, a resume/CV, a 250-word personal/professional statement, and unofficial transcripts from every university attended."
+routes.graduate.Columbia.md,6,Columbia2026a,TRUE,Up to six credits earned as a nondegree student may be applied toward the M.S. course requirements.
+routes.graduate.Edinburgh.md,3,Edinburgh2026d,TRUE,"These courses are always delivered online, so you can choose to study from anywhere in the world"
+routes.graduate.Edinburgh.md,4,Edinburgh2026d,TRUE,You can take a maximum of 50 credits worth of courses over two years.
+routes.graduate.Edinburgh.md,5,Edinburgh2026d,TRUE,"You will build up academic credit as you study, which you can put towards a higher award in the future."
+routes.graduate.Harvard.md,3,Harvard2026b,TRUE,All graduate certificates may be completed entirely through online education.
+routes.graduate.Harvard.md,4,Harvard2026q,TRUE,Complete the four certificate courses for graduate credit.
+routes.graduate.JHU.md,3,JHU2026e,TRUE,"they may take courses under the Special Student (i.e., non-degree-seeking) designation if they have met program and course prerequisites"
+routes.graduate.JHU.md,4,JHU2026e,TRUE,"a bachelor's degree from a regionally accredited college or university (or a graduate degree in a technical discipline), or in the last year of undergraduate study"
+routes.graduate.JHU.md,5,JHU2026e,TRUE,Admitted students typically have earned a grade point average of at least 3.0 on a 4.0 scale (B or above) in the latter half of their undergraduate studies
+routes.graduate.JHU.md,6,JHU2026a,TRUE,"Delivered asynchronously, our online courses also include live synchronous time with the course instructor(s) and fellow students"
+routes.graduate.JHU.md,7,JHU2026f,TRUE,courses numbered xxx.1xx through xxx.5xx are undergraduate level and will not confer graduate credit
+routes.graduate.JHU.md,8,JHU2026e,TRUE,"If you successfully complete graduate classes as a special student and later enroll in a master's degree program at EP, it is possible that these courses will apply to the degree"
+routes.graduate.JHU.md,12,JHU2026s,TRUE,"A non-degree-seeking or special student is one who would be eligible for admission as a degree or certificate candidate to the chosen program, but who is not interested in pursuing the credential"
+routes.graduate.JHU.md,13,JHU2026s,TRUE,Permitted to take up to four courses
+routes.graduate.JHU.md,14,JHU2026s,TRUE,Required to reapply to become degree-seeking (acceptance not guaranteed)
+routes.graduate.JHU.md,15,JHU2026t,TRUE,sections 80 to 89 and 800 to 899 are offered online
+routes.graduate.JHU.md,19,JHU2026v,TRUE,Most international students are advised to consider certificate programs that can be completed online from their country of residence
+routes.graduate.JHU.md,20,JHU2026w,TRUE,Non-degree students are not eligible to register interdivisionally
+routes.graduate.JHU.md,21,JHU2026v,TRUE,up to 16 term credits taken as a non-degree student may later be applied to a Bloomberg School degree program
+routes.graduate.NYU.md,3,NYU2026c,TRUE,"individuals from other universities wishing to transfer credit back to their university, but who do not want to earn a degree."
+routes.graduate.NYU.md,4,NYU2026e,,Applicants who are not enrolled in a graduate program elsewhere are required to submit a transcript which indicates completion of a bachelor's degree with a minimum GPA of 3.0.
+routes.graduate.NYU.md,5,NYU2026c,TRUE,"Visiting students are granted a nine credit-hour maximum total (generally three courses), and may take up to six credit hours maximum per semester."
+routes.graduate.NYU.md,6,NYU2026e,,"Students wishing to continue studies after 9 credits must submit a formal application for admission, and admission is never guaranteed."
+routes.graduate.Northeastern.md,3,Northeastern2026f,TRUE,Have received a bachelor's degree or equivalent from an accredited college or university
+routes.graduate.Northeastern.md,4,Northeastern2026d,TRUE,"Special students are nondegree students taking courses, not to exceed 12 semester hours, while not admitted to a specific program."
+routes.graduate.Purdue.md,3,Purdue2026a,TRUE,"If you wish to take a graduate-level engineering course without being formally admitted to an advanced degree program, you may do so under non-degree admission status."
+routes.graduate.Purdue.md,4,Purdue2026a,TRUE,You must hold a bachelor's degree and have the necessary background for any courses you wish to take.
+routes.graduate.Purdue.md,5,Purdue2026a,TRUE,Students are permitted to take up to 12 credits in the non-degree status.
+routes.graduate.Purdue.md,6,Purdue2026a,TRUE,Students in non-degree status will receive official Purdue academic credit for courses as an online graduate student in the College of Engineering.
+routes.graduate.Stanford.md,3,Stanford2026g,TRUE,"applicants must hold a U.S. bachelor's degree (or international equivalent), earn an undergraduate GPA of 3.0 or better, and demonstrate sufficient academic preparation for the desired course(s)."
+routes.graduate.Stanford.md,4,Stanford2026c,TRUE,Qualified individuals may pursue graduate and professional certificates or take individual graduate and professional courses through the Stanford Engineering Center for Global and Online Education.
+routes.graduate.Stanford.md,5,Stanford2026g,TRUE,The Non-Degree Option (NDO) makes it possible for qualified working professionals to enroll in Stanford graduate-level classes on a course-by-course basis.
+routes.graduate.Stanford.md,6,Stanford2026h,TRUE,Only select courses are offered through Stanford Online and there are limitations as to which quarter it is offered.
+routes.graduate.Stanford.md,7,Stanford2026g,TRUE,students enrolled in courses through NDO are expected to complete courses entirely online.
+routes.graduate.Stanford.md,8,Stanford2026g,TRUE,students must maintain a B or better and an average GPA of 3.0.
+routes.graduate.Stanford.md,9,Stanford2026c,TRUE,Non-matriculated students receive academic credit for courses satisfactorily completed and may obtain an official transcript.
+routes.graduate.Stanford.md,10,Stanford2026c,TRUE,should not anticipate special priority because of work completed as a non-matriculated student.
+routes.graduate.Stanford.md,11,Stanford2026g,TRUE,"Up to 18 units of coursework taken through NDO may be applied toward the master's degree requirements at Stanford, if the student later applies and is admitted to the Honors Cooperative Program or full-time MS program."
+routes.graduate.Stanford.md,15,Stanford2026f,TRUE,A bachelor's degree with a 3.0 (B) grade point average or better.
+routes.graduate.Stanford.md,16,Stanford2026f,TRUE,All of the coursework is on-line; no time at Stanford is required.
+routes.graduate.Stanford.md,17,Stanford2026f,TRUE,Up to 18 units of academic credit from relevant Certificate programs may apply upon acceptance into the degree program.
+routes.graduate.UF.md,3,UF2026c,TRUE,may take up to 6 credit hours in non-degree status
+routes.graduate.UF.md,7,UF2026k,TRUE,Any UF EDGE online course can also be taken as an individual class without being part of a degree or certificate program.
+routes.graduate.UF.md,8,UF2026k,TRUE,You can complete up to three qualifying courses as a non-degree seeking student and have them later transferred (pending departmental approval) to count towards your master's degree
+routes.graduate.UTAustin.md,3,UTAustin2026n,TRUE,Prospective students interested in a single course option are required to have earned a degree related to their program of interest and hold a 3.0 GPA to be eligible for enrollment.
+routes.graduate.UTAustin.md,4,UTAustin2026n,TRUE,Non-degree students enroll in the same courses as graduate program students without having to pay an additional fee or commit to a full degree or certificate program.
+routes.graduate.UTAustin.md,5,UTAustin2026n,TRUE,"Up to 6 credit hours earned as a non-degree student can be applied to the master's degree program, so long as a student is accepted and in good academic standing."
+routes.graduate.UTHealth.md,3,UTHealth2026c,,International applicants are still eligible to apply for SBMI programs and can be enrolled at a distance.
+routes.graduate.UTHealth.md,4,UTHealth2026a,,can complete a maximum of 9 semester credit hours and must maintain a 3.0/4.0 grade point average.
+routes.graduate.UTHealth.md,5,UTHealth2026d,,"graded exams and quizzes will require the use of Proctorio, an online proctoring software."
+routes.graduate.UTHealth.md,6,UTHealth2026a,,The coursework completed as a Non-Degree Seeking Student is at the graduate level. A transcript showing graduate credits may be obtained from the Registrar's Office.
+routes.graduate.UTHealth.md,7,UTHealth2026a,,A non‐degree student is not eligible to receive a certificate or degree.
+routes.graduate.UW.md,3,UW2026f,TRUE,Hold a baccalaureate degree from a regionally accredited college or university in the U.S. or its equivalent from a foreign institution.
+routes.graduate.UW.md,4,UW2026f,TRUE,International students seeking admission to a GNM program will not be eligible to receive an F-1 visa I-20 or the J-1 DS-2019 from the University of Washington.
+routes.graduate.UW.md,5,UW2026b,TRUE,International candidates are not eligible to apply for Graduate Non-Matriculated (GNM) status.
+routes.graduate.UW.md,6,UW2026e,TRUE,"Because this offering is 100% online, no visa is required and international students are welcome to apply."
+routes.graduate.UW.md,7,UW2026d,TRUE,"To use these credits, you must obtain graduate nonmatriculated status before you register for the first course of the certificate program."
+routes.graduate.UW.md,8,UW2026e,TRUE,Students must receive a grade of at least 2.7 in each course and an overall GPA of 3.0 in the program.
+routes.open.ASU.md,3,ASU2026a,TRUE,A nondegree student takes individual courses without pursuing a full degree program at ASU. Nondegree students can study at the undergraduate or graduate level.
+routes.open.ASU.md,7,ASU2026b,TRUE,You only pay the $400 course cost if you pass
+routes.open.Berkeley.md,3,Berkeley2026d,TRUE,"UC Berkeley Extension courses are open to the general public, unless otherwise indicated."
+routes.open.Berkeley.md,4,Berkeley2026b,TRUE,Take online programs and courses from anywhere in the world! Receive a Berkeley-quality education from the comfort of your home—no visa or application required.
+routes.open.Berkeley.md,5,Berkeley2026c,TRUE,X Prefix: A credit course that originates at UC Berkeley Extension.
+routes.open.Berkeley.md,9,Berkeley2026c,TRUE,"equivalent to the UC Berkeley campus course with the same content, title, number and credit value"
+routes.open.Columbia.md,3,Columbia2026c,TRUE,The OPEN Program is a remote online non-degree program. Students in the OPEN program can only enroll in Columbia Nursing OPEN courses.
+routes.open.Harvard.md,3,Harvard2026g,TRUE,There is no application required to enroll in classes at Harvard Extension School.
+routes.open.Harvard.md,4,Harvard2026g,TRUE,"Courses are offered at one or more credit levels: undergraduate, graduate, or noncredit, as noted in course descriptions."
+routes.open.Harvard.md,5,Harvard2026h,TRUE,students must be at least 15 years of age at the time of registration and must ordinarily possess a high school diploma or equivalent.
+routes.open.Harvard.md,6,Harvard2026h,TRUE,students must be at least 18 years of age at the time of registration and must ordinarily possess an undergraduate degree from an accredited U.S. institution or the international equivalent.
+routes.open.Harvard.md,7,Harvard2026p,TRUE,"If your native language is not English, you must first provide proof of English proficiency before enrolling in any Extension School course"
+routes.open.Harvard.md,8,Harvard2026i,TRUE,"You can take individual Harvard courses online from anywhere in the world, or on campus if you are in the U.S. on a visa that permits part-time study."
+routes.open.Harvard.md,9,Harvard2026i,TRUE,"Live online courses require you to participate at the scheduled ET meeting times, which, depending on your location, may fall in the early morning, late evening, or overnight."
+routes.open.Harvard.md,10,Harvard2026h,TRUE,One credit is equivalent to one semester hour. Full-time enrollment is 16 credits per term
+routes.open.Harvard.md,11,Harvard2026e,TRUE,"A final exam, paper, or project is required in all courses."
+routes.open.Harvard.md,12,Harvard2026e,TRUE,students participating online must work with the Distance Exams team to arrange for a Qualified Proctor in their local area to sit the exam.
+routes.open.Harvard.md,13,Harvard2026b,TRUE,you may request an official transcript.
+routes.open.Harvard.md,14,Harvard2026f,TRUE,"Harvard Extension courses are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities."
+routes.open.Harvard.md,15,Harvard2026c,TRUE,Courses taken for undergraduate credit cannot be applied toward an Extension graduate degree.
+routes.open.Harvard.md,16,Harvard2026v,TRUE,Note that SEAS does not allow coursework taken at the Extension School to count toward our graduate degrees.
+routes.open.Harvard.md,20,Harvard2026u,TRUE,Courses that count for Harvard College degree credit have been reviewed and approved by the corresponding department or concentration in FAS or SEAS
+routes.open.JHU.md,3,JHU2026m,TRUE,All students who enroll in these courses are enrolled as non-degree seeking students with the School of Nursing
+routes.open.JHU.md,4,JHU2026m,TRUE,"Virtual labs are accepted at Hopkins Nursing, but not everywhere"
+routes.open.JHU.md,8,JHU2026e,TRUE,must be a currently enrolled full-time or part-time undergraduate or graduate student at a non-JHU institution
+routes.open.OSU.md,3,OSU2026g,TRUE,You may apply for nondegree enrollment to take classes without pursuing a degree at Oregon State.
+routes.open.OSU.md,4,OSU2026d,TRUE,you can earn college credit without pursuing an OSU degree
+routes.open.OSU.md,5,OSU2026h,TRUE,"the required organic chemistry lab, CH 337, is only available in person at the Corvallis or Bend campus"
+routes.open.OSU.md,6,OSU2026i,TRUE,Please refer to the Professional Computer Science Online Degree on the EECS website.
+routes.open.OSU.md,7,OSU2026s,TRUE,"You can apply as a Non-Degree student, please refer to our Non-Degree Students webpage."
+routes.open.OSU.md,8,OSU2026s,TRUE,"If you would like to take a course, you are welcome to do so as a non-degree student prior to enrollment in the Post-Baccalaureate program."
+routes.open.OSU.md,9,OSU2026s,TRUE,"All courses that you have taken, including those at Oregon State University, will be evaluated and considered as part of your application."
+routes.open.OSU.md,10,OSU2026s,TRUE,you can enroll for CS 201 (Introduction to Programming for Non-CS Majors) as a non-degree student
+routes.open.OSU.md,11,OSU2026i,TRUE,= Include restriction.
+routes.open.OSU.md,12,OSU2026i,TRUE,Level Limitations: +03 (Postbac Degree Seeking)
+routes.open.OSU.md,13,OSU2026i,TRUE,Major Restrictions: +297 (Computer Science Double Degree)
+routes.open.OSU.md,14,OSU2026i,TRUE,"Major Restrictions: +249, +354 (Computer Science, Applied Computer Science)"
+routes.open.OSU.md,15,OSU2026i,TRUE,"Major Restrictions: +039, +249, +307 (Electrical and Computer Engineering, Computer Science, Computer Science)"
+routes.open.OSU.md,16,OSU2026i,TRUE,"Major Restrictions: +249, +307, +354 (Computer Science, Computer Science, Applied Computer Science)"
+routes.open.OSU.md,17,OSU2026i,TRUE,"Major Restrictions: +039, +307 (Electrical and Computer Engineering, Computer Science)"
+routes.open.OSU.md,18,OSU2026i,TRUE,Major Restrictions: +307 (Computer Science)
+routes.open.OSU.md,19,OSU2026i,TRUE,"Major Restrictions: +039, +307, +321 (Electrical and Computer Engineering, Computer Science, Mechanical Engineering)"
+routes.open.OSU.md,20,OSU2026i,TRUE,"Major Restrictions: +307, +321 (Computer Science, Mechanical Engineering)"
+routes.open.OSU.md,21,OSU2026i,TRUE,"Major Restrictions: +039, +307 (Electrical and Computer Engineering, Computer Science)"
+routes.open.OSU.md,22,OSU2026i,TRUE,"Winter term starts Jan. 4, 2027."
+routes.open.OSU.md,23,OSU2026i,TRUE,"Spring term starts March 29, 2027."
+routes.open.OSU.md,24,OSU2026ab,TRUE,This request is specifically for students requesting an override for a CS or ECE class who are coded as NON-DEGREE in MyDegrees.
+routes.open.OSU.md,25,OSU2026ab,TRUE,You can apply as a Non-Degree student through the Office of Admissions.
+routes.open.OSU.md,26,OSU2026ab,TRUE,Requests that are missing transcripts and/or syllabi will NOT be reviewed.
+routes.open.OSU.md,27,OSU2026ab,TRUE,"Prerequisite course requirements are enforced for all students, even Non-Degree."
+routes.open.OSU.md,28,OSU2026ab,TRUE,Non-Degree students are unable to take courses and their prerequisites concurrently.
+routes.open.OSU.md,29,OSU2026ab,TRUE,Requests for CS 161 and/or CS 225 will only be considered for approval if you have officially declared the Programming Fundamentals Microcredential.
+routes.open.OSU.md,30,OSU2026ab,TRUE,Non-Degree Students are able to register 1 week prior to the requested term (including Summer).
+routes.open.OSU.md,31,OSU2026ab,TRUE,Your override request must be received before the start of classes for the requested term to be reviewed.
+routes.open.OSU.md,32,OSU2026ab,TRUE,"December 28, 2026 at 8:30am PT"
+routes.open.OSU.md,33,OSU2026ab,TRUE,"January 4, 2027 at 8:00am PT"
+routes.open.OSU.md,34,OSU2026ab,TRUE,"March 22, 2027 at 8:30am PT"
+routes.open.OSU.md,35,OSU2026ab,TRUE,"March 29, 2027 at 8:00am PT"
+routes.open.OSU.md,36,OSU2026ab,TRUE,"Yes, but you need at least 45 credits of new Degree-Seeking coursework to graduate with the online B.S. in Computer Science – Applied (32 credits of new Degree-Seeking coursework if you’re a prior OSU graduate)."
+routes.open.OU.md,3,OU2026a,,There are no formal entry requirements to study this module.
+routes.open.OU.md,4,OU2026b,,You can study this module on its own or use the credits you gain towards an Open University qualification.
+routes.open.OU.md,5,OU2026b,,Laboratory schools are not part of this module
+routes.open.Penn.md,3,Penn2026a,TRUE,"Whether you already have an associate degree, a bachelor's degree, or a high school diploma or GED, Penn LPS Online certificates and courses are available to you."
+routes.open.Penn.md,4,Penn2026c,TRUE,You have the option to apply to take individual science foundation courses without committing to the entire online certificate
+routes.open.Penn.md,5,Penn2026d,TRUE,those who have had no prior exposure to college-level science
+routes.open.Penn.md,6,Penn2026b,TRUE,usually converted to a four-semester-hour course
+routes.open.Queens.md,3,Queens2026b,,consider applying for admission to take individual courses from the program as an online student.
+routes.open.Queens.md,4,Queens2026b,,You can apply as a non-degree interest student and take up to two courses per term.
+routes.open.Queens.md,5,Queens2026d,,The exam will be completed remotely on your computer using OnQ along with a proctoring platform.
+routes.open.Queens.md,6,Queens2026c,,a cumulative average of 3.0 (B)
+routes.open.UCLA.md,3,UCLA2026a,TRUE,"Many of the courses we offer are open enrollment, meaning no admission decision is necessary for you to enroll."
+routes.open.UCLA.md,4,UCLA2026d,TRUE,No F-1 visa is required.
+routes.open.UCLA.md,5,UCLA2026d,TRUE,Submit the Online International Programs application and pay the $500 program fee.
+routes.open.UCLA.md,6,UCLA2026b,TRUE,equivalent to undergraduate courses offered by the UCLA regular session
+routes.open.UCLA.md,10,UCLA2026b,TRUE,post-baccalaureate credit-bearing courses
+routes.open.UCSD.md,3,UCSD2026c,TRUE,"Enrollment is open to everyone on a first-come, first-served basis"
+routes.open.UCSD.md,4,UCSD2026o,,"Extended Studies courses and programs are open to all persons, regardless of citizenship or immigration status. The tuition is the same for all students."
+routes.open.UCSD.md,5,UCSD2026o,,UC San Diego Extended Studies is not a degree granting institution
+routes.open.UF.md,3,UF2026j,TRUE,Eligible students are those enrolled in a Distance Learning Degree Program at the University of Florida and those students with Nondegree Enrollment Status.
+routes.open.UF.md,7,UF2026l,TRUE,These courses can be taken for undergraduate or graduate credit and require a non-degree application.
+routes.open.UIUC.md,3,UIUC2026a,TRUE,You do not need to be admitted to a degree or certificate program in order to enroll in an online course.
+routes.open.UIUC.md,4,UIUC2026a,TRUE,"Students with or without a bachelor's degree may register for online courses as non-degree students, subject to university policies and requirements."
+routes.open.UIUC.md,5,UIUC2026a,TRUE,Students are also responsible for determining if they have the required course prerequisites prior to registering.
+routes.open.UIUC.md,6,UIUC2026a,TRUE,"In some cases, departments may request additional information before approving a registration."
+routes.open.UIUC.md,7,UIUC2026a,TRUE,"Up to 12 hours of University of Illinois credit, taken prior to being admitted, will transfer into a degree program with departmental approval."
+routes.open.UIUC.md,11,UIUC2026d,TRUE,"you are considered a non-degree student, and may register in off-campus, site-based and online course sections as a non-degree student."
+routes.open.UIUC.md,12,UIUC2026d,TRUE,Non-degree students are not permitted to register in more than three off-campus site-based or online courses at any one time.
+routes.open.UIUC.md,13,UIUC2026d,TRUE,Cohort-based courses are closed to non-degree students except by approval from the department offering the course section(s).
+routes.open.UIUC.md,14,UIUC2026e,TRUE,"Examinations can be administered on campus in Urbana-Champaign, at the U of I Chicago campus, or off-campus in your local area."
+routes.open.UIUC.md,15,UIUC2026d,TRUE,Credit earned on non-degree status is not applicable to a degree except after admission and by successful petition for application of such credit to the degree.
+routes.open.UOC.md,3,UOC2026c,TRUE,Cursa libremente asignaturas de grados y másteres universitarios de la UOC.
+routes.open.UOC.md,4,UOC2026c,TRUE,sin requisitos de acceso ni ningún compromiso de continuidad
+routes.open.UTAustin.md,3,UTAustin2026g,TRUE,UT Austin admission is not required to register and earn credit.
+routes.open.UTAustin.md,4,UTAustin2026j,TRUE,"These courses are flexible, open-enrollment versions of courses available at The University of Texas at Austin."
+routes.open.UTAustin.md,5,UTAustin2026i,TRUE,"Students in self-paced courses are required to use Honorlock, an online proctoring system, to take exams."
+routes.open.UTAustin.md,6,UTAustin2026g,TRUE,Credit is transferable and courses appear on an official university transcript.
+routes.open.UTAustin.md,7,UTAustin2026k,TRUE,Semester courses record as Extension credit. Self-paced online courses record as Correspondence credit.
+routes.open.UTAustin.md,8,UTAustin2026g,TRUE,"UEX does not grant degrees, but courses can count towards degree programs."
+software.bibliography.OSU.md,3,OSU2026z,FALSE,"Handbook Of Software Engineering Methods Ebook - No Cost (Cei) by Letaw (Digital)., 2nd Edition (ISBN: 9781955101370)."
+software.syllabus.OSU.md,3,OSU2026q,TRUE,Introduction to the &quot;front end&quot; of the software engineering lifecycle; requirements analysis and specification; design techniques; project management.
+software.syllabus.OSU.md,4,OSU2026j,TRUE,Prerequisite: CS 261 with C or better or CS 261H with C or better
+software.syllabus.OSU.md,5,OSU2026q,TRUE,Enforced Prereqs: CS 261 [C] or CS 261H [C]
+software.syllabus.OSU.md,6,OSU2026q,TRUE,"Students in this section may be required to interact with teachers, teaching assistants, and students in other concurrent sections of this same course."
+software.syllabus.OSU.md,7,OSU2026q,TRUE,Online proctored exams are required.
+software.syllabus.OSU.md,8,OSU2026q,TRUE,Syllabus: Available in Canvas to students enrolled in this course.
+sysbio.syllabus.Harvard.md,3,Harvard2026ak,TRUE,"The field of systems biology has emerged as a result of two revolutions. The first is decades of progress in molecular biology and biochemistry which have identified many of the molecules and chemical reactions needed for life. The second is the 'omics revolution which has enabled these measurements to be conducted at high throughput. Systems biology seeks to convert such observations into a holistic understanding of biological systems. The motivating question for this course is, how does life emerge from a collection of dead molecules? We explore how simple conceptual ideas can explain the seemingly complicated nature of biological systems. We explore how similar design principles appear across various biological systems and scales. For example, the negative feedback motif is present at the cellular scale (in gene regulatory networks), at the organismal scale (in glucose homeostasis), and at the ecological scale (through predator-prey dynamics). We also consider the general nature of input-output responses, the role of energy expenditure, robustness and ultra-sensitivity, bet hedging, and whether biological systems operate optimally. Simple mathematical models are used to explore these topics. We discuss what a model can and cannot do and common pitfalls in modeling. This course is not too mathematically technical; one of its themes is that relatively simple math can go a long way."
+sysbio.syllabus.Harvard.md,4,Harvard2026ak,TRUE,"Basic knowledge of differential equations at the level of MATH E-16. MATH E-21c is recommended, but not required. Basic knowledge of probability is helpful but will be reviewed as needed."
+sysbio.syllabus.Harvard.md,5,Harvard2026ak,TRUE,T 5:40pm - 7:40pm (1/25 - 5/15)
+sysbio.syllabus.Harvard.md,6,Harvard2026ak,TRUE,"Students can attend in person on campus, participate live online at the time the class meets via web conference, or watch the recorded video asynchronously. Recorded sessions are typically available within a few hours of the end of class and no later than the following business day."
+sysbio.syllabus.Stanford.md,1,Stanford2026e,FALSE,This is a graduate level introduction to bioinformatics and computational biology. This is a programming class in Python with substantial programming required.

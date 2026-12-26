@@ -4,7 +4,34 @@ lang: en
 language: styles/_language-en.yml
 bibliography:
 - bib/verri.bib
-- bib/references.bib
+- bib/ASU.bib
+- bib/Berkeley.bib
+- bib/Brandeis.bib
+- bib/CWRU.bib
+- bib/Columbia.bib
+- bib/Edinburgh.bib
+- bib/UF.bib
+- bib/Harvard.bib
+- bib/JHU.bib
+- bib/UMD.bib
+- bib/MIT.bib
+- bib/Northeastern.bib
+- bib/NYU.bib
+- bib/OU.bib
+- bib/OSU.bib
+- bib/Penn.bib
+- bib/Purdue.bib
+- bib/Queens.bib
+- bib/Stanford.bib
+- bib/UCSD.bib
+- bib/UCLA.bib
+- bib/UIUC.bib
+- bib/UOC.bib
+- bib/SouthernCalifornia.bib
+- bib/UTArlington.bib
+- bib/UTAustin.bib
+- bib/UTHealth.bib
+- bib/UW.bib
 toc-title: Contents
 chapters:
 - index.book.cs.en.qmd
@@ -14,5 +41,17 @@ chapters:
 - part: "Routes"
   chapters:
   - _book/routes.qmd
+- part: "Subjects"
+  chapters:
+  - _book/programming.qmd
+  - _book/discrete.qmd
+  - _book/algorithms.qmd
+  - _book/theory.qmd
+  - _book/architecture.qmd
+  - _book/os.qmd
+  - _book/databases.qmd
+  - _book/software.qmd
+  - _book/security.qmd
+  - _book/ai.qmd
 - _book/references.qmd
 ---

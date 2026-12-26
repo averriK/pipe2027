@@ -1,5 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
 # Instrumentation
 
-## Courses {#sec-instrum-courses}
-
-{{< include /_chapters/instrum.courses.md >}}
+```{r}
+#| results: asis
+.printChapter("instrum", Book, root)
+```

@@ -1,9 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
 # Organic Chemistry
 
-## Courses {#sec-orgchem-courses}
-
-{{< include /_chapters/orgchem.courses.md >}}
-
-## Syllabus {#sec-orgchem-syllabus}
-
-{{< include /_chapters/orgchem.syllabus.md >}}
+```{r}
+#| results: asis
+.printChapter("orgchem", Book, root)
+```

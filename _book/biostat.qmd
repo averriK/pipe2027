@@ -1,9 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
 # Biostatistics
 
-## Courses {#sec-biostat-courses}
-
-{{< include /_chapters/biostat.courses.md >}}
-
-## Syllabus {#sec-biostat-syllabus}
-
-{{< include /_chapters/biostat.syllabus.md >}}
+```{r}
+#| results: asis
+.printChapter("biostat", Book, root)
+```

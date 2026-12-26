@@ -1,0 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
+# Discrete Mathematics
+
+```{r}
+#| results: asis
+.printChapter("discrete", Book, root)
+```

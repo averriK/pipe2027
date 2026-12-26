@@ -1,5 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
 # Biomechanics
 
-## Courses {#sec-biomech-courses}
-
-{{< include /_chapters/biomech.courses.md >}}
+```{r}
+#| results: asis
+.printChapter("biomech", Book, root)
+```

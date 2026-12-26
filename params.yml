@@ -1,0 +1,432 @@
+params:
+  book:
+    universities:
+    - key: ASU
+      label: Arizona State
+    - key: UB
+      label: Barcelona
+    - key: Berkeley
+      label: Berkeley
+    - key: Brandeis
+      label: Brandeis
+    - key: UNICAN
+      label: Cantabria
+    - key: CWRU
+      label: Case Western
+    - key: Columbia
+      label: Columbia
+    - key: UCM
+      label: Complutense
+    - key: Edinburgh
+      label: Edinburgh
+    - key: UF
+      label: Florida
+    - key: UGR
+      label: Granada
+    - key: Harvard
+      label: Harvard
+    - key: JHU
+      label: Johns Hopkins
+    - key: UNL
+      label: Litoral
+    - key: UMD
+      label: Maryland
+    - key: MIT
+      label: MIT
+    - key: Northeastern
+      label: Northeastern
+    - key: NYU
+      label: NYU
+    - key: OU
+      label: Open University
+    - key: OSU
+      label: Oregon State
+    - key: Penn
+      label: Penn
+    - key: UPF
+      label: Pompeu Fabra
+    - key: Purdue
+      label: Purdue
+    - key: Queens
+      label: Queen's
+    - key: UNQ
+      label: Quilmes
+    - key: Rutgers
+      label: Rutgers
+    - key: USC
+      label: Santiago
+    - key: Stanford
+      label: Stanford
+    - key: UAB
+      label: UAB
+    - key: UAM
+      label: UAM
+    - key: UBA
+      label: UBA
+    - key: UCSD
+      label: UC San Diego
+    - key: UCLA
+      label: UCLA
+    - key: UIC
+      label: UIC
+    - key: UIUC
+      label: UIUC
+    - key: UNER
+      label: UNER
+    - key: UOC
+      label: UOC
+    - key: UPC
+      label: UPC
+    - key: UPM
+      label: UPM
+    - key: SouthernCalifornia
+      label: USC
+    - key: UTArlington
+      label: UT Arlington
+    - key: UTAustin
+      label: UT Austin
+    - key: UTHealth
+      label: UTHealth Houston
+    - key: UW
+      label: Washington
+    chapters:
+    - key: bio
+      title: Bio Programs
+      part: Programs
+      books:
+      - book
+      - bio
+      sections:
+      - key: engineering
+        title: Bioengineering
+      - key: technology
+        title: Biotechnology
+      - key: informatics
+        title: Bioinformatics
+      - key: related
+        title: Related Programs
+    - key: cs
+      title: CS Programs
+      part: Programs
+      books:
+      - book
+      - cs
+      sections:
+      - key: programs
+        title: Computer Science
+    - key: routes
+      title: Routes
+      part: Routes
+      books:
+      - book
+      - bio
+      - cs
+      sections:
+      - key: open
+        title: Open
+      - key: graduate
+        title: Graduate
+      - key: degrees
+        title: Degrees
+    - key: biology
+      title: Biology
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: biochem
+      title: Biochemistry
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: genetics
+      title: Genetics
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: orgchem
+      title: Organic Chemistry
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: anatomy
+      title: Anatomy
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: physio
+      title: Physiology
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: credit
+        title: Credit
+      - key: enrollment
+        title: Enrollment
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: histopath
+      title: Histology and Pathology
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: biostat
+      title: Biostatistics
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: biomech
+      title: Biomechanics
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+    - key: biomat
+      title: Biomaterials
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+    - key: instrum
+      title: Instrumentation
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+    - key: signals
+      title: Signals and Imaging
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+    - key: transport
+      title: Transport
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+    - key: bioinf
+      title: Bioinformatics
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: sysbio
+      title: Systems Biology
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: biotech
+      title: Biotechnology
+      part: Subjects
+      books:
+      - book
+      - bio
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+    - key: programming
+      title: Programming
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: discrete
+      title: Discrete Mathematics
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: algorithms
+      title: Algorithms
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: theory
+      title: Theory of Computation
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: architecture
+      title: Computer Architecture
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: os
+      title: Operating Systems
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: databases
+      title: Databases
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: software
+      title: Software Engineering
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: security
+      title: Security
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: ai
+      title: Artificial Intelligence
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography

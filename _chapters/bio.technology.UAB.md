@@ -1,0 +1,36 @@
+**Grado en Biotecnolog&iacute;a** [@UAB2026a]
+
+**Required**
+
+- 100946 Biolog&iacute;a Animal y Vegetal, 3 [@UAB2026b]
+- 100945 Fisiolog&iacute;a Vegetal, 3 [@UAB2026c]
+- 100944 Gen&eacute;tica, 3 [@UAB2026d]
+- 100928 Laboratorio Integrado 1, 3 [@UAB2026e]
+- 100927 Laboratorio Integrado 2, 3 [@UAB2026f]
+- 100921 T&eacute;cnicas Instrumentales B&aacute;sicas, 3 [@UAB2026g]
+- 100936 Biolog&iacute;a y Gen&eacute;tica Molecular, 6 [@UAB2026h]
+- 100961 Biorreactores, 6 [@UAB2026i]
+- 100969 Econom&iacute;a y Gesti&oacute;n de Empresa, 3 [@UAB2026j]
+- 100960 Fundamentos de Ingenier&iacute;a de Bioprocesos, 6 [@UAB2026k]
+- 100926 Laboratorio Integrado 3, 3 [@UAB2026l]
+- 100925 Laboratorio Integrado 4, 3 [@UAB2026m]
+- 100953 Microbiolog&iacute;a, 6 [@UAB2026n]
+- 100952 Microbiolog&iacute;a Molecular, 6 [@UAB2026o]
+- 100934 Tecnolog&iacute;a del DNA Recombinante, 3 [@UAB2026p]
+- 100962 An&aacute;lisis y S&iacute;ntesis de Bioprocesos, 6 [@UAB2026q]
+- 100971 Aspectos Legales de la Biotecnolog&iacute;a, 6 [@UAB2026r]
+- 100948 Bioinform&aacute;tica, 3 [@UAB2026s]
+- 100970 Biotecnolog&iacute;a y Sociedad, 3 [@UAB2026t]
+- 100929 Cultivos Celulares, 3 [@UAB2026u]
+- 100947 Gen&oacute;mica, Prote&oacute;mica E Interact&oacute;mica, 6 [@UAB2026v]
+- 100918 Inmunolog&iacute;a, 6 [@UAB2026w]
+- 100924 Laboratorio Integrado 5, 3 [@UAB2026x]
+- 100923 Laboratorio Integrado 6, 3 [@UAB2026y]
+- 100959 Procesos de Separaci&oacute;n y Purificaci&oacute;n, 6 [@UAB2026z]
+- 100935 Qu&iacute;mica E Ingenier&iacute;a de Prote&iacute;nas, 6 [@UAB2026aa]
+- 100922 T&eacute;cnicas Instrumentales Avanzadas, 3 [@UAB2026ab]
+- 100951 Virolog&iacute;a, 6 [@UAB2026ac]
+
+**Elective groups**
+
+- Asignaturas optativas [@UAB2026a]

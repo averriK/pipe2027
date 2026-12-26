@@ -1,21 +1,12 @@
+```{r}
+#| include: false
+root <- normalizePath(here::here())
+source(file.path(root, "scripts", "setup", "book.R"))
+```
+
 # Physiology
 
-## Courses {#sec-physio-courses}
-
-{{< include /_chapters/physio.courses.md >}}
-
-## Credit {#sec-physio-credit}
-
-{{< include /_chapters/physio.credit.md >}}
-
-## Enrollment {#sec-physio-enrollment}
-
-{{< include /_chapters/physio.enrollment.md >}}
-
-## Syllabus {#sec-physio-syllabus}
-
-{{< include /_chapters/physio.syllabus.md >}}
-
-## Bibliography {#sec-physio-bibliography}
-
-{{< include /_chapters/physio.bibliography.md >}}
+```{r}
+#| results: asis
+.printChapter("physio", Book, root)
+```

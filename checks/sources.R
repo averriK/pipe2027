@@ -32,7 +32,11 @@ KEY <- "(?<=@)[\\w:.-]+"
   .fold(gsub("\\\\([[:punct:]])", "\\1", xml2::xml_text(xml2::xml_find_all(Page, "//p"))))
 }
 
-AUX <- system2("pandoc", c("--from=biblatex", "--to=csljson", shQuote(file.path(PROJECT, "bib", "references.bib"))), stdout = TRUE)
+# The sources of the book are the entries of bib/<university>.bib, one file for
+# each university of the registry.
+AUX <- yaml::read_yaml(file.path(PROJECT, "params.yml"))$params$book$universities
+FILES <- file.path(PROJECT, "bib", paste0(vapply(AUX, `[[`, character(1L), "key"), ".bib"))
+AUX <- system2("pandoc", c("--from=biblatex", "--to=csljson", shQuote(FILES)), stdout = TRUE)
 AUX <- jsonlite::fromJSON(paste(AUX, collapse = "\n"))
 Sources <- setDT(AUX[c("id", "URL")])[!is.na(URL), .(key = id, url = URL)]
 Sources[, host := xml2::url_parse(url)$server]
