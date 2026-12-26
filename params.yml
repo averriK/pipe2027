@@ -245,6 +245,8 @@ params:
       sections:
       - key: courses
         title: Courses
+      - key: syllabus
+        title: Syllabus
     - key: signals
       title: Signals and Imaging
       part: Subjects
@@ -374,6 +376,19 @@ params:
         title: Syllabus
       - key: bibliography
         title: Bibliography
+    - key: networks
+      title: Networks
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: databases
       title: Databases
       part: Subjects
@@ -402,6 +417,19 @@ params:
         title: Bibliography
     - key: security
       title: Security
+      part: Subjects
+      books:
+      - book
+      - cs
+      sections:
+      - key: courses
+        title: Courses
+      - key: syllabus
+        title: Syllabus
+      - key: bibliography
+        title: Bibliography
+    - key: data
+      title: Data Science
       part: Subjects
       books:
       - book

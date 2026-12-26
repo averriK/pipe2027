@@ -22,6 +22,9 @@ COPIES = ROOT / sys.argv[3]
 COURSES = Path(sys.argv[4])
 
 HOST = "https://coursebrowser.dce.harvard.edu/course/"
+# The key of the university in params.yml: it names its blocks, its bibliography file
+# and, with the year, its citation keys.
+UNIV = "Harvard"
 ROUTE = "Harvard Extension School course registration"
 LABELS = ["Term", "Part of Term", "Format", "Credit Status", "Section Status", "Meeting Info", "Deadlines",
           "Additional Time Commitments", "Prerequisites", "Notes", "Syllabus"]
@@ -43,7 +46,8 @@ def fetch(slug, Index):
         s = "\t".join([datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), url, OUT, f"raw/{FILE.name}", str(len(DATA)), hashlib.sha256(DATA).hexdigest()])
         with open(COPIES / "index.tsv", "a", encoding="utf-8") as stream:
             stream.write(s + "\n")
-        subprocess.run(["pandoc", "-f", "html", "-t", "plain", "--wrap=none", str(FILE), "-o", str(COPIES / "text" / f"coursebrowser.{slug}.txt")], check=True)
+        # Without --sandbox pandoc requests the iframes of the page from their own hosts.
+        subprocess.run(["pandoc", "--sandbox", "-f", "html", "-t", "plain", "--wrap=none", str(FILE), "-o", str(COPIES / "text" / f"coursebrowser.{slug}.txt")], check=True)
         Index[url] = OUT.split("\t")[0]
     return Index[url]
 
@@ -84,11 +88,11 @@ def main():
     for s in (COPIES / "index.tsv").read_text(encoding="utf-8").splitlines():
         Fields = s.split("\t")
         Index[Fields[1]] = Fields[2]
-    Entries = re.findall(r"^@\w+\{(\w+),.*?^\s*url\s*=\s*\{(.*?)\}", (ROOT / "bib/references.bib").read_text(encoding="utf-8"), flags=re.M | re.S)
+    Entries = re.findall(r"^@\w+\{(\w+),.*?^\s*url\s*=\s*\{(.*?)\}", (ROOT / "bib" / f"{UNIV}.bib").read_text(encoding="utf-8"), flags=re.M | re.S)
     Keys = {url: key for key, url in Entries}
-    suffix = max((key.removeprefix("Harvard2026") for key, _ in Entries if key.startswith("Harvard2026")), key=lambda s: (len(s), s))
+    suffix = max((key.removeprefix(f"{UNIV}2026") for key, _ in Entries if key.startswith(f"{UNIV}2026")), key=lambda s: (len(s), s))
 
-    Fragments, Pending, Added, Requested = {}, [], [], []
+    Blocks, Pending, Added, Requested = {}, [], [], []
     for s in COURSES.read_text(encoding="utf-8").splitlines():
         stems, code, title = s.split("\t")
         slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
@@ -114,7 +118,7 @@ def main():
         for x in Sections:
             if x["url"] not in Keys:
                 suffix = nextSuffix(suffix)
-                Keys[x["url"]] = "Harvard2026" + suffix
+                Keys[x["url"]] = f"{UNIV}2026{suffix}"
                 Added.append("@online{%s,\n  author  = {{Harvard University}},\n  title   = {{%s}},\n  url     = {%s},\n  urldate = {%s}\n}" % (
                     Keys[x["url"]], x["page"], x["url"], datetime.now(timezone.utc).strftime("%Y-%m-%d")))
             x["key"] = Keys[x["url"]]
@@ -133,17 +137,18 @@ def main():
             Pending.append(f"- {head} — books, {x['term']} — not printed in the pages read — {x['url']}")
         for stem in stems.split(","):
             if Offered:
-                Fragments.setdefault(f"{stem}.courses.md", ["### Harvard", "", f"**{ROUTE}**", ""]).append(
+                Blocks.setdefault(f"{stem}.courses.{UNIV}.md", [f"**{ROUTE}**", ""]).append(
                     f"- {head}, {Offered[0]['credits']}, {Offered[0]['Credit Status']}, {offer} [{cites}]")
-            Fragments.setdefault(f"{stem}.syllabus.md", ["### Harvard"]).extend([""] + Block)
+            Lines = Blocks.setdefault(f"{stem}.syllabus.{UNIV}.md", [])
+            Lines += ([""] if Lines else []) + Block
 
     (LOT / "_chapters").mkdir(parents=True, exist_ok=True)
-    for name, Lines in Fragments.items():
+    for name, Lines in Blocks.items():
         (LOT / "_chapters" / name).write_text("\n".join(Lines) + "\n", encoding="utf-8")
     (LOT / "references.add.bib").write_text("\n\n".join(Added) + "\n", encoding="utf-8")
     (LOT / "PENDING.md").write_text("\n".join(Pending) + "\n", encoding="utf-8")
     (LOT / "urls.tsv").write_text("\n".join(Requested) + "\n", encoding="utf-8")
-    print("fragments", len(Fragments), "| new keys", len(Added), "| pending", len(Pending), "| requests", len(Requested))
+    print("blocks", len(Blocks), "| new keys", len(Added), "| pending", len(Pending), "| requests", len(Requested))
 
 
 main()

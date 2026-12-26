@@ -1,0 +1,16 @@
+- Teoría de circuitos — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-teoria-circuitos
+- Teoría de circuitos — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-teoria-circuitos
+- Teoría de circuitos — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-teoria-circuitos.brochure.pdf
+- senales-sistemas — subject page — HTTP 200, final URL https://www.uoc.edu/es/estudios/formacion-continua — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-senales-sistemas
+- Estadística — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estadistica
+- Estadística — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estadistica
+- Estadística — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estadistica.brochure.pdf
+- Fundamentos de estadística — credits, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-estadistica
+- Fundamentos de estadística — books, Inicio 17 feb 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-estadistica
+- Fundamentos de estadística — programme in PDF, Inicio 17 feb 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-estadistica.brochure.pdf
+- Biología y fisiología aplicada al deporte — credits, Inicio 10 mar 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-aplicada-deporte
+- Biología y fisiología aplicada al deporte — books, Inicio 10 mar 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-aplicada-deporte
+- Biología y fisiología aplicada al deporte — programme in PDF, Inicio 10 mar 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-aplicada-deporte.brochure.pdf
+- Fisiología del ejercicio y bases del entrenamiento deportivo — credits, Inicio 10 mar 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-ejercicio-deportivo
+- Fisiología del ejercicio y bases del entrenamiento deportivo — books, Inicio 10 mar 2027 — not printed in the pages read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-ejercicio-deportivo
+- Fisiología del ejercicio y bases del entrenamiento deportivo — programme in PDF, Inicio 10 mar 2027 — not read — https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-ejercicio-deportivo.brochure.pdf

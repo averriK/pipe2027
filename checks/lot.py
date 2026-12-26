@@ -1,6 +1,6 @@
 """Checks a step 2 lot against the saved text of its source pages.
 
-Candidate form, one definition per cited key, every quote in the page of each key of its
+Block form of each candidate, one definition per cited key, every quote in the page of each key of its
 line, and every element of a course bullet in the page of at least one of its keys.
 """
 import re
@@ -10,6 +10,10 @@ from pathlib import Path
 ROOT = Path(sys.argv[1])
 LOT = ROOT / sys.argv[2]
 COPIES = ROOT / sys.argv[3]
+
+# A citation key is the key of its university, the year and letters; the entries of a
+# university are in bib/<university>.bib.
+KEY = r"@(([A-Za-z]+)\d{4}[a-z]+)"
 
 
 def readEntries(path):
@@ -21,7 +25,9 @@ def flat(s):
 
 
 def main():
-    Entries = readEntries(ROOT / "bib/references.bib") + readEntries(LOT / "references.add.bib")
+    Candidates = {FILE.name: FILE.read_text(encoding="utf-8") for FILE in sorted((LOT / "_chapters").glob("*.md"))}
+    Bibs = sorted({ROOT / "bib" / f"{x}.bib" for text in Candidates.values() for _, x in re.findall(KEY, text)})
+    Entries = [x for FILE in Bibs if FILE.exists() for x in readEntries(FILE)] + readEntries(LOT / "references.add.bib")
     Defined = [k for k, _ in Entries]
     Urls = dict(Entries)
     Texts = {}
@@ -32,14 +38,14 @@ def main():
             Texts[Fields[1]] = Texts[Fields[3]] = flat(FILE.read_text(encoding="utf-8"))
 
     Counts = {"quotes": 0, "elements": 0, "failures": 0}
-    for FILE in sorted((LOT / "_chapters").glob("*.md")):
-        for i, s in enumerate(FILE.read_text(encoding="utf-8").splitlines(), start=1):
+    for name, text in Candidates.items():
+        for i, s in enumerate(text.splitlines(), start=1):
             OUT = []
-            if s.startswith("|") or re.match(r"\s+[-*+] ", s):
+            if s.startswith(("|", "#", ":::")) or re.match(r"\s+[-*+] ", s):
                 OUT.append("FORM")
             if s.startswith("- ") and not re.search(r"\[@[^\]]+\]$", s):
                 OUT.append("NO-KEY")
-            Keys = re.findall(r"@([A-Za-z]+\d{4}[a-z]+)", s)
+            Keys = [k for k, _ in re.findall(KEY, s)]
             OUT += [f"KEY {k} defined {Defined.count(k)} times" for k in Keys if Defined.count(k) != 1]
             Pages = {k: Texts.get(Urls.get(k)) for k in Keys}
             OUT += [f"NO-COPY {k}" for k, text in Pages.items() if text is None]
@@ -59,7 +65,7 @@ def main():
 
             Counts["failures"] += len(OUT)
             for x in OUT:
-                print(f"{FILE.name}:{i}", x)
+                print(f"{name}:{i}", x)
     print(Counts)
 
 
