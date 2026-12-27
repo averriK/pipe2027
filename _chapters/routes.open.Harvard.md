@@ -14,6 +14,8 @@
 - Credit and transfer: "Harvard Extension courses are credit-bearing, can be applied to related Harvard Extension certificates and degrees, and may be transferable to other universities." [@Harvard2026f]
 - Extension graduate degrees: "Courses taken for undergraduate credit cannot be applied toward an Extension graduate degree." [@Harvard2026c]
 - SEAS graduate degrees: "Note that SEAS does not allow coursework taken at the Extension School to count toward our graduate degrees." [@Harvard2026v]
+- Registration, Spring 2027: "Register for Your Course: Nov. 5, 2026 – Jan. 19, 2027" [@Harvard2026g]
+- Payment deadline, Spring 2027: "If you register on or before January 7, 2027, you must pay your balance in full by January 7, 2027, the payment deadline." [@Harvard2026g]
 
 **Harvard Summer School courses for adult and college students**
 

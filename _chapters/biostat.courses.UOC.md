@@ -16,4 +16,4 @@
 
 **Candidates**
 
-- Bioestadística, 6 ECTS, undergraduate, online [@UOC2026a]
+- Bioestadística, 6 ECTS, online [@UOC2026a]

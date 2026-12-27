@@ -34,3 +34,8 @@
 - Non-Degree registration for ECE and CS classes, Spring 2027 (read 2026-12-26): "March 22, 2027 at 8:30am PT" [@OSU2026ab]
 - Deadline to submit a request, Spring 2027 (read 2026-12-26): "March 29, 2027 at 8:00am PT" [@OSU2026ab]
 - Non-Degree courses in the Computer Science Postbaccalaureate program (read 2026-12-26): "Yes, but you need at least 45 credits of new Degree-Seeking coursework to graduate with the online B.S. in Computer Science – Applied (32 credits of new Degree-Seeking coursework if you’re a prior OSU graduate)." [@OSU2026ab]
+- Microcredential delivery: "All microcredentials are delivered online and some microcredentials may be offered on campus." [@OSU2026c]
+- Microcredential calendar: "All microcredential courses follow the same term schedule as on-campus courses and are not self-paced." [@OSU2026c]
+- Microcredential credit: "Once you complete the microcredential in principles of human anatomy and physiology online, you can apply the 15 credits you earn directly toward Oregon State’s online bachelor’s degree in kinesiology." [@OSU2026c]
+- Admission terms: "Oregon State admits new students in each of our four quarterly terms." [@OSU2026d]
+- Complete application: "Your application is considered complete only when Oregon State has received your online application and payment of the application fee." [@OSU2026d]

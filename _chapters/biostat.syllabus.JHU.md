@@ -7,3 +7,7 @@
 **AS.410.645 Biostatistics**
 
 "This course introduces statistical concepts and analytical methods as applied to data encountered in biotechnology and biomedical sciences. It emphasizes the basic concepts of experimental design, quantitative analysis of data, and statistical inferences. Topics include probability theory and distributions; population parameters and their sample estimates; descriptive statistics for central tendency and dispersion; hypothesis testing and confidence intervals for means, variances, and proportions; categorical data analysis; linear correlation and regression model; logistic regression; analysis of variance; and nonparametric methods. The course provides students a foundation with which to evaluate information critically to support research objectives and product claims and a better understanding of statistical design of experimental trials for biological products/devices." [@JHU2026cs]
+
+**NR.110.202 Biostatistics**
+
+"This course provides an introduction to the basic concepts of statistical ideas and methods that aims to equip students to carry out common statistical procedures and to follow statistical reasoning in their fields of study. Principles of measurement, data summarization, and univariate and bivariate statistics are examined. Emphasis is placed on the application of fundamental concepts to real-world situations." [@JHU2026m]

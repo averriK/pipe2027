@@ -1,10 +1,10 @@
 **BIOL-X403.40 Human Physiology**
 
-No syllabus document found.
+"Topics include the following systems: nervous, endocrine, muscular, cardiovascular, immune, respiratory, urinary, digestive and reproductive." [@UCSD2026a]
 
-Course description: "Topics include the following systems: nervous, endocrine, muscular, cardiovascular, immune, respiratory, urinary, digestive and reproductive." [@UCSD2026a]
+"Students interested in this course with a lab component, please enroll in BIOL40368 - Human Physiology with Lab" [@UCSD2026a]
 
-Under "What you'll learn" [@UCSD2026a]:
+Objectives
 
 - "Describe the functional roles of the organs that constitute each of the body systems" [@UCSD2026a]
 - "Identify the structural-functional relationships of various cells, organs and systems within the human body" [@UCSD2026a]

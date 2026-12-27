@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- Fisiopatología, 6 ECTS, undergraduate, online [@UOC2026a]
+- Fisiopatología, 6 ECTS, online [@UOC2026a]

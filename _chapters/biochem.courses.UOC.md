@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- Bioquímica, 6 ECTS, undergraduate, online [@UOC2026a]
+- Bioquímica, 6 ECTS, online [@UOC2026a]

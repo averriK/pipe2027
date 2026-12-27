@@ -14,6 +14,10 @@
 
 "Each body system has a laboratory packet of clinical questions and anatomy review problems which may be completed asynchronously and collaboratively." [@Harvard2026ar]
 
+"Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026ar]
+
+"the respiratory, cardiovascular, digestive, nervous, endocrine, urinary, immune, and musculoskeletal systems" [@Harvard2026a]
+
 Objectives
 
 - "Clinical Anatomy and Physiology aims for broad understanding of body systems that work in unison and lays the groundwork for approaching normal and abnormal anatomy and physiology as they manifest in a patient." [@Harvard2026ar]
@@ -34,8 +38,6 @@ Grading
 - "20%* Final Exam (cumulative, including cardiovascular system)" [@Harvard2026ar]
 - "Graduate students will complete an additional clinical case presentation which is worth 10% of their grade, and their final exam score is also worth 10%." [@Harvard2026ar]
 
-"Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026ar]
-
 Topics
 
 - "Quiz 1: Cells, Tissues, and Membranes" [@Harvard2026ar]
@@ -52,8 +54,6 @@ Topics
 - "Lab 4: Nervous System" [@Harvard2026ar]
 - "Lab 5: Respiratory System" [@Harvard2026ar]
 - "Lab 6: Cardiovascular System" [@Harvard2026ar]
-
-"the respiratory, cardiovascular, digestive, nervous, endocrine, urinary, immune, and musculoskeletal systems" [@Harvard2026a]
 
 **BIOS E-65d Clinical Anatomy and Physiology II**
 
@@ -100,6 +100,16 @@ Grading
 
 "This is a flexible attendance course, which means you can choose to: (1) attend class live over Zoom (synchronous option); or (2) watch the class recording afterward (asynchronous option). You do not need to commit to the same mode of attendance for the whole semester." [@Harvard2026at]
 
+"Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026at]
+
+"Participation Option: Online Asynchronous or Online Synchronous" [@Harvard2026j]
+
+"In online asynchronous courses, you are not required to attend class at a particular time. Instead you can complete the course work on your own schedule each week." [@Harvard2026j]
+
+"This course meets via web conference. Students may attend at the scheduled meeting time or watch recorded sessions asynchronously." [@Harvard2026j]
+
+"Harvard Extension School Spring 2027 course registration open through January 19, 2027." [@Harvard2026j]
+
 Objectives
 
 - "Understand fundamental knowledge of what hormones are and how they work to influence body functions." [@Harvard2026at]
@@ -120,5 +130,3 @@ Grading
 - "27% (22% for graduate students) Midterm" [@Harvard2026at]
 - "33% (28% for graduate students) Final Exam" [@Harvard2026at]
 - "10% Graduate paper (for graduate students only)" [@Harvard2026at]
-
-"Full syllabus displayed to registered students only (HarvardKey login required)" [@Harvard2026at]

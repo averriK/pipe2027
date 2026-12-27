@@ -6,4 +6,6 @@
 
 **Candidates**
 
-- Teoría de circuitos, Electrónica aplicada and Biosensores, 6 ECTS each, undergraduate, online [@UOC2026a]
+- Teoría de circuitos, 6 ECTS, online [@UOC2026a]
+- Electrónica aplicada, 6 ECTS, online [@UOC2026a]
+- Biosensores, 6 ECTS, online [@UOC2026a]

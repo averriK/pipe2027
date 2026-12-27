@@ -29,6 +29,9 @@
 - Summer 2027 non-degree application deadline: "April 26th, 2027" [@UF2026aa]
 - Summer 2027 classes begin: "May 10th, 2027" [@UF2026aa]
 - Summer 2027 classes end: "August 6th, 2027" [@UF2026aa]
+- Credit transfer: "These credits will transfer if the student is admitted to the respective graduate program and if a grade of “B” or higher is earned." [@UF2026c]
+- Credit limit, Graduate Certificate in Medical Physiology: "Students taking non-degree coursework in the Graduate Certificate in Medical Physiology program may take up to 4 credit hours in non-degree status." [@UF2026c]
+- Application steps: "Step One: Application Intent Form" and "Step Two: Non-Degree Application" and "Step Three: Register for Courses" [@UF2026e]
 
 **Single courses of UF EDGE**
 

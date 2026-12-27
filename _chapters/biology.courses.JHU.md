@@ -2,7 +2,7 @@
 
 **Candidates**
 
-- NR.110.208 Introduction to Biology with Lab, 4 credits, undergraduate, online with a virtual lab [@JHU2026m]
+- NR.110.208 Introduction to Biology with Lab, 4 credits, undergraduate, online, virtual lab [@JHU2026m]
 
 **Engineering for Professionals, Special Student**
 

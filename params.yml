@@ -198,10 +198,6 @@ params:
       sections:
       - key: courses
         title: Courses
-      - key: credit
-        title: Credit
-      - key: enrollment
-        title: Enrollment
       - key: syllabus
         title: Syllabus
       - key: bibliography

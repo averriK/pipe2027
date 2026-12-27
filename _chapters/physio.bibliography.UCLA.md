@@ -1,6 +1,8 @@
 **PHYSCI XL 3 Introduction to Human Physiology**
 
-Under "Course Requirements": "Book: Human Anatomy and Physiology" [@UCLA2026c], "&copy;2012 Pearson" [@UCLA2026c], "ISBN 9780321743268" [@UCLA2026c]. No author is printed.
+Required
+
+- "Book: Human Anatomy and Physiology" and "©2012 Pearson" and "ISBN 9780321743268" [@UCLA2026c]
 
 **LIFESCI XL 7C Physiology and Human Biology**
 

@@ -1,3 +1,3 @@
 **M.Eng. in Bioengineering**
 
-- BIOE658F Applications of Bioinformatics, master's level, online [@UMD2026b]
+- BIOE658F Applications of Bioinformatics, online [@UMD2026b]

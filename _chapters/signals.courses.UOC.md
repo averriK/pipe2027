@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- Sistemas de imagen biomédica and Procesamiento de imágenes biomédicas (optional), 6 ECTS each, undergraduate, online [@UOC2026a]
+- Sistemas de imagen biomédica and Procesamiento de imágenes biomédicas (Asignaturas optativas), 6 ECTS each, online [@UOC2026a]

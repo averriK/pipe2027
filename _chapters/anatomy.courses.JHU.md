@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- NR.110.204 Anatomy with Lab, 4 credits, undergraduate, online with a virtual lab [@JHU2026m]
+- NR.110.204 Anatomy with Lab, 4 credits, undergraduate, online, virtual lab [@JHU2026m]

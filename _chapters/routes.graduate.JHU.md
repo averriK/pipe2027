@@ -6,6 +6,10 @@
 - Live sessions: "Delivered asynchronously, our online courses also include live synchronous time with the course instructor(s) and fellow students" [@JHU2026a]
 - Graduate credit: "courses numbered xxx.1xx through xxx.5xx are undergraduate level and will not confer graduate credit" [@JHU2026f]
 - Credit toward a master's degree: "If you successfully complete graduate classes as a special student and later enroll in a master's degree program at EP, it is possible that these courses will apply to the degree" [@JHU2026e]
+- Special Student: "Special students are non-degree seeking students who take courses at Johns Hopkins Engineering for Professionals." [@JHU2026e]
+- Application: "Before registering for any engineering classes, each student must apply as a degree or certificate candidate or as a Special Student and must submit appropriate application materials for review." [@JHU2026f]
+- English proficiency: "All international applicants must submit proof of their proficiency in English via the Test of English as a Foreign Language (TOEFL) or the International English Language Testing System (IELTS) before they can be offered admission." [@JHU2026e]
+- Admission requirements: "Applicants (degree seeking and special student) must meet the general requirements for admission to graduate study, as outlined in the Admission Requirements section." [@JHU2026c]
 
 **Advanced Academic Programs, non-degree student**
 

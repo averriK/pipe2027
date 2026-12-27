@@ -9,3 +9,7 @@
 **AS.410.603 Advanced Cell Biology**
 
 "This course covers cell organization and subcellular structure. Students examine the evolution of the cell, chromosome, and plasma membrane structures and behaviors, as well as the mechanics of cell division, sites of macromolecular synthesis and processing, transport across cell membranes, cell dynamics, organelle biogenesis, and cell specialization. Students are also introduced to the experimental techniques used in cell biology to study cell growth, manipulation, and evaluation. Special Note: This course is not required for M.S. in Biotechnology students starting in the 2026-2027 Academic Year. The core courses for these students are 410.604, 410.605, 410.606, and 410.607." [@JHU2026cj]
+
+**NR.110.208 Introduction to Biology with Lab**
+
+"Biology with Lab is an introduction to the core concepts of the biological sciences. Over the course of 10 weeks, the learner will develop a foundational understanding of the molecular, cellular, and evolutionary principles that comprise biology and will have the opportunity to apply them in the lab portion of the course. Concepts covered include evolution, genetics, cellular structure and function, plant and animal structure and function, and ecology. This course is aimed at students applying to health professional programs and provides the foundations of biology required for more advanced science pre-requisite courses." [@JHU2026m]

@@ -8,5 +8,5 @@
 **Candidates**
 
 - BMEN E4001 Quantitative Physiology I, 3 points, graduate [@Columbia2026b]
-- BMEN E4002 Quantitative Physiology II: Organ Systems, 3 points, graduate [@Columbia2026b]
-- BMEN E6003 Computational Modeling of Physiological Systems, 3 points, graduate [@Columbia2026b]
+- BMEN E4002 Quant Physiology II:Organ Syst., 3 points, graduate [@Columbia2026b]
+- BMEN E6003 Comp Modeling-Physiol Systems, 3 points, graduate [@Columbia2026b]

@@ -11,4 +11,4 @@
 
 **Candidates**
 
-- Bioinformática, 6 ECTS, undergraduate, online [@UOC2026a]
+- Bioinformática, 6 ECTS, online [@UOC2026a]
