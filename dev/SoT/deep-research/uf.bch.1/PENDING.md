@@ -1,0 +1,24 @@
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — Spring 2027 syllabus for 10245 WBMB — JavaScript page not read — evidence/uf.bch/text/syllabus.10245.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — Spring 2027 syllabus for 10247 WUFO — JavaScript page not read — evidence/uf.bch/text/syllabus.10247.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — section assigned to nondegree students — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — start and end dates — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — class meetings — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — laboratory requirements — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — lecture hours — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — laboratory hours — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — independent study hours — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — total workload — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — learning objectives — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — online exam dates and proctoring — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — grade weights and thresholds — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — weekly schedule — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — tuition and fees — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — eligibility to study from outside the United States — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — credit transfer to another institution — not printed in the pages read — evidence/uf.bch/text/course.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — Spring 2027 books and editions — JavaScript page not read — evidence/uf.bch/text/bookstore.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — Summer 2020 syllabus — redirect to HTTP 404 — evidence/uf.bch/text/syllabus.2020.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — Fall 2019 syllabus — redirect to HTTP 404 — evidence/uf.bch/text/syllabus.2019.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — Spring 2012 syllabus and textbook — on-campus section 6680, excluded from the online course — evidence/uf.bch/text/syllabus.2012.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — department contact line — contains @ — evidence/uf.bch/text/nondegree.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — application status email domain — contains @ — evidence/uf.bch/text/registrar.txt
+- BCH 4024 Introduction to Biochemistry and Molecular Biology — registrar college selection example — contains straight double quotes — evidence/uf.bch/text/registrar.txt

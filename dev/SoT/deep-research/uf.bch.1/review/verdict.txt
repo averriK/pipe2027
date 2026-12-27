@@ -1,0 +1,1 @@
+{"status": "ready", "candidate_sha256": "73beb341aa75b97f2720f047e7fa6e5d03b6dadaccc213c8ab92568fa0758a70", "audit_sha256": "57c8b2498f11448098e36d14ca379a48310f532e15def045a434ccc613670899", "units": 16, "findings_resolved": 3}

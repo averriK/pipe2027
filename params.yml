@@ -243,6 +243,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: biomat
       title: Biomaterials
       part: Subjects
@@ -254,6 +256,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: instrum
       title: Instrumentation
       part: Subjects
@@ -276,6 +280,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: transport
       title: Transport
       part: Subjects

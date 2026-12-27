@@ -28,9 +28,12 @@ Escribir el candidato de la segunda versión del prototipo de skill `dev/skills/
 ## Evidence and no-repeat
 - El prototipo se escribió el 2026-12-26 desde el trabajo de las ramas BIO y CS. No se reescribe desde cero: el candidato parte de sus tres archivos y conserva lo que sigue siendo cierto.
 - Observado por el coordinador el 2026-12-27, antes de lanzar: `scripts/lot/` tiene trece guiones (`berkeley.py`, `block.py`, `copies.py`, `harvard.py`, `illinois.py`, `jhu.py`, `join.py`, `oregon.py`, `ucla.py`, `ucsd.py`, `uoc_plan.py`, `uoc.py`, `uthealth.py`); `checks/` tiene `lot.py` y `sources.R`; `params.yml` lista 44 universidades y 31 capítulos; `manifest.json` declara los alias `book`, `bio` y `cs`, los tres de perfil `book`.
+- Observado en esta misión el 2026-12-27: `scripts/lot/columbia.py` apareció mientras corría (de la sesión de BIO, según el coordinador) y `scripts/lot/` quedó con catorce archivos, once guiones de catálogo y tres módulos; los cinco `*_blocks.py` de CS siguen en sus carpetas de lote y ninguno nombra `composeCourse`; ni `checks/lot.py` ni `scripts/lot/*.py` contienen `\@`, que ya escriben `_chapters/anatomy.bibliography.OSU.md` y `_chapters/physio.bibliography.OSU.md`.
+- Muestra de cinco localizadores `ESTADO:<renglón>` del `PROCEDENCIA.md` del prototipo contra `dev/SoT/deep-research/STATE.md` del 2026-12-27: `7`, `21` y `39` siguen en su ruling; `46` y `47` no, porque esos rulings están en los renglones `51` y `52`.
+- NEXT-CLOSED {"evidence":"candidatos escritos en dev/SoT/deep-research/studyplan.draft/: SKILL.md 326 lineas (tope 330), PROCEDENCIA.md 142, PENDIENTE.md 71; sin tablas ni listas anidadas (grep); primer parrafo de Human validation identico al del prototipo (diff); dev/skills/studyplan sin cambios (git status y git diff vacios); comprobado el 2026-12-27","id":"studyplan-draft-candidates"}
 
 ## Effects
-- Ninguno todavía.
+- Escritos, sin seguimiento en Git, `dev/SoT/deep-research/studyplan.draft/SKILL.md` (326 líneas), `PROCEDENCIA.md` (142) y `PENDIENTE.md` (71), candidatos de los tres archivos de `dev/skills/studyplan/`, que no se tocó. Sin red, sin mutaciones de Git, sin correr guiones del proyecto, `ngr` ni `Rscript`; bajo `evidence/` solo `ls`. 35 llamadas a herramientas hasta este asiento, incluida esta escritura.
 
 ## Delegations
 none
@@ -39,7 +42,7 @@ none
 none
 
 ## Next
-NEXT-ID {"action":"Leer lo que lista Rulings; comprobar en el codigo cada afirmacion del skill; escribir los tres candidatos en dev/SoT/deep-research/studyplan.draft/ segun el diseno; dar el informe final y cerrar este estado","id":"studyplan-draft-candidates"}
+none
 
 ## Status
-ACTIVE
+DONE

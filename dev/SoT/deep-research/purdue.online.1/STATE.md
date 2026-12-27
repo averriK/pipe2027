@@ -1,0 +1,44 @@
+## Objective
+Producir, como archivos candidatos dentro de `dev/SoT/deep-research/purdue.online.1/`, la ficha, el programa y los libros de nueve cursos de Purdue University por la vía "Online non-degree, course only" (lugar 18 de `dev/SoT/deep-research/QUEUE.md`), leídos en las páginas públicas de la universidad, con las copias de lo leído en `evidence/purdue.online/`. El hijo no toca el libro: el coordinador integra los candidatos y comprueba el render.
+
+## Rulings
+- Owner, 2026-12-27, textual, al coordinador (sesión `pipe2027-b6`, rama BIO), que le preguntó si lanzaba tres subagentes, uno por vía y con contexto chico: "lanza los subagtentes codex astra". El ejecutor de este lote es Codex (`codex exec`, con el modelo y el esfuerzo de su configuración).
+- Las reglas de este lote están en `dev/SoT/deep-research/route.rules.md` y obligan como este estado: se leen enteras antes de la primera acción. Donde este estado dice otra cosa, vale este estado.
+- Ficha de la vía: `kb/A1/purdue.md`, que ya no está en el árbol: se lee entera con `git show 13f611a:kb/A1/purdue.md`. Es un localizador y no una fuente: un hecho es lo que imprime una página leída en este lote.
+- Clave de la universidad en `params.yml`: `Purdue`. Bloques a leer: `_chapters/*.Purdue.md` (hoy solo `routes.graduate.Purdue.md` y `routes.degrees.Purdue.md`). Claves de cita: `grep` en `bib/Purdue.bib`. Nombre de la vía en el libro, que los candidatos repiten tal cual: `**Online non-degree, course only**`. La vía "Online MS in Biomedical Engineering" se trabaja con esta: sus cursos son los mismos.
+- Cursos del lote. Ninguno está todavía en el libro; el capítulo de cada uno lo eligió el coordinador por su título y no está validado por el owner: BME50100 Biostatistics en `biostat`; BME54200 Cell and Tissue Mechanics en `biomech`; MSE52700 Introduction to Biomaterials en `biomat`; BME52100 Biosensors: Fundamentals and Applications en `instrum`; BME51100 Biomedical Signal Processing, BME53000 Medical Imaging Diagnostic Technologies y BME55500 Magnetic Resonance Imaging (MRI) Theory en `signals`; BME51000 Neural Mechanisms of Health and Disease en `physio`; BME52300 Stem Cell Technologies en `biotech`. El código y el título de cada bullet son los que imprime su página, no los de esta lista.
+- Regla de estructura del 2026-12-27, de la sesión `pipe2027-23`, que por la palabra del owner toma esas decisiones: lo que una página de la vía dice de todos sus cursos va una vez, en el candidato `_chapters/routes.<sección>.Purdue.md`, y no bajo cada curso; el bloque de programa de un curso lleva solo lo que imprime la página o el programa de ese curso.
+- Un curso cuya página imprime crédito y una sección o un período vigente a distancia va verificado, bajo el nombre de su vía. Si su página existe pero no imprime ninguna sección ni período vigente a distancia, su bullet va bajo una línea `**Candidates**` (después del nombre de la vía y de los bullets verificados), con lo que la página imprime, y el motivo va a `PENDING.md`. Un curso solo presencial, sin crédito o sin página propia no se publica: va a `PENDING.md`.
+- Descargas: cada pedido se hace con `fetch` de `scripts/lot/copies.py`, en un comando `python3 -I -B -c` corrido desde la raíz con `sys.path.insert(0, "scripts/lot")`; `fetch` espera dos segundos, guarda la respuesta en `raw/`, su texto en `text/` y su línea en `index.tsv`, y no pide dos veces una URL del índice. La carpeta `evidence/purdue.online/` se crea antes con `raw/`, `text/` y un `index.tsv` vacío. Un PDF se guarda en `raw/` y su texto se saca con `pdftotext -layout` si está instalado; si no, va a `PENDING.md`. No se escribe ni se cambia ningún archivo en `scripts/` ni en `checks/`.
+- Una página que se arma con JavaScript y llega sin su texto no se lee con navegador en este lote: va a `PENDING.md` con `JavaScript page not read`.
+- Cada frase entre comillas se copia de la copia en `text/` tal como está. Una frase que trae comillas rectas o un `@` no se copia: va a `PENDING.md` con ese motivo.
+- Comprobación antes de cerrar: `python3 -I -B checks/lot.py . dev/SoT/deep-research/purdue.online.1 evidence/purdue.online` tiene que terminar con `'failures': 0`.
+- Límites: 70 llamadas a herramientas; sin mutaciones de Git; no se le pregunta nada al owner; ningún pedido lleva datos personales. Otras sesiones trabajan en esta copia: no se escribe nada fuera de `dev/SoT/deep-research/purdue.online.1/` y `evidence/purdue.online/`.
+
+## Evidence and no-repeat
+NEXT-CLOSED {"evidence":"Candidatos de Purdue cotejados con python3 -I -B checks/lot.py . dev/SoT/deep-research/purdue.online.1 evidence/purdue.online. Resultado observado: 309 citas, 43 elementos, 0 fallas. grep -F comprobó las 309 citas en sus copias. Se verificaron las nueve filas y todos los períodos futuros por código y título.","id":"purdue-online-lot-1"}
+- Cierre del hijo el 2026-12-27. 48 llamadas a functions.exec, incluidas las de preparación y cierre (62 operaciones de herramientas internas). Sonda y tres tandas con copies.fetch. No volver a pedir las 21 URL de urls.tsv. evidence/purdue.online/index.tsv SHA-256 6e754f45461193e8d59ea0ed038dc60e4d9a90db4e507c4b828ddc1b22cdafb2. Se verificaron tamaño y SHA-256 de las 21 respuestas (1.958.453 bytes en raw/). Texto en text/. 18 respuestas sin redirección, 3 redirecciones no citadas. Sin 401/403. BME51000 Spring 2021 y BME51100 Fall 2021 (index.tsv:16-17) enviaron a engineering.purdue.edu/Courses, ambas copias .pdf son HTML. El enlace de libros de mypurdue.purdue.edu terminó en sswis.mypurdue.purdue.edu con enlace inactivo y pedido de login (index.tsv:21, text/Online.schedule.txt:3). No se intentó acceso.
+- Contrato de extracción para el coordinador y la lectura del owner: candidatos Markdown en inglés para los bloques del objetivo, un registro por curso y condición, sin traducción ni prosa de informe. Alcance, etiquetas, estructura y exclusiones de route.rules.md:7-14,48-69 y Rulings. Modelos leídos _chapters/routes.{graduate,degrees}.Purdue.md y scripts/lot/block.py. Solo pasajes de Purdue, fuentes primarias de acceso dirigido de urls.tsv, copias en text/ por clave de cita. Se entregan juntos al coordinador para revisar antes de incorporar.
+- Nueve fichas propias con tres créditos en text/<código>.course.txt:8,16. Todos bajo Candidates por la regla de página propia. No consta una sección ni un período vigente en la ficha individual, tampoco acceso non-degree para cada curso. Fechas previstas exclusivamente de text/Online.courses.txt:94 y las filas siguientes. text/MSBME.questions.txt:23 confirma su carácter de previsión. Los programas parciales y libros de las fichas no llevan año académico comprobado.
+- BME50100 (470-474) Fall 2027, 2028 y 2029. Requisito, objetivos, exámenes, evaluación semanal y temas. 1 libro listado, ficha:54.
+- BME54200 (506-510) Fall 2027 y 2028. Formación recomendada, objetivos y temas. 3 libros recomendados, ficha:36-38.
+- MSE52700 (2227-2231) Spring 2027. Requisitos, objetivo, tareas, exámenes y temas. 1 obligatorio, ficha:67.
+- BME52100 (488-492) Fall 2028. Requisitos, reunión, presentación y ausencia de exámenes. 0 títulos, materiales electrónicos, ficha:34-42. La ficha:20 dice ABE56000, text/BME.samples.txt:49 dice ABE 52100. Se conserva solo lo impreso en la ficha sin resolver la equivalencia.
+- BME51100 (482-486) Spring 2027, Fall 2027 y 2029. Requisitos, objetivos, trabajos, evaluación, temas y ausencia de exámenes. 0 obligatorios, ficha:93.
+- BME53000 (500-504) Fall 2027 y 2028. Objetivo, proyectos, exámenes y temas tentativos. 3 obligatorios, ficha:51.
+- BME55500/ECE59500 (512-516) Spring 2027. Objetivos, evaluación y temas. 2 recomendados, ninguno obligatorio, ficha:20-25.
+- BME51000 (476-480) solo Spring 2024 y Fall 2026, sin período futuro. Requisito, objetivos, proyectos, exámenes y temas. 5 obligatorios, ficha:54.
+- BME52300 (494-498) Spring 2027. Objetivos, actividades, cuestionarios, evaluación y calendario por semana. 0 obligatorios, ficha:175. El peso del proyecto está separado del rótulo, ficha:148-152.
+- No aplicar la lista general text/BME.samples.txt:30-58 al máster online (text/curriculum.txt:15-31,61-69,96-103). BME51000 y BME52300 no figuran de igual modo. La ubicación en capítulos sigue siendo la propuesta del coordinador. Las fechas de solicitud de primavera difieren entre vías (text/Online.apply.txt:17-19 y text/MSBME.admissions.txt:23-25).
+
+## Effects
+- En dev/SoT/deep-research/purdue.online.1/ quedan _chapters/ (7 courses, 7 syllabus, 5 bibliography con 15 libros y 2 routes), references.add.bib (Purdue2026d a Purdue2026p, se reutilizan Purdue2026a a Purdue2026c), urls.tsv y PENDING.md (146 líneas con las limitaciones por dato). Pandoc leyó los 21 bloques sin tablas ni títulos. No se modificó el libro ni se hizo operación de escritura en Git. La carpeta queda para el join del coordinador según maintenance.
+
+## Blocker
+none
+
+## Next
+none
+
+## Status
+DONE
