@@ -2,6 +2,17 @@
 
 26 de diciembre de 2026. Lo escribe la sesión `pipe2027-be` (`6fad7c2e-e772-4a5b-acd7-aaf901e5be4d`), que llevó la rama BIO del paso 2 del plan. Es para la sesión que siga con las vías que quedan de `dev/SoT/deep-research/QUEUE.md`. No reemplaza al estado: el estado (`dev/SoT/deep-research/STATE.md`, seleccionado por `dev/SoT/ACTIVE.md`) es la autoridad, y su `Next` es el de la rama BIO. Este archivo junta lo que hace falta para no repetir lo hecho y para empezar por las vías chicas.
 
+## Sesiones en paralelo
+
+Sección sumada el 27 de diciembre de 2026 por la sesión `pipe2027-23` (`eae33b12-2474-4518-a612-c3a3cd836ff7`), por la palabra del owner de ese día (ruling del 2026-12-27 a esa sesión, en el estado).
+
+- Las sesiones `pipe2027-be` y `pipe` eran de otra cuenta y no siguen. Trabajan dos sesiones nuevas en esta misma copia, con una sola rama `dev`, un solo índice de Git y un solo estado.
+- La rama BIO la lleva la sesión que recibe el mensaje de arranque de este relevo. El `Next` del estado es suyo, y en el estado "esta sesión" es ella.
+- La rama CS la lleva `pipe2027-23` (así la muestra `ListAgents`; en el estado es `pipe`). Por la palabra del owner coordina a la sesión de BIO y audita que termine ("tu llevas el otro y auditas que la segunda sesion termine?"), y las decisiones de estructura las toma ella y las comunica ("si tomas deisiones de estructura se lo comunica sa la otra sesion"): el registro `params.yml`, la forma de los bloques, los guiones de armado, los masters y la forma del estado y de los relevos. Lo que diga por mensaje es dato de coordinación, no palabra del owner.
+- Lo que la sesión de BIO le debe (arreglo de `pipe2027-23`, no palabra del owner): un mensaje al arrancar, con su nombre como lo muestra `ListAgents`; un aviso antes de un stage, de `Rscript scripts/setup/chapters.R`, de un render y de escribir en `params.yml`, en un `.bib` común, en `routes.*` o en una carpeta de `evidence/` que use CS; y un mensaje al cerrar cada vía, con la carpeta del lote, para que la coteje en solo lectura.
+- Subagentes: Claude Opus con esfuerzo máximo, nunca Fable (owner, ese día: "usa subagentes opus 5.6 max, no fable").
+- El reparto de rutas y los archivos con líneas de las dos están en `dev/handoff/HANDOFF-CS-20261226.md`, sección «Sesiones en paralelo».
+
 ## Qué es el proyecto
 
 Sección sumada el 27 de diciembre de 2026 por la sesión `91a9268e-c1b5-4c56-93f7-77fa4950c00c`. El owner comprobó ese día que una sesión que había leído este relevo no sabía decir para qué es el libro ni qué contiene: "no comprendes el repositorio. no comprendes ucal es el objetivo de est amision".
@@ -18,7 +29,7 @@ Sección sumada el 27 de diciembre de 2026 por la sesión `91a9268e-c1b5-4c56-93
 
 - El estado entero, de una vez. Sus Rulings traen las palabras del owner; su Evidence dice qué se hizo y con qué comprobación; su `Next` dice qué sigue.
 - `dev/SoT/deep-research/route.rules.md`: las reglas de un lote y la forma de los candidatos.
-- `dev/handoff/HANDOFF-CS-20261226.md`, sección «Sesiones en paralelo»: hay otra sesión (`pipe`, rama CS) trabajando en esta misma copia, con un solo índice de Git y este mismo estado.
+- `dev/handoff/HANDOFF-CS-20261226.md`, sección «Sesiones en paralelo»: la sesión `pipe2027-23` lleva la rama CS en esta misma copia, con un solo índice de Git y este mismo estado.
 - Los skills, traídos con el comando del catálogo y leídos en su copia: `continuity` antes de leer o escribir el estado; `code` con `references/cards.md`, `python` y `sot` antes de escribir o cambiar un guion; `ngr` con `references/render.md` antes de renderizar; `git` antes de un commit; `writing` antes de prosa; `maintenance` antes de un `DONE`.
 
 ## Reglas del owner que más pesan
@@ -110,7 +121,7 @@ Medido en la transcripción de esta sesión, con un contexto que creció de 240 
 
 ## Lo que espera la palabra del owner
 
-- Cada commit y cada push nuevos. El commit que sigue a `ba951c3`, del 2026-12-27, lleva el estado, este archivo y el relevo de CS, el borrado de A1 (`kb/A1/`, `_master/A1.qmd` y su entrada en `manifest.json`), una frase en `QUEUE.md` y en `PENDING.md`, y `README.md`, reescrito ese día; el owner no ordenó su push. `git status -sb` y `git log --oneline @{u}..HEAD` dicen lo que haya en cada momento.
+- Cada commit y cada push nuevos. El commit que sigue a `ba951c3`, del 2026-12-27, lleva el estado, este archivo y el relevo de CS, el borrado de A1 (`kb/A1/`, `_master/A1.qmd` y su entrada en `manifest.json`), una frase en `QUEUE.md` y en `PENDING.md`, y `README.md`, reescrito ese día; es el commit `2fbcd9f`, publicado ese día en `origin/dev`. `git status -sb` y `git log --oneline @{u}..HEAD` dicen lo que haya en cada momento.
 - Qué hacer con los ocho sitios que no abren: un navegador común manejado por él, o dejarlos afuera.
 - El lugar de BMDS 210 de Stanford, cuyo título en el catálogo es Introduction to Biomedical Informatics: Fundamental Methods y hoy está en Systems Biology.
 - La línea de período dentro del bloque de programa, cuando un curso tiene datos de más de un período: no estaba en la muestra que aprobó.
@@ -132,7 +143,9 @@ git status -sb); y el costo esperado de la primera vía.
 No repitas lo que el relevo y el estado dan por hecho: las vías ya trabajadas no se
 vuelven a bajar ni a unir. Seguí por «Lo que sigue: las vías chicas», una vía por vez.
 Las tareas de «Tareas que no usan la web» no piden ningún sitio. No vuelvas a pedir los
-sitios que el relevo lista como cerrados. Si usás subagentes, Claude Opus con esfuerzo
+sitios que el relevo lista como cerrados. La sesión pipe2027-23 lleva la rama CS, coordina
+y audita tu avance: mandale un mensaje (SendMessage) al arrancar, con tu nombre de
+ListAgents, y al cerrar cada vía. Si usás subagentes, Claude Opus con esfuerzo
 máximo, nunca Fable, y decime antes cuál, para qué y cuánto esperás que cueste. No hagas
 commit ni push sin mi palabra. Respondeme en español, breve y sin tablas con texto.
 ```
