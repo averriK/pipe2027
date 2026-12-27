@@ -126,6 +126,18 @@ Reescribe `ledgers/sources.csv`, con una fila por fuente, y
 `ledgers/quotes.csv`, con una por frase y página. `ledgers/hosts.csv` lista los
 hosts que no se piden (`refused`) y los que piden navegador (`browser`).
 
+`checks/lines.py` coteja, sin pedir nada, cada línea con cita del libro contra
+las copias ya guardadas de sus páginas, las de cada vía y las del registro: las
+frases entre comillas y, en los bullets sin comillas, el código, el título y
+los demás elementos:
+
+```text
+python3 -I -B checks/lines.py . ledgers/lines.csv
+```
+
+Reescribe `ledgers/lines.csv`, con una fila por cosa comparada (`TRUE`, `FALSE`
+o sin veredicto con su motivo).
+
 ## Trabajo en curso
 
 - `dev/SoT/deep-research/STATE.md`: el estado de la tarea, con el objetivo, las

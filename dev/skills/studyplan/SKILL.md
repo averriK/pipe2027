@@ -228,11 +228,20 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
    and on a course in the other group that the lot lists under Candidates or that only its
    title names; it leaves a candidate of another section, such as `routes`, with
    `not joined:`. Those are joined by hand; then `Rscript scripts/setup/chapters.R`.
-8. **Registry.** `Rscript checks/sources.R <project> evidence/sources/<date>` requests once
+8. **Book check.** From the root, `python3 -I -B checks/lines.py . ledgers/lines.csv`: it
+   requests nothing and compares every cited line of `_chapters/` with the saved copies of
+   its pages, those of the route folders and those of the registry run. It writes one row
+   for each quote, each head of a bullet without quotes and each of its other elements,
+   with `TRUE`, `FALSE` or no verdict and its reason. A `FALSE` the lot brought is
+   corrected in the block before the route closes. The text of a registry PDF that has a
+   text layer is saved once beside the copies, `evidence/sources/<date>/text/<Key>.txt`,
+   with `pdf2md convert --no-ocr --raw-text-out`.
+9. **Registry.** `Rscript checks/sources.R <project> evidence/sources/<date>` requests once
    each page the book cites, compares every quoted text of the book with its page and
-   writes `ledgers/sources.csv` and `ledgers/quotes.csv`.
-9. **Render**, by "Render and publish".
-10. **Close.** The zip of `evidence/<route>/` and its SHA-256 in the task state; the script
+   writes `ledgers/sources.csv` and `ledgers/quotes.csv`. It is the run that says whether
+   a page changed; it is not needed to join a lot.
+10. **Render**, by "Render and publish".
+11. **Close.** The zip of `evidence/<route>/` and its SHA-256 in the task state; the script
     in `scripts/lot/`, since a later run asks that catalogue again; the note on the subject
     list (what the catalogue lacks or carries outside it, doubtful assignments). Tell the
     owner which courses allow an enrollment decision, what is pending and why, and the cost.
@@ -301,10 +310,16 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
 ## What the checks prove
 
 A green `checks/lot.py` proves that each quoted text of the lot is in the copy of its page
-and that each element of its course bullets is printed in one of their pages; a clean
-registry proves the first for the whole book. The registry compares quotes only: a line
-without quotes, such as a subject line of a degree plan or a course bullet, is not checked
-again in the book. Neither proves that the page is the right page for the course, that an
+and that each element of its course bullets is printed in one of their pages.
+`checks/lines.py` proves both for the whole book against the copies already saved, and a
+clean registry proves that the pages still print what the book quotes. Three things get no
+verdict: a cited line that neither quotes nor is a bullet; the words of a line outside
+its quotes, such as the label before a quoted date; and a line whose page has no readable
+copy (a host that refuses, a scanned PDF). A value the page prints beside its label is
+written that way ("Units 4.0", "(4)" after the title). A value the page prints in a table
+cell is written with the word of its column header ("6 ECTS", "CRN 60857") and comes out
+`FALSE`, because a comparison of strings cannot tie a cell to its column: that class is
+known and is not rewritten. None of the checks proves that the page is the right page for the course, that an
 element a page prints belongs to that course and term, or that a PDF or a JavaScript page
 says what the book says: those are read by the agent in the passage that supports that
 course, that route and that term. An audit of links, of the registry script or of the hierarchy of a master is
