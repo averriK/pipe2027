@@ -1,0 +1,3 @@
+**NURS4112N Biostatistics**
+
+"In this introductory undergraduate course students will learn how vital the study of Biostatistics is to ensure that clinical and public health practices are supported by reliable evidence. Students will gain an appreciation for the hazards of applying human intuition to probability and statistical questions. This course is designed to explore the collection, analysis, and presentation/visualization of biologic and health data using statistical methods. Students will learn and apply fundamental concepts and techniques of descriptive statistics. Students will also learn basic fundamental concepts of inferential statistics." [@Columbia2026g]

@@ -1,8 +1,6 @@
 **Online Prerequisites for Entry to Nursing (OPEN)**
 
-**Candidates**
-
-- NURS4112N Biostatistics, 3 credits, undergraduate, online [@Columbia2026c]
+- NURS4112N Biostatistics, Credits 3, undergraduate-level, fully online, 10 weeks, every spring, summer, and fall semester [@Columbia2026g; @Columbia2026c; @Columbia2026d]
 
 **Nondegree courses of Columbia Video Network (CVN)**
 

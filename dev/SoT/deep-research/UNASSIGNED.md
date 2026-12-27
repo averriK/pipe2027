@@ -4,7 +4,7 @@ Courses of `kb/A1/` whose subject label is not in the chapter list of `dev/SoT/d
 
 ## Columbia
 
-- NURS4110N Microbiology with Lab, 4 credits, School of Nursing OPEN program. The ficha names it in a paragraph without a subject label (`kb/A1/columbia.md:43`); the batch recorded it under "Microbiology", which is not a label of the chapter list (`dev/SoT/deep-research/a1.columbia/UNASSIGNED.md:1`).
+- NURS4110N Microbiology with Lab, 4 credits, School of Nursing OPEN program. The ficha names it in a paragraph without a subject label (`kb/A1/columbia.md:43`); the batch recorded it under "Microbiology", which is not a label of the chapter list (`dev/SoT/deep-research/a1.columbia/UNASSIGNED.md:1`). Its course page has a copy since 2026-12-27 (`evidence/columbia.open/raw/nurs4110n.html`: title, description, identifier and 4 credits) and is not requested again.
 
 ## Johns Hopkins
 

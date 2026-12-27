@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- PHYL 1200 Foundations of Life Sciences, 1 course unit, undergraduate, online [@Penn2026d]
+- PHYL 1200 Foundations of Life Sciences, 1 course unit (c.u.), undergraduate level, online, Accelerated 8-Week Term, Fall 1: Aug 25 - Oct 19, 2026 [@Penn2026d; @Penn2026c]

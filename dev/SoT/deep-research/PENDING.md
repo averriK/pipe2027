@@ -52,7 +52,7 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## Penn
 
-- University of Pennsylvania, Penn LPS Online, individual online courses — PHYL 2200 Biochemistry – Chemical Principles of Living Systems — missing course source (L121 covers PHYL 1200, `kb/A1/penn.md:28,40`). Locator: `us-life-sciences/FINDINGS.md:297,332,370`.
+- University of Pennsylvania, Penn LPS Online, individual online courses — PHYL 1200 Foundations of Life Sciences and PHYL 2200 Biochemistry – Chemical Principles of Living Systems are in the book under `Candidates` since 2026-12-27 (lot `penn.lps.1`), each citing its own course page: the course guide prints no 2027 term for either. What their pages do not print is in `dev/SoT/deep-research/penn.lps.1/PENDING.md`.
 
 ## Purdue
 

@@ -1,0 +1,6 @@
+- NURS4105N Human Anatomy & Physiology I with Lab — syllabus: objectives, topics and the schedule of its live classes — not printed in the pages read — https://www.nursing.columbia.edu/courses/human-anatomy-physiology-i-lab-nurs4105n
+- NURS4105N Human Anatomy & Physiology I with Lab — books — not printed in the pages read — https://www.nursing.columbia.edu/courses/human-anatomy-physiology-i-lab-nurs4105n
+- NURS4106N Human Anatomy & Physiology II with Lab — syllabus: objectives, topics and the schedule of its live classes — not printed in the pages read — https://www.nursing.columbia.edu/courses/human-anatomy-physiology-ii-lab-nurs4106n
+- NURS4106N Human Anatomy & Physiology II with Lab — books — not printed in the pages read — https://www.nursing.columbia.edu/courses/human-anatomy-physiology-ii-lab-nurs4106n
+- NURS4112N Biostatistics — syllabus: objectives, topics and the schedule of its live classes — not printed in the pages read — https://www.nursing.columbia.edu/courses/biostatistics-nurs4112n
+- NURS4112N Biostatistics — books — not printed in the pages read — https://www.nursing.columbia.edu/courses/biostatistics-nurs4112n
