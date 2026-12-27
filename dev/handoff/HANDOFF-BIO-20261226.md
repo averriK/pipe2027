@@ -2,6 +2,18 @@
 
 26 de diciembre de 2026. Lo escribe la sesión `pipe2027-be` (`6fad7c2e-e772-4a5b-acd7-aaf901e5be4d`), que llevó la rama BIO del paso 2 del plan. Es para la sesión que siga con las vías que quedan de `dev/SoT/deep-research/QUEUE.md`. No reemplaza al estado: el estado (`dev/SoT/deep-research/STATE.md`, seleccionado por `dev/SoT/ACTIVE.md`) es la autoridad, y su `Next` es el de la rama BIO. Este archivo junta lo que hace falta para no repetir lo hecho y para empezar por las vías chicas.
 
+## Qué es el proyecto
+
+Sección sumada el 27 de diciembre de 2026 por la sesión `91a9268e-c1b5-4c56-93f7-77fa4950c00c`. El owner comprobó ese día que una sesión que había leído este relevo no sabía decir para qué es el libro ni qué contiene: "no comprendes el repositorio. no comprendes ucal es el objetivo de est amision".
+
+- **Para qué.** El owner cursa Computer Science en UNCUYO y quiere terminar con una base robusta en las materias duras de una carrera de grado de ingeniería biomédica, con cursos que aporten a un grado o una maestría de bioingeniería, biotecnología o bioinformática. El libro es su mapa para decidir qué estudiar antes que dónde y la base de conocimiento que después consulta con oracle. Tiene que decir qué exige cada carrera, qué cursos universitarios a distancia con crédito se pueden tomar en paralelo, con qué requisitos, créditos, fechas e inscripción, qué programa tiene cada curso y cuál es su bibliografía. El objetivo completo es la sección Objective del estado, y sus palabras están en los Rulings del 2026-12-22 al 2026-12-24.
+- **Qué se arma.** Una base de bloques en `_chapters/`, uno por universidad, capítulo y sección (`<capítulo>.<sección>.<Clave>.md`; 485 el 2026-12-27), con el registro de universidades (44) y de capítulos en `params.yml`. De esa base se renderizan tres libros de NGR en inglés, que son los alias de `manifest.json`: `bio`, `cs` y `book`, que los junta. La base crece con universidades nuevas y con ramas nuevas; el owner dio GEO como ejemplo. Hoy es un borrador de recopilación: cada dato es lo que una página imprime, con su cita.
+- **El libro de BIO.** Master `_master/book.bio.en.qmd`, título "Bioengineering & BioTechnology (BIO)", salida `html/book.bio.en/`. Lleva el capítulo `Bio Programs`, con los planes de carrera por familia (Bioengineering, Biotechnology, Bioinformatics, Related Programs), que dicen qué exige cada carrera; el capítulo `Routes`, con las condiciones para cursar en cada universidad (Open, Graduate, Degrees), común a las dos ramas; y la parte `Subjects`, con 16 materias: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy, Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials, Instrumentation, Signals and Imaging, Transport, Bioinformatics, Systems Biology y Biotechnology. Cada materia tiene las secciones Courses, Syllabus y Bibliography, con una pestaña por universidad.
+- **El libro de CS.** Master `_master/book.cs.en.qmd`, título "Computer Science (CS)". Lleva lo mismo para computación (owner, 2026-12-26: "el libro CS dee tener tod lo que tiene el librio BIO"): `CS Programs`, `Routes` y doce materias. Lo sigue la rama CS con su relevo.
+- **Qué le falta al de BIO.** El programa, las horas y los libros de la mayoría de los cursos: Syllabus trae sobre todo lo que imprime la página de catálogo de cada curso, y hay bloques de Bibliography que dicen "Not found.". Siete materias no tienen sección Bibliography en `params.yml`: Biomechanics, Biomaterials, Instrumentation, Signals and Imaging, Transport, Systems Biology y Biotechnology. Physiology conserva las secciones Credit y Enrollment de la forma anterior. No existen los cinco libros clave por curso, la colección BioPlan de Zotero ni una corrida de oracle. Una materia a medias es trabajo sin terminar (owner, 2026-12-26: "si tu trbajo no esta terminado bes terminarlo").
+- **A1 ya no existe.** Era la pre-investigación del 2026-12-22: 29 fichas en `kb/A1/` y un documento que las pegaba (`_master/A1.qmd`, alias `A1` del manifiesto, salida `html/A1/`), con un nombre arbitrario. La regla del owner, del 2026-12-23: "el libreo se hidratara de A1 . luego borramos A1 porque el libro sra el kb/ para un deep researh". El volcado al libro cerró el 2026-12-25 y el owner ordenó el borrado el 2026-12-27. Lo que el volcado no publicó está en `dev/SoT/deep-research/PENDING.md` y `UNASSIGNED.md`; las vías descartadas están nombradas en `dev/SoT/deep-research/QUEUE.md`, sección "Left out with a reason". Un localizador `kb/A1/<ficha>.md:<línea>` de `QUEUE.md`, `PENDING.md`, `PLAN.md` o el estado se lee con `git show 13f611a:kb/A1/<ficha>.md`. Es un localizador, no una fuente, y la carpeta no se recrea.
+- **Qué rama lleva una sesión.** La da el owner con el mensaje de arranque de un relevo. Una sesión que no lo recibió no asume ninguna, aunque `ListAgents` la muestre con el nombre de otra: le pregunta al owner.
+
 ## Leer antes de tocar nada
 
 - El estado entero, de una vez. Sus Rulings traen las palabras del owner; su Evidence dice qué se hizo y con qué comprobación; su `Next` dice qué sigue.
@@ -32,10 +44,10 @@ Cada lote tiene su carpeta en `dev/SoT/deep-research/`, sus copias en `evidence/
 - Berkeley Extension: `berkeley.extension.1`, 9 cursos; guion `berkeley.py`; copias en `evidence/berkeley.extension/`.
 - Illinois Online: `illinois.online.1`, 7 cursos; guion `illinois.py`; copias en `evidence/illinois.online/`, compartidas con CS.
 - Johns Hopkins: `jhu.catalogue.1`, la ficha de catálogo de 32 cursos, que siguen bajo `Candidates`; guion `jhu.py`; copias en `evidence/jhu.ep/`, compartidas con CS.
-- UTHealth Houston: `uthealth.catalog.1`, seis cursos; guion `uthealth.py`; copias en `evidence/uthealth.catalog/`. Está sin commitear.
+- UTHealth Houston: `uthealth.catalog.1`, seis cursos; guion `uthealth.py`; copias en `evidence/uthealth.catalog/`.
 - Las siete citas que marcó la auditoría de enlaces (`dev/SoT/deep-research/urls.audit/FINDINGS.md`): corregidas; el detalle está en el estado.
 
-Todo lo anterior, menos UTHealth, está en el commit `458f41b` de `origin/dev`.
+Todo lo anterior está en `origin/dev`: las vías hasta Johns Hopkins en el commit `458f41b`, y UTHealth con este relevo en el commit `ba951c3`.
 
 ## Qué está guardado y no entró al libro
 
@@ -72,7 +84,7 @@ Lo que ya costó aprender:
 
 ## Lo que sigue: las vías chicas
 
-Todas usan la web. Entre paréntesis, el lugar en `QUEUE.md`; ahí está el renglón de la ficha de `kb/A1/` de cada una.
+Todas usan la web. Entre paréntesis, el lugar en `QUEUE.md`, que da para cada una el renglón de su ficha de la pre-investigación. `kb/A1/` ya no está en el árbol: ese renglón se lee con `git show 13f611a:kb/A1/<ficha>.md` (ver «Qué es el proyecto»).
 
 - Columbia, School of Nursing, OPEN program (10): tres cursos candidatos en los bloques `*.Columbia.md`; su fuente es una página de `www.nursing.columbia.edu`.
 - Penn, LPS Online (12): un candidato en `biology.courses.Penn.md` y uno pendiente; fuentes en `lpsonline.sas.upenn.edu`.
@@ -98,7 +110,7 @@ Medido en la transcripción de esta sesión, con un contexto que creció de 240 
 
 ## Lo que espera la palabra del owner
 
-- El commit y el push del lote de UTHealth, de este archivo y del estado.
+- Cada commit y cada push nuevos. El commit que sigue a `ba951c3`, del 2026-12-27, lleva el estado, este archivo y el relevo de CS, el borrado de A1 (`kb/A1/`, `_master/A1.qmd` y su entrada en `manifest.json`), una frase en `QUEUE.md` y en `PENDING.md`, y `README.md`, reescrito ese día; el owner no ordenó su push. `git status -sb` y `git log --oneline @{u}..HEAD` dicen lo que haya en cada momento.
 - Qué hacer con los ocho sitios que no abren: un navegador común manejado por él, o dejarlos afuera.
 - El lugar de BMDS 210 de Stanford, cuyo título en el catálogo es Introduction to Biomedical Informatics: Fundamental Methods y hoy está en Systems Biology.
 - La línea de período dentro del bloque de programa, cuando un curso tiene datos de más de un período: no estaba en la muestra que aprobó.
@@ -111,10 +123,12 @@ Para pegarle a la sesión que tome este relevo:
 Tomás la rama BIO del proyecto pipe2027 (libro NGR con cursos a distancia con crédito).
 Antes de cualquier acción leé, en este orden: dev/handoff/HANDOFF-BIO-20261226.md entero;
 el estado dev/SoT/deep-research/STATE.md entero (traé y leé antes el skill continuity);
-dev/SoT/deep-research/route.rules.md; y la sección «Sesiones en paralelo» de
-dev/handoff/HANDOFF-CS-20261226.md, porque otra sesión (pipe, rama CS) trabaja en esta
-misma copia. Después decime en pocas líneas qué leíste, qué encontraste distinto en el
-árbol (git log --oneline -3, git status -sb) y el costo esperado de la primera vía.
+dev/SoT/deep-research/route.rules.md; la sección «Sesiones en paralelo» de
+dev/handoff/HANDOFF-CS-20261226.md, porque la rama CS trabaja en esta misma copia; y el
+libro como está: _master/book.bio.en.qmd, params.yml y los bloques de una materia en
+_chapters/. Después decime en pocas líneas para qué es el libro, qué contiene el de BIO
+y qué le falta; qué leíste; qué encontraste distinto en el árbol (git log --oneline -3,
+git status -sb); y el costo esperado de la primera vía.
 No repitas lo que el relevo y el estado dan por hecho: las vías ya trabajadas no se
 vuelven a bajar ni a unir. Seguí por «Lo que sigue: las vías chicas», una vía por vez.
 Las tareas de «Tareas que no usan la web» no piden ningún sitio. No vuelvas a pedir los

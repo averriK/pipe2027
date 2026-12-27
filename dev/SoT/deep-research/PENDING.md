@@ -1,6 +1,6 @@
 # Pending
 
-Courses and rows of `kb/A1/` that the dump did not publish, one line per course as its batch wrote it, by university. A locator names the raw findings file and the lines that mention the course code; its path is relative to `dev/SoT/deep-research/`. A locator is not a source: no course is published from it.
+Courses and rows of `kb/A1/` that the dump did not publish, one line per course as its batch wrote it, by university. A locator names the raw findings file and the lines that mention the course code; its path is relative to `dev/SoT/deep-research/`. A locator is not a source: no course is published from it. The fichas of `kb/A1/` left the tree on 2026-12-27 by the owner's order: a locator `kb/A1/<file>:<line>` is read with `git show 13f611a:kb/A1/<file>`.
 
 ## Arizona State
 

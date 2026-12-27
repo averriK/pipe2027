@@ -1,6 +1,6 @@
 # Queue
 
-Order of work of step 2, by enrollment route. The 60 rows of the `## Routes` tables of the 25 fichas are below, each with its own place or with the place it is worked with. The order of the first 27 places is the one of step 2 in `PLAN.md` (section 4); the places from 28 on are a proposal. Counts are courses in the book after the dump (confirmed, candidates) and lines of `PENDING.md` and `UNASSIGNED.md`. Two criteria of the owner apply: travel to sit an examination does not exclude a route, and an unknown fee does not exclude it. No route of the 60 is excluded here.
+Order of work of step 2, by enrollment route. The 60 rows of the `## Routes` tables of the 25 fichas are below, each with its own place or with the place it is worked with. The order of the first 27 places is the one of step 2 in `PLAN.md` (section 4); the places from 28 on are a proposal. Counts are courses in the book after the dump (confirmed, candidates) and lines of `PENDING.md` and `UNASSIGNED.md`. Two criteria of the owner apply: travel to sit an examination does not exclude a route, and an unknown fee does not exclude it. No route of the 60 is excluded here. The fichas of `kb/A1/` left the tree on 2026-12-27 by the owner's order: a locator `kb/A1/<file>:<line>` is read with `git show 13f611a:kb/A1/<file>`.
 
 ## Open without a first degree
 

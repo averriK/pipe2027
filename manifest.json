@@ -2,16 +2,6 @@
   "schemaVersion": 2,
   "artifacts": [
     {
-      "alias": "A1",
-      "kind": "quarto",
-      "renderSource": "_master/A1.qmd",
-      "profile": "html",
-      "path": "html/A1",
-      "required": true,
-      "siteSlug": null,
-      "domain": null
-    },
-    {
       "alias": "book",
       "kind": "quarto",
       "renderSource": "_master/book.en.qmd",
