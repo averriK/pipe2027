@@ -2,4 +2,4 @@
 
 **Candidates**
 
-- BMDS 224 Principles of Pharmacogenomics, 3 units, graduate, "World Wide Web" [@Stanford2026k]
+- BMDS 224 Principles of Pharmacogenomics, Units: 3, Graduate, World Wide Web [@Stanford2026k]

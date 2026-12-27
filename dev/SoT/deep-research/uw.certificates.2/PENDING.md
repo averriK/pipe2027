@@ -1,0 +1,42 @@
+- BIOST 511 Medical Biometry I — online section identifier for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — weekly syllabus for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — examinations for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — grading weights for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — laboratory schedule for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — contact hours for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — independent study hours for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — total workload for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — book list for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — ISBNs for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — course level beyond the certificate credit statement for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — course-specific prerequisite for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 512 Medical Biometry II — online section identifier for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — weekly syllabus for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — examinations for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — grading weights for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — laboratory schedule for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — contact hours for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — independent study hours for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — total workload for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — book list for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — ISBNs for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — course level beyond the certificate credit statement for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 513 Medical Biometry III — online section identifier for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — weekly syllabus for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — examinations for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — grading weights for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — laboratory schedule for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — contact hours for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — independent study hours for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — total workload for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — book list for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — ISBNs for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — course level beyond the certificate credit statement for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 511 Medical Biometry I — Autumn 2019 reading annotations — straight quotation marks in the annotations — evidence/uw.certificates/text/aut2019.txt:83,87
+- BIOST 511 Medical Biometry I — Autumn 2019 repeated topic marks — straight quotation marks in the calendar — evidence/uw.certificates/text/aut2019.txt:101,103,119
+- BIOST 512 Medical Biometry II — Winter 2019 lecture details — @ in the lecture line — evidence/uw.certificates/text/win2019.txt:13
+- BIOST 512 Medical Biometry II — Winter 2019 project instructions for distance learning students — "Distance learning students: Please see details on Biost 512B canvas page." — evidence/uw.certificates/text/win2019.txt:59
+- BIOST 512 Medical Biometry II — Winter 2019 weekly topics — not printed in the pages read — evidence/uw.certificates/text/win2019.txt:37-43,105-113
+- BIOST 512 Medical Biometry II — Winter 2019 Rosner edition — displaced ordinal in the text extraction — evidence/uw.certificates/text/win2019.txt:83
+- BIOST 513 Medical Biometry III — Spring 2019 weekly topics — not printed in the pages read — evidence/uw.certificates/text/spr2019.txt:1-87
+- BIOST 513 Medical Biometry III — Spring 2019 R Studio comment — straight quotation marks in the sentence — evidence/uw.certificates/text/spr2019.txt:43

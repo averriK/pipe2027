@@ -1,0 +1,19 @@
+check_entities: candidate ../../../dev/SoT/deep-research/uw.certificates.1/routes.md; sources 8 file(s)
+UNSUPPORTED acronyms (0)
+UNSUPPORTED names (0)
+UNSUPPORTED numbers (0)
+REGISTER flags (13)
+  will: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  not: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  your: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  you: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  should: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  no: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  You: "Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." - Basic Bioscience English profi"
+  must: "To use these credits, you must obtain graduate nonmatriculated status before you register for the first course." - Applied Biostatistics credit restriction: "No"
+  first: "To use these credits, you must obtain graduate nonmatriculated status before you register for the first course." - Applied Biostatistics credit restriction: "No"
+  each: "To use these credits, you must obtain graduate nonmatriculated status before you register for the first course." - Applied Biostatistics credit restriction: "No"
+  All: "Exams are completed within the quarter." - Lecture recordings: "All lectures are recorded and available to students during the quarter." - Degree requirements: "
+  recorded: "Exams are completed within the quarter." - Lecture recordings: "All lectures are recorded and available to students during the quarter." - Degree requirements: "
+  Each: "Exams are completed within the quarter." - Lecture recordings: "All lectures are recorded and available to students during the quarter." - Degree requirements: "
+SUMMARY unsupported=0 register=13

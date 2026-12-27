@@ -1,7 +1,7 @@
 **University Extension, open enrollment**
 
-- PSY 317L Introduction to Statistics for the Behavioral Sciences, 3 hours, lower-division undergraduate, online [@UTAustin2026h]
+- PSY 317L Introduction to Statistics for the Behavioral Sciences, 3 Hours, Lower Division, Self-Paced Online, Anytime [@UTAustin2026p; @UTAustin2026q; @UTAustin2026h]
 
 **MS in Computer Science, Data Science or Artificial Intelligence**
 
-- Data Science for Health Discovery and Innovation, 3 credit hours, MS in Data Science, online [@UTAustin2026l]
+- DSC395T Data Science for Health Discovery and Innovation, 3 credit hours, MS in Data Science, online [@UTAustin2026l; @UTAustin2026u]

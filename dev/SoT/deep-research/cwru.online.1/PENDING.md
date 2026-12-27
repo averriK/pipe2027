@@ -1,0 +1,84 @@
+- EBME 451 Cellular and Molecular Physiology — current online section or term (Fall 2026, section 500/7717, delivery mode unspecified) — not printed in the pages read — evidence/cwru.online/text/ebme-term.txt:415-419
+- EBME 451 Cellular and Molecular Physiology — confirmation of EBME 451 title and core status (online core option, General Bulletin names Molecular and Cellular Physiology and says it is no longer core in the graduate curriculum) — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209 and evidence/cwru.online/text/program.txt:69-89
+- EBME 451 Cellular and Molecular Physiology — full syllabus — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — grading components and weights — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — course-specific duration — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — independent study hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — total workload — not printed in the pages read — evidence/cwru.online/text/ebme.txt:207-209
+- EBME 451 Cellular and Molecular Physiology — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)
+- EBME 406 Polymers in Medicine — current online section or term (Spring 2027, section 500/6637, delivery mode unspecified) — not printed in the pages read — evidence/cwru.online/text/ebme-spring.txt:493-497
+- EBME 406 Polymers in Medicine — full syllabus — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — grading components and weights — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — course-specific duration — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — independent study hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — total workload — not printed in the pages read — evidence/cwru.online/text/ebme.txt:139-141
+- EBME 406 Polymers in Medicine — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)
+- EPOM 405 Applied Engineering Statistics — current online section or term (Spring 2027, section 500/7182, delivery mode unspecified) — not printed in the pages read — evidence/cwru.online/text/epom-spring.txt:15-19
+- EPOM 405 Applied Engineering Statistics — confirmation of title correspondence with Applied Statistics for Engineers in the General Bulletin and Spring 2027 listing — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17 and evidence/cwru.online/text/program.txt:101-105
+- EPOM 405 Applied Engineering Statistics — formal prerequisites — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — full syllabus — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — grading components and weights — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — course-specific duration — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — independent study hours — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — total workload — not printed in the pages read — evidence/cwru.online/text/epom.txt:15-17
+- EPOM 405 Applied Engineering Statistics — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)
+- EBME 401D Biomedical Instrumentation & Signal Processing — current online section or term (Spring 2027, section 500/6638, delivery mode unspecified) — not printed in the pages read — evidence/cwru.online/text/ebme-spring.txt:485-489
+- EBME 401D Biomedical Instrumentation & Signal Processing — formal prerequisites — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — full syllabus — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — grading components and weights — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — course-specific duration — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — independent study hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — total workload — not printed in the pages read — evidence/cwru.online/text/ebme.txt:131-133
+- EBME 401D Biomedical Instrumentation & Signal Processing — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)
+- EBME 432 Quantitative Analysis of Physiological Systems — current online section or term (no dated section in the online curriculum or in Fall 2026 and Spring 2027 listings) — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — individual credit units — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — 2026-27 General Bulletin course entry — not printed in the pages read — evidence/cwru.online/text/ebme.txt:175-179
+- EBME 432 Quantitative Analysis of Physiological Systems — formal prerequisites — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — full syllabus — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — grading components and weights — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — course-specific duration — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — independent study hours — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — total workload — not printed in the pages read — evidence/cwru.online/text/program.txt:79-83
+- EBME 432 Quantitative Analysis of Physiological Systems — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)
+- EBME 410 Medical Imaging Fundamentals — current online section or term (Fall 2026, section 500/7718, delivery mode unspecified) — not printed in the pages read — evidence/cwru.online/text/ebme-term.txt:369-373
+- EBME 410 Medical Imaging Fundamentals — full syllabus — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — grading components and weights — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — course-specific duration — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — independent study hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — total workload — not printed in the pages read — evidence/cwru.online/text/ebme.txt:147-149
+- EBME 410 Medical Imaging Fundamentals — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)
+- EBME 421 Bioelectric Phenomena — current online section or term (Fall 2026, section 500/7721, delivery mode unspecified) — not printed in the pages read — evidence/cwru.online/text/ebme-term.txt:387-391
+- EBME 421 Bioelectric Phenomena — full syllabus — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — weekly schedule of topics — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — meeting dates and class hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — laboratory requirements and hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — examinations and proctoring — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — grading components and weights — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — course-specific duration — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — independent study hours — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — total workload — not printed in the pages read — evidence/cwru.online/text/ebme.txt:163-165
+- EBME 421 Bioelectric Phenomena — assigned books, editions and ISBN (bookstore linked in final batch, not visited) — not printed in the pages read — evidence/cwru.online/text/graduate.txt:23-25 (evidence/cwru.online/raw/graduate.html:673, https://case.bncollege.com/)

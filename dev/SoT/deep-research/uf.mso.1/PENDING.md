@@ -1,0 +1,40 @@
+- GMS 5605 Medical Human Anatomy — Dated online offering (Fall, Spring, and Summer listed without a year) — not printed in the pages read — evidence/uf.mso/text/5605.txt
+- GMS 5605 Medical Human Anatomy — Current non-degree section number — not printed in the pages read — evidence/uf.mso/text/5605.txt
+- GMS 5605 Medical Human Anatomy — Current section syllabus — JavaScript page not read — https://ufl.simplesyllabus.com/en-US/syllabus-library?organization_id=2a6be9e3-4e2e-4723-ad17-73222c927a41
+- GMS 5605 Medical Human Anatomy — Lecture hours — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt
+- GMS 5605 Medical Human Anatomy — Independent study hours — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt
+- GMS 5605 Medical Human Anatomy — Total workload — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt
+- GMS 5605 Medical Human Anatomy — Textbook ISBN — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt
+- GMS 5605 Medical Human Anatomy — Section textbook adoption (ONE.UF after registration) — not printed in the pages read — evidence/uf.mso/text/registration.txt:372-374
+- GMS 5605 Medical Human Anatomy — Current proctoring service (HonorLock in the sample, ProctorU in the FAQ) — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt:57 and faq.txt:476-478
+- GMS 5605 Medical Human Anatomy — Exam time limit in minutes — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt
+- GMS 5605 Medical Human Anatomy — Current textbook status (recommended in the sample, also called required in the linked PDF) — not printed in the pages read — evidence/uf.mso/text/5605.syllabus.txt:45-46
+- GMS 5606L Medical Anatomy Lab — Dated online offering (Fall, Spring, and Summer listed without a year) — not printed in the pages read — evidence/uf.mso/text/5606l.txt
+- GMS 5606L Medical Anatomy Lab — Current non-degree section number — not printed in the pages read — evidence/uf.mso/text/5606l.txt
+- GMS 5606L Medical Anatomy Lab — Current section syllabus — JavaScript page not read — https://ufl.simplesyllabus.com/en-US/syllabus-library?organization_id=2a6be9e3-4e2e-4723-ad17-73222c927a41
+- GMS 5606L Medical Anatomy Lab — Laboratory hours — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt
+- GMS 5606L Medical Anatomy Lab — Independent study hours — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt
+- GMS 5606L Medical Anatomy Lab — Total workload — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt
+- GMS 5606L Medical Anatomy Lab — Textbook ISBN — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt
+- GMS 5606L Medical Anatomy Lab — Section textbook adoption (ONE.UF after registration) — not printed in the pages read — evidence/uf.mso/text/registration.txt:372-374
+- GMS 5606L Medical Anatomy Lab — Current proctoring service (HonorLock in the sample, ProctorU in the FAQ) — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt:65 and faq.txt:476-478
+- GMS 5606L Medical Anatomy Lab — Exam time limit in minutes — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt
+- GMS 5606L Medical Anatomy Lab — Current software adoption (the sample requires Human Anatomy, Integrated Medical Curriculum) — not printed in the pages read — evidence/uf.mso/text/5606l.syllabus.txt:39-41
+- GMS 5606L Medical Anatomy Lab — Department syllabus — connection failed (anatomy.acb.med.ufl.edu, curl 35) — https://anatomy.acb.med.ufl.edu/wordpress/files/2021/11/Syllabus_GMS5606L.pdf
+- GMS 5630 Medical Histology — Dated online offering (Fall, Spring, and Summer listed without a year) — not printed in the pages read — evidence/uf.mso/text/5630.txt
+- GMS 5630 Medical Histology — Current non-degree section number — not printed in the pages read — evidence/uf.mso/text/5630.txt
+- GMS 5630 Medical Histology — Current section syllabus — JavaScript page not read — https://ufl.simplesyllabus.com/en-US/syllabus-library?organization_id=2a6be9e3-4e2e-4723-ad17-73222c927a41
+- GMS 5630 Medical Histology — Separate lecture and laboratory hours — not printed in the pages read — evidence/uf.mso/text/5630.syllabus.txt
+- GMS 5630 Medical Histology — Independent study hours — not printed in the pages read — evidence/uf.mso/text/5630.syllabus.txt
+- GMS 5630 Medical Histology — Total workload — not printed in the pages read — evidence/uf.mso/text/5630.syllabus.txt
+- GMS 5630 Medical Histology — Textbook ISBN — not printed in the pages read — evidence/uf.mso/text/5630.syllabus.txt
+- GMS 5630 Medical Histology — Section textbook adoption (ONE.UF after registration) — not printed in the pages read — evidence/uf.mso/text/registration.txt:372-374
+- GMS 5630 Medical Histology — Current proctoring service (Honorlock in the sample, ProctorU in the FAQ) — not printed in the pages read — evidence/uf.mso/text/5630.syllabus.txt:70 and faq.txt:476-478
+- GMS 5630 Medical Histology — Department syllabus for 2024 — redirected to https://physiology.med.ufl.edu/ — https://acb.med.ufl.edu/wordpress/files/2024/04/GMS5630_Medical_Histology_Syllabus_2024.pdf
+- UF Medical Sciences Online, non-degree — Eligibility while residing outside the United States — not printed in the pages read — evidence/uf.mso/text/admissions.txt:389-419
+- UF Medical Sciences Online, non-degree — Email instructions — text contains @ — evidence/uf.mso/text/apply.txt:394
+- GMS 6440 Fundamentals of Medical Physiology — Course record — Physiology outside this lot — evidence/uf.mso/text/certificate.txt:426-432, courses.txt:395-399, admissions.txt:357-375 and syllabi.txt:744-778
+- GMS 6401 Medical Renal Physiology — Course record — Physiology outside this lot — evidence/uf.mso/text/certificate.txt:426-432, courses.txt:401-405, syllabi.txt:379-407
+- GMS 6474 Medical Cardiovascular and Muscle Physiology — Course record — Physiology outside this lot — evidence/uf.mso/text/certificate.txt:426-432, courses.txt:407-411, master.txt:448-452
+- GMS 6419 Medical Endocrinology and Reproduction — Course record — Physiology outside this lot — evidence/uf.mso/text/certificate.txt:426-432, courses.txt:451-455, syllabi.txt:679-707
+- GMS 6479 Medical Gastrointestinal Physiology — Course record — Physiology outside this lot — evidence/uf.mso/text/certificate.txt:426-432, courses.txt:457-461, master.txt:464-468

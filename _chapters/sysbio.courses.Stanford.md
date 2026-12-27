@@ -2,5 +2,5 @@
 
 **Candidates**
 
-- BMDS 214 Representations and Algorithms for Computational Molecular Biology, 1 to 4 units, graduate, in person, distance learning [@Stanford2026j; @Stanford2026f]
-- BMDS 210 Introduction to Biomedical Informatics: Fundamental Methods, 3 units, graduate, in person, distance learning [@Stanford2026i; @Stanford2026f]
+- BMDS 214 Representations and Algorithms for Computational Molecular Biology, Units: 1–4, Graduate, In Person [@Stanford2026j]
+- BMDS 210 Introduction to Biomedical Informatics: Fundamental Methods, Units: 3, Graduate, In Person [@Stanford2026i]

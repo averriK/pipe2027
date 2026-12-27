@@ -1,0 +1,58 @@
+- BIOL 5340 Bioinformatics — Current online section and term — host refused (arcs-prd.utshare.utsystem.edu) — evidence/uta.biology/text/classes.txt
+- BIOL 5340 Bioinformatics — Section dates and meeting times — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5340 Bioinformatics — Formal prerequisites — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5340 Bioinformatics — Laboratory requirements — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5340 Bioinformatics — Lecture and laboratory contact hours — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5340 Bioinformatics — Independent study and total workload — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5340 Bioinformatics — Full syllabus — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5340 Bioinformatics — Weekly schedule — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5340 Bioinformatics — Examinations — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5340 Bioinformatics — Grading weights — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5340 Bioinformatics — Required and recommended books, editions and ISBNs — JavaScript page not read — evidence/uta.biology/raw/bookstore.html
+- BIOL 5335 Essentials of Genomics — Current online section and term — host refused (arcs-prd.utshare.utsystem.edu) — evidence/uta.biology/text/classes.txt
+- BIOL 5335 Essentials of Genomics — Section dates and meeting times — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5335 Essentials of Genomics — Formal prerequisites — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5335 Essentials of Genomics — Laboratory requirements — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5335 Essentials of Genomics — Lecture and laboratory contact hours — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5335 Essentials of Genomics — Independent study and total workload — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5335 Essentials of Genomics — Full syllabus — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5335 Essentials of Genomics — Weekly schedule — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5335 Essentials of Genomics — Examinations — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5335 Essentials of Genomics — Grading weights — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5335 Essentials of Genomics — Required and recommended books, editions and ISBNs — JavaScript page not read — evidence/uta.biology/raw/bookstore.html
+- BIOL 5359 Medical Molecular Biology — Current online section and term — host refused (arcs-prd.utshare.utsystem.edu) — evidence/uta.biology/text/classes.txt
+- BIOL 5359 Medical Molecular Biology — Section dates and meeting times — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5359 Medical Molecular Biology — Formal prerequisites — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5359 Medical Molecular Biology — Laboratory requirements — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5359 Medical Molecular Biology — Lecture and laboratory contact hours — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5359 Medical Molecular Biology — Independent study and total workload — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5359 Medical Molecular Biology — Full syllabus — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5359 Medical Molecular Biology — Weekly schedule — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5359 Medical Molecular Biology — Examinations — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5359 Medical Molecular Biology — Grading weights — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5359 Medical Molecular Biology — Required and recommended books, editions and ISBNs — JavaScript page not read — evidence/uta.biology/raw/bookstore.html
+- BIOL 5341 Histology — Current online section and term — host refused (arcs-prd.utshare.utsystem.edu) — evidence/uta.biology/text/classes.txt
+- BIOL 5341 Histology — Section dates and meeting times — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5341 Histology — Formal prerequisites — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5341 Histology — Laboratory requirements — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5341 Histology — Lecture and laboratory contact hours — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5341 Histology — Independent study and total workload — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5341 Histology — Full syllabus — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5341 Histology — Weekly schedule — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5341 Histology — Examinations — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5341 Histology — Grading weights — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5341 Histology — Required and recommended books, editions and ISBNs — JavaScript page not read — evidence/uta.biology/raw/bookstore.html
+- BIOL 5366 Advanced Organismal Physiology — Current online section and term — host refused (arcs-prd.utshare.utsystem.edu) — evidence/uta.biology/text/classes.txt
+- BIOL 5366 Advanced Organismal Physiology — Section dates and meeting times — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5366 Advanced Organismal Physiology — Formal prerequisites — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5366 Advanced Organismal Physiology — Laboratory requirements — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5366 Advanced Organismal Physiology — Lecture and laboratory contact hours — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5366 Advanced Organismal Physiology — Independent study and total workload — not printed in the pages read — evidence/uta.biology/text/biol.txt
+- BIOL 5366 Advanced Organismal Physiology — Full syllabus — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5366 Advanced Organismal Physiology — Weekly schedule — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5366 Advanced Organismal Physiology — Examinations — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5366 Advanced Organismal Physiology — Grading weights — JavaScript page not read — evidence/uta.biology/raw/syllabi.html
+- BIOL 5366 Advanced Organismal Physiology — Required and recommended books, editions and ISBNs — JavaScript page not read — evidence/uta.biology/raw/bookstore.html
+- BIOL 5366 Advanced Organismal Physiology — Opening sentence on plant and animal anatomy and physiology — straight quotation marks in the source sentence — evidence/uta.biology/text/biol.txt:527
+- MS in Biology, non-thesis — Eligibility to study from outside the United States — not printed in the pages read — evidence/uta.biology/text/international.txt
+- MS in Biology, non-thesis — Access to individual online courses without degree admission — not printed in the pages read — evidence/uta.biology/text/masters.txt

@@ -1,0 +1,43 @@
+- Single courses of UF EDGE — first degree requirement for individual enrollment — not printed in the pages read — evidence/uf.edge/text/nondegree.txt, evidence/uf.edge/text/faq.txt:59, evidence/uf.edge/text/gradadmit.txt:186-188
+- Single courses of UF EDGE — English proficiency requirement for individual enrollment — not printed in the pages read — evidence/uf.edge/text/nondegree.txt
+- Single courses of UF EDGE — application deadlines by year for 2027 — not printed in the pages read — evidence/uf.edge/text/nondegree.txt:18-22
+- BME 5580 Introduction to Microfluidics and BioMEMS — current online term and section (listed in Fall 2026) — not printed in the pages read — evidence/uf.edge/text/schedule.txt
+- BME 5580 Introduction to Microfluidics and BioMEMS — full syllabus for Fall 2026 — JavaScript page not read — https://ufl.simplesyllabus.com/en-US/syllabus-library?organization_id=8d78903e-5a65-4cd3-abf1-3ab0d60719d3
+- BME 5580 Introduction to Microfluidics and BioMEMS — learning objectives — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — weekly topics — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — class meetings and duration — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — laboratory requirements — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — class, laboratory and independent study hours — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — total workload — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — exams and proctoring — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — assessment weights — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — degree or certificate credit for this course — not printed in the pages read — evidence/uf.edge/text/bme5580.txt:11-17
+- BME 5580 Introduction to Microfluidics and BioMEMS — books and ISBNs (course search requires a form) — not printed in the pages read — evidence/uf.edge/text/books.txt:12-14
+- EMA 6580 Science of Biomaterials I — current online term and section (listed in Fall 2026) — not printed in the pages read — evidence/uf.edge/text/schedule.txt
+- EMA 6580 Science of Biomaterials I — full syllabus for Fall 2026 — JavaScript page not read — https://ufl.simplesyllabus.com/en-US/syllabus-library?organization_id=9e1e33dd-5d86-454e-9121-c961b170623c&term_statuses%5B%5D=future&term_statuses%5B%5D=current#new_tab
+- EMA 6580 Science of Biomaterials I — learning objectives — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — weekly topics — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — class meetings and duration — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — laboratory requirements — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — class, laboratory and independent study hours — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — total workload — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — exams and proctoring — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — assessment weights — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — degree or certificate credit for this course — not printed in the pages read — evidence/uf.edge/text/ema6580.txt:11-17
+- EMA 6580 Science of Biomaterials I — books and ISBNs (course search requires a form) — not printed in the pages read — evidence/uf.edge/text/books.txt:12-14
+- EMA 6581 Polymeric Biomaterials — current online term and section (listed in Spring 2026) — not printed in the pages read — evidence/uf.edge/text/schedule.txt
+- EMA 6581 Polymeric Biomaterials — full syllabus for Spring 2026 — JavaScript page not read — https://ufl.simplesyllabus.com/en-US/syllabus-library?organization_id=9e1e33dd-5d86-454e-9121-c961b170623c&term_statuses%5B%5D=future&term_statuses%5B%5D=current#new_tab
+- EMA 6581 Polymeric Biomaterials — learning objectives — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — weekly topics — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — class meetings and duration — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — laboratory requirements — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — class, laboratory and independent study hours — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — total workload — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — exams and proctoring — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — assessment weights — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — degree or certificate credit for this course — not printed in the pages read — evidence/uf.edge/text/ema6581.txt:11-17
+- EMA 6581 Polymeric Biomaterials — books and ISBNs (course search requires a form) — not printed in the pages read — evidence/uf.edge/text/books.txt:12-14
+- EMA 6136 Diffusion, Kinetics, and Transport Phenomena, 3 Credits — biomedical scope for chapter assignment — not printed in the pages read — https://gradcatalog.ufl.edu/search/?P=EMA%206136
+- EML 6934 Energy Transport at the Nanoscale, 3 Credits — biomedical scope for chapter assignment — not printed in the pages read — https://mae.ufl.edu/wp-content/uploads/sites/4/gravity_forms/1-a70f8281bfaa6b36c4483560b1679f0d/2026/01/EML6934-Spring-2026-Jingjing-Shi.pdf
+- EEE 6512 Image Processing and Computer Vision, 3 Credits — biomedical scope for chapter assignment — not printed in the pages read — https://gradcatalog.ufl.edu/search/?P=EEE%206512
+- EEL 6825 Pattern Recognition and Intelligent Systems, 3 Credits — biomedical scope for chapter assignment (Fall 2026 schedule lists Pattern Recognition & Image Processing) — not printed in the pages read — https://gradcatalog.ufl.edu/search/?P=EEL%206825

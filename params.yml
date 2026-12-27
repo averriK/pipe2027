@@ -293,6 +293,8 @@ params:
         title: Courses
       - key: syllabus
         title: Syllabus
+      - key: bibliography
+        title: Bibliography
     - key: bioinf
       title: Bioinformatics
       part: Subjects

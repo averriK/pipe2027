@@ -1,0 +1,2 @@
+- NURS4110N Microbiology with Lab — syllabus: objectives, topics and the schedule of its live classes — not printed in the pages read — https://www.nursing.columbia.edu/courses/microbiology-lab-nurs4110n
+- NURS4110N Microbiology with Lab — books — not printed in the pages read — https://www.nursing.columbia.edu/courses/microbiology-lab-nurs4110n

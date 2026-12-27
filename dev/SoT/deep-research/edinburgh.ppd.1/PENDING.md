@@ -1,0 +1,67 @@
+- BIME11111 Histology — New PPD intake in 2026/27 (the table lists Year 2) — not printed in the pages read — evidence/edinburgh.ppd/text/ptpdvanasc1u.txt
+- BIME11111 Histology — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Formal course prerequisites — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Meeting times — host refused (browser.ted.is.ed.ac.uk) — evidence/edinburgh.ppd/text/BIME11111.txt
+- BIME11111 Histology — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Duration in weeks — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Full course materials (Course materials are protected by username and password controlled access which will only be made available to registered users) — registered students only — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Weights of individual coursework components — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11111 Histology — Book titles (The reading list for this course is available through the university library website.) — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11111.txt
+- BIME11108 Advanced Human Anatomy 1 — New PPD intake in 2026/27 (the table lists Year 2) — not printed in the pages read — evidence/edinburgh.ppd/text/ptpdvanasc1u.txt
+- BIME11108 Advanced Human Anatomy 1 — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Formal course prerequisites — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Meeting times — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Duration in weeks — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Full course materials (Course materials are protected by username and password controlled access which will only be made available to registered users) — registered students only — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Weights of individual coursework components — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11108 Advanced Human Anatomy 1 — Book titles (The reading list for this course is available through the university library website.) — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11108.txt
+- BIME11109 Advanced Human Anatomy 2 — New PPD intake in 2026/27 (the table lists Year 2) — not printed in the pages read — evidence/edinburgh.ppd/text/ptpdvanasc1u.txt
+- BIME11109 Advanced Human Anatomy 2 — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Formal course prerequisites — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Meeting times — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Duration in weeks — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Weights of individual coursework components — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11109 Advanced Human Anatomy 2 — Book titles (Reading List shows None) — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11109.txt
+- BIME11110 Imaging — New PPD intake in 2026/27 (the table lists Year 2) — not printed in the pages read — evidence/edinburgh.ppd/text/ptpdvanasc1u.txt
+- BIME11110 Imaging — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — Formal course prerequisites — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — Meeting times — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — Duration in weeks — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — End of course exam format — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — Complete reading list (A list of required and recommended reading is to be confirmed and will be provided, including journal papers highlighting the advances, issues and uses within the field of body imaging. These will be accessible to students through the Course Resource List on Learn.) — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11110 Imaging — ISBN — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11110.txt
+- BIME11156 Artificial Organs — New PPD intake in 2026/27 (the table lists Year 2) — not printed in the pages read — evidence/edinburgh.ppd/text/ptpdvanasc1u.txt
+- BIME11156 Artificial Organs — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — Formal course prerequisites — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — Meeting times — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — Duration in weeks — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — End of course exam format — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — Complete reading list (A list of required and recommended reading is to be confirmed and will be provided, including journal papers highlighting the advances, issues and uses within the field of artificial organs. These will be accessible to students through the Course Resource List on Learn.) — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- BIME11156 Artificial Organs — ISBN — not printed in the pages read — evidence/edinburgh.ppd/text/cxbime11156.txt
+- HEIN11039 Introduction to statistics in health and social care — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxhein11039.txt
+- HEIN11039 Introduction to statistics in health and social care — Meeting times — not printed in the pages read — evidence/edinburgh.ppd/text/cxhein11039.txt
+- HEIN11039 Introduction to statistics in health and social care — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxhein11039.txt
+- HEIN11039 Introduction to statistics in health and social care — Duration in the 2026/27 catalogue — not printed in the pages read — evidence/edinburgh.ppd/text/cxhein11039.txt
+- HEIN11039 Introduction to statistics in health and social care — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxhein11039.txt
+- HEIN11039 Introduction to statistics in health and social care — ISBN — not printed in the pages read — evidence/edinburgh.ppd/text/cxhein11039.txt
+- PUHR11064 Statistical Modelling for Epidemiology — New PPD intake in 2026/27 (the table lists Year 2) — not printed in the pages read — evidence/edinburgh.ppd/text/ptpdvepdly1u.txt
+- PUHR11064 Statistical Modelling for Epidemiology — PPD application deadline for this start date — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- PUHR11064 Statistical Modelling for Epidemiology — Meeting times — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- PUHR11064 Statistical Modelling for Epidemiology — Laboratory requirements — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- PUHR11064 Statistical Modelling for Epidemiology — Duration in weeks — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- PUHR11064 Statistical Modelling for Epidemiology — Weekly syllabus — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- PUHR11064 Statistical Modelling for Epidemiology — Weights of individual coursework components — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- PUHR11064 Statistical Modelling for Epidemiology — Book titles (Reading List shows None) — not printed in the pages read — evidence/edinburgh.ppd/text/cxpuhr11064.txt
+- BIME11103 Fundamentals of Human Anatomy 1 — Course delivery — not offered in 2026/27 — evidence/edinburgh.ppd/text/cxbime11103.txt
+- BIME11104 Fundamentals of Human Anatomy 2 — Course delivery — not offered in 2026/27 — evidence/edinburgh.ppd/text/cxbime11104.txt
+- BIME11105 Embryology — Course delivery — not offered in 2026/27 — evidence/edinburgh.ppd/text/cxbime11105.txt
+- BIME11106 Neuroanatomy — Course delivery — not offered in 2026/27 — evidence/edinburgh.ppd/text/cxbime11106.txt

@@ -1,0 +1,70 @@
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — individual course page (4 credits) — JavaScript page not read — https://myplan.washington.edu/course/#/courses/PHARBE500
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — Autumn Quarter 2026 additional schedule — TLS certificate verification failed (www.cac.washington.edu, curl 60) — https://www.cac.washington.edu/students/timeschd/pub/AUT2026/95pharbe.html
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — course-specific prerequisites — not printed in the pages read — evidence/uw.certificates/text/catalog.txt:18-20
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — weekly syllabus for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — examinations for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — grading weights for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — laboratories for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — contact hours for the full quarter for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — total workload for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I — books for the Autumn Quarter 2026 course — not printed in the pages read — evidence/uw.certificates/text/autumn.txt:29-33
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — individual course page (4 credits) — JavaScript page not read — https://myplan.washington.edu/course/#/courses/PHARBE505
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — Winter Quarter 2027 online section with year — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — course-specific prerequisites — not printed in the pages read — evidence/uw.certificates/text/catalog.txt:30-32
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — weekly syllabus for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — examinations for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — grading weights for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — laboratories for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — contact hours for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — total workload for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering — books for the Winter Quarter 2027 course — not printed in the pages read — evidence/uw.certificates/text/winter.txt:11-37
+- PHARBE 502 Pharmaceutics I — chapter placement (4 credits) — no subject from the chapter list in the course title — https://myplan.washington.edu/course/#/courses/PHARBE502
+- PHARBE 502 Pharmaceutics I — individual course page (4 credits) — JavaScript page not read — https://myplan.washington.edu/course/#/courses/PHARBE502
+- PHARBE 502 Pharmaceutics I — quarter of instruction — conflicting periods (A and Sp) — evidence/uw.certificates/text/bioe.txt:97 and evidence/uw.certificates/text/catalog.txt:23 and evidence/uw.certificates/text/instructors.txt:52
+- PHARBE 502 Pharmaceutics I — Spring Quarter online section with year — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — course-specific prerequisites — not printed in the pages read — evidence/uw.certificates/text/catalog.txt:22-24
+- PHARBE 502 Pharmaceutics I — weekly syllabus for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — examinations for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — grading weights for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — laboratories for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — contact hours for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — total workload for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 502 Pharmaceutics I — books for the Spring Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:52-53
+- PHARBE 503 Pharmaceutics II — chapter placement (5 credits) — no subject from the chapter list in the course title — https://myplan.washington.edu/course/#/courses/PHARBE503
+- PHARBE 503 Pharmaceutics II — individual course page (5 credits) — JavaScript page not read — https://myplan.washington.edu/course/#/courses/PHARBE503
+- PHARBE 503 Pharmaceutics II — Summer Quarter online section with year — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — weekly syllabus for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — examinations for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — grading weights for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — laboratories for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — contact hours for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — total workload for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- PHARBE 503 Pharmaceutics II — books for the Summer Quarter course — not printed in the pages read — evidence/uw.certificates/text/instructors.txt:55-56
+- BIOST 511 Medical Biometry I — chapter placement (4 credits) — no subject from the chapter list in the course title — https://www.biostat.washington.edu/academics/courses/biost/511
+- BIOST 511 Medical Biometry I — September 30, 2026 online certificate section ID — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — course-specific prerequisites for the certificate — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — weekly syllabus for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — examinations for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — grading weights for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — laboratories for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — contact hours for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — total workload for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:42-65
+- BIOST 511 Medical Biometry I — books for the September 30, 2026 certificate course — not printed in the pages read — evidence/uw.certificates/text/aut2019.txt:27,69-95
+- BIOST 512 Medical Biometry II — chapter placement (4 credits) — no subject from the chapter list in the course title — https://www.biostat.washington.edu/academics/courses/biost/512
+- BIOST 512 Medical Biometry II — January 4, 2027 online certificate section ID — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — weekly syllabus for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — examinations for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — grading weights for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — laboratories for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — contact hours for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — total workload for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:67-95
+- BIOST 512 Medical Biometry II — books for the January 4, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/win2019.txt:71-83
+- BIOST 513 Medical Biometry III — chapter placement (4 credits) — no subject from the chapter list in the course title — https://courses.washington.edu/b513/
+- BIOST 513 Medical Biometry III — March 29, 2027 online certificate section ID — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — weekly syllabus for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — examinations for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — grading weights for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — laboratories for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — contact hours for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — total workload for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/requirements.txt:97-125
+- BIOST 513 Medical Biometry III — books for the March 29, 2027 certificate course — not printed in the pages read — evidence/uw.certificates/text/spr2019.txt:23-41

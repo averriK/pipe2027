@@ -1,0 +1,83 @@
+- BIOE654 Physiology for Bioengineers — MAGE schedule results — JavaScript page not read — evidence/umd.meng/raw/schedule.html:353-363
+- BIOE654 Physiology for Bioengineers — start and end dates — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt:107-119
+- BIOE654 Physiology for Bioengineers — class times (BI01 refers to ELMS) — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt:107-119
+- BIOE654 Physiology for Bioengineers — prerequisite courses — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — lab requirements — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — contact hours — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — total workload — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — full syllabus (Spring 2027, "Syllabus Repository (0)") — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt, evidence/umd.meng/text/syllabi.txt, evidence/umd.meng/text/graduate.txt
+- BIOE654 Physiology for Bioengineers — learning objectives as a list — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — weekly topics — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — examinations and proctoring — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — grading weights — not printed in the pages read — evidence/umd.meng/text/BIOE654.txt
+- BIOE654 Physiology for Bioengineers — books and ISBNs — JavaScript page not read — evidence/umd.meng/raw/BIOE654.html:1100 (Bookstore href="#")
+- BIOE658B Introduction to Medical Image Analysis — current online section (department listing through Spring 2025) — not printed in the pages read — evidence/umd.meng/text/department.txt:115, evidence/umd.meng/text/spring.txt:821-900
+- BIOE658B Introduction to Medical Image Analysis — MAGE schedule results — JavaScript page not read — evidence/umd.meng/raw/schedule.html:353-363
+- BIOE658B Introduction to Medical Image Analysis — individual Spring 2025 record ("No courses matched your search filters above.") — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt:59-63
+- BIOE658B Introduction to Medical Image Analysis — current catalog entry under the full code (BIOE658 is generic) — not printed in the pages read — evidence/umd.meng/text/catalog.txt:400-408
+- BIOE658B Introduction to Medical Image Analysis — section credits — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — meeting dates and times — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — course description — JavaScript page not read — evidence/umd.meng/raw/department.html:2167 (data-description only), evidence/umd.meng/text/BIOE658B.txt:63
+- BIOE658B Introduction to Medical Image Analysis — prerequisite courses — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — lab requirements — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — contact hours — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — total workload — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — full syllabus — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt, evidence/umd.meng/text/syllabi.txt, evidence/umd.meng/text/graduate.txt
+- BIOE658B Introduction to Medical Image Analysis — learning objectives as a list — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — weekly topics — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — examinations and proctoring — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — grading weights — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt
+- BIOE658B Introduction to Medical Image Analysis — books and ISBNs — not printed in the pages read — evidence/umd.meng/text/BIOE658B.txt:63, evidence/umd.meng/text/syllabi.txt
+- BIOE658F Applications of Bioinformatics — current online section (department listing through Summer 2021) — not printed in the pages read — evidence/umd.meng/text/department.txt:119, evidence/umd.meng/text/spring.txt:821-900
+- BIOE658F Applications of Bioinformatics — MAGE schedule results — JavaScript page not read — evidence/umd.meng/raw/schedule.html:353-363
+- BIOE658F Applications of Bioinformatics — individual Summer 2021 record ("No courses matched your search filters above.") — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt:59-63
+- BIOE658F Applications of Bioinformatics — current catalog entry under the full code (BIOE658 is generic) — not printed in the pages read — evidence/umd.meng/text/catalog.txt:400-408
+- BIOE658F Applications of Bioinformatics — section credits — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — meeting dates and times — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — course description — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — prerequisite courses — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — lab requirements — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — contact hours — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — total workload — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — full syllabus — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt, evidence/umd.meng/text/syllabi.txt, evidence/umd.meng/text/graduate.txt
+- BIOE658F Applications of Bioinformatics — learning objectives as a list — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — weekly topics — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — examinations and proctoring — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — grading weights — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt
+- BIOE658F Applications of Bioinformatics — books and ISBNs — not printed in the pages read — evidence/umd.meng/text/BIOE658F.txt:63, evidence/umd.meng/text/syllabi.txt
+- BIOE658G Genome Editing and Synthetic Biology — current online section (department listing through Summer 2024) — not printed in the pages read — evidence/umd.meng/text/department.txt:120, evidence/umd.meng/text/spring.txt:821-900
+- BIOE658G Genome Editing and Synthetic Biology — MAGE schedule results — JavaScript page not read — evidence/umd.meng/raw/schedule.html:353-363
+- BIOE658G Genome Editing and Synthetic Biology — individual Summer 2024 record ("No courses matched your search filters above.") — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt:59-63
+- BIOE658G Genome Editing and Synthetic Biology — current catalog entry under the full code (BIOE658 is generic) — not printed in the pages read — evidence/umd.meng/text/catalog.txt:400-408
+- BIOE658G Genome Editing and Synthetic Biology — section credits — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — meeting dates and times — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — course description — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — prerequisite courses — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — lab requirements — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — contact hours — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — total workload — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — full syllabus — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt, evidence/umd.meng/text/syllabi.txt, evidence/umd.meng/text/graduate.txt
+- BIOE658G Genome Editing and Synthetic Biology — learning objectives as a list — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — weekly topics — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — examinations and proctoring — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — grading weights — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt
+- BIOE658G Genome Editing and Synthetic Biology — books and ISBNs — not printed in the pages read — evidence/umd.meng/text/BIOE658G.txt:63, evidence/umd.meng/text/syllabi.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — current online section (department listing through Summer 2026) — not printed in the pages read — evidence/umd.meng/text/department.txt:129, evidence/umd.meng/text/spring.txt:821-900
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — MAGE schedule results — JavaScript page not read — evidence/umd.meng/raw/schedule.html:353-363
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — current code for the M.Eng. elective (BIOE631 says "Formerly: BIOE658W." and restricts admission to Ph.D. or M.S. students with permission, while the M.Eng. still lists BIOE658W) — not printed in the pages read — evidence/umd.meng/text/catalog.txt:340-348, evidence/umd.meng/text/degree.txt:29-41, evidence/umd.meng/text/BIOE658W.txt:59-103
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — class times (BI01 refers to ELMS) — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt:87-103
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — course description — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — prerequisite courses — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — lab requirements — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — contact hours — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — total workload — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — full syllabus (Summer 2026, "Syllabus Repository (0)") — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt, evidence/umd.meng/text/syllabi.txt, evidence/umd.meng/text/graduate.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — learning objectives as a list — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — weekly topics — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — examinations and proctoring — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — grading weights — not printed in the pages read — evidence/umd.meng/text/BIOE658W.txt
+- BIOE658W Biosensor Techniques, Instrumentation, and Applications — books and ISBNs — JavaScript page not read — evidence/umd.meng/raw/BIOE658W.html:888 (Bookstore href="#")
+- M.Eng. in Bioengineering — unambiguous Summer 2027 application deadline (catalog May 14, 2027, MAGE online May 15th without a year) — not printed in the pages read — evidence/umd.meng/text/admission.txt:60-65, evidence/umd.meng/text/application.txt:61-64, evidence/umd.meng/text/international.txt:64-67
+- M.Eng. in Bioengineering — consistent technical elective count (catalog three, program page four) — not printed in the pages read — evidence/umd.meng/text/degree.txt:43, evidence/umd.meng/text/mage.txt:36-38
+- M.Eng. in Bioengineering — BIOE600+ permission contacts — source contains @ — evidence/umd.meng/text/permissions.txt:26-27
+- M.Eng. in Bioengineering — program prerequisite cross-reference — source contains straight double quotes — evidence/umd.meng/text/application.txt:19

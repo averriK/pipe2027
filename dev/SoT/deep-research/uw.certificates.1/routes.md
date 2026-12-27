@@ -1,0 +1,33 @@
+**Certificates in Basic Bioscience and Applied Biostatistics**
+
+- Basic Bioscience, recommended bachelor's degree: "from an accredited institution in a science discipline." [@UW2026e]
+- Basic Bioscience preparation: "Prior coursework in general chemistry, biochemistry, physics and calculus are recommended. Applicants with education or professional experience in health sciences, engineering, business or law will also be considered." [@UW2026e]
+- Basic Bioscience English proficiency: "If English is not your native language, you should have advanced English skills to enroll." [@UW2026e]
+- Basic Bioscience applications: "Deadline for applications is September 13" [@UW2026e]
+- Pharmaceutical Bioengineering, new GNM students: "September 1st (11:59 p.m., Pacific Time USA) For Autumn Quarter start" [@UW2026a]
+- Basic Bioscience calendar: "The Certificate program also starts Autumn Quarter and runs for 4 consecutive quarters alongside the degree students." [@UW2026a]
+- Basic Bioscience credit toward the degree: "By completing this certificate program, you can earn up to 12 credits toward degree requirements should you later be accepted into the Master of Pharmaceutical Bioengineering." [@UW2026d]
+- Applied Biostatistics applications from abroad: "Because this offering is 100% online, no visa is required and international students are welcome to apply." [@UW2026h]
+- Applied Biostatistics requirements beyond a bachelor's degree: "Familiarity with scientific, biologic or medical terminology" and "Proficiency with algebraic manipulations, logarithms and exponential functions" and "Good writing skills in English" [@UW2026h]
+- Applied Biostatistics English proficiency: "If English is not your native language, you should have at least intermediate English skills to enroll." [@UW2026h]
+- Applied Biostatistics quantitative skills: "To confirm that you have sufficient math skills for this program, complete the quantitative skills pre-test before you begin your application." and "You'll need a score of 60% (18/30) or above to be considered for admission." [@UW2026h]
+- Applied Biostatistics graduate credit: "By completing this certificate program, you can earn up to 12 graduate credits that you may be able to apply toward a future UW degree. To use these credits, you must obtain graduate nonmatriculated status before you register for the first course." [@UW2026g]
+- Applied Biostatistics credit restriction: "Note that these credits cannot be applied to the UW Master of Science in Biostatistics." [@UW2026g]
+- Applied Biostatistics meetings: "Online Synchronous." and "meet with your instructor and classmates at scheduled times over Zoom." [@UW2026g]
+- Applied Biostatistics coursework: "weekly data analysis exercises and a larger project in each course." [@UW2026g]
+- Applied Biostatistics applications: "Application now closed for 2026" [@UW2026g]
+
+**Master of Pharmaceutical Bioengineering**
+
+- Annual priority deadline: "May 10th (annually), 11:59 pm (Pacific Time, USA)" [@UW2026a]
+- Annual space-available deadline: "Sept. 1st (annually), 11:59 pm (Pacific Time, USA)" [@UW2026a]
+- Prerequisite grades and exemptions: "Applicants should complete the prerequisite courses with a 2.0 or greater before applying to the degree program. Students whose undergraduate degree majors are in engineering, biology, chemistry, or pharmacy are exempt from the prerequisite course requirement except for college statistics." [@UW2026a]
+- Calculus: "Minimum of 1 quarter (or 1 semester) of college calculus" [@UW2026a]
+- Chemistry: "Minimum of 2 quarters (1 semester) of college general chemistry." and "Additional course in organic chemistry is recommended." [@UW2026a]
+- Biology: "Minimum of 1 quarter (semester) of general biology" [@UW2026a]
+- Physics: "1 quarter (Physics 114)" [@UW2026a]
+- Statistics: "Minimum of 1 quarter (or 1 semester) of college statistics" [@UW2026a]
+- Degree calendar: "The Degree program starts Autumn Quarter and runs for 7 consecutive quarters, including summer." [@UW2026a]
+- Instruction and exams: "The PHARBE Program follows the UW graduate school calendar with 10 weeks of instruction per quarter. Exams are completed within the quarter." [@UW2026a]
+- Lecture recordings: "All lectures are recorded and available to students during the quarter." [@UW2026a]
+- Degree requirements: "Program requires completion of 39 credit hours within the program and with a cumulative GPA of 3.0 or better." and "Each course must achieve a 2.7 GPA or better to be counted in the courses toward the degree." [@UW2026a]

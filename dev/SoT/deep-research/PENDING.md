@@ -20,12 +20,6 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## Edinburgh
 
-- Edinburgh, Postgraduate Professional Development, BIME11108 Advanced Human Anatomy 1 — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 29). Locator: `non-us/FINDINGS.md:61`.
-- Edinburgh, Postgraduate Professional Development, BIME11109 Advanced Human Anatomy 2 — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 29). Locator: `non-us/FINDINGS.md:61`.
-- Edinburgh, Postgraduate Professional Development, BIME11110 Imaging — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, lines 30 and 42). Locator: `non-us/FINDINGS.md:61,65,192`.
-- Edinburgh, Postgraduate Professional Development, BIME11156 Artificial Organs — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, lines 31 and 42). Locator: `non-us/FINDINGS.md:61,66,190`.
-- Edinburgh, Postgraduate Professional Development, HEIN11039 Introduction to statistics in health and social care — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 32). Locator: `non-us/FINDINGS.md:70,71,188`.
-- Edinburgh, Postgraduate Professional Development, PUHR11064 Statistical Modelling for Epidemiology — course source and enrollment through this route unconfirmed (kb/A1/edinburgh.md, line 32). Locator: `non-us/FINDINGS.md:74,188,322`.
 - Edinburgh, Postgraduate Professional Development, BIME11103 Fundamentals of Human Anatomy 1 — not offered in 2026/27 (kb/A1/edinburgh.md, lines 42 and 54, N6). Locator: `non-us/FINDINGS.md:61,62,63`.
 - Edinburgh, Postgraduate Professional Development, Fundamentals of Human Anatomy 2 — not offered in 2026/27, individual course link missing (kb/A1/edinburgh.md, lines 42 and 54, N6).
 - Edinburgh, Postgraduate Professional Development, Embryology — not offered in 2026/27, individual course link missing (kb/A1/edinburgh.md, lines 42 and 54, N6).
@@ -33,7 +27,7 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## Florida
 
-- University of Florida, Single courses of UF EDGE, BME 5580 Introduction to Microfluidics and BioMEMS — The UF EDGE schedule naming the course is missing from the sources. Transfer eligibility for this course is unspecified. Locator: `us-bme/FINDINGS.md:219,240,259`.
+- University of Florida, Single courses of UF EDGE — BME 5580 Introduction to Microfluidics and BioMEMS, EMA 6580 Science of Biomaterials I and EMA 6581 Polymeric Biomaterials are in the book under `Candidates` since 2026-12-27 (lot `uf.edge.1`), each citing its catalogue record: the UF EDGE schedule prints Fall 2026 or Spring 2026 for them and no 2027 term. Four more courses of that schedule are not published, because their titles are not of a subject of the book; they are listed in `dev/SoT/deep-research/uf.edge.1/PENDING.md`.
 
 ## Harvard
 
@@ -68,9 +62,9 @@ Courses and rows of `kb/A1/` that the dump did not publish, one line per course 
 
 ## Stanford
 
-- Stanford University, EE 369B — Search summary only. Missing course source, title, delivery mode, enrollment route and credit use (`kb/A1/stanford.md:83`). Locator: `stanford/FINDINGS.md:171,241,242`.
-- Stanford University, EE 225 — Search summary only. Missing course source, title, delivery mode, enrollment route and credit use (`kb/A1/stanford.md:83`). Locator: `stanford/FINDINGS.md:171,241,242`.
-- Stanford University, BIOE 103 — Search summary only. Missing course source, title, delivery mode, enrollment route and credit use (`kb/A1/stanford.md:83`). Locator: `stanford/FINDINGS.md:164,173,241`; `bme-core/FINDINGS.md:96,99,144`.
+- Stanford University, EE 369B Medical Imaging Systems II, 3 units, graduate — its catalogue page was read on 2026-12-27 (copy in `evidence/stanford.ndo/`) and prints "In Person"; no page read prints a distance offering by the Non-Degree Option (`online.stanford.edu` does not open), so it is not published. Its candidates are held in `dev/SoT/deep-research/stanford.ndo.1/held/`.
+- Stanford University, EE 225 Biochips and Medical Imaging, 3 units, graduate — its catalogue page was read on 2026-12-27 (copy in `evidence/stanford.ndo/`) and prints "In Person"; no page read prints a distance offering by the Non-Degree Option (`online.stanford.edu` does not open), so it is not published. Its candidates are held in `dev/SoT/deep-research/stanford.ndo.1/held/`.
+- Stanford University, BIOE 103 Systems Physiology and Design, 4 units, undergraduate, with campus sections in Spring 2026-2027 — its catalogue page was read on 2026-12-27 (copy in `evidence/stanford.ndo/`) and prints "In Person"; no page read prints a distance offering by the Non-Degree Option (`online.stanford.edu` does not open), so it is not published. Its candidates are held in `dev/SoT/deep-research/stanford.ndo.1/held/`.
 
 ## UC San Diego
 
@@ -98,3 +92,8 @@ Catalogue descriptions compiled for `physio.syllabus.md` and held back until Phy
 - BMEN E4001 Quantitative Physiology I, catalogue description: "Physiological systems at the cellular and molecular level are examined in a highly quantitative context." [@Columbia2026b] (`a1.columbia/_chapters/physio.syllabus.md:3`)
 - PHGY 216 Principles of Mammalian Physiology II, catalogue description: "the physiology of the respiratory, renal, gastrointestinal, endocrine, and reproductive system" [@Queens2026a] (`a1.queens/_chapters/physio.syllabus.md:3`)
 - EBME 451 Cellular and Molecular Physiology, catalogue description: "Cellular and molecular fundamentals for graduate students with little or no prior biology background." [@CWRU2026b] (`a1.case/_chapters/physio.syllabus.md:3`)
+
+## Washington
+
+- University of Washington, Certificate in Applied Biostatistics — BIOST 511 Medical Biometry I, BIOST 512 Medical Biometry II and BIOST 513 Medical Biometry III are in the book since 2026-12-27 (lot `uw.certificates.2`, chapter `biostat`), verified with their dated online offerings; what their pages do not print is in `dev/SoT/deep-research/uw.certificates.2/PENDING.md`.
+- University of Washington, Certificate in Basic Bioscience — PHARBE 502 Pharmaceutics I (4 credits) and PHARBE 503 Pharmaceutics II (5 credits) — no chapter of the book covers pharmaceutics; not published. Locator: `dev/SoT/deep-research/uw.certificates.1/PENDING.md`.
