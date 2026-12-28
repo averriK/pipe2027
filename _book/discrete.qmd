@@ -28,7 +28,8 @@
 
 ## Bibliography {#sec-discrete-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/discrete.bibliography.md >}}
+- Rosen. *Discrete Math & Its Appl*. 8th Edition. Mc Graw Hill Education, 2018. ISBN 9781259731280. [@OSU2026u]
+- Epp. *Discrete Mathematics W/Appl*. 5th Edition. Cengage Learning Us, 2019. ISBN 9798214341712. [@OSU2026u]
 
 ## CSCI E-20 Discrete Mathematics for Computer Science {#sec-discrete-harvard-cscie20 .unnumbered .unlisted}
 

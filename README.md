@@ -71,12 +71,11 @@ Open Enrollment de Enrollment.
 Los capítulos de materia están en fragmentos, un archivo por curso:
 `_chapters/<materia>.<Clave>.<curso>.md`. Un fragmento es la ficha de un curso
 (la descripción, los requisitos y las listas, con sus citas), sin ningún título
-adentro. Los libros no van en la ficha: la bibliografía es de la materia y está
-en `_chapters/<materia>.bibliography.md`, un renglón por libro con la cita de
-las páginas de curso que lo listan. La página de una materia es su título, la
-tabla de sus cursos, la sección Bibliography cuando la materia tiene ese
-archivo y una sección por curso con el nombre del curso, la universidad con la
-dirección de la página del curso y su ficha.
+adentro. Los libros no van en la ficha: la bibliografía es de la materia y sale
+de `books.tsv`. La página de una materia es su título, la tabla de sus cursos,
+la sección Bibliography cuando `books.tsv` tiene libros de esa materia y una
+sección por curso con el nombre del curso, la universidad con la dirección de
+la página del curso y su ficha.
 
 - `params.yml`: el registro. `params.book.universities` da la clave y la
   etiqueta de cada universidad, y su orden es el de las pestañas y el de la
@@ -88,6 +87,17 @@ dirección de la página del curso y su ficha.
   modalidad, la clave de la página que enlaza (`page`), si esa página es la
   propia del curso o una que lo lista (`own`) y si tiene confirmada una sección
   a distancia vigente (`confirmed`).
+- `books.tsv`: un renglón por libro de una materia y página que lo lista: la
+  materia, la obra (`work`, la misma clave en cada renglón del mismo libro), su
+  referencia (autor, título, edición, editorial, año e ISBN) y, como evidencia,
+  la clave de la página (`page`) y el texto con que esa página imprime el libro
+  (`text`). La bibliografía de una materia muestra cada obra una vez, en el
+  orden del registro, como referencia y con la cita de cada página que la
+  lista. Cada campo de una referencia se escribe como lo imprime alguna de las
+  páginas de la obra: nada se completa de memoria. Un libro que declara un
+  curso del libro entra con esa sola página; uno que viene de otra fuente entra
+  cuando lo listan dos o más. Se escribe la edición más nueva que liste una
+  fuente.
 - `rankings.tsv`: un renglón por universidad y tabla de ranking que la lista:
   universidad, ranking, edición, tabla, los libros cuya portada la muestra
   (`books`, alias separados por un espacio; la tabla que nombra a todos va
@@ -103,14 +113,14 @@ dirección de la página del curso y su ficha.
 - `scripts/setup/chapters.R`: escribe los callers `_book/<capítulo>.qmd`, el
   resumen y los rankings de cada libro y las listas de capítulos y de bibliografías de cada
   master. El caller de un capítulo en bloques tiene su título y la llamada a
-  `book.R`; el de una materia es la página entera, escrita desde `courses.tsv`
-  y los fragmentos, con el include de la bibliografía de la materia y el de
-  cada ficha.
+  `book.R`; el de una materia es la página entera, escrita desde `courses.tsv`,
+  `books.tsv` y los fragmentos, con la bibliografía de la materia y el include
+  de cada ficha.
 
 Una universidad, un capítulo o una sección nuevos son una entrada en
 `params.yml`; un curso nuevo de una materia es un renglón de `courses.tsv` y su
-fragmento. Después de cualquiera de esos cambios, o de cambiar los temas de un
-fragmento o la bibliografía de una materia, se corre desde la raíz:
+fragmento. Después de cualquiera de esos cambios, o de cambiar `books.tsv`,
+`rankings.tsv` o los temas de un fragmento, se corre desde la raíz:
 
 ```text
 Rscript scripts/setup/chapters.R
@@ -170,10 +180,11 @@ hosts que no se piden (`refused`) y los que piden navegador (`browser`).
 `checks/lines.py` coteja, sin pedir nada, cada línea con cita del libro contra
 las copias ya guardadas de sus páginas, las de cada vía y las del registro: las
 frases entre comillas y, en los bullets sin comillas, el código, el título y
-los demás elementos. De una materia coteja cada texto de cada fragmento y cada
-libro de su bibliografía, entero, contra la página de su cita (un libro que
-listan varias páginas se da por hallado cuando una lo imprime), y el nombre y
-la modalidad de cada renglón de `courses.tsv` contra su página:
+los demás elementos. De una materia coteja cada texto de cada fragmento,
+entero, contra la página de su cita, y el nombre y la modalidad de cada renglón
+de `courses.tsv` contra su página. De `books.tsv` coteja el texto de cada
+renglón, entero, contra la página de su clave, y cada campo de la referencia de
+una obra, reducido a sus letras y números, contra los textos de esa obra:
 
 ```text
 python3 -I -B checks/lines.py . ledgers/lines.csv

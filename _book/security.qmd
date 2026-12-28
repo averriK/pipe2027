@@ -50,7 +50,14 @@
 
 ## Bibliography {#sec-security-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/security.bibliography.md >}}
+- Stallings. *Cryptography & Network Security*. 8th Edition. Pearson Education (Us), 2019. ISBN 9780135764268. [@OSU2026bo]
+- Katz. *Intro To Modern Cryptography*. 3rd Edition. Crc Press Llc, 2020. ISBN 9780815354369. [@OSU2026bo]
+- Paar. *Understanding Cryptography*. 2nd Edition. Springer Berlin / Heidelberg, 2024. ISBN 9783662690062. [@OSU2026bo]
+- James Pengelly. *The Official CompTIA Security+ Certification Self-Paced Study Guide (Exam SY0-701)*. ISBN 164274509X. [@UCLA2026r]
+- Isaca. *CISM Review Manual*. ISBN 1604209011. [@UCLA2026s]
+- Kevin Cardwell. *Building Virtual Pentesting Labs for Advanced Penetration Testing*. Second Edition. ISBN 1785883496. [@UCLA2026u; @UCLA2026v]
+- David Kim & Michael G. Solomon. *Fundamentals of Information Systems Security*. Jones and Bartlet Learning, 2021. ISBN 9781284220735. [@UCLA2026s]
+- Michael E. Whitman & Herbert J. Mattord. *Principles of Incident Response and Disaster Recovery*. Cengage Learning, 2021. ISBN 9780357508329. [@UCLA2026s]
 
 ## CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity {#sec-security-harvard-cscie11 .unnumbered .unlisted}
 

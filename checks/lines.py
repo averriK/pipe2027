@@ -8,10 +8,13 @@ as checks/sources.R compares it. The head of a bullet that quotes nothing, its c
 other elements are searched as checks/lot.py searches them. Any other cited line that quotes nothing gets no
 verdict.
 
-A fragment, the file of a course of courses.tsv, and the bibliography of its subject quote nothing: the text
-before each citation is searched whole in the pages of that citation, and an item of a list without one in the
-pages of the citation of its label. A book that several pages list is found when one of them prints its text.
-The name and the format of each course of courses.tsv are searched in its page as a head and an element.
+A fragment, the file of a course of courses.tsv, quotes nothing: the text before each citation is searched
+whole in the pages of that citation, and an item of a list without one in the pages of the citation of its
+label. The name and the format of each course of courses.tsv are searched in its page as a head and an element.
+
+Each row of books.tsv is a book as one page prints it: its text is searched whole in the page of its key. The
+reference of a work is checked once: each of its fields, reduced to its letters and digits, has to be in the
+text of one of the rows of the work, so no field of a reference comes from outside the pages.
 """
 import csv
 import html
@@ -33,6 +36,8 @@ CITE = r"\[[^\]]*(?<!\\)@[^\]]*\]"
 KEY = r"(?<!\\)@([\w:.-]+)"
 # A quoted phrase or a citation, in the order of the line.
 TOKEN = r'"[^"]+"|' + CITE
+# The fields of the reference of a book of books.tsv.
+REFERENCE = ("author", "title", "edition", "publisher", "year", "isbn")
 # The words with which a head joins several codes or titles.
 JOIN = r" (?:&|and|or) "
 
@@ -54,6 +59,11 @@ def fold(s):
     """Returns `s` without whitespace or format characters, the form in which checks/sources.R compares a page and a phrase."""
     s = "".join(x for x in unicodedata.normalize("NFKC", s) if not x.isspace() and unicodedata.category(x) != "Cf")
     return s.replace("\u2019", "'")
+
+
+def squash(s):
+    """Returns the letters and digits of `s` in lowercase, the form in which a field of a reference is compared with the text a page prints."""
+    return "".join(x for x in unicodedata.normalize("NFKC", readText(s)).lower() if x.isalnum())
 
 
 def readText(s):
@@ -228,7 +238,12 @@ def main():
     readKeys = openCopies(ROOT)
     with open(ROOT / "courses.tsv", encoding="utf-8", newline="") as stream:
         Courses = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
-    Fragments = {".".join([ROW["chapter"], ROW["university"], ROW["course"], "md"]) for ROW in Courses} | {ROW["chapter"] + ".bibliography.md" for ROW in Courses}
+    Fragments = {".".join([ROW["chapter"], ROW["university"], ROW["course"], "md"]) for ROW in Courses}
+    with open(ROOT / "books.tsv", encoding="utf-8", newline="") as stream:
+        Books = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
+    Texts = {}
+    for ROW in Books:
+        Texts.setdefault(ROW["work"], []).append(squash(ROW["text"]))
     Counts = Counter()
     with open(OUTPUT, "w", encoding="utf-8", newline="") as stream:
         OUT = csv.writer(stream, lineterminator="\n")
@@ -243,6 +258,17 @@ def main():
                 v = "" if found is None else str(found).upper()
                 OUT.writerow(["courses.tsv", i, "course", ";".join(Keys), role, x, v, "" if found else reason])
                 Counts.update([("subjects", "course", role, v or "none"), ("all", "course", role, v or "none")])
+        Seen = set()
+        for i, ROW in enumerate(Books, start=2):
+            _, Folded, reason = readKeys([ROW["page"]])
+            Rows = [("text", ROW["text"], any(fold(readText(ROW["text"])) in y for y in Folded) if Folded else None, reason)]
+            if ROW["work"] not in Seen:
+                Seen.add(ROW["work"])
+                Rows += [(x, ROW[x], any(squash(ROW[x]) in y for y in Texts[ROW["work"]]), "not in a text of its work") for x in REFERENCE if ROW[x]]
+            for role, x, found, reason in Rows:
+                v = "" if found is None else str(found).upper()
+                OUT.writerow(["books.tsv", i, "book", ROW["page"], role, x, v, "" if found else reason])
+                Counts.update([("subjects", "book", role, v or "none"), ("all", "book", role, v or "none")])
         for FILE in sorted((ROOT / "_chapters").glob("*.md")):
             if FILE.name in Fragments:
                 for i, Keys, role, x, found, reason in checkFragment(FILE.read_text(encoding="utf-8").splitlines(), readKeys):

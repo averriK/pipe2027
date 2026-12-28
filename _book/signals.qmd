@@ -48,7 +48,13 @@
 
 ## Bibliography {#sec-signals-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/signals.bibliography.md >}}
+- Weir & Abrahams. *Imaging Atlas of Human Anatomy*. Elsevier. [@Edinburgh2026i]
+- Douglas B. Murphy. *Fundamentals of Light Microscopy and Electronic Imaging*. 2nd. Wiley-Blackwell. ISBN 9780471692140. [@Purdue2026m]
+- Andrew G. Webb. *Introduction to Biomedical Imaging*. 1st. Wiley-IEEE Press. ISBN 9780471237662. [@Purdue2026m]
+- Jerrold T. Bushberg. *The Essential Physics of Medical Imaging*. Third Edition. LWW. ISBN 9780781780575. [@Purdue2026m]
+- Robert Brown, Yu-Chung Cheng, Mark Haacke, Michael Thompson, Ramesh Venkatesan. *Magnetic Resonance Imaging: Physical Principles and Sequence Design*. 2nd Edition. Wiley, 2014. ISBN 9780471720850. [@Purdue2026n]
+- Dwight Nishimura. *Principles of Magnetic Resonance Imaging*. 1.2 Edition. Lulu.com, 2016. [@Purdue2026n]
+- H.K. Huang. *PACS and Imaging Informatics*. 2nd edition. Wiley & Sons, 2010. [@SouthernCalifornia2026g]
 
 ## EBME 410 Medical Imaging Fundamentals {#sec-signals-cwru-ebme410 .unnumbered .unlisted}
 

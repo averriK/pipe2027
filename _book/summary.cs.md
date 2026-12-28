@@ -1,8 +1,8 @@
 | Subject | Universities | Courses | With topics | Books |
 |:--|--:|--:|--:|--:|
 | [Programming](_book/programming.qmd) | 5 | 25 | 5 | 5 |
-| [Discrete Mathematics](_book/discrete.qmd) | 4 | 5 | 1 | 3 |
-| [Algorithms](_book/algorithms.qmd) | 4 | 11 | 0 | 3 |
+| [Discrete Mathematics](_book/discrete.qmd) | 4 | 5 | 1 | 2 |
+| [Algorithms](_book/algorithms.qmd) | 4 | 11 | 0 | 2 |
 | [Theory of Computation](_book/theory.qmd) | 3 | 5 | 0 | 3 |
 | [Computer Architecture](_book/architecture.qmd) | 3 | 9 | 2 | 0 |
 | [Operating Systems](_book/os.qmd) | 3 | 5 | 2 | 0 |
@@ -12,6 +12,6 @@
 | [Security](_book/security.qmd) | 6 | 27 | 3 | 8 |
 | [Data Science](_book/data.qmd) | 6 | 29 | 2 | 4 |
 | [Artificial Intelligence](_book/ai.qmd) | 6 | 43 | 2 | 12 |
-| All subjects | 6 | 205 | 23 | 44 |
+| All subjects | 6 | 205 | 23 | 42 |
 
 : Subjects {#tbl-subjects tbl-colwidths="[40,15,15,15,15]"}

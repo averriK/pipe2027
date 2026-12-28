@@ -28,7 +28,9 @@
 
 ## Bibliography {#sec-theory-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/theory.bibliography.md >}}
+- Stallings. *Cryptography & Network Security*. 8th Edition. Pearson Education (Us), 2019. ISBN 9780135764268. [@OSU2026am]
+- Katz. *Intro To Modern Cryptography*. 3rd Edition. Crc Press Llc, 2020. ISBN 9780815354369. [@OSU2026am]
+- Paar. *Understanding Cryptography*. 2nd Edition. Springer Berlin / Heidelberg, 2024. ISBN 9783662690062. [@OSU2026am]
 
 ## CSCI E-120 Introduction to Algorithms and Their Limitations {#sec-theory-harvard-cscie120 .unnumbered .unlisted}
 

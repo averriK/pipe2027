@@ -34,7 +34,7 @@
 
 ## Bibliography {#sec-networks-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/networks.bibliography.md >}}
+- Kurose. *Computer Networking*. 8th Edition. Pearson Education (Us), 2020. ISBN 9780135928523. [@OSU2026av]
 
 ## EN.605.671 Principles of Data Communications Networks {#sec-networks-jhu-en605671 .unnumbered .unlisted}
 

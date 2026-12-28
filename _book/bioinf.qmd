@@ -58,7 +58,11 @@
 
 ## Bibliography {#sec-bioinf-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/bioinf.bibliography.md >}}
+- Model, Mitchell L. *Bioinformatics programming using Python*. O'Reilly, 2010. ISBN 9780596154509. [@UOC2026ai]
+- Antao, Tiago. *Bioinformatics with Python Cookbook :use modern Python libraries and applications to solve real-world computational biology problems*. Packt Publishing, 2022. ISBN 9781523151431. [@UOC2026ai]
+- Lin, Johnny Wei-Bing. *An introduction to Python programming for scientists and engineers*. Cambridge University Press, 2022. ISBN 9781108701129. [@UOC2026ai]
+- Youens-Clark, Ken. *Mastering Python for bioinformatics :how to write flexible, documented, tested Python code for research computing*. O'Reilly Media, Incorporated, 2021. ISBN 9781098100834. [@UOC2026ai]
+- Bassi, Sebastian. *Python for bioinformatics*. Chapman and Hall/CRC, 2017. ISBN 9781351976961. [@UOC2026ai]
 
 ## RBIF 100 Bioinformatics Scripting and Databases with Python {#sec-bioinf-brandeis-rbif100 .unnumbered .unlisted}
 

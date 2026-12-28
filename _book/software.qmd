@@ -45,7 +45,7 @@
 
 ## Bibliography {#sec-software-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/software.bibliography.md >}}
+- Letaw. *Handbook Of Software Engineering Methods*. 2nd Edition. ISBN 9781955101370. [@OSU2026z]
 
 ## EN.605.601 Foundations of Software Engineering {#sec-software-jhu-en605601 .unnumbered .unlisted}
 

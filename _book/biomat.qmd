@@ -34,7 +34,9 @@
 
 ## Bibliography {#sec-biomat-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/biomat.bibliography.md >}}
+- Saltzman. *Biomedical Engineering: Bridging Medicine and Technology*. Cambridge Texts. [@Edinburgh2026j]
+- Hasan. *Tissue engineering for artificial organs: regenerative medicine, smart diagnostics and personalised medicine*. Wiley-VCH. [@Edinburgh2026j]
+- Buddy D. Ratner. *Biomaterials: An introduction to Materials in Medicine*. Second edition. Academic Press. ISBN 9780125824637. [@Purdue2026j]
 
 ## EBME 406 Polymers in Medicine {#sec-biomat-cwru-ebme406 .unnumbered .unlisted}
 

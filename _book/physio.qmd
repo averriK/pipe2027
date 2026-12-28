@@ -65,7 +65,17 @@
 
 ## Bibliography {#sec-physio-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/physio.bibliography.md >}}
+- Lauralee Sherwood. *Human Physiology: From Cells to Systems*. 9th edition. Cengage Learning, 2016. ISBN 9780357691373. [@Berkeley2026j]
+- BRUCE M. KOEPPEN & BRUCE A. STANTON. *BERNE & LEVY PHYSIOLOGY*. 7TH. ELSEVIER. ISBN 9780323393942. [@UF2026d; @UF2026h]
+- David E. Mohrman; Lois Jane Heller. *Cardiovascular Physiology*. 9th. McGraw-Hill, 2018. ISBN 9781260026116. [@UF2026h]
+- Nicholls. *From Neuron to Brain*. 5th Ed. ISBN 9780878936090. [@Purdue2026o]
+- Squire. *Fundamental Neuroscience*. 4th Ed. ISBN B00AC1EGXE. [@Purdue2026o]
+- Wallisch. *MATLAB for Neuroscientists: An Introduction to Scientific Computing in MATLAB*. 1st ed. ISBN 9780123745514. [@Purdue2026o]
+- Eric Kandel. *Principles of Neural Science*. 5th Ed. ISBN B009LHFYNG. [@Purdue2026o]
+- Rieke. *Spikes: Exploring the Neural Code (Computational Neuroscience)*. ISBN 9780262681087. [@Purdue2026o]
+- Stuart Fox, Krista Rompolski. *Human Physiology*. 16th. ISBN 9781264354726. [@UCSD2026z; @UCSD2026a]
+- *Biology: How Life Works*. Macmillan, 2023. ISBN 9781319571788. [@UCLA2026ao]
+- *Human Anatomy and Physiology*. Pearson, 2012. ISBN 9780321743268. [@UCLA2026c]
 
 ## BIO 160 Introduction to Anatomy and Physiology {#sec-physio-asu-bio160 .unnumbered .unlisted}
 

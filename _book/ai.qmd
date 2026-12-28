@@ -66,7 +66,18 @@
 
 ## Bibliography {#sec-ai-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/ai.bibliography.md >}}
+- Aurélien Géron. *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems*. ISBN 9781098125974. [@UCLA2026ac]
+- *Feature Engineering for Machine Learning*. ISBN 1491953241. [@UCLA2026ac]
+- *The Hundred-Page Machine Learning Book*. ISBN 1999579518. [@UCLA2026ac]
+- *Deep Learning (Adaptive Computation and Machine Learning series)*. ISBN 9780262035613. [@UCLA2026ae]
+- *Deep Learning with Python*. ISBN 9781617296864. [@UCLA2026ae]
+- BISHOP, Chistopher M. *Pattern Recognition and Machine Learning*. Springer, 2006. [@UOC2026ad]
+- HASTIE, Trevor; FRIEDMAN, Jerome; TIBSHIRANI, Robert. *The Elements of Statistical Learning*. Springer, 2006. [@UOC2026ad]
+- DUDA, Richard O.; HART, Peter E.; STORK, David G. *Pattern Classification*. 2.ª ed. John Wiley & Sons, 2002. [@UOC2026ad]
+- LANGLEY, Pat. *Elements of Machine Learning*. Morgan Kaufmann Publishers, 1996. [@UOC2026ad]
+- SCHÖLKOPF, Bertnhard; SMOLA, Alexander J. *Learning with Kernels*. The MIT Press, 2002. [@UOC2026ad]
+- WEISS, Gerhard. *Multiagent Systems: A Modern Approach to Distributed Artificial Intelligence*. MIT Press, 1999. [@UOC2026ad]
+- WOOLDRIDGE, Michael. *An Introduction to Multiagent Systems*. John Wiley & Sons, 2002. [@UOC2026ad]
 
 ## CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity {#sec-ai-harvard-cscie11 .unnumbered .unlisted}
 

@@ -34,7 +34,10 @@
 
 ## Bibliography {#sec-biochem-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/biochem.bibliography.md >}}
+- Cox. *Lehninger Biochemistry*. 1st Edition. Macmillan Higher Education, 2025. ISBN 9781319412616. [@OSU2026cr]
+- Nelson, Cox. *Lehninger Principles of Biochemistry*. 8th edition. W. H. Freeman, 2021. ISBN 9781319228002. [@OSU2026ct; @Berkeley2026o]
+- Tymoczko, John L. & Berg, Jeremy M. *Biochemistry: A Short Course*. 4th. ISBN 9781319114633. [@UCSD2026ad]
+- Voet, Donald, Voet, Judith G. *Biochemistry*. Wiley & Sons, Incorporated, John. ISBN 9780470570951. [@UCLA2026aw]
 
 ## MCELLBI X115A Biochemistry {#sec-biochem-berkeley-mcellbix115a .unnumbered .unlisted}
 

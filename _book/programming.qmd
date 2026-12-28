@@ -48,7 +48,11 @@
 
 ## Bibliography {#sec-programming-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/programming.bibliography.md >}}
+- Sweigart. *Automate The Boring Stuff With Python*. 3rd Edition. No Starch Press, Incorporated, 2025. ISBN 9781718503403. [@OSU2026ah]
+- *Murach’s Python Programming*. ISBN 9781943872749. [@UCLA2026f]
+- Cay S. Horstmann. *Java For Everyone: Late Objects*. ISBN 1118063317. [@UCLA2026g]
+- Kathy Sierra. *Head First Java*. ISBN 0596009208. [@UCLA2026g]
+- Joel Murach. *Murach's Java Programming*. ISBN 1943872872. [@UCLA2026g]
 
 ## CSCI E-7 Introduction to Computer Science with Python {#sec-programming-harvard-cscie7 .unnumbered .unlisted}
 

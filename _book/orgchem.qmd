@@ -29,7 +29,13 @@
 
 ## Bibliography {#sec-orgchem-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/orgchem.bibliography.md >}}
+- David R. Klein. *Organic Chemistry as a Second Language*. 5th. ISBN 9781119493488. [@UCSD2026u; @UCSD2026v]
+- David R. Klein. *Organic Chemistry as a Second Language: Second Semester Topics*. 5th. Wiley & Sons, Incorporated, John. ISBN 9781119493914. [@UCSD2026v; @UCLA2026as]
+- Vollhardt, K. Peter C. and Schore, Neil E. *Organic Chemistry Digital Update*. Freeman & Company, W. H. ISBN 9781319416904. [@UCLA2026ar; @UCLA2026as]
+- Vollhardt. *Study Guide/Solutions Manual For Organic Chemistry Digital Update*. ISBN 9781319416928. [@UCLA2026ar; @UCLA2026as]
+- VOLLHARDT, K. PETER C. AND SCHORE, NEIL E. *ORGANIC CHEMISTRY*. FREEMAN & COMPANY, W. H. ISBN 9781319079451. [@UCLA2026as]
+- VOLLHARDT. *STUDY GUIDE / SOLUTIONS MANUAL FOR ORGANIC*. MACMILLAN PUBLISHERS. ISBN 9781319195748. [@UCLA2026as]
+- Mcmurry. *Organic Chemistry*. 10th Edition. Open Stax, 2023. ISBN 9781951693985. [@OSU2026ck]
 
 ## CHEM E-17x Principles of Organic Chemistry {#sec-orgchem-harvard-cheme17x .unnumbered .unlisted}
 

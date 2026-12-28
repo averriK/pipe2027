@@ -52,7 +52,10 @@
 
 ## Bibliography {#sec-data-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/data.bibliography.md >}}
+- *Data Science Concepts and Techniques with Applications*. Springer, 2023. ISBN 9783031174414. [@UCLA2026x]
+- Winston Chang. *R Graphics Cookbook: Practical Recipes for Visualizing Data*. ISBN 1491978600. [@UCLA2026y]
+- John Jay Hilfiger. *Graphing Data with R: An Introduction*. ISBN 1491922613. [@UCLA2026y]
+- *Machine Learning and Data Science*. 2nd Edition. ISBN 9798898160067. [@UCLA2026x]
 
 ## CSCI E-83 Fundamentals of Data Science II {#sec-data-harvard-cscie83 .unnumbered .unlisted}
 

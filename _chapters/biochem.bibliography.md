@@ -1,6 +1,0 @@
-- Lehninger Biochemistry (Ll) by Cox. Freeman & Company, W. H., 2025. (ISBN: 9781319593988). [@OSU2026cr]
-- Lehninger Biochemistry Ebook (180 Days) by Cox. Macmillan Higher Education, 1st Edition, 2025. (ISBN: 9781319412616). [@OSU2026cr]
-- Lehninger Principles Of Biochemistry Ebook (180 Days) by Nelson. Macmillan Higher Education, 8th Edition, 2021. (ISBN: 9781319322342). [@OSU2026ct]
-- Biochemistry: A Short Course 4th author Tymoczko, John L. & Berg, Jeremy M, ISBN / ASIN: 9781319114633 [@UCSD2026ad]
-- Book: Biochemistry by Voet, Donald, Voet, Judith G. Wiley & Sons, Incorporated, John ISBN 9780470570951 [@UCLA2026aw]
-- Lehninger Principles of Biochemistry by Nelson, Cox © 2021 W. H. Freeman 8th edition ISBN 978-1319228002 [@Berkeley2026o]

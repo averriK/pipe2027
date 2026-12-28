@@ -1,3 +1,0 @@
-- Intro To Algorithms by Cormen. Mit Press, 4th Edition, 2022. (ISBN: 9780262046305). [@OSU2026x]
-- ERICKSON FREE EBOOK LINK: https://jeffe.cs.illinois.edu/teaching/algorithms/ [@OSU2026x]
-- Algorithms - N/A @ Bookstore - Print Book Only Avail For Purchase Via Amazon by Erickson. Independently Published, 2019. (ISBN: 9781792644832). [@OSU2026x]

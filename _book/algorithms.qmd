@@ -34,7 +34,8 @@
 
 ## Bibliography {#sec-algorithms-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/algorithms.bibliography.md >}}
+- Cormen. *Intro To Algorithms*. 4th Edition. Mit Press, 2022. ISBN 9780262046305. [@OSU2026x]
+- Erickson. *Algorithms*. Independently Published, 2019. ISBN 9781792644832. [@OSU2026x]
 
 ## CSCI E-22 Data Structures {#sec-algorithms-harvard-cscie22 .unnumbered .unlisted}
 

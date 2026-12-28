@@ -55,7 +55,37 @@
 
 ## Bibliography {#sec-biostat-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/biostat.bibliography.md >}}
+- Susan Holmes & Wolfgang Huber. *Modern Statistics for Modern Biology*. Cambridge University Press, 2019. ISBN 9781108705295. [@Berkeley2026m]
+- David Diez, Mine Çetinkaya-Rundel, Christopher Barr. *OpenIntro Statistics*. 4th edition. OpenIntro, Inc., 2019. ISBN 9781943450077. [@Berkeley2026m]
+- Hadley Wickham & Garrett Grolemund. *R for Data Science*. 2nd edition. O'Reilly Media, 2023. ISBN 9781492097402. [@Berkeley2026m; @UTAustin2026r]
+- James, Witten, Hastie, Tibshirani. *Introduction to Statistical Learning*. Springer, 2023. ISBN 9783031387463. [@Berkeley2026m]
+- Mathias Harrer, Pim Cuijpers, Toshi Furukawa, David Ebert. *Doing Meta-Analysis with R*. Chapman and Hall/CRC, 2023. ISBN 9780367610074. [@Berkeley2026m]
+- Brigitte Baldi, David S. Moore. *The Practice of Statistics in the Life Sciences*. 4th edition. W.H. Freeman, 2017. ISBN 9781319013370. [@Berkeley2026m; @UW2026l; @UW2026m]
+- Julie Vu and David Harrington. *Introduction to Statistics for the Life and Biomedical Sciences*. OpenIntro, 2020. [@Edinburgh2026k]
+- Dupont WD. *Statistical Modeling for Biomedical Researchers*. 2nd edition. Cambridge University Press, 2009. ISBN 9780521614801. [@Purdue2026h; @UW2026m; @UW2026n]
+- Samuels, Witmer, Schaffner. *Statistics for the Life Sciences*. ISBN 9780321989581. [@UCLA2026av]
+- Vickers, Andrew J. *What Is a P-Value Anyway? 34 Stories to Help You Actually Understand Statistics*. Pearson Education. ISBN 9780321629302. [@UCLA2026av]
+- Curley JP & Milewski TM. *PSY317L Guidebook*. 2020. [@UTAustin2026r]
+- Navarro D. *Learning Statistics with R: A Tutorial for Psychology Students and Other Beginners*. 2019. [@UTAustin2026r]
+- Wilke C. *Fundamentals of Data Visualization*. 2019. [@UTAustin2026r]
+- van Belle G, Fisher L, Heagerty P, Lumley T. *Biostatistics: A Methodology for the Health Sciences*. 2nd edition. Wiley, 2004. [@UW2026l; @UW2026m; @UW2026n]
+- Rosner B. *Fundamentals of Biostatistics*. 5th ed. Duxbury Press, 1995. [@UW2026l; @UW2026m]
+- Moore DS. *Statistics: Concepts and Controversies*. 4th ed. WH Freeman and Co., 1997. [@UW2026l]
+- Michael M, Boyce WT, Wilcox AJ. *Biomedical bestiary: An epidemiologic guide to flaws and fallacies in the medical literature*. Little, Brown and Co., 1984. [@UW2026l]
+- Tanur J. *Statistics: A guide to the Unknown*. 1972. [@UW2026l]
+- Tufte E. *The Visual Display of Quantitative Information*. 1983. [@UW2026l]
+- Vittinghoff E, Glidden DV, Shiboski SC, McCulloch CE. *Regression Methods in Biostatistics: Linear, Logistic, Survival, and Repeated Measures Models*. 2nd edition. Springer, 2012. [@UW2026m]
+- Ramsey FL and Schafer DW. *The Statistical Sleuth: A course in Methods of Data Analysis*. 2nd edition. Duxbury, 2002. [@UW2026m]
+- Kleinbaum DG. *Applied Regression Analysis and Other Multivariable Methods*. 5th edition. Cengage Learning, 2013. [@UW2026m]
+- Moore DS and McCabe GP. *Introduction to the Practice of Statistics*. 7th edition. W.H. Freeman & Co., 2010. [@UW2026m]
+- Weisberg. *Applied linear regression*. 4th edition. John Wiley & Sons, Inc., 2013. [@UW2026m]
+- Kleinbaum and Klein. *Logistic Regression: A Self-Learning Text*. Third Edition. Springer, 2010. [@UW2026n]
+- Kleinbaum and Klein. *Survival Analysis: A Self-Learning Text*. Third Edition. Springer, 2012. [@UW2026n]
+- Agresti. *(Introduction to) Categorical Data Analysis*. Wiley, 2012 (2007). [@UW2026n]
+- Collett. *Modelling Binary Data*. 2nd edition. Chapman and Hall, 2003. [@UW2026n]
+- Collett. *Modelling Survival Data in Medical Research*. 3rd Edition. Chapman and Hall, 2014. [@UW2026n]
+- Hosmer, Lemeshow and Sturdivant. *Applied Logistic Regression*. 3rd edition. Wiley, 2009. [@UW2026n]
+- Hosmer, Lemeshow and May. *Applied Survival Analysis*. 2nd edition. Wiley, 2008. [@UW2026n]
 
 ## STAT X471 Introduction to Biostatistics {#sec-biostat-berkeley-statx471 .unnumbered .unlisted}
 

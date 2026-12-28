@@ -37,7 +37,11 @@
 
 ## Bibliography {#sec-genetics-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/genetics.bibliography.md >}}
+- Anthony J.F. Griffiths, et al. *Introduction to Genetic Analysis*. 12th edition. W.H. Freeman & Company, 2020. ISBN 9781319114787. [@Berkeley2026i]
+- Pierce. *Genetics*. 7th Edition. Macmillan Higher Education, 2024. ISBN 9781319546342. [@OSU2026ci]
+- Klug, Cummings, Spencer. *Essentials of Genetics*. 10th Ed. ISBN 9780134898414. [@UCSD2026t]
+- *Biology: How Life Works*. Macmillan, 2023. ISBN 9781319571788. [@UCLA2026an]
+- *Genetics: From Genes to Genomes*. McGraw-Hill Education. ISBN 9781259700903. [@UCLA2026aq]
 
 ## MCELLBI X143 Genetics {#sec-genetics-berkeley-mcellbix143 .unnumbered .unlisted}
 

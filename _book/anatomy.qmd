@@ -42,7 +42,13 @@
 
 ## Bibliography {#sec-anatomy-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/anatomy.bibliography.md >}}
+- Richard Drake, A. Wayne Vogl, Adam W. M. Mitchell. *Gray's Anatomy for Students*. 3rd edition. Churchill Livingstone, 2015. ISBN 9780702051319. [@Berkeley2026e]
+- Marios Loukas, R. Shane Tubbs, Peter H. Abrahams, Steven W. Carmichael, Thomas Gest. *Gray's Anatomy Review: With Student Consult Online Access*. 3rd edition. Elsevier, 2021. ISBN 9780323639163. [@Berkeley2026e]
+- Wynn Kapit and Lawrence M. Elson. *The Anatomy Coloring Book*. 4th edition. Pearson, 2014. ISBN 9780321832016. [@Berkeley2026e]
+- Frank H. Netter. *Atlas of Human Anatomy*. 7th edition. Elsevier, 2019. ISBN 9780323393225. [@Berkeley2026e]
+- Tortora, G.J. and Nielsen, M. *Principles of Human Anatomy*. 15th Edition. John Wiley & Sons, 2017. [@UF2026v; @UF2026w]
+- *Human Anatomy*. Pearson, 2020. ISBN 9780135206195. [@UCLA2026at]
+- Saladin. *Human Anatomy*. 5th edition. McGraw Hill. ISBN 9780073403700. [@Berkeley2026e]
 
 ## BIO 160 Introduction to Anatomy and Physiology {#sec-anatomy-asu-bio160 .unnumbered .unlisted}
 

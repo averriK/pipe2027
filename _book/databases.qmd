@@ -36,7 +36,10 @@
 
 ## Bibliography {#sec-databases-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/databases.bibliography.md >}}
+- *SQL in 10 Minutes, Sams Teach Yourself*. 4th Edition. ISBN 0672336073. [@UCLA2026l]
+- *Murach's SQL Server 2016 for Developers*. Mike Murach & Associates. ISBN 1890774960. [@UCLA2026m]
+- Tom White. *Hadoop: The Definitive Guide*. O'Reilly Media, 2015. ISBN 1491901632. [@UCLA2026n]
+- Chambers & Zaharia. *Spark: The Definitive Guide: Big Data Processing Made Simple*. ISBN 9781491912218. [@UCLA2026n]
 
 ## CSCI E-59 Designing and Developing Relational and NoSQL Databases {#sec-databases-harvard-cscie59 .unnumbered .unlisted}
 

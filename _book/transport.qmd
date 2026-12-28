@@ -29,7 +29,8 @@
 
 ## Bibliography {#sec-transport-bibliography .unnumbered .unlisted}
 
-{{< include /_chapters/transport.bibliography.md >}}
+- Charles Kittel. *Introduction to Solid State Physics*. 8th Edition. ISBN 978047141526. [@UF2026al]
+- Timothy S Fisher. *Thermal Energy at the Nanoscale*. [@UF2026al]
 
 ## EBME 432 Quantitative Analysis of Physiological Systems {#sec-transport-cwru-ebme432 .unnumbered .unlisted}
 
