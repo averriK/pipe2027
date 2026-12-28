@@ -1,0 +1,3 @@
+This course provides an overview of the main aspects of biochemistry by relating molecular interactions to their effects on the organism as a whole, especially as related to human biology. The organization of macromolecules is addressed through a discussion of their hierarchical structure and a study of their assembly into complexes responsible for specific biological processes. Topics addressing protein function include enzyme kinetics, the characterization of major metabolic pathways, and their interconnection into tightly regulated networks. [@Harvard2026ad; @Harvard2026ae]
+
+**Requirements.** Introductory biology and chemistry. [@Harvard2026ad; @Harvard2026ae]

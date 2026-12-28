@@ -1,0 +1,6 @@
+- Introduction to Genetic Analysis by Anthony J.F. Griffiths, et al. © 2020 W.H. Freeman & Company 12th edition ISBN 1319114784 Textbook ISBN: 9781319114787 [@Berkeley2026i]
+- Genetics by Pierce. Freeman & Company, W. H., 7th Edition, 2019. (ISBN: 9781319216801). [@OSU2026ci]
+- Genetics Ebook (180 Days) by Pierce. Macmillan Higher Education, 7th Edition, 2024. (ISBN: 9781319546342). [@OSU2026ci]
+- Textbook 1.) Essentials of Genetics, 10th Ed., Author: Klug, Cummings, Spencer, ISBN/ASIN: 9780134898414 [@UCSD2026t]
+- Book: Biology: How Life Works ©2023 Macmillan ISBN 9781319571788 [@UCLA2026an]
+- Book: Genetics: From Genes to Genomes McGraw-Hill Education ISBN 9781259700903 [@UCLA2026aq]

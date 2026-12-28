@@ -1,0 +1,7 @@
+- The Nature of Disease: Pathology for the Health Professions by Thomas H. McConnell © 2014 Wolters Kluwer Health / LWW 2d edition ISBN 1609133692 Textbook ISBN: 9781609133696 [@Berkeley2026k]
+- Principles of Human Anatomy, 14th or 15th Edition, Tortora, G.J. and Nielsen, M., John Wiley & Sons, 2017. [@UF2026x]
+- Applied Pathophysiology (3rd Edition) by Braun. Lippincott Williams & Wilkins, 3rd Edition, 2016. (ISBN: 9781496335869). [@OSU2026cp]
+- Applied Pathophysiology (4th Edition) by Braun. Lippincott Williams & Wilkins, 4th Edition, 2022. (ISBN: 9781975179199). [@OSU2026cp]
+- Book: Histology: A Text and Atlas: With Correlated Cell and Molecular Biology ISBN 9781496383426 [@UCLA2026e]
+- Book: Junqueira's Basic Histology: Text and Atlas ISBN 9781264930395 [@UCLA2026e]
+- Book: Understanding Pathophysiology ISBN 9780323937283 [@UCLA2026au]

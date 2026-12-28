@@ -1,12 +1,117 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Genetics
 
-```{r}
-#| results: asis
-.printChapter("genetics", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Berkeley | [MCELLBI X143 Genetics](#sec-genetics-berkeley-mcellbix143) |  | Online |  |
+| Brandeis | [RBIF 102 Molecular Biology, Genetics, and Disease](#sec-genetics-brandeis-rbif102)† | G | online |  |
+| Brandeis | [RABE 105 Molecular and Cellular Biology](#sec-genetics-brandeis-rabe105)† | G | online |  |
+| Harvard | [BIOS E-14 Principles of Genetics](#sec-genetics-harvard-biose14) | UG, G | Online Synchronous |  |
+| Johns Hopkins | [AS.410.612 Human Molecular Genetics](#sec-genetics-jhu-as410612)† |  |  |  |
+| Johns Hopkins | [AS.410.629 Genes & Disease](#sec-genetics-jhu-as410629)† |  |  |  |
+| NYU | [BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics](#sec-genetics-nyu-bigy7693) | G | online |  |
+| Open University | [S296 Cell and molecular biology](#sec-genetics-ou-s296) | UG | online |  |
+| Oregon State | [BI 311 Genetics](#sec-genetics-osu-bi311) |  | Online |  |
+| Queen's | [BCHM 370 Genetics and Genomics](#sec-genetics-queens-bchm370) | UG | online |  |
+| Stanford | [BMDS 224 Principles of Pharmacogenomics](#sec-genetics-stanford-bmds224)† | G |  |  |
+| UC San Diego | [BIOL-X403.38 Genetics](#sec-genetics-ucsd-biolx40338) |  | Online |  |
+| UCLA | [LIFESCI XL 7B Genetics, Evolution and Ecology](#sec-genetics-ucla-lifescixl7b) |  | Live Online |  |
+| UCLA | [LIFESCI XL 107 Genetics](#sec-genetics-ucla-lifescixl107) |  | Live Online |  |
+
+: Courses in Genetics {#tbl-genetics tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-genetics-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/genetics.bibliography.md >}}
+
+## MCELLBI X143 Genetics {#sec-genetics-berkeley-mcellbix143 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41578>
+
+{{< include /_chapters/genetics.Berkeley.MCELLBIX143.md >}}
+
+## RBIF 102 Molecular Biology, Genetics, and Disease {#sec-genetics-brandeis-rbif102 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RABE 105 Molecular and Cellular Biology {#sec-genetics-brandeis-rabe105 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## BIOS E-14 Principles of Genetics {#sec-genetics-harvard-biose14 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/principles-of-genetics-2/>
+
+{{< include /_chapters/genetics.Harvard.BIOSE14.md >}}
+
+## AS.410.612 Human Molecular Genetics {#sec-genetics-jhu-as410612 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.612>
+
+{{< include /_chapters/genetics.JHU.AS410612.md >}}
+
+## AS.410.629 Genes & Disease {#sec-genetics-jhu-as410629 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.629>
+
+{{< include /_chapters/genetics.JHU.AS410629.md >}}
+
+## BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics {#sec-genetics-nyu-bigy7693 .unnumbered .unlisted}
+
+NYU · listed in <https://bulletins.nyu.edu/graduate/engineering/programs/bioinformatics-online-ms/>
+
+{{< include /_chapters/genetics.NYU.BIGY7693.md >}}
+
+## S296 Cell and molecular biology {#sec-genetics-ou-s296 .unnumbered .unlisted}
+
+Open University · <https://www.open.ac.uk/courses/modules/s296/>
+
+## BI 311 Genetics {#sec-genetics-osu-bi311 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=311&termcode=all>
+
+{{< include /_chapters/genetics.OSU.BI311.md >}}
+
+## BCHM 370 Genetics and Genomics {#sec-genetics-queens-bchm370 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## BMDS 224 Principles of Pharmacogenomics {#sec-genetics-stanford-bmds224 .unnumbered .unlisted}
+
+Stanford · <https://bulletin.stanford.edu/courses/bmds-224>
+
+{{< include /_chapters/genetics.Stanford.BMDS224.md >}}
+
+## BIOL-X403.38 Genetics {#sec-genetics-ucsd-biolx40338 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/genetics-biol-x403-38>
+
+{{< include /_chapters/genetics.UCSD.BIOLX40338.md >}}
+
+## LIFESCI XL 7B Genetics, Evolution and Ecology {#sec-genetics-ucla-lifescixl7b .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/genetics-evolution-and-ecology-lifesci-xl-7b>
+
+{{< include /_chapters/genetics.UCLA.LIFESCIXL7B.md >}}
+
+## LIFESCI XL 107 Genetics {#sec-genetics-ucla-lifescixl107 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/genetics-lifesci-xl-107>
+
+{{< include /_chapters/genetics.UCLA.LIFESCIXL107.md >}}
+

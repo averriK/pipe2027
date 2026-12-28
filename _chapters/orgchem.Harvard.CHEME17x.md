@@ -1,0 +1,3 @@
+This course is an introduction to organic chemistry with an emphasis on structure and bonding, reaction mechanisms, stereochemistry, and chemical reactivity. Many of the major classes of organic compounds are covered, including alkenes, alkyl halides, alcohols, aldehydes, ketones, and carboxylic acid derivatives. Students who succeed in this course are well prepared for more advanced organic chemistry courses as well as the MCAT/DAT/GRE exams. This course does not include a lab. [@Harvard2026ah]
+
+**Requirements.** One year of general chemistry, such as CHEM E-1ax and CHEM E-1bx, with grades of B-minus or higher. [@Harvard2026ah]

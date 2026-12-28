@@ -1,12 +1,247 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Biostatistics
 
-```{r}
-#| results: asis
-.printChapter("biostat", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Berkeley | [STAT X471 Introduction to Biostatistics](#sec-biostat-berkeley-statx471) |  | Online |  |
+| Brandeis | [RBIF 111 Biomedical Statistics with R](#sec-biostat-brandeis-rbif111)† | G | online |  |
+| Case Western | [EPOM 405 Applied Engineering Statistics](#sec-biostat-cwru-epom405) |  | online | 2 |
+| Columbia | [NURS4112N Biostatistics](#sec-biostat-columbia-nurs4112n) | UG | fully online |  |
+| Columbia | [BMEN E4110 Biostatistics for Engineers](#sec-biostat-columbia-bmene4110)† | G |  |  |
+| Edinburgh | [HEIN11039 Introduction to statistics in health and social care](#sec-biostat-edinburgh-hein11039) | G | Online Distance Learning | 1 |
+| Edinburgh | [PUHR11064 Statistical Modelling for Epidemiology](#sec-biostat-edinburgh-puhr11064) | G | Online Distance Learning | 7 |
+| Harvard | [STAT E-102 Fundamentals of Biostatistics](#sec-biostat-harvard-state102) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [NR.110.202 Biostatistics](#sec-biostat-jhu-nr110202)† | UG | online |  |
+| Johns Hopkins | [EN.625.603 Statistical Methods and Data Analysis](#sec-biostat-jhu-en625603)† |  |  |  |
+| Johns Hopkins | [AS.410.645 Biostatistics](#sec-biostat-jhu-as410645)† |  |  |  |
+| Northeastern | [MATH 7340 Statistics for Bioinformatics](#sec-biostat-northeastern-math7340) | G | Online |  |
+| NYU | [BI-GY 7673 Applied Biostatistics for Bioinformatics](#sec-biostat-nyu-bigy7673) | G | online |  |
+| Purdue | [BME50100 Biostatistics](#sec-biostat-purdue-bme50100)† |  | Online | 10 |
+| UC San Diego | [BIOL-X404.05 Biostatistics](#sec-biostat-ucsd-biolx40405) |  | Online | 14 |
+| UCLA | [STATS XL 13 Introduction to Statistical Methods for Life and Health Sciences](#sec-biostat-ucla-statsxl13) |  | Live Online |  |
+| UIUC | [HK 209 Introduction to Biostatistics](#sec-biostat-uiuc-hk209) |  | Online |  |
+| UOC | [M0.153 Software para el análisis de datos](#sec-biostat-uoc-m0153) |  |  | 47 |
+| UOC | [M0.155 Inferencia estadística](#sec-biostat-uoc-m0155) |  |  | 48 |
+| UOC | [M0.156 Regresión, modelos y métodos](#sec-biostat-uoc-m0156) |  |  | 81 |
+| UOC | [M0.161 Análisis de supervivencia y de datos longitudinales](#sec-biostat-uoc-m0161) |  |  | 11 |
+| UOC | [M0.162 Diseño y análisis de experimentos](#sec-biostat-uoc-m0162) |  |  | 59 |
+| UOC | [M0.165 Análisis multivariante](#sec-biostat-uoc-m0165) |  |  | 65 |
+| UOC | [Estadística](#sec-biostat-uoc-estadistica) |  | 100% Online | 8 |
+| UOC | [Fundamentos de estadística](#sec-biostat-uoc-fundamentosdeestadistica) |  | 100% Online | 5 |
+| UOC | [Bioestadística](#sec-biostat-uoc-bioestadistica)† |  | online |  |
+| UT Austin | [PSY 317L Introduction to Statistics for the Behavioral Sciences](#sec-biostat-utaustin-psy317l) | UG | Self-Paced Online | 12 |
+| UT Austin | [DSC395T Data Science for Health Discovery and Innovation](#sec-biostat-utaustin-dsc395t) | G | online | 4 |
+| UTHealth Houston | [BMI 5352 Statistical Methods in Biomedical Informatics](#sec-biostat-uthealth-bmi5352) | G | online |  |
+| Washington | [BIOST 511 Medical Biometry I](#sec-biostat-uw-biost511) |  | Online | 24 |
+| Washington | [BIOST 512 Medical Biometry II](#sec-biostat-uw-biost512) |  | Online |  |
+| Washington | [BIOST 513 Medical Biometry III](#sec-biostat-uw-biost513) |  | Online |  |
+
+: Courses in Biostatistics {#tbl-biostat tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-biostat-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/biostat.bibliography.md >}}
+
+## STAT X471 Introduction to Biostatistics {#sec-biostat-berkeley-statx471 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=102150486>
+
+{{< include /_chapters/biostat.Berkeley.STATX471.md >}}
+
+## RBIF 111 Biomedical Statistics with R {#sec-biostat-brandeis-rbif111 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## EPOM 405 Applied Engineering Statistics {#sec-biostat-cwru-epom405 .unnumbered .unlisted}
+
+Case Western · <https://bulletin.case.edu/course-descriptions/epom/>
+
+{{< include /_chapters/biostat.CWRU.EPOM405.md >}}
+
+## NURS4112N Biostatistics {#sec-biostat-columbia-nurs4112n .unnumbered .unlisted}
+
+Columbia · <https://www.nursing.columbia.edu/courses/biostatistics-nurs4112n>
+
+{{< include /_chapters/biostat.Columbia.NURS4112N.md >}}
+
+## BMEN E4110 Biostatistics for Engineers {#sec-biostat-columbia-bmene4110 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/biostat.Columbia.BMENE4110.md >}}
+
+## HEIN11039 Introduction to statistics in health and social care {#sec-biostat-edinburgh-hein11039 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxhein11039.htm>
+
+{{< include /_chapters/biostat.Edinburgh.HEIN11039.md >}}
+
+## PUHR11064 Statistical Modelling for Epidemiology {#sec-biostat-edinburgh-puhr11064 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxpuhr11064.htm>
+
+{{< include /_chapters/biostat.Edinburgh.PUHR11064.md >}}
+
+## STAT E-102 Fundamentals of Biostatistics {#sec-biostat-harvard-state102 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/fundamentals-of-biostatistics/>
+
+{{< include /_chapters/biostat.Harvard.STATE102.md >}}
+
+## NR.110.202 Biostatistics {#sec-biostat-jhu-nr110202 .unnumbered .unlisted}
+
+Johns Hopkins · listed in <https://e-catalogue.jhu.edu/nursing/prerequisites/>
+
+{{< include /_chapters/biostat.JHU.NR110202.md >}}
+
+## EN.625.603 Statistical Methods and Data Analysis {#sec-biostat-jhu-en625603 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.625.603>
+
+{{< include /_chapters/biostat.JHU.EN625603.md >}}
+
+## AS.410.645 Biostatistics {#sec-biostat-jhu-as410645 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.645>
+
+{{< include /_chapters/biostat.JHU.AS410645.md >}}
+
+## MATH 7340 Statistics for Bioinformatics {#sec-biostat-northeastern-math7340 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=7340&subj_code_in=MATH>
+
+{{< include /_chapters/biostat.Northeastern.MATH7340.md >}}
+
+## BI-GY 7673 Applied Biostatistics for Bioinformatics {#sec-biostat-nyu-bigy7673 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207673>
+
+{{< include /_chapters/biostat.NYU.BIGY7673.md >}}
+
+## BME50100 Biostatistics {#sec-biostat-purdue-bme50100 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/mulitvariate-analyses-biostatistics>
+
+{{< include /_chapters/biostat.Purdue.BME50100.md >}}
+
+## BIOL-X404.05 Biostatistics {#sec-biostat-ucsd-biolx40405 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/biostatistics-biol-x404-05>
+
+{{< include /_chapters/biostat.UCSD.BIOLX40405.md >}}
+
+## STATS XL 13 Introduction to Statistical Methods for Life and Health Sciences {#sec-biostat-ucla-statsxl13 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/math-statistics/course/introduction-statistical-methods-life-and-health-sciences>
+
+{{< include /_chapters/biostat.UCLA.STATSXL13.md >}}
+
+## HK 209 Introduction to Biostatistics {#sec-biostat-uiuc-hk209 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-76635/>
+
+{{< include /_chapters/biostat.UIUC.HK209.md >}}
+
+## M0.153 Software para el análisis de datos {#sec-biostat-uoc-m0153 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.153&Context=3&Locale=es>
+
+{{< include /_chapters/biostat.UOC.M0153.md >}}
+
+## M0.155 Inferencia estadística {#sec-biostat-uoc-m0155 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.155&Context=3&Locale=es>
+
+{{< include /_chapters/biostat.UOC.M0155.md >}}
+
+## M0.156 Regresión, modelos y métodos {#sec-biostat-uoc-m0156 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.156&Context=3&Locale=es>
+
+{{< include /_chapters/biostat.UOC.M0156.md >}}
+
+## M0.161 Análisis de supervivencia y de datos longitudinales {#sec-biostat-uoc-m0161 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.161&Context=3&Locale=es>
+
+{{< include /_chapters/biostat.UOC.M0161.md >}}
+
+## M0.162 Diseño y análisis de experimentos {#sec-biostat-uoc-m0162 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.162&Context=3&Locale=es>
+
+{{< include /_chapters/biostat.UOC.M0162.md >}}
+
+## M0.165 Análisis multivariante {#sec-biostat-uoc-m0165 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.165&Context=3&Locale=es>
+
+{{< include /_chapters/biostat.UOC.M0165.md >}}
+
+## Estadística {#sec-biostat-uoc-estadistica .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estadistica>
+
+{{< include /_chapters/biostat.UOC.Estadistica.md >}}
+
+## Fundamentos de estadística {#sec-biostat-uoc-fundamentosdeestadistica .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-estadistica>
+
+{{< include /_chapters/biostat.UOC.Fundamentosdeestadistica.md >}}
+
+## Bioestadística {#sec-biostat-uoc-bioestadistica .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## PSY 317L Introduction to Statistics for the Behavioral Sciences {#sec-biostat-utaustin-psy317l .unnumbered .unlisted}
+
+UT Austin · <https://extension.utexas.edu/introduction-statistics-behavioral-sciences-22320>
+
+{{< include /_chapters/biostat.UTAustin.PSY317L.md >}}
+
+## DSC395T Data Science for Health Discovery and Innovation {#sec-biostat-utaustin-dsc395t .unnumbered .unlisted}
+
+UT Austin · <https://cdso.utexas.edu/msds>
+
+{{< include /_chapters/biostat.UTAustin.DSC395T.md >}}
+
+## BMI 5352 Statistical Methods in Biomedical Informatics {#sec-biostat-uthealth-bmi5352 .unnumbered .unlisted}
+
+UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
+
+{{< include /_chapters/biostat.UTHealth.BMI5352.md >}}
+
+## BIOST 511 Medical Biometry I {#sec-biostat-uw-biost511 .unnumbered .unlisted}
+
+Washington · <https://www.biostat.washington.edu/academics/courses/biost/511>
+
+{{< include /_chapters/biostat.UW.BIOST511.md >}}
+
+## BIOST 512 Medical Biometry II {#sec-biostat-uw-biost512 .unnumbered .unlisted}
+
+Washington · <https://www.biostat.washington.edu/academics/courses/biost/512>
+
+{{< include /_chapters/biostat.UW.BIOST512.md >}}
+
+## BIOST 513 Medical Biometry III {#sec-biostat-uw-biost513 .unnumbered .unlisted}
+
+Washington · <https://courses.washington.edu/b513/>
+
+{{< include /_chapters/biostat.UW.BIOST513.md >}}
+

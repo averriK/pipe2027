@@ -1,0 +1,3 @@
+Fourier analysis. Physics of diagnostic ultrasound and principles of ultrasound imaging instrumentation. Propagation of plane waves in lossless medium; ultrasound propagation through biological tissues; single-element and array transducer design; pulse-echo and Doppler ultrasound instrumentation, performance evaluation of ultrasound imaging systems using tissue-mimicking phantoms, ultrasound tissue characterization; ultrasound nonlinearity and bubble activity; harmonic imaging; acoustic output of ultrasound systems; biological effects of ultrasound. [@Columbia2026b]
+
+**Requirements.** Prerequisites: (MATH UN1202) and APMA E2000 or equivalent. [@Columbia2026b]

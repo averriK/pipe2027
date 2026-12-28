@@ -1,12 +1,94 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Instrumentation
 
-```{r}
-#| results: asis
-.printChapter("instrum", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Case Western | [EBME 401D Biomedical Instrumentation & Signal Processing](#sec-instrum-cwru-ebme401d) |  | online |  |
+| Columbia | [BMEE E4740 Bioinstrumentation](#sec-instrum-columbia-bmeee4740)† | G |  |  |
+| Florida | [BME 5580 Introduction to Microfluidics and BioMEMS](#sec-instrum-uf-bme5580)† | G | online |  |
+| Johns Hopkins | [EN.585.616 Principles of Medical Instrumentation and Devices](#sec-instrum-jhu-en585616)† |  |  |  |
+| Johns Hopkins | [EN.585.613 Medical Sensors & Devices](#sec-instrum-jhu-en585613)† |  |  |  |
+| Maryland | [BIOE658W Biosensor Techniques, Instrumentation, and Applications](#sec-instrum-umd-bioe658w) |  | online |  |
+| Purdue | [BME52100 Biosensors: Fundamentals and Applications](#sec-instrum-purdue-bme52100)† |  | Online |  |
+| UIUC | [BIOE 572 Biological Measurement II](#sec-instrum-uiuc-bioe572) |  | Online |  |
+| UOC | [Teoría de circuitos](#sec-instrum-uoc-teoriadecircuitos) |  | 100% Online | 5 |
+| UOC | [Electrónica aplicada](#sec-instrum-uoc-electronicaaplicada)† |  | online |  |
+| UOC | [Biosensores](#sec-instrum-uoc-biosensores)† |  | online |  |
+
+: Courses in Instrumentation {#tbl-instrum tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## EBME 401D Biomedical Instrumentation & Signal Processing {#sec-instrum-cwru-ebme401d .unnumbered .unlisted}
+
+Case Western · listed in <https://online-engineering.case.edu/ms-biomedical-engineering>
+
+{{< include /_chapters/instrum.CWRU.EBME401D.md >}}
+
+## BMEE E4740 Bioinstrumentation {#sec-instrum-columbia-bmeee4740 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/instrum.Columbia.BMEEE4740.md >}}
+
+## BME 5580 Introduction to Microfluidics and BioMEMS {#sec-instrum-uf-bme5580 .unnumbered .unlisted}
+
+Florida · <https://gradcatalog.ufl.edu/search/?P=BME%205580>
+
+{{< include /_chapters/instrum.UF.BME5580.md >}}
+
+## EN.585.616 Principles of Medical Instrumentation and Devices {#sec-instrum-jhu-en585616 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.616>
+
+{{< include /_chapters/instrum.JHU.EN585616.md >}}
+
+## EN.585.613 Medical Sensors & Devices {#sec-instrum-jhu-en585613 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.613>
+
+{{< include /_chapters/instrum.JHU.EN585613.md >}}
+
+## BIOE658W Biosensor Techniques, Instrumentation, and Applications {#sec-instrum-umd-bioe658w .unnumbered .unlisted}
+
+Maryland · <https://app.testudo.umd.edu/soc/202605/BIOE/BIOE658W>
+
+## BME52100 Biosensors: Fundamentals and Applications {#sec-instrum-purdue-bme52100 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/biosensors-fundamentals-and-applications>
+
+{{< include /_chapters/instrum.Purdue.BME52100.md >}}
+
+## BIOE 572 Biological Measurement II {#sec-instrum-uiuc-bioe572 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-71999/>
+
+{{< include /_chapters/instrum.UIUC.BIOE572.md >}}
+
+## Teoría de circuitos {#sec-instrum-uoc-teoriadecircuitos .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-teoria-circuitos>
+
+{{< include /_chapters/instrum.UOC.Teoriadecircuitos.md >}}
+
+## Electrónica aplicada {#sec-instrum-uoc-electronicaaplicada .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## Biosensores {#sec-instrum-uoc-biosensores .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+

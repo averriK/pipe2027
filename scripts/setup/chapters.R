@@ -1,11 +1,27 @@
 # The callers of _book/ and the chapter and bibliography lists of the book
-# masters, written from the registry of params.yml and the blocks of
-# _chapters/. Quarto builds the navigation of a book from its unexecuted
-# sources, so a chapter gets its sidebar entry only from its own file with a
-# static heading, listed by each master that carries it. Run from the project
-# root after a change of params.book or a block that cites a new university:
+# masters, written from the registry of params.yml, the courses of courses.tsv
+# and the files of _chapters/. Quarto builds the navigation of a book from its
+# unexecuted sources, so a chapter gets its sidebar entry only from its own
+# file with a static heading, listed by each master that carries it. Run from
+# the project root after a change of params.book, of courses.tsv, of the topics
+# of a fragment, of the bibliography of a subject or of the universities a file
+# cites:
 #
 #   Rscript scripts/setup/chapters.R
+#
+# A chapter that the registry lists with sections is composed when it renders:
+# its caller holds its heading and the call of scripts/setup/book.R. A chapter
+# without sections is the page of a subject and its caller is the whole page:
+# its heading, the table of its courses in the order of courses.tsv, the
+# bibliography of the subject, _chapters/<chapter>.bibliography.md, when the
+# subject has one and, for each course, a section with its name, its university
+# with the address of its page and the include of its fragment
+# _chapters/<chapter>.<university>.<course>.md. Neither file holds a heading.
+#
+# A cover includes the summary of its book, _book/summary.<alias>.md: one row
+# for each subject of the book, with the universities and the courses that
+# courses.tsv lists in it, the courses whose fragment lists topics and the books
+# of its bibliography, and a last row for the whole book.
 #
 # A master keeps the entries it lists outside the registry (its cover before
 # the chapters and its references page after them) and the bibliographies that
@@ -29,13 +45,79 @@ Blocks[, cited := lapply(file.path(root, "_chapters", file), function(path) {
   unique(unlist(regmatches(AUX, gregexpr(PREFIX, AUX, perl = TRUE))))
 })]
 
+Courses <- fread(file.path(root, "courses.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = list(
+  character = c("chapter", "university", "course", "name", "level", "format", "page"), logical = c("own", "confirmed")
+))
+AUX <- vapply(Filter(function(x) is.null(x$sections), Book$chapters), `[[`, character(1L), "key")
+if (!all(Courses$chapter %chin% AUX)) stop("chapters: courses.tsv lists a course of a chapter that params.book.chapters does not list without sections.", call. = FALSE)
+if (!all(Courses$university %chin% Universities$key)) stop("chapters: courses.tsv lists a course of a university that params.book.universities does not list.", call. = FALSE)
+if (anyDuplicated(Courses, by = c("chapter", "university", "course"))) stop("chapters: courses.tsv lists a course twice in one chapter.", call. = FALSE)
+Courses[Universities, on = .(university = key), label := i.label]
+Courses[, file := paste(chapter, university, course, "md", sep = ".")]
+AUX <- Blocks[chapter %chin% Courses$chapter & !file %chin% c(Courses$file, paste0(Courses$chapter, ".bibliography.md")), file]
+if (length(AUX)) stop("chapters: file of a subject that courses.tsv does not list: ", paste(AUX, collapse = ", "), ".", call. = FALSE)
+Courses[, anchor := tolower(paste("sec", chapter, university, course, sep = "-"))]
+
+# The address of a page is the url of its entry in the bib of its university.
+Urls <- unlist(lapply(file.path(root, "bib", paste0(unique(Courses$university), ".bib")), function(path) {
+  AUX <- strsplit(paste(readLines(path, encoding = "UTF-8"), collapse = "\n"), "\n(?=@)", perl = TRUE)[[1L]]
+  AUX <- Filter(length, regmatches(AUX, regexec("(?s)^@\\w+\\{([^,]+),.*?\\n\\s*url\\s*=\\s*\\{([^}]*)\\}", AUX, perl = TRUE)))
+  setNames(vapply(AUX, `[[`, character(1L), 3L), vapply(AUX, `[[`, character(1L), 2L))
+}))
+Courses[, url := Urls[page]]
+AUX <- Courses[nzchar(page) & is.na(url), page]
+if (length(AUX)) stop("chapters: no url in bib/ for the page ", paste(AUX, collapse = ", "), " of courses.tsv.", call. = FALSE)
+
+# The topics of a course are the items of its fragment under the label Topics, the bold text that opens a line.
+Courses[, topics := vapply(file.path(root, "_chapters", file), function(path) {
+  if (!file.exists(path)) return(0L)
+  AUX <- readLines(path, encoding = "UTF-8")
+  IDX <- grep("^\\*\\*", AUX)
+  sum(startsWith(AUX, "- ") & c(NA, sub("^\\*\\*([^*]+)\\*\\*.*$", "\\1", AUX[IDX]))[findInterval(seq_along(AUX), IDX) + 1L] %in% "Topics")
+}, integer(1L))]
+# The table of a subject is compact and reads from the left; its count reads from the right.
+STYLE <- c(
+  "```{=html}", "<style>",
+  ".courses table{font-size:.85rem;line-height:1.35}",
+  ".courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}",
+  ".courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}",
+  ".courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}",
+  ".courses + p{font-size:.8rem;color:#555}",
+  "</style>", "```"
+)
+
 for (Chapter in Book$chapters) {
+  FILE <- file.path(root, "_book", paste0(Chapter$key, ".qmd"))
+  if (!is.null(Chapter$sections)) {
+    writeLines(c(
+      "```{r}", "#| include: false", "root <- normalizePath(here::here())",
+      "source(file.path(root, \"scripts\", \"setup\", \"book.R\"))", "```", "",
+      paste("#", Chapter$title), "",
+      "```{r}", "#| results: asis", paste0(".printChapter(\"", Chapter$key, "\", Book, root)"), "```"
+    ), con = FILE, useBytes = TRUE)
+    next
+  }
+  Mine <- Courses[chapter == Chapter$key]
+  if (!nrow(Mine)) stop("chapters: chapter ", Chapter$key, " has neither sections in params.yml nor courses in courses.tsv.", call. = FALSE)
   writeLines(c(
-    "```{r}", "#| include: false", "root <- normalizePath(here::here())",
-    "source(file.path(root, \"scripts\", \"setup\", \"book.R\"))", "```", "",
-    paste("#", Chapter$title), "",
-    "```{r}", "#| results: asis", paste0(".printChapter(\"", Chapter$key, "\", Book, root)"), "```"
-  ), con = file.path(root, "_book", paste0(Chapter$key, ".qmd")), useBytes = TRUE)
+    paste("#", Chapter$title), "", STYLE, "", "::: {.courses}", "",
+    "| University | Course | Level | Format | Topics |", "|:--|:--|:--|:--|--:|",
+    Mine[, paste0(
+      "| ", label, " | [", gsub("|", "\\|", name, fixed = TRUE), "](#", anchor, ")", fifelse(confirmed, "", "†"), " | ", level, " | ", format, " | ",
+      fifelse(topics > 0L, as.character(topics), ""), " |"
+    )],
+    "", paste0(": Courses in ", Chapter$title, " {#tbl-", Chapter$key, " tbl-colwidths=\"[14,48,9,22,7]\"}"), "", ":::", "",
+    if (!all(Mine$confirmed)) c("† No current distance section confirmed in the pages read.", ""),
+    if (paste0(Chapter$key, ".bibliography.md") %chin% Blocks$file) c(
+      paste0("## Bibliography {#sec-", Chapter$key, "-bibliography .unnumbered .unlisted}"), "",
+      paste0("{{< include /_chapters/", Chapter$key, ".bibliography.md >}}"), ""
+    ),
+    unlist(lapply(seq_len(nrow(Mine)), function(i) c(
+      paste0("## ", Mine$name[i], " {#", Mine$anchor[i], " .unnumbered .unlisted}"), "",
+      paste0(Mine$label[i], if (!is.na(Mine$url[i])) paste0(" · ", if (!Mine$own[i]) "listed in ", "<", Mine$url[i], ">")), "",
+      if (file.exists(file.path(root, "_chapters", Mine$file[i]))) c(paste0("{{< include /_chapters/", Mine$file[i], " >}}"), "")
+    )))
+  ), con = FILE, useBytes = TRUE)
 }
 
 # The entries of a top-level list of the front matter run from the line after
@@ -69,4 +151,16 @@ for (Entry in Filter(function(x) identical(x$profile, "book"), Entries)) {
   Cited <- unique(unlist(Blocks[chapter %chin% Keys, cited]))
   LINES <- c(LINES[seq_len(IDX[1L] - 1L)], setdiff(LINES[IDX], AUX), AUX[Universities$key %chin% Cited], LINES[-seq_len(max(IDX))])
   writeLines(LINES, con = FILE, useBytes = TRUE)
+
+  Subjects <- Courses[chapter %chin% Keys, .(universities = uniqueN(university), courses = .N, topics = sum(topics > 0L)), keyby = .(chapter = factor(chapter, levels = Keys))]
+  Subjects[, books := vapply(file.path(root, "_chapters", paste0(chapter, ".bibliography.md")), function(path) {
+    if (file.exists(path)) sum(startsWith(readLines(path, encoding = "UTF-8"), "- ")) else 0L
+  }, integer(1L))]
+  Subjects[, title := vapply(Mine, `[[`, character(1L), "title")[match(chapter, Keys)]]
+  writeLines(c(
+    "| Subject | Universities | Courses | With topics | Books |", "|:--|--:|--:|--:|--:|",
+    Subjects[, paste0("| [", title, "](_book/", chapter, ".qmd) | ", universities, " | ", courses, " | ", topics, " | ", books, " |")],
+    paste0("| All subjects | ", Courses[chapter %chin% Keys, uniqueN(university)], " | ", sum(Subjects$courses), " | ", sum(Subjects$topics), " | ", sum(Subjects$books), " |"),
+    "", paste0(": Subjects {#tbl-subjects tbl-colwidths=\"[40,15,15,15,15]\"}")
+  ), con = file.path(root, "_book", paste0("summary.", Entry$alias, ".md")), useBytes = TRUE)
 }

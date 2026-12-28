@@ -1,12 +1,58 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Operating Systems
 
-```{r}
-#| results: asis
-.printChapter("os", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Johns Hopkins | [EN.605.612 Operating Systems](#sec-os-jhu-en605612)† |  |  |  |
+| Oregon State | [CS 374 Operating Systems I](#sec-os-osu-cs374) |  | Online |  |
+| Oregon State | [CS 474 Operating Systems II](#sec-os-osu-cs474) |  | Online |  |
+| UOC | [Sistemas operativos](#sec-os-uoc-sistemasoperativos) |  | 100% Online | 7 |
+| UOC | [Administración de redes y sistemas operativos](#sec-os-uoc-administracionderedesysistemasoperativos) |  | 100% Online | 8 |
+
+: Courses in Operating Systems {#tbl-os tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## EN.605.612 Operating Systems {#sec-os-jhu-en605612 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.612>
+
+{{< include /_chapters/os.JHU.EN605612.md >}}
+
+## CS 374 Operating Systems I {#sec-os-osu-cs374 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=374&termcode=all>
+
+{{< include /_chapters/os.OSU.CS374.md >}}
+
+## CS 474 Operating Systems II {#sec-os-osu-cs474 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=474&termcode=all>
+
+{{< include /_chapters/os.OSU.CS474.md >}}
+
+## Sistemas operativos {#sec-os-uoc-sistemasoperativos .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-sistemas-operativos>
+
+{{< include /_chapters/os.UOC.Sistemasoperativos.md >}}
+
+## Administración de redes y sistemas operativos {#sec-os-uoc-administracionderedesysistemasoperativos .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-administracion-redes-sistemas-operativos>
+
+{{< include /_chapters/os.UOC.Administracionderedesysistemasoperativos.md >}}
+

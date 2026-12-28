@@ -1,0 +1,3 @@
+This course is a survey of fundamental data structures for information processing, including lists, stacks, queues, trees, and graphs. It explores the implementation of these data structures (both array-based and linked representations) and examines classic algorithms that use these structures for tasks such as sorting, searching, and text compression. The Java programming language is used to demonstrate the topics discussed; and key notions of object-oriented programming, including encapsulation and abstract data types, are emphasized. [@Harvard2026ba; @Harvard2026bb]
+
+**Requirements.** A good working knowledge of Java (CSCI E-10b or the equivalent). [@Harvard2026ba; @Harvard2026bb]

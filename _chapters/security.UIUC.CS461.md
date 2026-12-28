@@ -1,0 +1,3 @@
+This course introduces the fundamental principles of computer and communications security and information assurance: ethics, privacy, notions of threat, vulnerabilities, and risk in systems, information warfare, malicious software, data secrecy and integrity issues, network security, trusted computing, mandatory and discretionary access controls, certification and accreditation of systems against security standards. Security mechanisms: authentication, auditing, intrusion detection, access control, cryptography, security protocols, key distribution. [@UIUC2026aa]
+
+**Requirements.** One of CS 241, CS 341 or ECE 391, or a combination of CS 233 and CS 340. [@UIUC2026aa]

@@ -14,15 +14,17 @@ página de la universidad, con su cita.
 
 ## Libros
 
-Los tres son alias de `manifest.json` y se renderizan con el perfil `book`.
+Son dos, alias de `manifest.json`, y se renderizan con el perfil `book`. El
+título de cada uno está en su master y en su portada.
 
-- `bio`: "Bioengineering & BioTechnology (BIO)". Master
-  `_master/book.bio.en.qmd`, portada `index.book.bio.en.qmd`, salida
-  `html/book.bio.en/`.
-- `cs`: "Computer Science (CS)". Master `_master/book.cs.en.qmd`, portada
+- `bio`: las carreras bio. Master `_master/book.bio.en.qmd`, portada
+  `index.book.bio.en.qmd`, salida `html/book.bio.en/`.
+- `cs`: Computer Science. Master `_master/book.cs.en.qmd`, portada
   `index.book.cs.en.qmd`, salida `html/book.cs.en/`.
-- `book`: "Remote Study Plan", los dos juntos. Master `_master/book.en.qmd`,
-  portada `index.qmd`, salida `html/book.en/`.
+
+La portada de un libro incluye su resumen, `_book/summary.<alias>.md`: una fila
+por materia con sus universidades, sus cursos, los cursos que traen temas y los
+libros de su bibliografía, y una fila final con el total del libro.
 
 Cada libro tiene tres clases de capítulo:
 
@@ -31,10 +33,10 @@ Cada libro tiene tres clases de capítulo:
   Bioengineering, Biotechnology, Bioinformatics y Related Programs.
 - `Routes`: las condiciones para cursar en cada universidad (admisión, cursar
   desde el exterior, idioma, exámenes, topes, reconocimiento del crédito), una
-  sola vez para los tres libros, en las secciones Open, Graduate y Degrees.
-- `Subjects`: un capítulo por materia, con una pestaña por universidad en cada
-  sección. La forma aprobada de una materia es Courses, Syllabus y
-  Bibliography.
+  sola vez para los dos libros, en las secciones Open, Graduate y Degrees.
+- `Subjects`: un capítulo por materia. La página de una materia es la tabla de
+  sus cursos, la bibliografía de la materia y una sección por curso con su
+  ficha.
 
 Materias de BIO: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy,
 Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials,
@@ -47,29 +49,52 @@ Software Engineering, Security, Data Science y Artificial Intelligence.
 
 La lista vigente de capítulos, secciones y universidades es la de `params.yml`.
 
-## Bloques
+## Bloques y fragmentos
 
-El contenido está en `_chapters/`, un archivo por capítulo, sección y
-universidad: `_chapters/<capítulo>.<sección>.<Clave>.md`. Un bloque es lo que
-una universidad aporta a una sección, sin encabezado propio:
-`_chapters/physio.syllabus.Harvard.md` es la pestaña Harvard de la sección
-Syllabus de Physiology.
+El contenido está en `_chapters/`, en dos formas.
+
+Los capítulos de programas y `Routes` están en bloques, un archivo por
+capítulo, sección y universidad: `_chapters/<capítulo>.<sección>.<Clave>.md`.
+Un bloque es lo que una universidad aporta a una sección, sin encabezado
+propio: `_chapters/routes.open.Harvard.md` es la pestaña Harvard de la sección
+Open de Routes.
+
+Los capítulos de materia están en fragmentos, un archivo por curso:
+`_chapters/<materia>.<Clave>.<curso>.md`. Un fragmento es la ficha de un curso
+(la descripción, los requisitos y las listas, con sus citas), sin ningún título
+adentro. Los libros no van en la ficha: la bibliografía es de la materia y está
+en `_chapters/<materia>.bibliography.md`, un renglón por libro con la cita de
+las páginas de curso que lo listan. La página de una materia es su título, la
+tabla de sus cursos, la sección Bibliography cuando la materia tiene ese
+archivo y una sección por curso con el nombre del curso, la universidad con la
+dirección de la página del curso y su ficha.
 
 - `params.yml`: el registro. `params.book.universities` da la clave y la
-  etiqueta de pestaña de cada universidad, y su orden es el de las pestañas.
-  `params.book.chapters` da de cada capítulo la clave, el título, la parte, los
-  libros que lo llevan y las secciones.
+  etiqueta de cada universidad, y su orden es el de las pestañas y el de la
+  tabla de una materia. `params.book.chapters` da de cada capítulo la clave, el
+  título, la parte y los libros que lo llevan; un capítulo en bloques lleva
+  además sus secciones, y un capítulo sin secciones es una página de materia.
+- `courses.tsv`: un renglón por curso de una materia, en el orden de la tabla:
+  materia, universidad, el nombre de archivo del curso, su nombre, el nivel, la
+  modalidad, la clave de la página que enlaza (`page`), si esa página es la
+  propia del curso o una que lo lista (`own`) y si tiene confirmada una sección
+  a distancia vigente (`confirmed`).
 - `bib/<Clave>.bib`: las referencias de cada universidad. La clave de una cita
   es la clave de su universidad, el año y letras (`Harvard2026d`).
-- `scripts/setup/book.R`: arma en el render las secciones de un capítulo y sus
-  pestañas desde los bloques, en el orden del registro. Un bloque que el
-  registro no lista detiene el render con su nombre.
-- `scripts/setup/chapters.R`: escribe, desde el registro y los bloques, los
-  callers `_book/<capítulo>.qmd` y las listas de capítulos y de bibliografías
-  de cada master.
+- `scripts/setup/book.R`: arma en el render las secciones de un capítulo en
+  bloques y sus pestañas, en el orden del registro. Un bloque que el registro
+  no lista detiene el render con su nombre.
+- `scripts/setup/chapters.R`: escribe los callers `_book/<capítulo>.qmd`, el
+  resumen de cada libro y las listas de capítulos y de bibliografías de cada
+  master. El caller de un capítulo en bloques tiene su título y la llamada a
+  `book.R`; el de una materia es la página entera, escrita desde `courses.tsv`
+  y los fragmentos, con el include de la bibliografía de la materia y el de
+  cada ficha.
 
 Una universidad, un capítulo o una sección nuevos son una entrada en
-`params.yml` y una corrida, desde la raíz, de:
+`params.yml`; un curso nuevo de una materia es un renglón de `courses.tsv` y su
+fragmento. Después de cualquiera de esos cambios, o de cambiar los temas de un
+fragmento o la bibliografía de una materia, se corre desde la raíz:
 
 ```text
 Rscript scripts/setup/chapters.R
@@ -80,8 +105,8 @@ Rscript scripts/setup/chapters.R
 Desde la raíz del repositorio:
 
 ```text
-ngr render --manifest manifest.json --only bio,cs,book --dry-run
-ngr render --manifest manifest.json --only bio,cs,book
+ngr render --manifest manifest.json --only bio,cs --dry-run
+ngr render --manifest manifest.json --only bio,cs
 ```
 
 La primera línea valida el manifiesto y la selección sin renderizar. La salida
@@ -129,7 +154,10 @@ hosts que no se piden (`refused`) y los que piden navegador (`browser`).
 `checks/lines.py` coteja, sin pedir nada, cada línea con cita del libro contra
 las copias ya guardadas de sus páginas, las de cada vía y las del registro: las
 frases entre comillas y, en los bullets sin comillas, el código, el título y
-los demás elementos:
+los demás elementos. De una materia coteja cada texto de cada fragmento y cada
+libro de su bibliografía, entero, contra la página de su cita (un libro que
+listan varias páginas se da por hallado cuando una lo imprime), y el nombre y
+la modalidad de cada renglón de `courses.tsv` contra su página:
 
 ```text
 python3 -I -B checks/lines.py . ledgers/lines.csv

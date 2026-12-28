@@ -1,12 +1,119 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Histology and Pathology
 
-```{r}
-#| results: asis
-.printChapter("histopath", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Berkeley | [MCELLBI X475 Pathophysiology](#sec-histopath-berkeley-mcellbix475) |  | Online |  |
+| Edinburgh | [BIME11111 Histology](#sec-histopath-edinburgh-bime11111) | G | Online Distance Learning | 5 |
+| Florida | [GMS 5630 Medical Histology](#sec-histopath-uf-gms5630) | G | Online | 16 |
+| Harvard | [BIOS E-162b Human Pathophysiology II](#sec-histopath-harvard-biose162b) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [AS.410.614 Clinicopathologic Foundations of Cancer](#sec-histopath-jhu-as410614)† |  |  |  |
+| Oregon State | [BHS 329 Mechanisms of Disease: Introduction to General Pathology](#sec-histopath-osu-bhs329) |  | Online |  |
+| Queen's | [PATH 310 Foundational Pathology and Molecular Medicine](#sec-histopath-queens-path310) | UG | online |  |
+| Queen's | [ANAT 309 Functional Histology](#sec-histopath-queens-anat309)† | UG |  |  |
+| UC San Diego | [FPM-X406.17 Pathophysiology of Human Disease](#sec-histopath-ucsd-fpmx40617) |  | Online | 6 |
+| UCLA | [PATH X 406 Histology for the Health Sciences: Organ Systems](#sec-histopath-ucla-pathx406) |  | Online |  |
+| UCLA | [PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body](#sec-histopath-ucla-physcix45910) |  | Online |  |
+| UOC | [Fisiopatología](#sec-histopath-uoc-fisiopatologia)† |  | online |  |
+| UT Arlington | [BIOL 5341 Histology](#sec-histopath-utarlington-biol5341) | G | online and asynchronous |  |
+| Washington | [PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering](#sec-histopath-uw-pharbe505) | G | online |  |
+
+: Courses in Histology and Pathology {#tbl-histopath tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-histopath-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/histopath.bibliography.md >}}
+
+## MCELLBI X475 Pathophysiology {#sec-histopath-berkeley-mcellbix475 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=30483385>
+
+{{< include /_chapters/histopath.Berkeley.MCELLBIX475.md >}}
+
+## BIME11111 Histology {#sec-histopath-edinburgh-bime11111 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxbime11111.htm>
+
+{{< include /_chapters/histopath.Edinburgh.BIME11111.md >}}
+
+## GMS 5630 Medical Histology {#sec-histopath-uf-gms5630 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/programs/courses/medical-histology/>
+
+{{< include /_chapters/histopath.UF.GMS5630.md >}}
+
+## BIOS E-162b Human Pathophysiology II {#sec-histopath-harvard-biose162b .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/human-pathophysiology-ii/>
+
+{{< include /_chapters/histopath.Harvard.BIOSE162b.md >}}
+
+## AS.410.614 Clinicopathologic Foundations of Cancer {#sec-histopath-jhu-as410614 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.614>
+
+{{< include /_chapters/histopath.JHU.AS410614.md >}}
+
+## BHS 329 Mechanisms of Disease: Introduction to General Pathology {#sec-histopath-osu-bhs329 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BHS&coursenumber=329&termcode=all>
+
+{{< include /_chapters/histopath.OSU.BHS329.md >}}
+
+## PATH 310 Foundational Pathology and Molecular Medicine {#sec-histopath-queens-path310 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## ANAT 309 Functional Histology {#sec-histopath-queens-anat309 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## FPM-X406.17 Pathophysiology of Human Disease {#sec-histopath-ucsd-fpmx40617 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/pathophysiology-of-human-disease-fpm-x406-17>
+
+{{< include /_chapters/histopath.UCSD.FPMX40617.md >}}
+
+## PATH X 406 Histology for the Health Sciences: Organ Systems {#sec-histopath-ucla-pathx406 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/histology-health-sciences-organ-systems-path-x-406>
+
+{{< include /_chapters/histopath.UCLA.PATHX406.md >}}
+
+## PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body {#sec-histopath-ucla-physcix45910 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/introduction-pathophysiology-disease-states-human-body-physci-x-45910>
+
+{{< include /_chapters/histopath.UCLA.PHYSCIX45910.md >}}
+
+## Fisiopatología {#sec-histopath-uoc-fisiopatologia .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## BIOL 5341 Histology {#sec-histopath-utarlington-biol5341 .unnumbered .unlisted}
+
+UT Arlington · listed in <https://catalog.uta.edu/science/biology/graduate/bio-no-thesis-ms/>
+
+{{< include /_chapters/histopath.UTArlington.BIOL5341.md >}}
+
+## PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering {#sec-histopath-uw-pharbe505 .unnumbered .unlisted}
+
+Washington · listed in <https://www.washington.edu/students/crscat/pharbe.html>
+
+{{< include /_chapters/histopath.UW.PHARBE505.md >}}
+

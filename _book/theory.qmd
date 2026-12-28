@@ -1,12 +1,62 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Theory of Computation
 
-```{r}
-#| results: asis
-.printChapter("theory", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-120 Introduction to Algorithms and Their Limitations](#sec-theory-harvard-cscie120) | UG, G | Online Asynchronous |  |
+| Johns Hopkins | [EN.605.630 Theory of Computation](#sec-theory-jhu-en605630)† |  |  |  |
+| Johns Hopkins | [EN.605.729 Formal Methods](#sec-theory-jhu-en605729)† |  |  |  |
+| Oregon State | [CS 321 Introduction to Theory of Computation](#sec-theory-osu-cs321) |  | Online |  |
+| Oregon State | [CS 529 Selected Topics in Theoretical Computer Science](#sec-theory-osu-cs529) |  | Online |  |
+
+: Courses in Theory of Computation {#tbl-theory tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-theory-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/theory.bibliography.md >}}
+
+## CSCI E-120 Introduction to Algorithms and Their Limitations {#sec-theory-harvard-cscie120 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-algorithms-and-their-limitations/>
+
+{{< include /_chapters/theory.Harvard.CSCIE120.md >}}
+
+## EN.605.630 Theory of Computation {#sec-theory-jhu-en605630 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.630>
+
+{{< include /_chapters/theory.JHU.EN605630.md >}}
+
+## EN.605.729 Formal Methods {#sec-theory-jhu-en605729 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.729>
+
+{{< include /_chapters/theory.JHU.EN605729.md >}}
+
+## CS 321 Introduction to Theory of Computation {#sec-theory-osu-cs321 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=321&termcode=all>
+
+{{< include /_chapters/theory.OSU.CS321.md >}}
+
+## CS 529 Selected Topics in Theoretical Computer Science {#sec-theory-osu-cs529 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=529&termcode=all>
+
+{{< include /_chapters/theory.OSU.CS529.md >}}
+

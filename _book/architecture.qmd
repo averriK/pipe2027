@@ -1,12 +1,86 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Computer Architecture
 
-```{r}
-#| results: asis
-.printChapter("architecture", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Johns Hopkins | [EN.605.204 Computer Organization](#sec-architecture-jhu-en605204)† |  |  |  |
+| Johns Hopkins | [EN.605.611 Foundations of Computer Architecture](#sec-architecture-jhu-en605611)† |  |  |  |
+| Johns Hopkins | [EN.605.616 Multiprocessor Architecture & Programming](#sec-architecture-jhu-en605616)† |  |  |  |
+| Oregon State | [CS 271 Computer Architecture and Assembly Language](#sec-architecture-osu-cs271) |  | Online |  |
+| Oregon State | [CS 472 Computer Architecture](#sec-architecture-osu-cs472) |  | Online |  |
+| Oregon State | [CS 572 Computer Architecture](#sec-architecture-osu-cs572) |  | Online |  |
+| Oregon State | [CS 579 Topics in Computer Architecture and Parallel Processing](#sec-architecture-osu-cs579) |  | Online |  |
+| UOC | [Fundamentos de computadores](#sec-architecture-uoc-fundamentosdecomputadores) |  | 100% Online | 4 |
+| UOC | [Estructura de computadores](#sec-architecture-uoc-estructuradecomputadores) |  | 100% Online | 7 |
+
+: Courses in Computer Architecture {#tbl-architecture tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## EN.605.204 Computer Organization {#sec-architecture-jhu-en605204 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.204>
+
+{{< include /_chapters/architecture.JHU.EN605204.md >}}
+
+## EN.605.611 Foundations of Computer Architecture {#sec-architecture-jhu-en605611 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.611>
+
+{{< include /_chapters/architecture.JHU.EN605611.md >}}
+
+## EN.605.616 Multiprocessor Architecture & Programming {#sec-architecture-jhu-en605616 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.616>
+
+{{< include /_chapters/architecture.JHU.EN605616.md >}}
+
+## CS 271 Computer Architecture and Assembly Language {#sec-architecture-osu-cs271 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=271&termcode=all>
+
+{{< include /_chapters/architecture.OSU.CS271.md >}}
+
+## CS 472 Computer Architecture {#sec-architecture-osu-cs472 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=472&termcode=all>
+
+{{< include /_chapters/architecture.OSU.CS472.md >}}
+
+## CS 572 Computer Architecture {#sec-architecture-osu-cs572 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=572&termcode=all>
+
+{{< include /_chapters/architecture.OSU.CS572.md >}}
+
+## CS 579 Topics in Computer Architecture and Parallel Processing {#sec-architecture-osu-cs579 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=579&termcode=all>
+
+{{< include /_chapters/architecture.OSU.CS579.md >}}
+
+## Fundamentos de computadores {#sec-architecture-uoc-fundamentosdecomputadores .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-computadores>
+
+{{< include /_chapters/architecture.UOC.Fundamentosdecomputadores.md >}}
+
+## Estructura de computadores {#sec-architecture-uoc-estructuradecomputadores .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-estructura-computadores>
+
+{{< include /_chapters/architecture.UOC.Estructuradecomputadores.md >}}
+

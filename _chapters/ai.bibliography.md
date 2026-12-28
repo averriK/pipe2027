@@ -1,0 +1,5 @@
+- Book: Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems by Aurélien Géron ISBN 9781098125974 [@UCLA2026ac]
+- Feature Engineering for Machine Learning ISBN 1491953241 [@UCLA2026ac]
+- The Hundred-Page Machine Learning Book ISBN 1999579518 [@UCLA2026ac]
+- Deep Learning (Adaptive Computation and Machine Learning series) ISBN 9780262035613 [@UCLA2026ae]
+- Deep Learning with Python ISBN 9781617296864 [@UCLA2026ae]

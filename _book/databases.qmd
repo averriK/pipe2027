@@ -1,12 +1,116 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Databases
 
-```{r}
-#| results: asis
-.printChapter("databases", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-59 Designing and Developing Relational and NoSQL Databases](#sec-databases-harvard-cscie59) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-151 Introduction to Databases with SQL](#sec-databases-harvard-cscie151) | UG, G | Online Asynchronous |  |
+| Johns Hopkins | [EN.605.641 Principles of Database Systems](#sec-databases-jhu-en605641)† |  |  |  |
+| Johns Hopkins | [EN.605.741 Large-Scale Database Systems](#sec-databases-jhu-en605741)† |  |  |  |
+| Johns Hopkins | [EN.605.748 AI and Database Systems](#sec-databases-jhu-en605748)† |  |  |  |
+| Oregon State | [CS 340 Introduction to Databases](#sec-databases-osu-cs340) |  | Online |  |
+| Oregon State | [CS 540 Database Management Systems](#sec-databases-osu-cs540) |  | Online |  |
+| UCLA | [COM SCI X 414.61 Introduction to SQL](#sec-databases-ucla-comscix41461) |  | Online |  |
+| UCLA | [COM SCI X 414.65 Advanced Structured Query Language (SQL) Syntax](#sec-databases-ucla-comscix41465) |  | Online |  |
+| UCLA | [COM SCI X 450.3 Large-Scale Data Management](#sec-databases-ucla-comscix4503) |  | Online |  |
+| UIUC | [CS 411 Database Systems](#sec-databases-uiuc-cs411) |  | ONL |  |
+| UOC | [Uso de bases de datos](#sec-databases-uoc-usodebasesdedatos) |  | 100% Online | 8 |
+| UOC | [Diseño de bases de datos](#sec-databases-uoc-disenodebasesdedatos) |  | 100% Online | 5 |
+
+: Courses in Databases {#tbl-databases tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-databases-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/databases.bibliography.md >}}
+
+## CSCI E-59 Designing and Developing Relational and NoSQL Databases {#sec-databases-harvard-cscie59 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/designing-and-developing-relational-and-nosql-databases/>
+
+{{< include /_chapters/databases.Harvard.CSCIE59.md >}}
+
+## CSCI E-151 Introduction to Databases with SQL {#sec-databases-harvard-cscie151 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-databases-with-sql/>
+
+{{< include /_chapters/databases.Harvard.CSCIE151.md >}}
+
+## EN.605.641 Principles of Database Systems {#sec-databases-jhu-en605641 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.641>
+
+{{< include /_chapters/databases.JHU.EN605641.md >}}
+
+## EN.605.741 Large-Scale Database Systems {#sec-databases-jhu-en605741 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.741>
+
+{{< include /_chapters/databases.JHU.EN605741.md >}}
+
+## EN.605.748 AI and Database Systems {#sec-databases-jhu-en605748 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.748>
+
+## CS 340 Introduction to Databases {#sec-databases-osu-cs340 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=340&termcode=all>
+
+{{< include /_chapters/databases.OSU.CS340.md >}}
+
+## CS 540 Database Management Systems {#sec-databases-osu-cs540 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=540&termcode=all>
+
+{{< include /_chapters/databases.OSU.CS540.md >}}
+
+## COM SCI X 414.61 Introduction to SQL {#sec-databases-ucla-comscix41461 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/software-development-programming/course/introduction-sql-com-sci-x-41461>
+
+{{< include /_chapters/databases.UCLA.COMSCIX41461.md >}}
+
+## COM SCI X 414.65 Advanced Structured Query Language (SQL) Syntax {#sec-databases-ucla-comscix41465 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/advanced-structured-query-language-sql-syntax>
+
+{{< include /_chapters/databases.UCLA.COMSCIX41465.md >}}
+
+## COM SCI X 450.3 Large-Scale Data Management {#sec-databases-ucla-comscix4503 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/large-scale-data-management-com-sci-x-4503>
+
+{{< include /_chapters/databases.UCLA.COMSCIX4503.md >}}
+
+## CS 411 Database Systems {#sec-databases-uiuc-cs411 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS411DS3-120271>
+
+{{< include /_chapters/databases.UIUC.CS411.md >}}
+
+## Uso de bases de datos {#sec-databases-uoc-usodebasesdedatos .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-uso-bases-datos>
+
+{{< include /_chapters/databases.UOC.Usodebasesdedatos.md >}}
+
+## Diseño de bases de datos {#sec-databases-uoc-disenodebasesdedatos .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-base-datos>
+
+{{< include /_chapters/databases.UOC.Disenodebasesdedatos.md >}}
+

@@ -1,0 +1,3 @@
+- Biomedical Engineering: Bridging Medicine and Technology. Saltzman. Cambridge Texts [@Edinburgh2026j]
+- Tissue engineering for artificial organs: regenerative medicine, smart diagnostics and personalised medicine. Hasan. Wiley-VCH [@Edinburgh2026j]
+- Biomaterials: An introduction to Materials in Medicine, Second edition. Buddy D. Ratner. Academic Press. ISBN:9780125824637 [@Purdue2026j]

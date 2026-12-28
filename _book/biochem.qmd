@@ -1,12 +1,100 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Biochemistry
 
-```{r}
-#| results: asis
-.printChapter("biochem", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Berkeley | [MCELLBI X115A Biochemistry](#sec-biochem-berkeley-mcellbix115a) |  | Online |  |
+| Florida | [BCH 4024 Introduction to Biochemistry and Molecular Biology](#sec-biochem-uf-bch4024) | UG | Online | 3 |
+| Harvard | [BIOS E-10 Introduction to Biochemistry](#sec-biochem-harvard-biose10) | UG, G | Online Synchronous |  |
+| Johns Hopkins | [NR.110.207 Biochemistry with Lab](#sec-biochem-jhu-nr110207)† | UG | online |  |
+| Oregon State | [BB 450 General Biochemistry](#sec-biochem-osu-bb450) |  | Online |  |
+| Oregon State | [BB 451 General Biochemistry](#sec-biochem-osu-bb451) |  | Online |  |
+| Penn | [PHYL 2200 Biochemistry – Chemical Principles of Living Systems](#sec-biochem-penn-phyl2200)† | UG | online |  |
+| Queen's | [BCHM 270 Biochemical Basis of Health and Disease](#sec-biochem-queens-bchm270) | UG | online |  |
+| UC San Diego | [BIOL-X403.57 Biochemistry](#sec-biochem-ucsd-biolx40357) |  | Online | 10 |
+| UCLA | [CHEM XL 153A Biochemistry: Introduction to Structure, Enzymes and Metabolism](#sec-biochem-ucla-chemxl153a) |  | Live Online |  |
+| UOC | [Bioquímica](#sec-biochem-uoc-bioquimica)† |  | online |  |
+
+: Courses in Biochemistry {#tbl-biochem tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-biochem-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/biochem.bibliography.md >}}
+
+## MCELLBI X115A Biochemistry {#sec-biochem-berkeley-mcellbix115a .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41570>
+
+{{< include /_chapters/biochem.Berkeley.MCELLBIX115A.md >}}
+
+## BCH 4024 Introduction to Biochemistry and Molecular Biology {#sec-biochem-uf-bch4024 .unnumbered .unlisted}
+
+Florida · <https://biochem.med.ufl.edu/academics/distance-education/introduction-to-biochemistry-and-molecular-biology/>
+
+{{< include /_chapters/biochem.UF.BCH4024.md >}}
+
+## BIOS E-10 Introduction to Biochemistry {#sec-biochem-harvard-biose10 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-biochemistry-3/>
+
+{{< include /_chapters/biochem.Harvard.BIOSE10.md >}}
+
+## NR.110.207 Biochemistry with Lab {#sec-biochem-jhu-nr110207 .unnumbered .unlisted}
+
+Johns Hopkins · listed in <https://e-catalogue.jhu.edu/nursing/prerequisites/>
+
+{{< include /_chapters/biochem.JHU.NR110207.md >}}
+
+## BB 450 General Biochemistry {#sec-biochem-osu-bb450 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BB&coursenumber=450&termcode=all>
+
+{{< include /_chapters/biochem.OSU.BB450.md >}}
+
+## BB 451 General Biochemistry {#sec-biochem-osu-bb451 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BB&coursenumber=451&termcode=all>
+
+{{< include /_chapters/biochem.OSU.BB451.md >}}
+
+## PHYL 2200 Biochemistry – Chemical Principles of Living Systems {#sec-biochem-penn-phyl2200 .unnumbered .unlisted}
+
+Penn · <https://lpsonline.sas.upenn.edu/academics/courses/phyl-2200-biochemistry-chemical-principles-living-systems>
+
+{{< include /_chapters/biochem.Penn.PHYL2200.md >}}
+
+## BCHM 270 Biochemical Basis of Health and Disease {#sec-biochem-queens-bchm270 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## BIOL-X403.57 Biochemistry {#sec-biochem-ucsd-biolx40357 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/biochemistry-biol-x403-57>
+
+{{< include /_chapters/biochem.UCSD.BIOLX40357.md >}}
+
+## CHEM XL 153A Biochemistry: Introduction to Structure, Enzymes and Metabolism {#sec-biochem-ucla-chemxl153a .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/biochemistry-introduction-structure-enzymes-and-metabolism-chem-xl>
+
+{{< include /_chapters/biochem.UCLA.CHEMXL153A.md >}}
+
+## Bioquímica {#sec-biochem-uoc-bioquimica .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+

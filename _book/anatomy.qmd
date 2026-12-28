@@ -1,12 +1,156 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Anatomy
 
-```{r}
-#| results: asis
-.printChapter("anatomy", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Arizona State | [BIO 160 Introduction to Anatomy and Physiology](#sec-anatomy-asu-bio160) |  | online |  |
+| Berkeley | [INTEGBI X104 General Human Anatomy](#sec-anatomy-berkeley-integbix104) |  | Online |  |
+| Columbia | [NURS4105N Human Anatomy & Physiology I with Lab](#sec-anatomy-columbia-nurs4105n) | UG | fully online |  |
+| Columbia | [NURS4106N Human Anatomy & Physiology II with Lab](#sec-anatomy-columbia-nurs4106n) | UG | fully online |  |
+| Columbia | [APBM E4650 Anatomy for Physicists and Engineers](#sec-anatomy-columbia-apbme4650)† | G |  |  |
+| Edinburgh | [BIME11108 Advanced Human Anatomy 1](#sec-anatomy-edinburgh-bime11108) | G | Online Distance Learning | 1 |
+| Edinburgh | [BIME11109 Advanced Human Anatomy 2](#sec-anatomy-edinburgh-bime11109) | G | Online Distance Learning | 1 |
+| Florida | [GMS 5605 Medical Human Anatomy](#sec-anatomy-uf-gms5605) | G | Online | 16 |
+| Florida | [GMS 5606L Medical Anatomy Lab](#sec-anatomy-uf-gms5606l) | G | Online | 17 |
+| Harvard | [BIOS E-65c Clinical Anatomy and Physiology I](#sec-anatomy-harvard-biose65c) | UG, G | Live Attendance Web Conference | 14 |
+| Harvard | [BIOS E-65d Clinical Anatomy and Physiology II](#sec-anatomy-harvard-biose65d) | UG, G | Online Synchronous |  |
+| Johns Hopkins | [NR.110.204 Anatomy with Lab](#sec-anatomy-jhu-nr110204)† | UG | online |  |
+| Oregon State | [BI 255 Principles of Human Anatomy and Physiology](#sec-anatomy-osu-bi255) |  | Online |  |
+| Oregon State | [BI 256 Principles of Human Anatomy and Physiology](#sec-anatomy-osu-bi256) |  | Online |  |
+| Queen's | [ANAT 100 Anatomy of the Human Body](#sec-anatomy-queens-anat100) | UG | online with a virtual cadaver |  |
+| UC San Diego | [BIOL-X403.66 Human Anatomy](#sec-anatomy-ucsd-biolx40366) |  | Online | 9 |
+| UC San Diego | [FPM-X406.84 Human Anatomy with Lab](#sec-anatomy-ucsd-fpmx40684) |  | Online | 2 |
+| UCLA | [PHYSCI XL 13 Introduction to Human Anatomy](#sec-anatomy-ucla-physcixl13) |  | Live Online |  |
+| UOC | [Anatomía](#sec-anatomy-uoc-anatomia)† |  | online |  |
+
+: Courses in Anatomy {#tbl-anatomy tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-anatomy-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/anatomy.bibliography.md >}}
+
+## BIO 160 Introduction to Anatomy and Physiology {#sec-anatomy-asu-bio160 .unnumbered .unlisted}
+
+Arizona State · <https://courses.ea.asu.edu/introduction-to-anatomy-and-physiology-bio-160/>
+
+{{< include /_chapters/anatomy.ASU.BIO160.md >}}
+
+## INTEGBI X104 General Human Anatomy {#sec-anatomy-berkeley-integbix104 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41331>
+
+{{< include /_chapters/anatomy.Berkeley.INTEGBIX104.md >}}
+
+## NURS4105N Human Anatomy & Physiology I with Lab {#sec-anatomy-columbia-nurs4105n .unnumbered .unlisted}
+
+Columbia · <https://www.nursing.columbia.edu/courses/human-anatomy-physiology-i-lab-nurs4105n>
+
+{{< include /_chapters/anatomy.Columbia.NURS4105N.md >}}
+
+## NURS4106N Human Anatomy & Physiology II with Lab {#sec-anatomy-columbia-nurs4106n .unnumbered .unlisted}
+
+Columbia · <https://www.nursing.columbia.edu/courses/human-anatomy-physiology-ii-lab-nurs4106n>
+
+{{< include /_chapters/anatomy.Columbia.NURS4106N.md >}}
+
+## APBM E4650 Anatomy for Physicists and Engineers {#sec-anatomy-columbia-apbme4650 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/anatomy.Columbia.APBME4650.md >}}
+
+## BIME11108 Advanced Human Anatomy 1 {#sec-anatomy-edinburgh-bime11108 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxbime11108.htm>
+
+{{< include /_chapters/anatomy.Edinburgh.BIME11108.md >}}
+
+## BIME11109 Advanced Human Anatomy 2 {#sec-anatomy-edinburgh-bime11109 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxbime11109.htm>
+
+{{< include /_chapters/anatomy.Edinburgh.BIME11109.md >}}
+
+## GMS 5605 Medical Human Anatomy {#sec-anatomy-uf-gms5605 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/programs/courses/medical-human-anatomy/>
+
+{{< include /_chapters/anatomy.UF.GMS5605.md >}}
+
+## GMS 5606L Medical Anatomy Lab {#sec-anatomy-uf-gms5606l .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/programs/courses/medical-anatomy-lab/>
+
+{{< include /_chapters/anatomy.UF.GMS5606L.md >}}
+
+## BIOS E-65c Clinical Anatomy and Physiology I {#sec-anatomy-harvard-biose65c .unnumbered .unlisted}
+
+Harvard · <https://harvard.simplesyllabus.com/en-US/doc/741ll7ui6>
+
+{{< include /_chapters/anatomy.Harvard.BIOSE65c.md >}}
+
+## BIOS E-65d Clinical Anatomy and Physiology II {#sec-anatomy-harvard-biose65d .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/clinical-anatomy-and-physiology-ii/>
+
+{{< include /_chapters/anatomy.Harvard.BIOSE65d.md >}}
+
+## NR.110.204 Anatomy with Lab {#sec-anatomy-jhu-nr110204 .unnumbered .unlisted}
+
+Johns Hopkins · listed in <https://e-catalogue.jhu.edu/nursing/prerequisites/>
+
+{{< include /_chapters/anatomy.JHU.NR110204.md >}}
+
+## BI 255 Principles of Human Anatomy and Physiology {#sec-anatomy-osu-bi255 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=255&termcode=all>
+
+{{< include /_chapters/anatomy.OSU.BI255.md >}}
+
+## BI 256 Principles of Human Anatomy and Physiology {#sec-anatomy-osu-bi256 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=256&termcode=all>
+
+{{< include /_chapters/anatomy.OSU.BI256.md >}}
+
+## ANAT 100 Anatomy of the Human Body {#sec-anatomy-queens-anat100 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## BIOL-X403.66 Human Anatomy {#sec-anatomy-ucsd-biolx40366 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/human-anatomy-biol-x403-66>
+
+{{< include /_chapters/anatomy.UCSD.BIOLX40366.md >}}
+
+## FPM-X406.84 Human Anatomy with Lab {#sec-anatomy-ucsd-fpmx40684 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/human-anatomy-with-lab-fpm-x406-84>
+
+{{< include /_chapters/anatomy.UCSD.FPMX40684.md >}}
+
+## PHYSCI XL 13 Introduction to Human Anatomy {#sec-anatomy-ucla-physcixl13 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/introduction-human-anatomy-physci-xl-13>
+
+{{< include /_chapters/anatomy.UCLA.PHYSCIXL13.md >}}
+
+## Anatomía {#sec-anatomy-uoc-anatomia .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+

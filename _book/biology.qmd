@@ -1,12 +1,260 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Biology
 
-```{r}
-#| results: asis
-.printChapter("biology", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Berkeley | [MCELLBI X116 Cell Biology](#sec-biology-berkeley-mcellbix116) |  | Online |  |
+| Berkeley | [MCELLBI X121 Molecular Cell Biology](#sec-biology-berkeley-mcellbix121) |  | Online | 10 |
+| Berkeley | [MCELLBI X110 Immunology](#sec-biology-berkeley-mcellbix110) |  | Online |  |
+| Brandeis | [RBIF 102 Molecular Biology, Genetics, and Disease](#sec-biology-brandeis-rbif102)† | G | online |  |
+| Brandeis | [RABE 105 Molecular and Cellular Biology](#sec-biology-brandeis-rabe105)† | G | online |  |
+| Case Western | [EBME 451 Cellular and Molecular Physiology](#sec-biology-cwru-ebme451) |  | online |  |
+| Columbia | [NURS4110N Microbiology with Lab](#sec-biology-columbia-nurs4110n) | UG | fully online |  |
+| Harvard | [BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture)](#sec-biology-harvard-biose1ax) | UG | Online Synchronous |  |
+| Harvard | [BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture)](#sec-biology-harvard-biose1bx) | UG | Online Synchronous |  |
+| Harvard | [BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab)](#sec-biology-harvard-biose1axl) | UG | Online Synchronous |  |
+| Harvard | [BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab)](#sec-biology-harvard-biose1bxl) | UG | Online Synchronous |  |
+| Harvard | [BIOS E-16 Cell Biology](#sec-biology-harvard-biose16) | UG, G | Online Synchronous |  |
+| Harvard | [BIOS E-12 Principles and Techniques of Molecular Biology](#sec-biology-harvard-biose12) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [NR.110.208 Introduction to Biology with Lab](#sec-biology-jhu-nr110208)† | UG | online |  |
+| Johns Hopkins | [EN.585.607 Molecular Biology](#sec-biology-jhu-en585607)† |  |  |  |
+| Johns Hopkins | [AS.410.602 Molecular Biology](#sec-biology-jhu-as410602)† |  |  |  |
+| Johns Hopkins | [AS.410.603 Advanced Cell Biology](#sec-biology-jhu-as410603)† |  |  |  |
+| NYU | [BI-GY 7683 Biology and Biotechnology for Bioinformatics](#sec-biology-nyu-bigy7683) | G | online |  |
+| Open University | [S296 Cell and molecular biology](#sec-biology-ou-s296) | UG | online |  |
+| Oregon State | [BI 204 Introductory Biology I](#sec-biology-osu-bi204) |  | Online |  |
+| Oregon State | [BB 314 Cell and Molecular Biology](#sec-biology-osu-bb314) |  | Online |  |
+| Penn | [PHYL 1200 Foundations of Life Sciences](#sec-biology-penn-phyl1200)† | UG | online |  |
+| Queen's | [BCHM 218 Molecular Biology](#sec-biology-queens-bchm218) | UG | online |  |
+| Queen's | [MICR 270 Infection, Immunity and Inflammation](#sec-biology-queens-micr270) | UG | online |  |
+| UC San Diego | [BIOL-X403.48 General Biology with Lab](#sec-biology-ucsd-biolx40348) |  | Online | 7 |
+| UC San Diego | [BIOL-X403.64 General Biology II with Lab](#sec-biology-ucsd-biolx40364) |  | Online |  |
+| UC San Diego | [BIOL-X403.58 Cell and Molecular Biology](#sec-biology-ucsd-biolx40358) |  | Online |  |
+| UC San Diego | [BIOL-X403.99 Cell and Molecular Biology Lab](#sec-biology-ucsd-biolx40399) |  | Online |  |
+| UCLA | [LIFESCI XL 7A Cell and Molecular Biology](#sec-biology-ucla-lifescixl7a) |  | Live Online |  |
+| UCLA | [MCD BIO XL 100 Introduction to Cell Biology](#sec-biology-ucla-mcdbioxl100) |  | Live Online |  |
+| UOC | [M0.150 Biología molecular](#sec-biology-uoc-m0150) |  |  | 28 |
+| UOC | [81.679 Biología celular](#sec-biology-uoc-81679) |  |  | 6 |
+| UOC | [Biología molecular](#sec-biology-uoc-biologiamolecular)† |  | online |  |
+| UT Arlington | [BIOL 5359 Medical Molecular Biology](#sec-biology-utarlington-biol5359) | G | online and asynchronous |  |
+| Washington | [PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I](#sec-biology-uw-pharbe500) | G | online |  |
+
+: Courses in Biology {#tbl-biology tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-biology-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/biology.bibliography.md >}}
+
+## MCELLBI X116 Cell Biology {#sec-biology-berkeley-mcellbix116 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41571>
+
+{{< include /_chapters/biology.Berkeley.MCELLBIX116.md >}}
+
+## MCELLBI X121 Molecular Cell Biology {#sec-biology-berkeley-mcellbix121 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41572>
+
+{{< include /_chapters/biology.Berkeley.MCELLBIX121.md >}}
+
+## MCELLBI X110 Immunology {#sec-biology-berkeley-mcellbix110 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41569>
+
+{{< include /_chapters/biology.Berkeley.MCELLBIX110.md >}}
+
+## RBIF 102 Molecular Biology, Genetics, and Disease {#sec-biology-brandeis-rbif102 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RABE 105 Molecular and Cellular Biology {#sec-biology-brandeis-rabe105 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## EBME 451 Cellular and Molecular Physiology {#sec-biology-cwru-ebme451 .unnumbered .unlisted}
+
+Case Western · listed in <https://online-engineering.case.edu/ms-biomedical-engineering>
+
+{{< include /_chapters/biology.CWRU.EBME451.md >}}
+
+## NURS4110N Microbiology with Lab {#sec-biology-columbia-nurs4110n .unnumbered .unlisted}
+
+Columbia · <https://www.nursing.columbia.edu/courses/microbiology-lab-nurs4110n>
+
+{{< include /_chapters/biology.Columbia.NURS4110N.md >}}
+
+## BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture) {#sec-biology-harvard-biose1ax .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-molecular-and-cellular-biology-lecture-2/>
+
+{{< include /_chapters/biology.Harvard.BIOSE1ax.md >}}
+
+## BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture) {#sec-biology-harvard-biose1bx .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-organismic-and-evolutionary-biology-lecture-2/>
+
+{{< include /_chapters/biology.Harvard.BIOSE1bx.md >}}
+
+## BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab) {#sec-biology-harvard-biose1axl .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-molecular-and-cellular-biology-lab-2/>
+
+{{< include /_chapters/biology.Harvard.BIOSE1axl.md >}}
+
+## BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab) {#sec-biology-harvard-biose1bxl .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-organismic-and-evolutionary-biology-lab-2/>
+
+{{< include /_chapters/biology.Harvard.BIOSE1bxl.md >}}
+
+## BIOS E-16 Cell Biology {#sec-biology-harvard-biose16 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/cell-biology/>
+
+{{< include /_chapters/biology.Harvard.BIOSE16.md >}}
+
+## BIOS E-12 Principles and Techniques of Molecular Biology {#sec-biology-harvard-biose12 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/principles-and-techniques-of-molecular-biology-2/>
+
+{{< include /_chapters/biology.Harvard.BIOSE12.md >}}
+
+## NR.110.208 Introduction to Biology with Lab {#sec-biology-jhu-nr110208 .unnumbered .unlisted}
+
+Johns Hopkins · listed in <https://e-catalogue.jhu.edu/nursing/prerequisites/>
+
+{{< include /_chapters/biology.JHU.NR110208.md >}}
+
+## EN.585.607 Molecular Biology {#sec-biology-jhu-en585607 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.607>
+
+{{< include /_chapters/biology.JHU.EN585607.md >}}
+
+## AS.410.602 Molecular Biology {#sec-biology-jhu-as410602 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.602>
+
+{{< include /_chapters/biology.JHU.AS410602.md >}}
+
+## AS.410.603 Advanced Cell Biology {#sec-biology-jhu-as410603 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.603>
+
+{{< include /_chapters/biology.JHU.AS410603.md >}}
+
+## BI-GY 7683 Biology and Biotechnology for Bioinformatics {#sec-biology-nyu-bigy7683 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207683>
+
+{{< include /_chapters/biology.NYU.BIGY7683.md >}}
+
+## S296 Cell and molecular biology {#sec-biology-ou-s296 .unnumbered .unlisted}
+
+Open University · <https://www.open.ac.uk/courses/modules/s296/>
+
+## BI 204 Introductory Biology I {#sec-biology-osu-bi204 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=204&termcode=all>
+
+{{< include /_chapters/biology.OSU.BI204.md >}}
+
+## BB 314 Cell and Molecular Biology {#sec-biology-osu-bb314 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BB&coursenumber=314&termcode=all>
+
+{{< include /_chapters/biology.OSU.BB314.md >}}
+
+## PHYL 1200 Foundations of Life Sciences {#sec-biology-penn-phyl1200 .unnumbered .unlisted}
+
+Penn · <https://lpsonline.sas.upenn.edu/academics/courses/phyl-1200-foundations-life-sciences>
+
+{{< include /_chapters/biology.Penn.PHYL1200.md >}}
+
+## BCHM 218 Molecular Biology {#sec-biology-queens-bchm218 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## MICR 270 Infection, Immunity and Inflammation {#sec-biology-queens-micr270 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## BIOL-X403.48 General Biology with Lab {#sec-biology-ucsd-biolx40348 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/general-biology-with-lab-biol-x403-48>
+
+{{< include /_chapters/biology.UCSD.BIOLX40348.md >}}
+
+## BIOL-X403.64 General Biology II with Lab {#sec-biology-ucsd-biolx40364 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/general-biology-ii-with-lab-biol-x403-64>
+
+{{< include /_chapters/biology.UCSD.BIOLX40364.md >}}
+
+## BIOL-X403.58 Cell and Molecular Biology {#sec-biology-ucsd-biolx40358 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-biol-x403-58>
+
+{{< include /_chapters/biology.UCSD.BIOLX40358.md >}}
+
+## BIOL-X403.99 Cell and Molecular Biology Lab {#sec-biology-ucsd-biolx40399 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/cell-and-molecular-biology-lab-biol-x403-99>
+
+{{< include /_chapters/biology.UCSD.BIOLX40399.md >}}
+
+## LIFESCI XL 7A Cell and Molecular Biology {#sec-biology-ucla-lifescixl7a .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/cell-and-molecular-biology-lifesci-xl-7a>
+
+{{< include /_chapters/biology.UCLA.LIFESCIXL7A.md >}}
+
+## MCD BIO XL 100 Introduction to Cell Biology {#sec-biology-ucla-mcdbioxl100 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/introduction-cell-biology-mcd-bio-xl-100>
+
+{{< include /_chapters/biology.UCLA.MCDBIOXL100.md >}}
+
+## M0.150 Biología molecular {#sec-biology-uoc-m0150 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.150&Context=3&Locale=es>
+
+{{< include /_chapters/biology.UOC.M0150.md >}}
+
+## 81.679 Biología celular {#sec-biology-uoc-81679 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=81.679&Context=3&Locale=es>
+
+{{< include /_chapters/biology.UOC.81679.md >}}
+
+## Biología molecular {#sec-biology-uoc-biologiamolecular .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## BIOL 5359 Medical Molecular Biology {#sec-biology-utarlington-biol5359 .unnumbered .unlisted}
+
+UT Arlington · listed in <https://catalog.uta.edu/science/biology/graduate/bio-no-thesis-ms/>
+
+{{< include /_chapters/biology.UTArlington.BIOL5359.md >}}
+
+## PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I {#sec-biology-uw-pharbe500 .unnumbered .unlisted}
+
+Washington · listed in <https://www.washington.edu/students/crscat/pharbe.html>
+
+{{< include /_chapters/biology.UW.PHARBE500.md >}}
+

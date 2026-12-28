@@ -1,12 +1,69 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Transport
 
-```{r}
-#| results: asis
-.printChapter("transport", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Case Western | [EBME 432 Quantitative Analysis of Physiological Systems](#sec-transport-cwru-ebme432) |  | online | 1 |
+| Florida | [EMA 6136 Diffusion, Kinetics, and Transport Phenomena](#sec-transport-uf-ema6136)† | G | online |  |
+| Florida | [EML 6934 Energy Transport at the Nanoscale](#sec-transport-uf-eml6934)† | G | online | 5 |
+| Johns Hopkins | [EN.545.604 Transport Phenomena in Practice](#sec-transport-jhu-en545604)† |  |  |  |
+| UT Austin | [ME 383M Heat Transfer in Industrial Systems](#sec-transport-utaustin-me383m) | G | online |  |
+| UT Austin | [ME 384M Fluid Mechanics in Industrial Processes](#sec-transport-utaustin-me384m) | G | online |  |
+
+: Courses in Transport {#tbl-transport tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-transport-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/transport.bibliography.md >}}
+
+## EBME 432 Quantitative Analysis of Physiological Systems {#sec-transport-cwru-ebme432 .unnumbered .unlisted}
+
+Case Western · listed in <https://online-engineering.case.edu/ms-biomedical-engineering>
+
+{{< include /_chapters/transport.CWRU.EBME432.md >}}
+
+## EMA 6136 Diffusion, Kinetics, and Transport Phenomena {#sec-transport-uf-ema6136 .unnumbered .unlisted}
+
+Florida · <https://gradcatalog.ufl.edu/search/?P=EMA%206136>
+
+{{< include /_chapters/transport.UF.EMA6136.md >}}
+
+## EML 6934 Energy Transport at the Nanoscale {#sec-transport-uf-eml6934 .unnumbered .unlisted}
+
+Florida · <https://mae.ufl.edu/wp-content/uploads/sites/4/gravity_forms/1-a70f8281bfaa6b36c4483560b1679f0d/2026/01/EML6934-Spring-2026-Jingjing-Shi.pdf>
+
+{{< include /_chapters/transport.UF.EML6934.md >}}
+
+## EN.545.604 Transport Phenomena in Practice {#sec-transport-jhu-en545604 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.545.604>
+
+{{< include /_chapters/transport.JHU.EN545604.md >}}
+
+## ME 383M Heat Transfer in Industrial Systems {#sec-transport-utaustin-me383m .unnumbered .unlisted}
+
+UT Austin · listed in <https://executive.engr.utexas.edu/academic-programs/mech-engr/me-engr-curriculum/>
+
+{{< include /_chapters/transport.UTAustin.ME383M.md >}}
+
+## ME 384M Fluid Mechanics in Industrial Processes {#sec-transport-utaustin-me384m .unnumbered .unlisted}
+
+UT Austin · listed in <https://executive.engr.utexas.edu/academic-programs/mech-engr/me-engr-curriculum/>
+
+{{< include /_chapters/transport.UTAustin.ME384M.md >}}
+

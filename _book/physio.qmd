@@ -1,12 +1,309 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Physiology
 
-```{r}
-#| results: asis
-.printChapter("physio", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Arizona State | [BIO 160 Introduction to Anatomy and Physiology](#sec-physio-asu-bio160) |  | online |  |
+| Berkeley | [INTEGBI X109 Mammalian Systemic Physiology](#sec-physio-berkeley-integbix109) |  | Online |  |
+| Case Western | [EBME 451 Cellular and Molecular Physiology](#sec-physio-cwru-ebme451) |  | online |  |
+| Case Western | [EBME 432 Quantitative Analysis of Physiological Systems](#sec-physio-cwru-ebme432) |  | online | 1 |
+| Columbia | [NURS4105N Human Anatomy & Physiology I with Lab](#sec-physio-columbia-nurs4105n) | UG | fully online |  |
+| Columbia | [NURS4106N Human Anatomy & Physiology II with Lab](#sec-physio-columbia-nurs4106n) | UG | fully online |  |
+| Columbia | [BMEN E4001 Quantitative Physiology I](#sec-physio-columbia-bmene4001)† | G |  |  |
+| Columbia | [BMEN E4002 Quant Physiology II:Organ Syst.](#sec-physio-columbia-bmene4002)† | G |  |  |
+| Columbia | [BMEN E6003 Comp Modeling-Physiol Systems](#sec-physio-columbia-bmene6003)† | G |  |  |
+| Florida | [GMS 6440 Fundamentals of Medical Physiology](#sec-physio-uf-gms6440) |  | self-paced |  |
+| Florida | [GMS 6474 Medical Cardiovascular and Muscle Physiology](#sec-physio-uf-gms6474) |  | self-paced | 13 |
+| Florida | [GMS 6401 Medical Renal Physiology](#sec-physio-uf-gms6401) |  | Online |  |
+| Florida | [GMS 6419 Medical Endocrinology and Reproduction](#sec-physio-uf-gms6419) |  | Online |  |
+| Florida | [GMS 6479 Medical Gastrointestinal Physiology](#sec-physio-uf-gms6479) |  | Online |  |
+| Harvard | [BIOS E-65d Clinical Anatomy and Physiology II](#sec-physio-harvard-biose65d) | UG, G | Online Synchronous |  |
+| Harvard | [BIOS E-65c Clinical Anatomy and Physiology I](#sec-physio-harvard-biose65c) | UG, G | Live Attendance Web Conference | 14 |
+| Harvard | [BIOS E-163 Human Endocrine Physiology](#sec-physio-harvard-biose163) | UG, G | Flexible Attendance Web Conference |  |
+| Johns Hopkins | [NR.110.205 Physiology with Lab](#sec-physio-jhu-nr110205)† | UG | online |  |
+| Johns Hopkins | [EN.585.602 Physiology for Applied Biomedical Engineering II](#sec-physio-jhu-en585602)† |  |  |  |
+| Johns Hopkins | [EN.585.762 Computational Biomechanics and Physiological Modeling](#sec-physio-jhu-en585762)† |  |  |  |
+| Johns Hopkins | [EN.585.601 Physiology for Applied Biomedical Engineering I](#sec-physio-jhu-en585601)† |  |  |  |
+| Maryland | [BIOE654 Physiology for Bioengineers](#sec-physio-umd-bioe654) | G | ONLINE |  |
+| Oregon State | [BI 255 Principles of Human Anatomy and Physiology](#sec-physio-osu-bi255) |  | Online |  |
+| Oregon State | [BI 256 Principles of Human Anatomy and Physiology](#sec-physio-osu-bi256) |  | Online |  |
+| Oregon State | [BI 254 Principles of Human Anatomy and Physiology](#sec-physio-osu-bi254)† |  |  |  |
+| Purdue | [BME51000 Neural Mechanisms of Health and Disease](#sec-physio-purdue-bme51000)† |  | Online | 13 |
+| Queen's | [PHGY 170 Human Cell Physiology](#sec-physio-queens-phgy170) | UG | online |  |
+| Queen's | [PHGY 215 Principles of Mammalian Physiology I](#sec-physio-queens-phgy215) | UG | online |  |
+| Queen's | [PHGY 216 Principles of Mammalian Physiology II](#sec-physio-queens-phgy216) | UG | online |  |
+| UC San Diego | [BIOL-X403.68 Human Physiology with Lab](#sec-physio-ucsd-biolx40368) |  | Online | 7 |
+| UC San Diego | [BIOL-X403.40 Human Physiology](#sec-physio-ucsd-biolx40340) |  | Online |  |
+| UCLA | [LIFESCI XL 7C Physiology and Human Biology](#sec-physio-ucla-lifescixl7c) |  | Live Online |  |
+| UCLA | [PHYSCI XL 3 Introduction to Human Physiology](#sec-physio-ucla-physcixl3) |  | Live Online |  |
+| UOC | [Biología y fisiología aplicada al deporte](#sec-physio-uoc-biologiayfisiologiaaplicadaaldeporte) |  | 100% Online | 10 |
+| UOC | [Fisiología del ejercicio y bases del entrenamiento deportivo](#sec-physio-uoc-fisiologiadelejercicioybasesdelentrenami) |  | 100% Online | 4 |
+| UOC | [Fisiología](#sec-physio-uoc-fisiologia)† |  | online |  |
+| UOC | [Biofísica](#sec-physio-uoc-biofisica)† |  | online |  |
+| UOC | [Modelización de sistemas biológicos](#sec-physio-uoc-modelizaciondesistemasbiologicos)† |  | online |  |
+| USC | [BME 501 Advanced Topics in Biomedical Systems](#sec-physio-southerncalifornia-bme501) |  | online |  |
+| USC | [BME 511 Physiological Control Systems](#sec-physio-southerncalifornia-bme511) |  | online |  |
+| USC | [BME 502 Advanced Studies of the Nervous System](#sec-physio-southerncalifornia-bme502) |  | online |  |
+| UT Arlington | [BIOL 5366 Advanced Organismal Physiology](#sec-physio-utarlington-biol5366) | G | online and asynchronous |  |
+
+: Courses in Physiology {#tbl-physio tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-physio-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/physio.bibliography.md >}}
+
+## BIO 160 Introduction to Anatomy and Physiology {#sec-physio-asu-bio160 .unnumbered .unlisted}
+
+Arizona State · <https://courses.ea.asu.edu/introduction-to-anatomy-and-physiology-bio-160/>
+
+{{< include /_chapters/physio.ASU.BIO160.md >}}
+
+## INTEGBI X109 Mammalian Systemic Physiology {#sec-physio-berkeley-integbix109 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=41333>
+
+{{< include /_chapters/physio.Berkeley.INTEGBIX109.md >}}
+
+## EBME 451 Cellular and Molecular Physiology {#sec-physio-cwru-ebme451 .unnumbered .unlisted}
+
+Case Western · listed in <https://online-engineering.case.edu/ms-biomedical-engineering>
+
+{{< include /_chapters/physio.CWRU.EBME451.md >}}
+
+## EBME 432 Quantitative Analysis of Physiological Systems {#sec-physio-cwru-ebme432 .unnumbered .unlisted}
+
+Case Western · listed in <https://online-engineering.case.edu/ms-biomedical-engineering>
+
+{{< include /_chapters/physio.CWRU.EBME432.md >}}
+
+## NURS4105N Human Anatomy & Physiology I with Lab {#sec-physio-columbia-nurs4105n .unnumbered .unlisted}
+
+Columbia · <https://www.nursing.columbia.edu/courses/human-anatomy-physiology-i-lab-nurs4105n>
+
+{{< include /_chapters/physio.Columbia.NURS4105N.md >}}
+
+## NURS4106N Human Anatomy & Physiology II with Lab {#sec-physio-columbia-nurs4106n .unnumbered .unlisted}
+
+Columbia · <https://www.nursing.columbia.edu/courses/human-anatomy-physiology-ii-lab-nurs4106n>
+
+{{< include /_chapters/physio.Columbia.NURS4106N.md >}}
+
+## BMEN E4001 Quantitative Physiology I {#sec-physio-columbia-bmene4001 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/physio.Columbia.BMENE4001.md >}}
+
+## BMEN E4002 Quant Physiology II:Organ Syst. {#sec-physio-columbia-bmene4002 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/physio.Columbia.BMENE4002.md >}}
+
+## BMEN E6003 Comp Modeling-Physiol Systems {#sec-physio-columbia-bmene6003 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/physio.Columbia.BMENE6003.md >}}
+
+## GMS 6440 Fundamentals of Medical Physiology {#sec-physio-uf-gms6440 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/wp-content/uploads/2025/07/GMS6440_Syllabus_0426.pdf>
+
+{{< include /_chapters/physio.UF.GMS6440.md >}}
+
+## GMS 6474 Medical Cardiovascular and Muscle Physiology {#sec-physio-uf-gms6474 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/wp-content/uploads/2025/07/GMS-6474_Syllabus_0426.pdf>
+
+{{< include /_chapters/physio.UF.GMS6474.md >}}
+
+## GMS 6401 Medical Renal Physiology {#sec-physio-uf-gms6401 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/programs/courses/medical-renal-physiology/>
+
+{{< include /_chapters/physio.UF.GMS6401.md >}}
+
+## GMS 6419 Medical Endocrinology and Reproduction {#sec-physio-uf-gms6419 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/programs/courses/medical-endocrinology-reproduction/>
+
+{{< include /_chapters/physio.UF.GMS6419.md >}}
+
+## GMS 6479 Medical Gastrointestinal Physiology {#sec-physio-uf-gms6479 .unnumbered .unlisted}
+
+Florida · <https://distance.physiology.med.ufl.edu/programs/courses/medical-gastrointestinal-physiology/>
+
+{{< include /_chapters/physio.UF.GMS6479.md >}}
+
+## BIOS E-65d Clinical Anatomy and Physiology II {#sec-physio-harvard-biose65d .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/clinical-anatomy-and-physiology-ii/>
+
+{{< include /_chapters/physio.Harvard.BIOSE65d.md >}}
+
+## BIOS E-65c Clinical Anatomy and Physiology I {#sec-physio-harvard-biose65c .unnumbered .unlisted}
+
+Harvard · <https://harvard.simplesyllabus.com/en-US/doc/741ll7ui6>
+
+{{< include /_chapters/physio.Harvard.BIOSE65c.md >}}
+
+## BIOS E-163 Human Endocrine Physiology {#sec-physio-harvard-biose163 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/human-endocrine-physiology/>
+
+{{< include /_chapters/physio.Harvard.BIOSE163.md >}}
+
+## NR.110.205 Physiology with Lab {#sec-physio-jhu-nr110205 .unnumbered .unlisted}
+
+Johns Hopkins · listed in <https://e-catalogue.jhu.edu/nursing/prerequisites/>
+
+{{< include /_chapters/physio.JHU.NR110205.md >}}
+
+## EN.585.602 Physiology for Applied Biomedical Engineering II {#sec-physio-jhu-en585602 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.602>
+
+{{< include /_chapters/physio.JHU.EN585602.md >}}
+
+## EN.585.762 Computational Biomechanics and Physiological Modeling {#sec-physio-jhu-en585762 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.762>
+
+{{< include /_chapters/physio.JHU.EN585762.md >}}
+
+## EN.585.601 Physiology for Applied Biomedical Engineering I {#sec-physio-jhu-en585601 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/engineering/engineering-professionals/applied-biomedical-engineering/>
+
+{{< include /_chapters/physio.JHU.EN585601.md >}}
+
+## BIOE654 Physiology for Bioengineers {#sec-physio-umd-bioe654 .unnumbered .unlisted}
+
+Maryland · <https://app.testudo.umd.edu/soc/202701/BIOE/BIOE654>
+
+{{< include /_chapters/physio.UMD.BIOE654.md >}}
+
+## BI 255 Principles of Human Anatomy and Physiology {#sec-physio-osu-bi255 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=255&termcode=all>
+
+{{< include /_chapters/physio.OSU.BI255.md >}}
+
+## BI 256 Principles of Human Anatomy and Physiology {#sec-physio-osu-bi256 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=256&termcode=all>
+
+{{< include /_chapters/physio.OSU.BI256.md >}}
+
+## BI 254 Principles of Human Anatomy and Physiology {#sec-physio-osu-bi254 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BI&coursenumber=254&termcode=all>
+
+{{< include /_chapters/physio.OSU.BI254.md >}}
+
+## BME51000 Neural Mechanisms of Health and Disease {#sec-physio-purdue-bme51000 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/neural-mechanisms-of-health-and-disease>
+
+{{< include /_chapters/physio.Purdue.BME51000.md >}}
+
+## PHGY 170 Human Cell Physiology {#sec-physio-queens-phgy170 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## PHGY 215 Principles of Mammalian Physiology I {#sec-physio-queens-phgy215 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## PHGY 216 Principles of Mammalian Physiology II {#sec-physio-queens-phgy216 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## BIOL-X403.68 Human Physiology with Lab {#sec-physio-ucsd-biolx40368 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/human-physiology-with-lab-biol-x403-68>
+
+{{< include /_chapters/physio.UCSD.BIOLX40368.md >}}
+
+## BIOL-X403.40 Human Physiology {#sec-physio-ucsd-biolx40340 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/human-physiology-biol-x403-40>
+
+{{< include /_chapters/physio.UCSD.BIOLX40340.md >}}
+
+## LIFESCI XL 7C Physiology and Human Biology {#sec-physio-ucla-lifescixl7c .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/physiology-and-human-biology-lifesci-xl-7c>
+
+{{< include /_chapters/physio.UCLA.LIFESCIXL7C.md >}}
+
+## PHYSCI XL 3 Introduction to Human Physiology {#sec-physio-ucla-physcixl3 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/introduction-human-physiology-physci-xl-3>
+
+{{< include /_chapters/physio.UCLA.PHYSCIXL3.md >}}
+
+## Biología y fisiología aplicada al deporte {#sec-physio-uoc-biologiayfisiologiaaplicadaaldeporte .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-aplicada-deporte>
+
+{{< include /_chapters/physio.UOC.Biologiayfisiologiaaplicadaaldeporte.md >}}
+
+## Fisiología del ejercicio y bases del entrenamiento deportivo {#sec-physio-uoc-fisiologiadelejercicioybasesdelentrenami .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fisiologia-ejercicio-deportivo>
+
+{{< include /_chapters/physio.UOC.Fisiologiadelejercicioybasesdelentrenami.md >}}
+
+## Fisiología {#sec-physio-uoc-fisiologia .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## Biofísica {#sec-physio-uoc-biofisica .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## Modelización de sistemas biológicos {#sec-physio-uoc-modelizaciondesistemasbiologicos .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## BME 501 Advanced Topics in Biomedical Systems {#sec-physio-southerncalifornia-bme501 .unnumbered .unlisted}
+
+USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+
+{{< include /_chapters/physio.SouthernCalifornia.BME501.md >}}
+
+## BME 511 Physiological Control Systems {#sec-physio-southerncalifornia-bme511 .unnumbered .unlisted}
+
+USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+
+{{< include /_chapters/physio.SouthernCalifornia.BME511.md >}}
+
+## BME 502 Advanced Studies of the Nervous System {#sec-physio-southerncalifornia-bme502 .unnumbered .unlisted}
+
+USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+
+{{< include /_chapters/physio.SouthernCalifornia.BME502.md >}}
+
+## BIOL 5366 Advanced Organismal Physiology {#sec-physio-utarlington-biol5366 .unnumbered .unlisted}
+
+UT Arlington · listed in <https://catalog.uta.edu/science/biology/graduate/bio-no-thesis-ms/>
+
+{{< include /_chapters/physio.UTArlington.BIOL5366.md >}}
+

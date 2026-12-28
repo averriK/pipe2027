@@ -15,6 +15,7 @@ Ninguno está validado. La carpeta `dev/skills/` sigue al borrador `dev/skills/d
 ## Lo que espera su palabra
 
 - **El nombre del skill y su carpeta.**
+- **La forma de las materias cambió y `SKILL.md` no.** Desde el 28 de diciembre un capítulo de materia es un fragmento por curso (`_chapters/<materia>.<Clave>.<curso>.md`, la ficha sin títulos) y un renglón por curso en `courses.tsv`; su página (título, tabla de cursos y una sección por curso) la escribe `scripts/setup/chapters.R`. El propietario aceptó esa página el 27 de diciembre. `SKILL.md` sigue describiendo los bloques Courses, Syllabus y Bibliography por universidad, y `scripts/lot/block.py` y `scripts/lot/join.py` siguen escribiendo esa forma: se reescriben cuando vuelvan a entrar lotes; con el alcance congelado no entra ninguno. El recorte de los bloques existentes lo hizo el guion de un solo uso `dev/SoT/deep-research/recut/cut.py`.
 - **Si esto pasa a ser un skill del catálogo.** Hoy es un borrador en `dev/`; ninguna sesión lo corrió como procedimiento.
 - **D7, los cursos bajo `Candidates`** (`PLAN:134`). El borrador trae el rótulo porque el libro lo usa, pero la decisión sigue abierta.
 - **Si una materia con una sola universidad cuenta como trabajo sin terminar.** Él lo dijo de una materia con una sola sección (`ESTADO:41`); lo de la universidad es lectura de la sesión.

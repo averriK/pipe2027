@@ -1,0 +1,1 @@
+Provides an introduction to descriptive and inferential statistics used in the analysis of health studies. Students will learn how to describe health data and to understand statistical inference as applied to health issues. [@UIUC2026am]

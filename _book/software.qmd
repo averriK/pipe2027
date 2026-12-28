@@ -1,12 +1,181 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Software Engineering
 
-```{r}
-#| results: asis
-.printChapter("software", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Johns Hopkins | [EN.605.601 Foundations of Software Engineering](#sec-software-jhu-en605601)† |  |  |  |
+| Johns Hopkins | [EN.605.607 Agile Software Development Methods](#sec-software-jhu-en605607)† |  |  |  |
+| Johns Hopkins | [EN.605.608 Software Project Management](#sec-software-jhu-en605608)† |  |  |  |
+| Johns Hopkins | [EN.605.609 DevOps and Secure Software Development](#sec-software-jhu-en605609)† |  |  |  |
+| Johns Hopkins | [EN.605.701 Software Systems Engineering](#sec-software-jhu-en605701)† |  |  |  |
+| Johns Hopkins | [EN.605.704 Object-Oriented Analysis and Design](#sec-software-jhu-en605704)† |  |  |  |
+| Johns Hopkins | [EN.605.705 Software Safety](#sec-software-jhu-en605705)† |  |  |  |
+| Johns Hopkins | [EN.605.707 Software Patterns](#sec-software-jhu-en605707)† |  |  |  |
+| Johns Hopkins | [EN.605.708 Tools and Techniques of Software Project Management](#sec-software-jhu-en605708)† |  |  |  |
+| Oregon State | [CS 361 Software Engineering I](#sec-software-osu-cs361) |  | Online |  |
+| Oregon State | [CS 362 Software Engineering II](#sec-software-osu-cs362) |  | Online |  |
+| Oregon State | [CS 362H Software Engineering II](#sec-software-osu-cs362h) |  | Online |  |
+| Oregon State | [CS 462 Senior Software Engineering Project II](#sec-software-osu-cs462) |  | Online |  |
+| Oregon State | [CS 462H Senior Software Engineering Project II](#sec-software-osu-cs462h) |  | Online |  |
+| Oregon State | [CS 463 +Senior Software Engineering Project III](#sec-software-osu-cs463) |  | Online |  |
+| Oregon State | [CS 463H +Senior Software Engineering Project III](#sec-software-osu-cs463h) |  | Online |  |
+| Oregon State | [CS 561 Software Engineering Methods](#sec-software-osu-cs561) |  | Online |  |
+| UCLA | [COM SCI X 430.1 AI-Powered Software Development](#sec-software-ucla-comscix4301) |  | Online |  |
+| UCLA | [COM SCI X 440 Systems Analysis Fundamentals](#sec-software-ucla-comscix440) |  | Online |  |
+| UIUC | [CS 427 Software Engineering I](#sec-software-uiuc-cs427) |  | ONL |  |
+| UOC | [Ingeniería del Software](#sec-software-uoc-ingenieriadelsoftware) |  | 100% Online | 4 |
+| UOC | [Ing. del software de componentes y sistemas distribuidos](#sec-software-uoc-ingdelsoftwaredecomponentesysistemasdist) |  | 100% Online | 7 |
+
+: Courses in Software Engineering {#tbl-software tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-software-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/software.bibliography.md >}}
+
+## EN.605.601 Foundations of Software Engineering {#sec-software-jhu-en605601 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.601>
+
+{{< include /_chapters/software.JHU.EN605601.md >}}
+
+## EN.605.607 Agile Software Development Methods {#sec-software-jhu-en605607 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.607>
+
+{{< include /_chapters/software.JHU.EN605607.md >}}
+
+## EN.605.608 Software Project Management {#sec-software-jhu-en605608 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.608>
+
+{{< include /_chapters/software.JHU.EN605608.md >}}
+
+## EN.605.609 DevOps and Secure Software Development {#sec-software-jhu-en605609 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.609>
+
+{{< include /_chapters/software.JHU.EN605609.md >}}
+
+## EN.605.701 Software Systems Engineering {#sec-software-jhu-en605701 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.701>
+
+{{< include /_chapters/software.JHU.EN605701.md >}}
+
+## EN.605.704 Object-Oriented Analysis and Design {#sec-software-jhu-en605704 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.704>
+
+{{< include /_chapters/software.JHU.EN605704.md >}}
+
+## EN.605.705 Software Safety {#sec-software-jhu-en605705 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.705>
+
+{{< include /_chapters/software.JHU.EN605705.md >}}
+
+## EN.605.707 Software Patterns {#sec-software-jhu-en605707 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.707>
+
+{{< include /_chapters/software.JHU.EN605707.md >}}
+
+## EN.605.708 Tools and Techniques of Software Project Management {#sec-software-jhu-en605708 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.708>
+
+{{< include /_chapters/software.JHU.EN605708.md >}}
+
+## CS 361 Software Engineering I {#sec-software-osu-cs361 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=361&termcode=all>
+
+{{< include /_chapters/software.OSU.CS361.md >}}
+
+## CS 362 Software Engineering II {#sec-software-osu-cs362 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=362&termcode=all>
+
+{{< include /_chapters/software.OSU.CS362.md >}}
+
+## CS 362H Software Engineering II {#sec-software-osu-cs362h .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=362H&termcode=all>
+
+{{< include /_chapters/software.OSU.CS362H.md >}}
+
+## CS 462 Senior Software Engineering Project II {#sec-software-osu-cs462 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=462&termcode=all>
+
+{{< include /_chapters/software.OSU.CS462.md >}}
+
+## CS 462H Senior Software Engineering Project II {#sec-software-osu-cs462h .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=462H&termcode=all>
+
+{{< include /_chapters/software.OSU.CS462H.md >}}
+
+## CS 463 +Senior Software Engineering Project III {#sec-software-osu-cs463 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=463&termcode=all>
+
+{{< include /_chapters/software.OSU.CS463.md >}}
+
+## CS 463H +Senior Software Engineering Project III {#sec-software-osu-cs463h .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=463H&termcode=all>
+
+{{< include /_chapters/software.OSU.CS463H.md >}}
+
+## CS 561 Software Engineering Methods {#sec-software-osu-cs561 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=561&termcode=all>
+
+{{< include /_chapters/software.OSU.CS561.md >}}
+
+## COM SCI X 430.1 AI-Powered Software Development {#sec-software-ucla-comscix4301 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/ai-powered-software-development-com-sci-x-4301>
+
+{{< include /_chapters/software.UCLA.COMSCIX4301.md >}}
+
+## COM SCI X 440 Systems Analysis Fundamentals {#sec-software-ucla-comscix440 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/systems-analysis-fundamentals-com-sci-x-440>
+
+{{< include /_chapters/software.UCLA.COMSCIX440.md >}}
+
+## CS 427 Software Engineering I {#sec-software-uiuc-cs427 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS427DS3-120271>
+
+{{< include /_chapters/software.UIUC.CS427.md >}}
+
+## Ingeniería del Software {#sec-software-uoc-ingenieriadelsoftware .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software>
+
+{{< include /_chapters/software.UOC.IngenieriadelSoftware.md >}}
+
+## Ing. del software de componentes y sistemas distribuidos {#sec-software-uoc-ingdelsoftwaredecomponentesysistemasdist .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software-sistemas-distribuidos>
+
+{{< include /_chapters/software.UOC.Ingdelsoftwaredecomponentesysistemasdist.md >}}
+

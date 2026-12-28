@@ -1,0 +1,3 @@
+Examine the correlations between the structures and functions of the body's various systems in this intensive introductory course. Explore the functional anatomy of the human body through gross and microscopic examination. Topics include the cardiovascular, respiratory, gastrointestinal, nervous and musculoskeletal systems, with an introduction to biomechanical principles. Investigate disease pathologies affecting normal body function. The course is especially useful as an introduction to human anatomy for students interested in the medical profession. [@Berkeley2026e]
+
+**Requirements.** It is recommended that students have completed one semester of college-level General Biology for science majors. [@Berkeley2026e]

@@ -1,12 +1,202 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Programming
 
-```{r}
-#| results: asis
-.printChapter("programming", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-7 Introduction to Computer Science with Python](#sec-programming-harvard-cscie7) | UG, G | Online Synchronous |  |
+| Harvard | [CSCI E-10B Introduction to Computer Science Using Java II](#sec-programming-harvard-cscie10b) | UG, G | Online Asynchronous |  |
+| Harvard | [CSCI E-50 Intensive Introduction to Computer Science](#sec-programming-harvard-cscie50) | UG, G | Online Asynchronous |  |
+| Johns Hopkins | [EN.605.201 Introduction to Programming Using Java](#sec-programming-jhu-en605201)† |  |  |  |
+| Johns Hopkins | [EN.605.206 Introduction to Programming Using Python](#sec-programming-jhu-en605206)† |  |  |  |
+| Johns Hopkins | [EN.605.207 Introduction to Programming Using C++](#sec-programming-jhu-en605207)† |  |  |  |
+| Johns Hopkins | [EN.605.256 Modern Software Concepts in Python](#sec-programming-jhu-en605256)† |  |  |  |
+| Johns Hopkins | [EN.605.603 Object-Oriented and Functional Programming in Kotlin](#sec-programming-jhu-en605603)† |  |  |  |
+| Johns Hopkins | [EN.605.604 Object-Oriented Programming with C++](#sec-programming-jhu-en605604)† |  |  |  |
+| Johns Hopkins | [EN.605.606 Programming with Domain-Specific Languages](#sec-programming-jhu-en605606)† |  |  |  |
+| Johns Hopkins | [EN.605.629 Programming Languages](#sec-programming-jhu-en605629)† |  |  |  |
+| Oregon State | [CS 161 Introduction to Computer Science I](#sec-programming-osu-cs161) |  | Online |  |
+| Oregon State | [CS 162 Introduction to Computer Science II](#sec-programming-osu-cs162) |  | Online |  |
+| Oregon State | [CS 162H Introduction to Computer Science II](#sec-programming-osu-cs162h) |  | Online |  |
+| Oregon State | [CS 201 Computer Programming for Non-CS Majors](#sec-programming-osu-cs201) |  | Online |  |
+| UCLA | [COM SCI XL 30 Principles and Practices of Computing](#sec-programming-ucla-comscixl30) |  | Online |  |
+| UCLA | [COM SCI XL 31 Introduction to Computer Science I](#sec-programming-ucla-comscixl31) |  | Online |  |
+| UCLA | [COM SCI XL 32 Introduction to Computer Science II](#sec-programming-ucla-comscixl32) |  | Online |  |
+| UCLA | [COM SCI X 414.20 Fundamentals of Software Development and Programming](#sec-programming-ucla-comscix41420) |  | Live Online |  |
+| UCLA | [COM SCI X 418.85A Java Programming I](#sec-programming-ucla-comscix41885a) |  | Online |  |
+| UOC | [Pensamiento computacional para aprender a programar](#sec-programming-uoc-pensamientocomputacionalparaaprenderapro) |  | 100% Online | 2 |
+| UOC | [Fundamentos de programación para la ingeniería, en C](#sec-programming-uoc-fundamentosdeprogramacionparalaingenieri) |  | 100% Online | 5 |
+| UOC | [Programación en C para iniciados en la programación](#sec-programming-uoc-programacionencparainiciadosenlaprograma) |  | 100% Online | 10 |
+| UOC | [Programación en Python para iniciados en la programación](#sec-programming-uoc-programacionenpythonparainiciadosenlapro) |  | 100% Online | 7 |
+| UOC | [Diseño y programación orientada al objeto](#sec-programming-uoc-disenoyprogramacionorientadaalobjeto) |  | 100% Online | 7 |
+
+: Courses in Programming {#tbl-programming tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-programming-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/programming.bibliography.md >}}
+
+## CSCI E-7 Introduction to Computer Science with Python {#sec-programming-harvard-cscie7 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-computer-science-with-python-2/>
+
+{{< include /_chapters/programming.Harvard.CSCIE7.md >}}
+
+## CSCI E-10B Introduction to Computer Science Using Java II {#sec-programming-harvard-cscie10b .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-computer-science-using-java-ii/>
+
+{{< include /_chapters/programming.Harvard.CSCIE10B.md >}}
+
+## CSCI E-50 Intensive Introduction to Computer Science {#sec-programming-harvard-cscie50 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/intensive-introduction-to-computer-science-3/>
+
+{{< include /_chapters/programming.Harvard.CSCIE50.md >}}
+
+## EN.605.201 Introduction to Programming Using Java {#sec-programming-jhu-en605201 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.201>
+
+{{< include /_chapters/programming.JHU.EN605201.md >}}
+
+## EN.605.206 Introduction to Programming Using Python {#sec-programming-jhu-en605206 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.206>
+
+{{< include /_chapters/programming.JHU.EN605206.md >}}
+
+## EN.605.207 Introduction to Programming Using C++ {#sec-programming-jhu-en605207 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.207>
+
+{{< include /_chapters/programming.JHU.EN605207.md >}}
+
+## EN.605.256 Modern Software Concepts in Python {#sec-programming-jhu-en605256 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.256>
+
+{{< include /_chapters/programming.JHU.EN605256.md >}}
+
+## EN.605.603 Object-Oriented and Functional Programming in Kotlin {#sec-programming-jhu-en605603 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.603>
+
+{{< include /_chapters/programming.JHU.EN605603.md >}}
+
+## EN.605.604 Object-Oriented Programming with C++ {#sec-programming-jhu-en605604 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.604>
+
+{{< include /_chapters/programming.JHU.EN605604.md >}}
+
+## EN.605.606 Programming with Domain-Specific Languages {#sec-programming-jhu-en605606 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.606>
+
+{{< include /_chapters/programming.JHU.EN605606.md >}}
+
+## EN.605.629 Programming Languages {#sec-programming-jhu-en605629 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.629>
+
+{{< include /_chapters/programming.JHU.EN605629.md >}}
+
+## CS 161 Introduction to Computer Science I {#sec-programming-osu-cs161 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=161&termcode=all>
+
+{{< include /_chapters/programming.OSU.CS161.md >}}
+
+## CS 162 Introduction to Computer Science II {#sec-programming-osu-cs162 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=162&termcode=all>
+
+{{< include /_chapters/programming.OSU.CS162.md >}}
+
+## CS 162H Introduction to Computer Science II {#sec-programming-osu-cs162h .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=162H&termcode=all>
+
+{{< include /_chapters/programming.OSU.CS162H.md >}}
+
+## CS 201 Computer Programming for Non-CS Majors {#sec-programming-osu-cs201 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=201&termcode=all>
+
+{{< include /_chapters/programming.OSU.CS201.md >}}
+
+## COM SCI XL 30 Principles and Practices of Computing {#sec-programming-ucla-comscixl30 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/course/principles-and-practices-computing-com-sci-xl-30>
+
+{{< include /_chapters/programming.UCLA.COMSCIXL30.md >}}
+
+## COM SCI XL 31 Introduction to Computer Science I {#sec-programming-ucla-comscixl31 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/software-development-programming/course/introduction-computer-science-i-com-sci-xl>
+
+{{< include /_chapters/programming.UCLA.COMSCIXL31.md >}}
+
+## COM SCI XL 32 Introduction to Computer Science II {#sec-programming-ucla-comscixl32 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/software-development-programming/course/introduction-computer-science-ii-com-sci>
+
+{{< include /_chapters/programming.UCLA.COMSCIXL32.md >}}
+
+## COM SCI X 414.20 Fundamentals of Software Development and Programming {#sec-programming-ucla-comscix41420 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/software-development-programming/course/fundamentals-software-development-and>
+
+{{< include /_chapters/programming.UCLA.COMSCIX41420.md >}}
+
+## COM SCI X 418.85A Java Programming I {#sec-programming-ucla-comscix41885a .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/software-development-programming/course/java-programming-i-com-sci-x-41885a>
+
+{{< include /_chapters/programming.UCLA.COMSCIX41885A.md >}}
+
+## Pensamiento computacional para aprender a programar {#sec-programming-uoc-pensamientocomputacionalparaaprenderapro .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-pensamiento-computacional-programar>
+
+{{< include /_chapters/programming.UOC.Pensamientocomputacionalparaaprenderapro.md >}}
+
+## Fundamentos de programación para la ingeniería, en C {#sec-programming-uoc-fundamentosdeprogramacionparalaingenieri .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-programacion-c>
+
+{{< include /_chapters/programming.UOC.Fundamentosdeprogramacionparalaingenieri.md >}}
+
+## Programación en C para iniciados en la programación {#sec-programming-uoc-programacionencparainiciadosenlaprograma .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-practicas-programacion>
+
+{{< include /_chapters/programming.UOC.ProgramacionenCparainiciadosenlaprograma.md >}}
+
+## Programación en Python para iniciados en la programación {#sec-programming-uoc-programacionenpythonparainiciadosenlapro .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-avanzada-python>
+
+{{< include /_chapters/programming.UOC.ProgramacionenPythonparainiciadosenlapro.md >}}
+
+## Diseño y programación orientada al objeto {#sec-programming-uoc-disenoyprogramacionorientadaalobjeto .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-programacion-orientada-objeto>
+
+{{< include /_chapters/programming.UOC.Disenoyprogramacionorientadaalobjeto.md >}}
+

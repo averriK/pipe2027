@@ -1,12 +1,104 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Algorithms
 
-```{r}
-#| results: asis
-.printChapter("algorithms", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-22 Data Structures](#sec-algorithms-harvard-cscie22) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-120 Introduction to Algorithms and Their Limitations](#sec-algorithms-harvard-cscie120) | UG, G | Online Asynchronous |  |
+| Harvard | [CSCI E-300 Probabilistic Analysis and Algorithms](#sec-algorithms-harvard-cscie300) | G | Online Asynchronous |  |
+| Johns Hopkins | [EN.605.202 Data Structures](#sec-algorithms-jhu-en605202)† |  |  |  |
+| Johns Hopkins | [EN.605.621 Foundations of Algorithms](#sec-algorithms-jhu-en605621)† |  |  |  |
+| Johns Hopkins | [EN.605.721 Design and Analysis of Algorithms](#sec-algorithms-jhu-en605721)† |  |  |  |
+| Johns Hopkins | [EN.605.727 Computational Geometry](#sec-algorithms-jhu-en605727)† |  |  |  |
+| Oregon State | [CS 261 Data Structures](#sec-algorithms-osu-cs261) |  | Online |  |
+| Oregon State | [CS 261H Data Structures](#sec-algorithms-osu-cs261h) |  | Online |  |
+| Oregon State | [CS 325 Analysis of Algorithms](#sec-algorithms-osu-cs325) |  | Online |  |
+| UCLA | [COM SCI X 414.4 Data Structures and Algorithms for Software Development](#sec-algorithms-ucla-comscix4144) |  | Online |  |
+
+: Courses in Algorithms {#tbl-algorithms tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-algorithms-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/algorithms.bibliography.md >}}
+
+## CSCI E-22 Data Structures {#sec-algorithms-harvard-cscie22 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/data-structures-2/>
+
+{{< include /_chapters/algorithms.Harvard.CSCIE22.md >}}
+
+## CSCI E-120 Introduction to Algorithms and Their Limitations {#sec-algorithms-harvard-cscie120 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-algorithms-and-their-limitations/>
+
+{{< include /_chapters/algorithms.Harvard.CSCIE120.md >}}
+
+## CSCI E-300 Probabilistic Analysis and Algorithms {#sec-algorithms-harvard-cscie300 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/probabilistic-analysis-and-algorithms/>
+
+{{< include /_chapters/algorithms.Harvard.CSCIE300.md >}}
+
+## EN.605.202 Data Structures {#sec-algorithms-jhu-en605202 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.202>
+
+{{< include /_chapters/algorithms.JHU.EN605202.md >}}
+
+## EN.605.621 Foundations of Algorithms {#sec-algorithms-jhu-en605621 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.621>
+
+{{< include /_chapters/algorithms.JHU.EN605621.md >}}
+
+## EN.605.721 Design and Analysis of Algorithms {#sec-algorithms-jhu-en605721 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.721>
+
+{{< include /_chapters/algorithms.JHU.EN605721.md >}}
+
+## EN.605.727 Computational Geometry {#sec-algorithms-jhu-en605727 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.727>
+
+{{< include /_chapters/algorithms.JHU.EN605727.md >}}
+
+## CS 261 Data Structures {#sec-algorithms-osu-cs261 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=261&termcode=all>
+
+{{< include /_chapters/algorithms.OSU.CS261.md >}}
+
+## CS 261H Data Structures {#sec-algorithms-osu-cs261h .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=261H&termcode=all>
+
+{{< include /_chapters/algorithms.OSU.CS261H.md >}}
+
+## CS 325 Analysis of Algorithms {#sec-algorithms-osu-cs325 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=325&termcode=all>
+
+{{< include /_chapters/algorithms.OSU.CS325.md >}}
+
+## COM SCI X 414.4 Data Structures and Algorithms for Software Development {#sec-algorithms-ucla-comscix4144 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/software-development-programming/course/data-structures-and-algorithms-software>
+
+{{< include /_chapters/algorithms.UCLA.COMSCIX4144.md >}}
+

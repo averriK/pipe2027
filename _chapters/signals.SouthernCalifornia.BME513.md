@@ -1,0 +1,1 @@
+Classification; representation; statistical analysis; orthogonal expansions; least-squares estimation; harmonic analysis; Fourier, Laplace, and Z transforms; the linear system; filtering; modeling and simulation; linear control theory. [@SouthernCalifornia2026d]

@@ -1,12 +1,100 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Biomaterials
 
-```{r}
-#| results: asis
-.printChapter("biomat", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Case Western | [EBME 406 Polymers in Medicine](#sec-biomat-cwru-ebme406) |  | online |  |
+| Columbia | [BMEN E4501 Biomaterials and Scaffold Design](#sec-biomat-columbia-bmene4501)† | G |  |  |
+| Columbia | [BMEN E6505 Advanced Biomaterials for Tissue Engineering](#sec-biomat-columbia-bmene6505)† | G |  |  |
+| Edinburgh | [BIME11156 Artificial Organs](#sec-biomat-edinburgh-bime11156) | G | Online Distance Learning | 1 |
+| Florida | [EMA 6580 Science of Biomaterials I](#sec-biomat-uf-ema6580)† | G | online |  |
+| Florida | [EMA 6581 Polymeric Biomaterials](#sec-biomat-uf-ema6581)† | G | online |  |
+| Johns Hopkins | [EN.585.708 Biomaterials](#sec-biomat-jhu-en585708)† |  |  |  |
+| Johns Hopkins | [EN.515.607 Introductory Biomaterials](#sec-biomat-jhu-en515607)† |  |  |  |
+| Purdue | [MSE52700 Introduction to Biomaterials](#sec-biomat-purdue-mse52700)† |  | Online | 22 |
+| UOC | [Ingeniería de materiales y biomateriales](#sec-biomat-uoc-ingenieriadematerialesybiomateriales)† |  | online |  |
+| UOC | [Ingeniería de tejidos](#sec-biomat-uoc-ingenieriadetejidos)† |  | online |  |
+
+: Courses in Biomaterials {#tbl-biomat tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-biomat-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/biomat.bibliography.md >}}
+
+## EBME 406 Polymers in Medicine {#sec-biomat-cwru-ebme406 .unnumbered .unlisted}
+
+Case Western · <https://webapps.case.edu/registrar/course-listings?subject=EBME&term=2271>
+
+{{< include /_chapters/biomat.CWRU.EBME406.md >}}
+
+## BMEN E4501 Biomaterials and Scaffold Design {#sec-biomat-columbia-bmene4501 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/biomat.Columbia.BMENE4501.md >}}
+
+## BMEN E6505 Advanced Biomaterials for Tissue Engineering {#sec-biomat-columbia-bmene6505 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/biomat.Columbia.BMENE6505.md >}}
+
+## BIME11156 Artificial Organs {#sec-biomat-edinburgh-bime11156 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxbime11156.htm>
+
+{{< include /_chapters/biomat.Edinburgh.BIME11156.md >}}
+
+## EMA 6580 Science of Biomaterials I {#sec-biomat-uf-ema6580 .unnumbered .unlisted}
+
+Florida · <https://gradcatalog.ufl.edu/search/?P=EMA%206580>
+
+{{< include /_chapters/biomat.UF.EMA6580.md >}}
+
+## EMA 6581 Polymeric Biomaterials {#sec-biomat-uf-ema6581 .unnumbered .unlisted}
+
+Florida · <https://gradcatalog.ufl.edu/search/?P=EMA%206581>
+
+{{< include /_chapters/biomat.UF.EMA6581.md >}}
+
+## EN.585.708 Biomaterials {#sec-biomat-jhu-en585708 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.708>
+
+{{< include /_chapters/biomat.JHU.EN585708.md >}}
+
+## EN.515.607 Introductory Biomaterials {#sec-biomat-jhu-en515607 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.515.607>
+
+{{< include /_chapters/biomat.JHU.EN515607.md >}}
+
+## MSE52700 Introduction to Biomaterials {#sec-biomat-purdue-mse52700 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/introduction-to-biomaterials>
+
+{{< include /_chapters/biomat.Purdue.MSE52700.md >}}
+
+## Ingeniería de materiales y biomateriales {#sec-biomat-uoc-ingenieriadematerialesybiomateriales .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## Ingeniería de tejidos {#sec-biomat-uoc-ingenieriadetejidos .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+

@@ -1,0 +1,6 @@
+- Cryptography & Network Security Ebook (Lifetime) by Stallings. Pearson Education (Us), 8th Edition, 2019. (ISBN: 9780135764268). [@OSU2026bo]
+- Intro To Modern Cryptography by Katz. Crc Press Llc, 3rd Edition, 2020. (ISBN: 9780815354369). [@OSU2026bo]
+- Understanding Cryptography by Paar. Springer Berlin / Heidelberg, 2nd Edition, 2024. (ISBN: 9783662690062). [@OSU2026bo]
+- The Official CompTIA Security+ Certification Self-Paced Study Guide (Exam SY0-701) by James Pengelly ISBN 164274509X [@UCLA2026r]
+- CISM Review Manual by Isaca ISBN 1604209011 [@UCLA2026s]
+- Book: Building Virtual Pentesting Labs for Advanced Penetration Testing - Second Edition by Kevin Cardwell ISBN 1785883496 [@UCLA2026u; @UCLA2026v]

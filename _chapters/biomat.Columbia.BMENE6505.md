@@ -1,0 +1,3 @@
+Advanced biomaterial selection and biomimetic scaffold design for tissue engineering and regenerative medicine. Formulation of bio-inspired design criteria, scaffold characterization and testing, and applications on forming complex tissues or organogenesis. Laboratory component includes basic scaffold fabrication, characterization and in vitro evaluation of biocompatibility. Group projects target the design of scaffolds for select tissue engineering applications. [@Columbia2026b]
+
+**Requirements.** Prerequisites: (BMEN E4501) or equivalent. [@Columbia2026b] Corequisites: BMEN E4002,BMEN E4001 [@Columbia2026b]

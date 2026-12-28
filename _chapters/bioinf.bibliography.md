@@ -1,0 +1,5 @@
+- Model, Mitchell L. (2010). Bioinformatics programming using Python. O'Reilly ISBN: 9780596154509 [@UOC2026ai]
+- Antao, Tiago, (2022). Bioinformatics with Python Cookbook :use modern Python libraries and applications to solve real-world computational biology problems. Packt Publishing ISBN: 9781523151431 [@UOC2026ai]
+- Lin, Johnny Wei-Bing, (2022). An introduction to Python programming for scientists and engineers. Cambridge University Press ISBN: 9781108701129 [@UOC2026ai]
+- Youens-Clark, Ken, (2021). Mastering Python for bioinformatics :how to write flexible, documented, tested Python code for research computing. O'Reilly Media, Incorporated ISBN: 9781098100834 [@UOC2026ai]
+- Bassi, Sebastian, (2017). Python for bioinformatics. Chapman and Hall/CRC ISBN: 9781351976961 [@UOC2026ai]

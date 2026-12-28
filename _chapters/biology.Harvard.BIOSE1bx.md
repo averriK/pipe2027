@@ -1,0 +1,3 @@
+This course is the second half of a year-long introductory series focused on the principles of cellular biology (BIOS E-1ax) and organismic biology (BIOS E-1bx). This course builds on the foundation established in BIOS E-1ax and introduces students to fundamental principles in anatomy and physiology, evolution, and ecology. The series fulfills current medical school requirements for one year of introductory biology. This course does not include a lab; students who need a biology lab should enroll concurrently in BIOS E-1bxl. [@Harvard2026y]
+
+**Requirements.** BIOS E-1ax or the equivalent. Introductory algebra. [@Harvard2026y]

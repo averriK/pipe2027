@@ -1,12 +1,258 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Bioinformatics
 
-```{r}
-#| results: asis
-.printChapter("bioinf", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Brandeis | [RBIF 100 Bioinformatics Scripting and Databases with Python](#sec-bioinf-brandeis-rbif100)† | G | online |  |
+| Brandeis | [RBIF 109 Biological Sequence Analysis](#sec-bioinf-brandeis-rbif109)† | G | online |  |
+| Brandeis | [RBIF 114 Molecular Profiling and Biomarker Discovery](#sec-bioinf-brandeis-rbif114)† | G | online |  |
+| Brandeis | [RBIF 115 Statistical Genetics](#sec-bioinf-brandeis-rbif115)† | G | online |  |
+| Harvard | [BIOT E-104 Introductory Bioinformatics](#sec-bioinf-harvard-biote104) | G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [BIOT E-105 Bioinformatics: Fundamentals of Sequence Analysis](#sec-bioinf-harvard-biote105) | G | Online Synchronous |  |
+| Harvard | [BIOS E-45 Introduction to Genomics](#sec-bioinf-harvard-biose45) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [BIOS E-40 Introduction to Proteomics](#sec-bioinf-harvard-biose40) | UG, G | online |  |
+| Johns Hopkins | [EN.605.651 Principles of Bioinformatics](#sec-bioinf-jhu-en605651)† |  |  |  |
+| Johns Hopkins | [EN.605.653 Computational Genomics](#sec-bioinf-jhu-en605653)† |  |  |  |
+| Johns Hopkins | [AS.410.633 Introduction to Bioinformatics](#sec-bioinf-jhu-as410633)† |  |  |  |
+| Johns Hopkins | [AS.410.666 Next Generation DNA Sequencing and Analysis](#sec-bioinf-jhu-as410666)† |  |  |  |
+| Maryland | [BIOE658F Applications of Bioinformatics](#sec-bioinf-umd-bioe658f) |  | online |  |
+| Northeastern | [BINF 6310 Introduction to Bioinformatics](#sec-bioinf-northeastern-binf6310) | G | Online |  |
+| Northeastern | [BINF 6400 Genomics in Bioinformatics](#sec-bioinf-northeastern-binf6400) | G | Online |  |
+| Northeastern | [BINF 6420 Omics in Bioinformatics](#sec-bioinf-northeastern-binf6420) | G | Online |  |
+| Northeastern | [BINF 6430 Transcriptomics in Bioinformatics](#sec-bioinf-northeastern-binf6430) | G | Online |  |
+| NYU | [BI-GY 7453 Algorithms and Data Structures for Bioinformatics](#sec-bioinf-nyu-bigy7453) | G | online |  |
+| NYU | [BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics](#sec-bioinf-nyu-bigy7653) | G | online |  |
+| NYU | [BI-GY 7633 Transcriptomics](#sec-bioinf-nyu-bigy7633) | G | online |  |
+| NYU | [BI-GY 7543 Proteomics for Bioinformatics](#sec-bioinf-nyu-bigy7543) | G | online |  |
+| Stanford | [BMDS 214 Representations and Algorithms for Computational Molecular Biology](#sec-bioinf-stanford-bmds214)† | G |  |  |
+| UC San Diego | [BIOL-X402.36 Bioinformatics Fundamentals](#sec-bioinf-ucsd-biolx40236) |  | Online |  |
+| UOC | [M0.151 Herramientas informáticas para la bioinformática](#sec-bioinf-uoc-m0151) |  |  | 5 |
+| UOC | [M0.152 Programación para la bioinformática](#sec-bioinf-uoc-m0152) |  |  | 16 |
+| UOC | [M0.154 Genómica computacional](#sec-bioinf-uoc-m0154) |  |  | 32 |
+| UOC | [M0.157 Análisis de datos ómicos](#sec-bioinf-uoc-m0157) |  |  | 50 |
+| UOC | [M0.159 Biología estructural](#sec-bioinf-uoc-m0159) |  |  | 56 |
+| UOC | [M0.163 Machine Learning](#sec-bioinf-uoc-m0163) |  |  | 88 |
+| UOC | [Bioinformática](#sec-bioinf-uoc-bioinformatica)† |  | online |  |
+| UT Arlington | [BIOL 5340 Bioinformatics](#sec-bioinf-utarlington-biol5340) | G | online and asynchronous |  |
+| UT Arlington | [BIOL 5335 Essentials of Genomics](#sec-bioinf-utarlington-biol5335) | G | online and asynchronous |  |
+| UTHealth Houston | [BMI 5330 Introduction to Bioinformatics](#sec-bioinf-uthealth-bmi5330) | G | online |  |
+| UTHealth Houston | [BMI 5332 Statistical Analysis of Genomic Data](#sec-bioinf-uthealth-bmi5332) | G | online |  |
+| UTHealth Houston | [BMI 6332 Genomics and Precision Medicine](#sec-bioinf-uthealth-bmi6332) | G | online |  |
+
+: Courses in Bioinformatics {#tbl-bioinf tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-bioinf-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/bioinf.bibliography.md >}}
+
+## RBIF 100 Bioinformatics Scripting and Databases with Python {#sec-bioinf-brandeis-rbif100 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RBIF 109 Biological Sequence Analysis {#sec-bioinf-brandeis-rbif109 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RBIF 114 Molecular Profiling and Biomarker Discovery {#sec-bioinf-brandeis-rbif114 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RBIF 115 Statistical Genetics {#sec-bioinf-brandeis-rbif115 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## BIOT E-104 Introductory Bioinformatics {#sec-bioinf-harvard-biote104 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introductory-bioinformatics/>
+
+{{< include /_chapters/bioinf.Harvard.BIOTE104.md >}}
+
+## BIOT E-105 Bioinformatics: Fundamentals of Sequence Analysis {#sec-bioinf-harvard-biote105 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/bioinformatics-fundamentals-of-sequence-analysis/>
+
+{{< include /_chapters/bioinf.Harvard.BIOTE105.md >}}
+
+## BIOS E-45 Introduction to Genomics {#sec-bioinf-harvard-biose45 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-genomics/>
+
+{{< include /_chapters/bioinf.Harvard.BIOSE45.md >}}
+
+## BIOS E-40 Introduction to Proteomics {#sec-bioinf-harvard-biose40 .unnumbered .unlisted}
+
+Harvard · <https://courses.dce.harvard.edu/api/?page=fose&route=details>
+
+{{< include /_chapters/bioinf.Harvard.BIOSE40.md >}}
+
+## EN.605.651 Principles of Bioinformatics {#sec-bioinf-jhu-en605651 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.651>
+
+{{< include /_chapters/bioinf.JHU.EN605651.md >}}
+
+## EN.605.653 Computational Genomics {#sec-bioinf-jhu-en605653 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.653>
+
+{{< include /_chapters/bioinf.JHU.EN605653.md >}}
+
+## AS.410.633 Introduction to Bioinformatics {#sec-bioinf-jhu-as410633 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.633>
+
+{{< include /_chapters/bioinf.JHU.AS410633.md >}}
+
+## AS.410.666 Next Generation DNA Sequencing and Analysis {#sec-bioinf-jhu-as410666 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.666>
+
+{{< include /_chapters/bioinf.JHU.AS410666.md >}}
+
+## BIOE658F Applications of Bioinformatics {#sec-bioinf-umd-bioe658f .unnumbered .unlisted}
+
+Maryland · listed in <https://academiccatalog.umd.edu/graduate/programs/bioengineering-online-mebi/bioengineering-meng/>
+
+## BINF 6310 Introduction to Bioinformatics {#sec-bioinf-northeastern-binf6310 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=6310&subj_code_in=BINF>
+
+{{< include /_chapters/bioinf.Northeastern.BINF6310.md >}}
+
+## BINF 6400 Genomics in Bioinformatics {#sec-bioinf-northeastern-binf6400 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=6400&subj_code_in=BINF>
+
+{{< include /_chapters/bioinf.Northeastern.BINF6400.md >}}
+
+## BINF 6420 Omics in Bioinformatics {#sec-bioinf-northeastern-binf6420 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=6420&subj_code_in=BINF>
+
+{{< include /_chapters/bioinf.Northeastern.BINF6420.md >}}
+
+## BINF 6430 Transcriptomics in Bioinformatics {#sec-bioinf-northeastern-binf6430 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=6430&subj_code_in=BINF>
+
+{{< include /_chapters/bioinf.Northeastern.BINF6430.md >}}
+
+## BI-GY 7453 Algorithms and Data Structures for Bioinformatics {#sec-bioinf-nyu-bigy7453 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207453>
+
+{{< include /_chapters/bioinf.NYU.BIGY7453.md >}}
+
+## BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics {#sec-bioinf-nyu-bigy7653 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207653>
+
+{{< include /_chapters/bioinf.NYU.BIGY7653.md >}}
+
+## BI-GY 7633 Transcriptomics {#sec-bioinf-nyu-bigy7633 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207633>
+
+{{< include /_chapters/bioinf.NYU.BIGY7633.md >}}
+
+## BI-GY 7543 Proteomics for Bioinformatics {#sec-bioinf-nyu-bigy7543 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207543>
+
+{{< include /_chapters/bioinf.NYU.BIGY7543.md >}}
+
+## BMDS 214 Representations and Algorithms for Computational Molecular Biology {#sec-bioinf-stanford-bmds214 .unnumbered .unlisted}
+
+Stanford · <https://bulletin.stanford.edu/courses/bmds-214>
+
+{{< include /_chapters/bioinf.Stanford.BMDS214.md >}}
+
+## BIOL-X402.36 Bioinformatics Fundamentals {#sec-bioinf-ucsd-biolx40236 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/bioinformatics-fundamentals-biol-x402-36>
+
+## M0.151 Herramientas informáticas para la bioinformática {#sec-bioinf-uoc-m0151 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.151&Context=3&Locale=es>
+
+{{< include /_chapters/bioinf.UOC.M0151.md >}}
+
+## M0.152 Programación para la bioinformática {#sec-bioinf-uoc-m0152 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.152&Context=3&Locale=es>
+
+{{< include /_chapters/bioinf.UOC.M0152.md >}}
+
+## M0.154 Genómica computacional {#sec-bioinf-uoc-m0154 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.154&Context=3&Locale=es>
+
+{{< include /_chapters/bioinf.UOC.M0154.md >}}
+
+## M0.157 Análisis de datos ómicos {#sec-bioinf-uoc-m0157 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.157&Context=3&Locale=es>
+
+{{< include /_chapters/bioinf.UOC.M0157.md >}}
+
+## M0.159 Biología estructural {#sec-bioinf-uoc-m0159 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.159&Context=3&Locale=es>
+
+{{< include /_chapters/bioinf.UOC.M0159.md >}}
+
+## M0.163 Machine Learning {#sec-bioinf-uoc-m0163 .unnumbered .unlisted}
+
+UOC · <https://apps.uoc.edu/PlaDocent/PlaDocent?Semestre=20262&SignatureCode=M0.163&Context=3&Locale=es>
+
+{{< include /_chapters/bioinf.UOC.M0163.md >}}
+
+## Bioinformática {#sec-bioinf-uoc-bioinformatica .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## BIOL 5340 Bioinformatics {#sec-bioinf-utarlington-biol5340 .unnumbered .unlisted}
+
+UT Arlington · listed in <https://catalog.uta.edu/science/biology/graduate/bio-no-thesis-ms/>
+
+{{< include /_chapters/bioinf.UTArlington.BIOL5340.md >}}
+
+## BIOL 5335 Essentials of Genomics {#sec-bioinf-utarlington-biol5335 .unnumbered .unlisted}
+
+UT Arlington · listed in <https://catalog.uta.edu/science/biology/graduate/bio-no-thesis-ms/>
+
+{{< include /_chapters/bioinf.UTArlington.BIOL5335.md >}}
+
+## BMI 5330 Introduction to Bioinformatics {#sec-bioinf-uthealth-bmi5330 .unnumbered .unlisted}
+
+UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
+
+{{< include /_chapters/bioinf.UTHealth.BMI5330.md >}}
+
+## BMI 5332 Statistical Analysis of Genomic Data {#sec-bioinf-uthealth-bmi5332 .unnumbered .unlisted}
+
+UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
+
+{{< include /_chapters/bioinf.UTHealth.BMI5332.md >}}
+
+## BMI 6332 Genomics and Precision Medicine {#sec-bioinf-uthealth-bmi6332 .unnumbered .unlisted}
+
+UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
+
+{{< include /_chapters/bioinf.UTHealth.BMI6332.md >}}
+

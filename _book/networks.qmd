@@ -1,12 +1,104 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Networks
 
-```{r}
-#| results: asis
-.printChapter("networks", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Johns Hopkins | [EN.605.671 Principles of Data Communications Networks](#sec-networks-jhu-en605671)† |  |  |  |
+| Johns Hopkins | [EN.605.674 Network Programming](#sec-networks-jhu-en605674)† |  |  |  |
+| Johns Hopkins | [EN.605.675 Protocol Design](#sec-networks-jhu-en605675)† |  |  |  |
+| Johns Hopkins | [EN.605.771 Wired and Wireless Local and Metropolitan Area Networks](#sec-networks-jhu-en605771)† |  |  |  |
+| Johns Hopkins | [EN.605.776 Fourth Generation Wireless Communications: WiMAX and LTE](#sec-networks-jhu-en605776)† |  |  |  |
+| Johns Hopkins | [EN.605.779 Network Design and Performance Analysis](#sec-networks-jhu-en605779)† |  |  |  |
+| Oregon State | [CS 372 Introduction to Computer Networks](#sec-networks-osu-cs372) |  | Online |  |
+| Oregon State | [CS 576 Advanced Computer Networking](#sec-networks-osu-cs576) |  | Online |  |
+| UIUC | [CS 435 Cloud Networking](#sec-networks-uiuc-cs435) |  | ONL |  |
+| UOC | [Fundamentos de redes y arquitecturas](#sec-networks-uoc-fundamentosderedesyarquitecturas) |  | 100% Online | 18 |
+| UOC | [Diseño de redes de computadores](#sec-networks-uoc-disenoderedesdecomputadores) |  | 100% Online | 6 |
+
+: Courses in Networks {#tbl-networks tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-networks-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/networks.bibliography.md >}}
+
+## EN.605.671 Principles of Data Communications Networks {#sec-networks-jhu-en605671 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.671>
+
+{{< include /_chapters/networks.JHU.EN605671.md >}}
+
+## EN.605.674 Network Programming {#sec-networks-jhu-en605674 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.674>
+
+{{< include /_chapters/networks.JHU.EN605674.md >}}
+
+## EN.605.675 Protocol Design {#sec-networks-jhu-en605675 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.675>
+
+{{< include /_chapters/networks.JHU.EN605675.md >}}
+
+## EN.605.771 Wired and Wireless Local and Metropolitan Area Networks {#sec-networks-jhu-en605771 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.771>
+
+{{< include /_chapters/networks.JHU.EN605771.md >}}
+
+## EN.605.776 Fourth Generation Wireless Communications: WiMAX and LTE {#sec-networks-jhu-en605776 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.776>
+
+{{< include /_chapters/networks.JHU.EN605776.md >}}
+
+## EN.605.779 Network Design and Performance Analysis {#sec-networks-jhu-en605779 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.779>
+
+{{< include /_chapters/networks.JHU.EN605779.md >}}
+
+## CS 372 Introduction to Computer Networks {#sec-networks-osu-cs372 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=372&termcode=all>
+
+{{< include /_chapters/networks.OSU.CS372.md >}}
+
+## CS 576 Advanced Computer Networking {#sec-networks-osu-cs576 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=576&termcode=all>
+
+{{< include /_chapters/networks.OSU.CS576.md >}}
+
+## CS 435 Cloud Networking {#sec-networks-uiuc-cs435 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS435DSO-120271>
+
+{{< include /_chapters/networks.UIUC.CS435.md >}}
+
+## Fundamentos de redes y arquitecturas {#sec-networks-uoc-fundamentosderedesyarquitecturas .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-redes-arquitecturas>
+
+{{< include /_chapters/networks.UOC.Fundamentosderedesyarquitecturas.md >}}
+
+## Diseño de redes de computadores {#sec-networks-uoc-disenoderedesdecomputadores .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-diseno-redes-computadores>
+
+{{< include /_chapters/networks.UOC.Disenoderedesdecomputadores.md >}}
+

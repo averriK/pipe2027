@@ -1,0 +1,4 @@
+- Automate The Boring Stuff With Python by Sweigart. No Starch Press, Incorporated, 3rd Edition, 2025. (ISBN: 9781718503403). [@OSU2026ah]
+- Murach’s Python Programming ISBN 978-1-943872-74-9 [@UCLA2026f]
+- Java For Everyone: Late Objects by Cay S. Horstmann ISBN 1118063317 [@UCLA2026g]
+- Head First Java by Kathy Sierra ISBN 0596009208 [@UCLA2026g]

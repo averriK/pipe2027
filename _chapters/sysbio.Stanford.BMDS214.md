@@ -1,0 +1,1 @@
+This is a graduate level introduction to bioinformatics and computational biology. This is a programming class in Python with substantial programming required. [@Stanford2026j]

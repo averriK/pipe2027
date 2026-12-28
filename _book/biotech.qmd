@@ -1,12 +1,101 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Biotechnology
 
-```{r}
-#| results: asis
-.printChapter("biotech", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Brandeis | [RABE 110 Synthetic Biology and Genome Engineering](#sec-biotech-brandeis-rabe110)† | G | online |  |
+| Brandeis | [RABE 115 Bioprocessing and Biomanufacturing](#sec-biotech-brandeis-rabe115)† | G | online |  |
+| Harvard | [BIOS E-245 CRISPR: Gene Editing Applications for Health Care and Biotechnology](#sec-biotech-harvard-biose245) | G | Online Synchronous |  |
+| Harvard | [BIOT E-206 Emerging Technologies in Biotechnology: Therapeutic Modalities and Drug Development](#sec-biotech-harvard-biote206) | G | Online Synchronous |  |
+| Johns Hopkins | [EN.585.746 Biochemical and Cellular Engineering](#sec-biotech-jhu-en585746)† |  |  |  |
+| Johns Hopkins | [AS.410.656 Recombinant DNA Laboratory](#sec-biotech-jhu-as410656)† |  |  |  |
+| Maryland | [BIOE658G Genome Editing and Synthetic Biology](#sec-biotech-umd-bioe658g) |  | online |  |
+| Northeastern | [BIOT 5120 Foundations in Biotechnology](#sec-biotech-northeastern-biot5120) | G | Online |  |
+| Northeastern | [BIOT 5750 Molecular Approaches in Biotechnology](#sec-biotech-northeastern-biot5750) | G | Online |  |
+| NYU | [BI-GY 7683 Biology and Biotechnology for Bioinformatics](#sec-biotech-nyu-bigy7683) | G | online |  |
+| Purdue | [BME52300 Stem Cell Technologies](#sec-biotech-purdue-bme52300)† |  | Online | 49 |
+| UIUC | [BIOE 487 Stem Cell Bioengineering](#sec-biotech-uiuc-bioe487) |  | Online |  |
+
+: Courses in Biotechnology {#tbl-biotech tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## RABE 110 Synthetic Biology and Genome Engineering {#sec-biotech-brandeis-rabe110 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RABE 115 Bioprocessing and Biomanufacturing {#sec-biotech-brandeis-rabe115 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## BIOS E-245 CRISPR: Gene Editing Applications for Health Care and Biotechnology {#sec-biotech-harvard-biose245 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/crispr-gene-editing-applications-for-health-care-and-biotechnology/>
+
+{{< include /_chapters/biotech.Harvard.BIOSE245.md >}}
+
+## BIOT E-206 Emerging Technologies in Biotechnology: Therapeutic Modalities and Drug Development {#sec-biotech-harvard-biote206 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/emerging-technologies-in-biotechnology/>
+
+{{< include /_chapters/biotech.Harvard.BIOTE206.md >}}
+
+## EN.585.746 Biochemical and Cellular Engineering {#sec-biotech-jhu-en585746 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.746>
+
+{{< include /_chapters/biotech.JHU.EN585746.md >}}
+
+## AS.410.656 Recombinant DNA Laboratory {#sec-biotech-jhu-as410656 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.656>
+
+{{< include /_chapters/biotech.JHU.AS410656.md >}}
+
+## BIOE658G Genome Editing and Synthetic Biology {#sec-biotech-umd-bioe658g .unnumbered .unlisted}
+
+Maryland · listed in <https://academiccatalog.umd.edu/graduate/programs/bioengineering-online-mebi/bioengineering-meng/>
+
+## BIOT 5120 Foundations in Biotechnology {#sec-biotech-northeastern-biot5120 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=5120&subj_code_in=BIOT>
+
+{{< include /_chapters/biotech.Northeastern.BIOT5120.md >}}
+
+## BIOT 5750 Molecular Approaches in Biotechnology {#sec-biotech-northeastern-biot5750 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=5750&subj_code_in=BIOT>
+
+{{< include /_chapters/biotech.Northeastern.BIOT5750.md >}}
+
+## BI-GY 7683 Biology and Biotechnology for Bioinformatics {#sec-biotech-nyu-bigy7683 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207683>
+
+{{< include /_chapters/biotech.NYU.BIGY7683.md >}}
+
+## BME52300 Stem Cell Technologies {#sec-biotech-purdue-bme52300 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/bme52300-stem-cell-technologies>
+
+{{< include /_chapters/biotech.Purdue.BME52300.md >}}
+
+## BIOE 487 Stem Cell Bioengineering {#sec-biotech-uiuc-bioe487 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-76882/>
+
+{{< include /_chapters/biotech.UIUC.BIOE487.md >}}
+

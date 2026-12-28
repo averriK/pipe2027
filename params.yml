@@ -93,7 +93,6 @@ params:
     - key: bio
       title: Bio Programs
       books:
-      - book
       - bio
       sections:
       - key: engineering
@@ -107,14 +106,12 @@ params:
     - key: cs
       title: CS Programs
       books:
-      - book
       - cs
       sections:
       - key: programs
     - key: routes
       title: Routes
       books:
-      - book
       - bio
       - cs
       sections:
@@ -128,357 +125,139 @@ params:
       title: Biology
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: biochem
       title: Biochemistry
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: genetics
       title: Genetics
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: orgchem
       title: Organic Chemistry
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: anatomy
       title: Anatomy
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: physio
       title: Physiology
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: histopath
       title: Histology and Pathology
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: biostat
       title: Biostatistics
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: biomech
       title: Biomechanics
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: biomat
       title: Biomaterials
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: instrum
       title: Instrumentation
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
     - key: signals
       title: Signals and Imaging
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: transport
       title: Transport
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: bioinf
       title: Bioinformatics
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: sysbio
       title: Systems Biology
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
     - key: biotech
       title: Biotechnology
       part: Subjects
       books:
-      - book
       - bio
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
     - key: programming
       title: Programming
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: discrete
       title: Discrete Mathematics
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: algorithms
       title: Algorithms
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: theory
       title: Theory of Computation
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: architecture
       title: Computer Architecture
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: os
       title: Operating Systems
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: networks
       title: Networks
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: databases
       title: Databases
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: software
       title: Software Engineering
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: security
       title: Security
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: data
       title: Data Science
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography
     - key: ai
       title: Artificial Intelligence
       part: Subjects
       books:
-      - book
       - cs
-      sections:
-      - key: courses
-        title: Courses
-      - key: syllabus
-        title: Syllabus
-      - key: bibliography
-        title: Bibliography

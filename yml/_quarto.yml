@@ -5,7 +5,7 @@ language: styles/_language-en.yml
 # file (index.qmd / memo.qmd / ppt.qmd / report.qmd). Each project lists
 # the bib files it wants (local + bib/references.bib as fallback).
 link-citations: true
-csl: bib/apa.csl
+csl: bib/ieee.csl
 colorlinks: true
 
 execute:

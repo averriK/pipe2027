@@ -1,0 +1,3 @@
+This course provides an overview of cell biology, focusing on the fundamental structures and functions of cells, the basic unit of life. Students learn about the various components of cells, how cells are organized within multicellular organisms, and how they interact with their environment. The course also explores cutting-edge technologies that have enhanced our understanding of cell biology and their applications in medicine, health, and disease treatment. Real-world examples are used to demonstrate the relevance of cellular biology to human health, disease, biotechnology, and other fields. [@Harvard2026aa]
+
+**Requirements.** BIOS E-1a (offered previously), BIOS E-1ax, or the equivalent. [@Harvard2026aa]

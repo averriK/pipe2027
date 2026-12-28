@@ -1,12 +1,328 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Artificial Intelligence
 
-```{r}
-#| results: asis
-.printChapter("ai", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity](#sec-ai-harvard-cscie11) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-25 Computer Vision](#sec-ai-harvard-cscie25) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-80 Introduction to Artificial Intelligence with Python](#sec-ai-harvard-cscie80) | UG, G | Online Asynchronous |  |
+| Harvard | [CSCI E-89 Deep Learning](#sec-ai-harvard-cscie89) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-89B Introduction to Natural Language Processing](#sec-ai-harvard-cscie89b) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-104 Advanced Deep Learning](#sec-ai-harvard-cscie104) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-221 Artificial Intelligence and Human Cognition: An Exploration](#sec-ai-harvard-cscie221) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-222 Foundations of Large Language Models](#sec-ai-harvard-cscie222) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [DGMD E-17 Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence](#sec-ai-harvard-dgmde17) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [EN.605.645 Artificial Intelligence](#sec-ai-jhu-en605645)† |  |  |  |
+| Johns Hopkins | [EN.605.646 Natural Language Processing](#sec-ai-jhu-en605646)† |  |  |  |
+| Johns Hopkins | [EN.605.647 Neural Networks](#sec-ai-jhu-en605647)† |  |  |  |
+| Johns Hopkins | [EN.605.649 Principles and Methods in Machine Learning](#sec-ai-jhu-en605649)† |  |  |  |
+| Johns Hopkins | [EN.605.625 Probabilistic Graphical Models](#sec-ai-jhu-en605625)† |  |  |  |
+| Johns Hopkins | [EN.605.661 Computer Vision](#sec-ai-jhu-en605661)† |  |  |  |
+| Johns Hopkins | [EN.605.734 Human-in-the-Loop AI: Crowdsourcing, LLMs, and Evaluation](#sec-ai-jhu-en605734)† |  |  |  |
+| Johns Hopkins | [EN.605.740 Machine Learning: Deep Learning](#sec-ai-jhu-en605740)† |  |  |  |
+| Johns Hopkins | [EN.605.742 Deep Neural Networks](#sec-ai-jhu-en605742)† |  |  |  |
+| Johns Hopkins | [EN.605.743 Advanced Artificial Intelligence](#sec-ai-jhu-en605743)† |  |  |  |
+| Johns Hopkins | [EN.605.744 Information Retrieval](#sec-ai-jhu-en605744)† |  |  |  |
+| Johns Hopkins | [EN.605.745 Reasoning Under Uncertainty](#sec-ai-jhu-en605745)† |  |  |  |
+| Johns Hopkins | [EN.605.746 Advanced Machine Learning](#sec-ai-jhu-en605746)† |  |  |  |
+| Johns Hopkins | [EN.605.747 Evolutionary and Swarm Intelligence](#sec-ai-jhu-en605747)† |  |  |  |
+| Oregon State | [CS 331 Introduction to Artificial Intelligence](#sec-ai-osu-cs331) |  | Online |  |
+| Oregon State | [CS 432 Introduction to Applied Machine Learning](#sec-ai-osu-cs432) |  | Online |  |
+| Oregon State | [CS 435 Applied Deep Learning](#sec-ai-osu-cs435) |  | Online |  |
+| Oregon State | [CS 513 Applied Machine Learning](#sec-ai-osu-cs513) |  | Online |  |
+| UCLA | [COM SCI XL 161 Fundamentals of Artificial Intelligence](#sec-ai-ucla-comscixl161) |  | Online |  |
+| UCLA | [COM SCI X 450.4 Machine Learning Using Python](#sec-ai-ucla-comscix4504) |  | Online |  |
+| UCLA | [COM SCI X 450.41 Machine Learning Using R](#sec-ai-ucla-comscix45041) |  | Online |  |
+| UCLA | [COM SCI X 450.42 Deep Learning](#sec-ai-ucla-comscix45042) |  | Online |  |
+| UCLA | [COM SCI X 450.44 Trustworthy Machine Learning](#sec-ai-ucla-comscix45044) |  | Live Online |  |
+| UCLA | [COM SCI X 450.45 Computer Vision: AI-Powered Image Understanding](#sec-ai-ucla-comscix45045) |  | Online |  |
+| UCLA | [COM SCI X 450.46 Large Language Models](#sec-ai-ucla-comscix45046) |  | Online |  |
+| UCLA | [COM SCI X 450.47 Natural Language Processing](#sec-ai-ucla-comscix45047) |  | Online |  |
+| UCLA | [COM SCI X 455 Building Generative AI Applications with Python](#sec-ai-ucla-comscix455) |  | Online |  |
+| UIUC | [CS 440 Artificial Intelligence](#sec-ai-uiuc-cs440) |  | ONL |  |
+| UIUC | [CS 441 Applied Machine Learning](#sec-ai-uiuc-cs441) |  | ONL |  |
+| UIUC | [CS 442 Trustworthy Machine Learning](#sec-ai-uiuc-cs442) |  | ONL |  |
+| UIUC | [CS 446 Machine Learning](#sec-ai-uiuc-cs446) |  | ONL |  |
+| UIUC | [CS 447 Natural Language Processing](#sec-ai-uiuc-cs447) |  | ONL |  |
+| UOC | [Inteligencia artificial](#sec-ai-uoc-inteligenciaartificial) |  | 100% Online | 5 |
+| UOC | [aprendizaje computacional](#sec-ai-uoc-aprendizajecomputacional) |  | 100% Online | 7 |
+
+: Courses in Artificial Intelligence {#tbl-ai tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-ai-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/ai.bibliography.md >}}
+
+## CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity {#sec-ai-harvard-cscie11 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/artificial-intelligence-the-internet-of-things-and-cybersecurity/>
+
+{{< include /_chapters/ai.Harvard.CSCIE11.md >}}
+
+## CSCI E-25 Computer Vision {#sec-ai-harvard-cscie25 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/computer-vision/>
+
+{{< include /_chapters/ai.Harvard.CSCIE25.md >}}
+
+## CSCI E-80 Introduction to Artificial Intelligence with Python {#sec-ai-harvard-cscie80 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-artificial-intelligence-with-python-2/>
+
+{{< include /_chapters/ai.Harvard.CSCIE80.md >}}
+
+## CSCI E-89 Deep Learning {#sec-ai-harvard-cscie89 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/deep-learning/>
+
+{{< include /_chapters/ai.Harvard.CSCIE89.md >}}
+
+## CSCI E-89B Introduction to Natural Language Processing {#sec-ai-harvard-cscie89b .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-natural-language-processing/>
+
+{{< include /_chapters/ai.Harvard.CSCIE89B.md >}}
+
+## CSCI E-104 Advanced Deep Learning {#sec-ai-harvard-cscie104 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/advanced-deep-learning/>
+
+{{< include /_chapters/ai.Harvard.CSCIE104.md >}}
+
+## CSCI E-221 Artificial Intelligence and Human Cognition: An Exploration {#sec-ai-harvard-cscie221 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/artificial-intelligence-and-human-cognition-an-exploration/>
+
+{{< include /_chapters/ai.Harvard.CSCIE221.md >}}
+
+## CSCI E-222 Foundations of Large Language Models {#sec-ai-harvard-cscie222 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/foundations-of-large-language-models/>
+
+{{< include /_chapters/ai.Harvard.CSCIE222.md >}}
+
+## DGMD E-17 Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence {#sec-ai-harvard-dgmde17 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/robotics-autonomous-vehicles-drones-and-artificial-intelligence-2/>
+
+{{< include /_chapters/ai.Harvard.DGMDE17.md >}}
+
+## EN.605.645 Artificial Intelligence {#sec-ai-jhu-en605645 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.645>
+
+{{< include /_chapters/ai.JHU.EN605645.md >}}
+
+## EN.605.646 Natural Language Processing {#sec-ai-jhu-en605646 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.646>
+
+{{< include /_chapters/ai.JHU.EN605646.md >}}
+
+## EN.605.647 Neural Networks {#sec-ai-jhu-en605647 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.647>
+
+{{< include /_chapters/ai.JHU.EN605647.md >}}
+
+## EN.605.649 Principles and Methods in Machine Learning {#sec-ai-jhu-en605649 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.649>
+
+{{< include /_chapters/ai.JHU.EN605649.md >}}
+
+## EN.605.625 Probabilistic Graphical Models {#sec-ai-jhu-en605625 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.625>
+
+{{< include /_chapters/ai.JHU.EN605625.md >}}
+
+## EN.605.661 Computer Vision {#sec-ai-jhu-en605661 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.661>
+
+{{< include /_chapters/ai.JHU.EN605661.md >}}
+
+## EN.605.734 Human-in-the-Loop AI: Crowdsourcing, LLMs, and Evaluation {#sec-ai-jhu-en605734 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.734>
+
+{{< include /_chapters/ai.JHU.EN605734.md >}}
+
+## EN.605.740 Machine Learning: Deep Learning {#sec-ai-jhu-en605740 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.740>
+
+{{< include /_chapters/ai.JHU.EN605740.md >}}
+
+## EN.605.742 Deep Neural Networks {#sec-ai-jhu-en605742 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.742>
+
+{{< include /_chapters/ai.JHU.EN605742.md >}}
+
+## EN.605.743 Advanced Artificial Intelligence {#sec-ai-jhu-en605743 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.743>
+
+{{< include /_chapters/ai.JHU.EN605743.md >}}
+
+## EN.605.744 Information Retrieval {#sec-ai-jhu-en605744 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.744>
+
+{{< include /_chapters/ai.JHU.EN605744.md >}}
+
+## EN.605.745 Reasoning Under Uncertainty {#sec-ai-jhu-en605745 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.745>
+
+{{< include /_chapters/ai.JHU.EN605745.md >}}
+
+## EN.605.746 Advanced Machine Learning {#sec-ai-jhu-en605746 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.746>
+
+{{< include /_chapters/ai.JHU.EN605746.md >}}
+
+## EN.605.747 Evolutionary and Swarm Intelligence {#sec-ai-jhu-en605747 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.747>
+
+{{< include /_chapters/ai.JHU.EN605747.md >}}
+
+## CS 331 Introduction to Artificial Intelligence {#sec-ai-osu-cs331 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=331&termcode=all>
+
+{{< include /_chapters/ai.OSU.CS331.md >}}
+
+## CS 432 Introduction to Applied Machine Learning {#sec-ai-osu-cs432 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=432&termcode=all>
+
+{{< include /_chapters/ai.OSU.CS432.md >}}
+
+## CS 435 Applied Deep Learning {#sec-ai-osu-cs435 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=435&termcode=all>
+
+{{< include /_chapters/ai.OSU.CS435.md >}}
+
+## CS 513 Applied Machine Learning {#sec-ai-osu-cs513 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=513&termcode=all>
+
+{{< include /_chapters/ai.OSU.CS513.md >}}
+
+## COM SCI XL 161 Fundamentals of Artificial Intelligence {#sec-ai-ucla-comscixl161 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/fundamentals-artificial-intelligence-com-sci-xl-161>
+
+{{< include /_chapters/ai.UCLA.COMSCIXL161.md >}}
+
+## COM SCI X 450.4 Machine Learning Using Python {#sec-ai-ucla-comscix4504 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/machine-learning-using-python-com-sci-x-4504>
+
+{{< include /_chapters/ai.UCLA.COMSCIX4504.md >}}
+
+## COM SCI X 450.41 Machine Learning Using R {#sec-ai-ucla-comscix45041 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/machine-learning-using-r-com-sci-x-45041>
+
+{{< include /_chapters/ai.UCLA.COMSCIX45041.md >}}
+
+## COM SCI X 450.42 Deep Learning {#sec-ai-ucla-comscix45042 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/deep-learning-com-sci-x-45042>
+
+{{< include /_chapters/ai.UCLA.COMSCIX45042.md >}}
+
+## COM SCI X 450.44 Trustworthy Machine Learning {#sec-ai-ucla-comscix45044 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/trustworthy-machine-learning-com-sci-x-45044>
+
+{{< include /_chapters/ai.UCLA.COMSCIX45044.md >}}
+
+## COM SCI X 450.45 Computer Vision: AI-Powered Image Understanding {#sec-ai-ucla-comscix45045 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/computer-vision-ai-powered-image-understanding-com-sci>
+
+{{< include /_chapters/ai.UCLA.COMSCIX45045.md >}}
+
+## COM SCI X 450.46 Large Language Models {#sec-ai-ucla-comscix45046 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/large-language-models-com-sci-x-45046>
+
+{{< include /_chapters/ai.UCLA.COMSCIX45046.md >}}
+
+## COM SCI X 450.47 Natural Language Processing {#sec-ai-ucla-comscix45047 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/natural-language-processing-com-sci-x-45047>
+
+{{< include /_chapters/ai.UCLA.COMSCIX45047.md >}}
+
+## COM SCI X 455 Building Generative AI Applications with Python {#sec-ai-ucla-comscix455 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/machine-learning-ai/course/building-generative-ai-applications-python-com-sci-x>
+
+{{< include /_chapters/ai.UCLA.COMSCIX455.md >}}
+
+## CS 440 Artificial Intelligence {#sec-ai-uiuc-cs440 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS440DS3-120271>
+
+{{< include /_chapters/ai.UIUC.CS440.md >}}
+
+## CS 441 Applied Machine Learning {#sec-ai-uiuc-cs441 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS441DS3-120271>
+
+{{< include /_chapters/ai.UIUC.CS441.md >}}
+
+## CS 442 Trustworthy Machine Learning {#sec-ai-uiuc-cs442 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS442DSO-120271>
+
+{{< include /_chapters/ai.UIUC.CS442.md >}}
+
+## CS 446 Machine Learning {#sec-ai-uiuc-cs446 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS446DS3-120271>
+
+{{< include /_chapters/ai.UIUC.CS446.md >}}
+
+## CS 447 Natural Language Processing {#sec-ai-uiuc-cs447 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS447DS3-120271>
+
+{{< include /_chapters/ai.UIUC.CS447.md >}}
+
+## Inteligencia artificial {#sec-ai-uoc-inteligenciaartificial .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-inteligencia-artificial>
+
+{{< include /_chapters/ai.UOC.Inteligenciaartificial.md >}}
+
+## aprendizaje computacional {#sec-ai-uoc-aprendizajecomputacional .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-aprendizaje-computacional>
+
+{{< include /_chapters/ai.UOC.aprendizajecomputacional.md >}}
+

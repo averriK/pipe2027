@@ -1,0 +1,3 @@
+Study the common molecular processes and chemical reactions that underlie diverse life forms. Begin by examining the relationship between the 3-D structure of proteins and their biological activity. Next, look at the mechanism of enzyme action, how enzymes recognize their substrates and enhance reaction rates, and the control of enzymatic activity. Finally, develop an integrated picture of metabolism in the body by examining metabolic pathways and their regulation and control. [@Berkeley2026o]
+
+**Requirements.** One year of college-level general biology for majors and organic chemistry [@Berkeley2026o]

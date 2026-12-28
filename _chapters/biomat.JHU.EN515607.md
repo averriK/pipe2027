@@ -1,0 +1,1 @@
+This course offers an overview of the structure-property relationship for metal, ceramic, and polymeric materials commonly used in biomedical applications. Differences in material properties between these synthetic materials and native biologic materials and the biological consequences of these differences will also be identified. [@JHU2026cl]

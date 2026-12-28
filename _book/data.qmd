@@ -1,12 +1,230 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Data Science
 
-```{r}
-#| results: asis
-.printChapter("data", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-83 Fundamentals of Data Science II](#sec-data-harvard-cscie83) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-101 Foundations of Data Science and Engineering](#sec-data-harvard-cscie101) | G | Online Asynchronous |  |
+| Harvard | [CSCI E-102 Econometrics and Causal Inference with R](#sec-data-harvard-cscie102) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-103 Data Engineering for Analytics to Solve Business Challenges](#sec-data-harvard-cscie103) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-106 Statistical Data Modeling](#sec-data-harvard-cscie106) | G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-108 Data Mining, Discovery, and Exploration](#sec-data-harvard-cscie108) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-109A Introduction to Data Science](#sec-data-harvard-cscie109a) | G | Online Asynchronous |  |
+| Harvard | [CSCI E-109B Advanced Topics in Data Science](#sec-data-harvard-cscie109b) | G | Online Asynchronous |  |
+| Harvard | [CSCI E-115 Advanced Practical Data Science](#sec-data-harvard-cscie115) | G | Online Asynchronous |  |
+| Harvard | [CSCI E-116 Dynamic Modeling and Forecasting in Big Data](#sec-data-harvard-cscie116) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-161 Computational Bayesian Inference](#sec-data-harvard-cscie161) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-192 Modern Data Analytics](#sec-data-harvard-cscie192) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [EN.605.631 Statistical Methods for Computer Science](#sec-data-jhu-en605631)† |  |  |  |
+| Johns Hopkins | [EN.605.632 Graph Analytics](#sec-data-jhu-en605632)† |  |  |  |
+| Johns Hopkins | [EN.605.633 Social Media Analytics](#sec-data-jhu-en605633)† |  |  |  |
+| Johns Hopkins | [EN.605.662 Data Visualization](#sec-data-jhu-en605662)† |  |  |  |
+| Johns Hopkins | [EN.605.788 Big Data Processing Using Hadoop](#sec-data-jhu-en605788)† |  |  |  |
+| Oregon State | [CS 332 Intro to Applied Data Science With Programming](#sec-data-osu-cs332) |  | Online |  |
+| Oregon State | [CS 512 Data Science Tools and Programming](#sec-data-osu-cs512) |  | Online |  |
+| UCLA | [COM SCI X 450.00 Data Science Fundamentals](#sec-data-ucla-comscix45000) |  | Online |  |
+| UCLA | [COM SCI X 450.1 Introduction to Data Science](#sec-data-ucla-comscix4501) |  | Online |  |
+| UCLA | [COM SCI X 450.2 Exploratory Data Analysis and Visualization](#sec-data-ucla-comscix4502) |  | Online |  |
+| UCLA | [COM SCI X 450.7 Predictive Analytics and Model Engineering: Forecasting, Optimization](#sec-data-ucla-comscix4507) |  | Online |  |
+| UCLA | [COM SCI X 470.1 Introduction to Data Engineering](#sec-data-ucla-comscix4701) |  | Online |  |
+| UIUC | [CS 412 Introduction to Data Mining](#sec-data-uiuc-cs412) |  | ONL |  |
+| UIUC | [STAT 420 Methods of Applied Statistics](#sec-data-uiuc-stat420) |  | ONL |  |
+| UIUC | [CS 598 Advanced Bayesian Modeling](#sec-data-uiuc-cs598) |  | ONL |  |
+| UOC | [Fundamentos de programación para la ciencia de datos, en Python](#sec-data-uoc-fundamentosdeprogramacionparalacienciade) |  | 100% Online | 20 |
+| UOC | [Minería de datos](#sec-data-uoc-mineriadedatos) |  | 100% Online | 9 |
+
+: Courses in Data Science {#tbl-data tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-data-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/data.bibliography.md >}}
+
+## CSCI E-83 Fundamentals of Data Science II {#sec-data-harvard-cscie83 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/fundamentals-of-data-science-ii/>
+
+{{< include /_chapters/data.Harvard.CSCIE83.md >}}
+
+## CSCI E-101 Foundations of Data Science and Engineering {#sec-data-harvard-cscie101 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/foundations-of-data-science-and-engineering-2/>
+
+{{< include /_chapters/data.Harvard.CSCIE101.md >}}
+
+## CSCI E-102 Econometrics and Causal Inference with R {#sec-data-harvard-cscie102 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/econometrics-and-causal-inference-with-r/>
+
+{{< include /_chapters/data.Harvard.CSCIE102.md >}}
+
+## CSCI E-103 Data Engineering for Analytics to Solve Business Challenges {#sec-data-harvard-cscie103 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/data-engineering-for-analytics-to-solve-business-challenges/>
+
+{{< include /_chapters/data.Harvard.CSCIE103.md >}}
+
+## CSCI E-106 Statistical Data Modeling {#sec-data-harvard-cscie106 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/statistical-data-modeling/>
+
+{{< include /_chapters/data.Harvard.CSCIE106.md >}}
+
+## CSCI E-108 Data Mining, Discovery, and Exploration {#sec-data-harvard-cscie108 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/data-mining-discovery-and-exploration/>
+
+{{< include /_chapters/data.Harvard.CSCIE108.md >}}
+
+## CSCI E-109A Introduction to Data Science {#sec-data-harvard-cscie109a .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-data-science/>
+
+{{< include /_chapters/data.Harvard.CSCIE109A.md >}}
+
+## CSCI E-109B Advanced Topics in Data Science {#sec-data-harvard-cscie109b .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/advanced-topics-in-data-science/>
+
+{{< include /_chapters/data.Harvard.CSCIE109B.md >}}
+
+## CSCI E-115 Advanced Practical Data Science {#sec-data-harvard-cscie115 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/advanced-practical-data-science/>
+
+{{< include /_chapters/data.Harvard.CSCIE115.md >}}
+
+## CSCI E-116 Dynamic Modeling and Forecasting in Big Data {#sec-data-harvard-cscie116 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/dynamic-modeling-and-forecasting-in-big-data/>
+
+{{< include /_chapters/data.Harvard.CSCIE116.md >}}
+
+## CSCI E-161 Computational Bayesian Inference {#sec-data-harvard-cscie161 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/computational-bayesian-inference/>
+
+{{< include /_chapters/data.Harvard.CSCIE161.md >}}
+
+## CSCI E-192 Modern Data Analytics {#sec-data-harvard-cscie192 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/modern-data-analytics/>
+
+{{< include /_chapters/data.Harvard.CSCIE192.md >}}
+
+## EN.605.631 Statistical Methods for Computer Science {#sec-data-jhu-en605631 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.631>
+
+{{< include /_chapters/data.JHU.EN605631.md >}}
+
+## EN.605.632 Graph Analytics {#sec-data-jhu-en605632 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.632>
+
+{{< include /_chapters/data.JHU.EN605632.md >}}
+
+## EN.605.633 Social Media Analytics {#sec-data-jhu-en605633 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.633>
+
+{{< include /_chapters/data.JHU.EN605633.md >}}
+
+## EN.605.662 Data Visualization {#sec-data-jhu-en605662 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.662>
+
+{{< include /_chapters/data.JHU.EN605662.md >}}
+
+## EN.605.788 Big Data Processing Using Hadoop {#sec-data-jhu-en605788 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.788>
+
+{{< include /_chapters/data.JHU.EN605788.md >}}
+
+## CS 332 Intro to Applied Data Science With Programming {#sec-data-osu-cs332 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=332&termcode=all>
+
+{{< include /_chapters/data.OSU.CS332.md >}}
+
+## CS 512 Data Science Tools and Programming {#sec-data-osu-cs512 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=512&termcode=all>
+
+{{< include /_chapters/data.OSU.CS512.md >}}
+
+## COM SCI X 450.00 Data Science Fundamentals {#sec-data-ucla-comscix45000 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/data-science-fundamentals-com-sci-x-45000>
+
+{{< include /_chapters/data.UCLA.COMSCIX45000.md >}}
+
+## COM SCI X 450.1 Introduction to Data Science {#sec-data-ucla-comscix4501 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/introduction-data-science-com-sci-x-4501>
+
+{{< include /_chapters/data.UCLA.COMSCIX4501.md >}}
+
+## COM SCI X 450.2 Exploratory Data Analysis and Visualization {#sec-data-ucla-comscix4502 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/exploratory-data-analysis-and-visualization>
+
+{{< include /_chapters/data.UCLA.COMSCIX4502.md >}}
+
+## COM SCI X 450.7 Predictive Analytics and Model Engineering: Forecasting, Optimization {#sec-data-ucla-comscix4507 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/predictive-analytics-and-model-engineering>
+
+{{< include /_chapters/data.UCLA.COMSCIX4507.md >}}
+
+## COM SCI X 470.1 Introduction to Data Engineering {#sec-data-ucla-comscix4701 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/data-analytics-infrastructure/course/introduction-data-engineering-com-sci-x-4701>
+
+{{< include /_chapters/data.UCLA.COMSCIX4701.md >}}
+
+## CS 412 Introduction to Data Mining {#sec-data-uiuc-cs412 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS412DS3-120271>
+
+{{< include /_chapters/data.UIUC.CS412.md >}}
+
+## STAT 420 Methods of Applied Statistics {#sec-data-uiuc-stat420 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/STAT420MCS-120271>
+
+{{< include /_chapters/data.UIUC.STAT420.md >}}
+
+## CS 598 Advanced Bayesian Modeling {#sec-data-uiuc-cs598 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS598DSO-120271>
+
+{{< include /_chapters/data.UIUC.CS598.md >}}
+
+## Fundamentos de programación para la ciencia de datos, en Python {#sec-data-uoc-fundamentosdeprogramacionparalacienciade .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programacion-phyton-data-science>
+
+{{< include /_chapters/data.UOC.Fundamentosdeprogramacionparalacienciade.md >}}
+
+## Minería de datos {#sec-data-uoc-mineriadedatos .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-mineria-datos>
+
+{{< include /_chapters/data.UOC.Mineriadedatos.md >}}
+

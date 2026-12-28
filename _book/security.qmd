@@ -1,12 +1,216 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Security
 
-```{r}
-#| results: asis
-.printChapter("security", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity](#sec-security-harvard-cscie11) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-117 Secure Applications: Managing the Deployment Infrastructure](#sec-security-harvard-cscie117) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-147A Fundamentals of the Law and Cybersecurity](#sec-security-harvard-cscie147a) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-149A Software Applications: Security Lifecycle Threats](#sec-security-harvard-cscie149a) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-155 Networks and Cloud Security](#sec-security-harvard-cscie155) | G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-159 Introduction to Cybersecurity](#sec-security-harvard-cscie159) | G | Online Asynchronous |  |
+| Harvard | [CSCI E-177 Introduction to Data Security](#sec-security-harvard-cscie177) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-288 Cloud and Generative Artificial Intelligence Security Architectures](#sec-security-harvard-cscie288) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [EN.605.731 Survey of Cloud Computing Security](#sec-security-jhu-en605731)† |  |  |  |
+| Oregon State | [CS 370 Introduction to Security](#sec-security-osu-cs370) |  | Online |  |
+| Oregon State | [CS 425 Cybersecurity Practicum II](#sec-security-osu-cs425) |  | Online |  |
+| Oregon State | [CS 426 +Cybersecurity Practicum III](#sec-security-osu-cs426) |  | Online |  |
+| Oregon State | [CS 427 Cryptography](#sec-security-osu-cs427) |  | Online |  |
+| Oregon State | [CS 478 Network Security](#sec-security-osu-cs478) |  | Online |  |
+| Oregon State | [CS 525 Cybersecurity Practicum II](#sec-security-osu-cs525) |  | Online |  |
+| Oregon State | [CS 526 Cybersecurity Practicum III](#sec-security-osu-cs526) |  | Online |  |
+| UCLA | [COM SCI X 420.00 AI in Cybersecurity: Theory and Practice](#sec-security-ucla-comscix42000) |  | Online |  |
+| UCLA | [COM SCI X 420.1 Fundamentals of Cybersecurity](#sec-security-ucla-comscix4201) |  | Online |  |
+| UCLA | [COM SCI X 420.3 Information Systems Infrastructure Security Management](#sec-security-ucla-comscix4203) |  | Online |  |
+| UCLA | [COM SCI X 420.5 Network, Operating System and Database Security](#sec-security-ucla-comscix4205) |  | Online |  |
+| UCLA | [COM SCI X 420.8 Cybersecurity Lab (Offensive Tools)](#sec-security-ucla-comscix4208) |  | Online |  |
+| UCLA | [COM SCI X 420.9 Cybersecurity Lab (Defensive Tools)](#sec-security-ucla-comscix4209) |  | Online |  |
+| UIUC | [CS 461 Computer Security I](#sec-security-uiuc-cs461) |  | ONL |  |
+| UIUC | [CS 463 Computer Security II](#sec-security-uiuc-cs463) |  | ONL |  |
+| UOC | [Fundamentos de ciberseguridad](#sec-security-uoc-fundamentosdeciberseguridad) |  | 100% Online | 4 |
+| UOC | [Criptografía](#sec-security-uoc-criptografia) |  | 100% Online | 8 |
+| UOC | [Seguridad en redes de computadores](#sec-security-uoc-seguridadenredesdecomputadores) |  | 100% Online | 5 |
+
+: Courses in Security {#tbl-security tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-security-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/security.bibliography.md >}}
+
+## CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity {#sec-security-harvard-cscie11 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/artificial-intelligence-the-internet-of-things-and-cybersecurity/>
+
+{{< include /_chapters/security.Harvard.CSCIE11.md >}}
+
+## CSCI E-117 Secure Applications: Managing the Deployment Infrastructure {#sec-security-harvard-cscie117 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/secure-applications-managing-the-deployment-infrastructure/>
+
+{{< include /_chapters/security.Harvard.CSCIE117.md >}}
+
+## CSCI E-147A Fundamentals of the Law and Cybersecurity {#sec-security-harvard-cscie147a .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/fundamentals-of-the-law-and-cybersecurity/>
+
+{{< include /_chapters/security.Harvard.CSCIE147A.md >}}
+
+## CSCI E-149A Software Applications: Security Lifecycle Threats {#sec-security-harvard-cscie149a .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/software-applications-security-lifecycle-threats/>
+
+{{< include /_chapters/security.Harvard.CSCIE149A.md >}}
+
+## CSCI E-155 Networks and Cloud Security {#sec-security-harvard-cscie155 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/networks-and-cloud-security/>
+
+{{< include /_chapters/security.Harvard.CSCIE155.md >}}
+
+## CSCI E-159 Introduction to Cybersecurity {#sec-security-harvard-cscie159 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-cybersecurity/>
+
+{{< include /_chapters/security.Harvard.CSCIE159.md >}}
+
+## CSCI E-177 Introduction to Data Security {#sec-security-harvard-cscie177 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/introduction-to-data-security/>
+
+{{< include /_chapters/security.Harvard.CSCIE177.md >}}
+
+## CSCI E-288 Cloud and Generative Artificial Intelligence Security Architectures {#sec-security-harvard-cscie288 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/cloud-and-generative-artificial-intelligence-security-architectures/>
+
+{{< include /_chapters/security.Harvard.CSCIE288.md >}}
+
+## EN.605.731 Survey of Cloud Computing Security {#sec-security-jhu-en605731 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.731>
+
+{{< include /_chapters/security.JHU.EN605731.md >}}
+
+## CS 370 Introduction to Security {#sec-security-osu-cs370 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=370&termcode=all>
+
+{{< include /_chapters/security.OSU.CS370.md >}}
+
+## CS 425 Cybersecurity Practicum II {#sec-security-osu-cs425 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=425&termcode=all>
+
+{{< include /_chapters/security.OSU.CS425.md >}}
+
+## CS 426 +Cybersecurity Practicum III {#sec-security-osu-cs426 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=426&termcode=all>
+
+{{< include /_chapters/security.OSU.CS426.md >}}
+
+## CS 427 Cryptography {#sec-security-osu-cs427 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=427&termcode=all>
+
+{{< include /_chapters/security.OSU.CS427.md >}}
+
+## CS 478 Network Security {#sec-security-osu-cs478 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=478&termcode=all>
+
+{{< include /_chapters/security.OSU.CS478.md >}}
+
+## CS 525 Cybersecurity Practicum II {#sec-security-osu-cs525 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=525&termcode=all>
+
+{{< include /_chapters/security.OSU.CS525.md >}}
+
+## CS 526 Cybersecurity Practicum III {#sec-security-osu-cs526 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=526&termcode=all>
+
+{{< include /_chapters/security.OSU.CS526.md >}}
+
+## COM SCI X 420.00 AI in Cybersecurity: Theory and Practice {#sec-security-ucla-comscix42000 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/ai-cybersecurity-theory-and-practice-com-sci-x-42000>
+
+{{< include /_chapters/security.UCLA.COMSCIX42000.md >}}
+
+## COM SCI X 420.1 Fundamentals of Cybersecurity {#sec-security-ucla-comscix4201 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/fundamentals-cybersecurity-com-sci-x-4201>
+
+{{< include /_chapters/security.UCLA.COMSCIX4201.md >}}
+
+## COM SCI X 420.3 Information Systems Infrastructure Security Management {#sec-security-ucla-comscix4203 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/information-systems-infrastructure-security>
+
+{{< include /_chapters/security.UCLA.COMSCIX4203.md >}}
+
+## COM SCI X 420.5 Network, Operating System and Database Security {#sec-security-ucla-comscix4205 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/network-operating-system-and-database-security-com>
+
+{{< include /_chapters/security.UCLA.COMSCIX4205.md >}}
+
+## COM SCI X 420.8 Cybersecurity Lab (Offensive Tools) {#sec-security-ucla-comscix4208 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/cybersecurity-lab-offensive-tools-com-sci-x-4208>
+
+{{< include /_chapters/security.UCLA.COMSCIX4208.md >}}
+
+## COM SCI X 420.9 Cybersecurity Lab (Defensive Tools) {#sec-security-ucla-comscix4209 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/computer-science/network-cybersecurity/course/cybersecurity-lab-defensive-tools-com-sci-x-4209>
+
+{{< include /_chapters/security.UCLA.COMSCIX4209.md >}}
+
+## CS 461 Computer Security I {#sec-security-uiuc-cs461 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS461DSO-120271>
+
+{{< include /_chapters/security.UIUC.CS461.md >}}
+
+## CS 463 Computer Security II {#sec-security-uiuc-cs463 .unnumbered .unlisted}
+
+UIUC · <https://grainger.illinois.edu/academics/online/courses/profile/CS463DS3-120271>
+
+{{< include /_chapters/security.UIUC.CS463.md >}}
+
+## Fundamentos de ciberseguridad {#sec-security-uoc-fundamentosdeciberseguridad .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-fundamentos-ciberseguridad>
+
+{{< include /_chapters/security.UOC.Fundamentosdeciberseguridad.md >}}
+
+## Criptografía {#sec-security-uoc-criptografia .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-criptografia>
+
+{{< include /_chapters/security.UOC.Criptografia.md >}}
+
+## Seguridad en redes de computadores {#sec-security-uoc-seguridadenredesdecomputadores .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-seguridad-redes-computadores>
+
+{{< include /_chapters/security.UOC.Seguridadenredesdecomputadores.md >}}
+

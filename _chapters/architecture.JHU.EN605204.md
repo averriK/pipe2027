@@ -1,0 +1,3 @@
+This course examines how a computer operates at the machine level. Students will develop an understanding of the hardware/ software interface by studying the design and operation of computing system components. In addition, students will program at the assembly language level to understand internal system functionality. Finally, students will become familiar with the machine representations of programs and data, as well as the influence of the underlying hardware system on the design of systems software such as operating systems, compilers, assemblers, and linkers and loaders. [@JHU2026an]
+
+**Requirements.** EN.605.202 - Data Structures is recommended. [@JHU2026an]

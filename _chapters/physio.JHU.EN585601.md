@@ -1,0 +1,3 @@
+This course is the first semester of a two-semester sequence designed to provide the physiological background necessary for advanced work in biomedical engineering. A quantitative, model-oriented approach to physiology systems is stressed. using video lectures, virtual reality, readings, computer simulations, and literature-based research, students will learn about basic cell structure and function membrane transport mechanisms, electrical properties of excitable tissue, muscular tissue (skeletal, smooth, and cardiac), the cardiovascular system, and the respiratory system. [@JHU2026b]
+
+**Requirements.** Prerequisite(s): ***Mechanical Engineering students only: Must complete core course first (EN.535.641 Mathematical Methods for Engineers). [@JHU2026b]

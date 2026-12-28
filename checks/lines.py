@@ -7,6 +7,11 @@ registry. A quoted phrase is searched in the pages of the first citation that fo
 as checks/sources.R compares it. The head of a bullet that quotes nothing, its code and title, and each of its
 other elements are searched as checks/lot.py searches them. Any other cited line that quotes nothing gets no
 verdict.
+
+A fragment, the file of a course of courses.tsv, and the bibliography of its subject quote nothing: the text
+before each citation is searched whole in the pages of that citation, and an item of a list without one in the
+pages of the citation of its label. A book that several pages list is found when one of them prints its text.
+The name and the format of each course of courses.tsv are searched in its page as a head and an element.
 """
 import csv
 import html
@@ -64,6 +69,11 @@ def isHead(x, Pages):
     Words = x.split()
     # A page prints the code and the title apart, and a code has one to four words.
     return isPrinted(x, Pages) or any(isPrinted(" ".join(Words[:k]), Pages) and isPrinted(" ".join(Words[k:]), Pages) for k in range(1, min(len(Words), 5)))
+
+
+def isCourse(x, Pages):
+    # A head that joins several courses is in the page when each joined part is.
+    return isHead(x, Pages) or all(isHead(y, Pages) for y in re.split(JOIN, x, flags=re.I))
 
 
 class PageText(HTMLParser):
@@ -161,15 +171,8 @@ def openCopies(root):
 
 
 def classify(name):
-    """Returns the class of the block `name`: degree plans, course lists, routes or other."""
-    Parts = name.split(".")
-    if Parts[0] == "bio" or Parts[:2] == ["cs", "programs"]:
-        return "plans"
-    if Parts[1:2] == ["courses"]:
-        return "courses"
-    if Parts[0] == "routes":
-        return "routes"
-    return "other"
+    """Returns the class of the block `name`: degree plans or routes."""
+    return "routes" if name.startswith("routes.") else "plans"
 
 
 def checkLine(s, readKeys):
@@ -192,21 +195,61 @@ def checkLine(s, readKeys):
         return "prose", [(Keys, "", s, None, "prose")]
     Lower, _, reason = readKeys(Keys)
     head, *LIST = [x.strip() for x in re.split(r", | \(|\)", readText(re.sub(r"\s*" + CITE, "", s[2:]))) if x.strip()]
-    # A head that joins several courses is in the page when each joined part is.
-    Rows.append((Keys, "head", head, (isHead(head, Lower) or all(isHead(x, Lower) for x in re.split(JOIN, head, flags=re.I))) if Lower else None, reason))
+    Rows.append((Keys, "head", head, isCourse(head, Lower) if Lower else None, reason))
     Rows += [(Keys, "element", x, isPrinted(x, Lower) if Lower else None, reason) for x in LIST]
     return "bullet", Rows
+
+
+def checkFragment(Lines, readKeys):
+    """Returns, for each text of a page that the lines of a fragment carry, its line and one row (keys, role, text, verdict, reason)."""
+    OUT = []
+    Label = []
+    for i, s in enumerate(Lines, start=1):
+        Bold = re.match(r"\*\*[^*]+\*\*\s*", s)
+        text = s[Bold.end():] if Bold else s
+        Tokens = re.split("(" + CITE + ")", text[2:] if text.startswith("- ") else text)
+        if Bold and not "".join(Tokens[0::2]).strip():
+            # The label of a list carries the citation of its items.
+            Label = re.findall(KEY, text)
+            continue
+        Pairs = [(x, re.findall(KEY, c)) for x, c in zip(Tokens[0::2], Tokens[1::2])] + [(Tokens[-1], Label if s.startswith("- ") else [])]
+        for x, Keys in Pairs:
+            if not x.strip():
+                continue
+            _, Folded, reason = readKeys(Keys)
+            found = any(fold(readText(x)) in y for y in Folded) if Folded else None
+            OUT.append((i, Keys, "item" if s.startswith("- ") else "paragraph", x.strip(), found, reason if Keys else "no citation"))
+    return OUT
 
 
 def main():
     ROOT = Path(sys.argv[1])
     OUTPUT = Path(sys.argv[2])
     readKeys = openCopies(ROOT)
+    with open(ROOT / "courses.tsv", encoding="utf-8", newline="") as stream:
+        Courses = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
+    Fragments = {".".join([ROW["chapter"], ROW["university"], ROW["course"], "md"]) for ROW in Courses} | {ROW["chapter"] + ".bibliography.md" for ROW in Courses}
     Counts = Counter()
     with open(OUTPUT, "w", encoding="utf-8", newline="") as stream:
         OUT = csv.writer(stream, lineterminator="\n")
         OUT.writerow(["file", "line", "kind", "keys", "role", "text", "found", "reason"])
+        for i, ROW in enumerate(Courses, start=2):
+            Keys = [ROW["page"]] if ROW["page"] else []
+            Lower, _, reason = readKeys(Keys)
+            Rows = [("head", readText(ROW["name"]), isCourse(readText(ROW["name"]), Lower) if Lower else None)]
+            if ROW["format"]:
+                Rows.append(("element", ROW["format"], isPrinted(ROW["format"], Lower) if Lower else None))
+            for role, x, found in Rows:
+                v = "" if found is None else str(found).upper()
+                OUT.writerow(["courses.tsv", i, "course", ";".join(Keys), role, x, v, "" if found else reason])
+                Counts.update([("subjects", "course", role, v or "none"), ("all", "course", role, v or "none")])
         for FILE in sorted((ROOT / "_chapters").glob("*.md")):
+            if FILE.name in Fragments:
+                for i, Keys, role, x, found, reason in checkFragment(FILE.read_text(encoding="utf-8").splitlines(), readKeys):
+                    v = "" if found is None else str(found).upper()
+                    OUT.writerow([FILE.name, i, "text", ";".join(Keys), role, x, v, "" if found else reason])
+                    Counts.update([("subjects", "text", role, v or "none"), ("all", "text", role, v or "none")])
+                continue
             Group = classify(FILE.name)
             for i, s in enumerate(FILE.read_text(encoding="utf-8").splitlines(), start=1):
                 # A Pandoc attribute block carries quoted values that are not text of the book (checks/sources.R).

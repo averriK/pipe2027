@@ -1,12 +1,115 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Systems Biology
 
-```{r}
-#| results: asis
-.printChapter("sysbio", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Brandeis | [RBIF 108 Computational Systems Biology](#sec-sysbio-brandeis-rbif108)† | G | online |  |
+| Brandeis | [RBIF 112 Mathematical Modeling for Bioinformatics](#sec-sysbio-brandeis-rbif112)† | G | online |  |
+| Brandeis | [RBIF 101 Structural Bioinformatics](#sec-sysbio-brandeis-rbif101)† | G | online |  |
+| Harvard | [BIOS E-68 Systems Biology](#sec-sysbio-harvard-biose68) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [EN.605.755 Systems Biology](#sec-sysbio-jhu-en605755)† |  |  |  |
+| Johns Hopkins | [EN.605.620 Algorithms for Bioinformatics](#sec-sysbio-jhu-en605620)† |  |  |  |
+| Northeastern | [BINF 6200 Bioinformatics Programming](#sec-sysbio-northeastern-binf6200) | G | Online |  |
+| Northeastern | [BINF 6250 Algorithmic Foundations in Bioinformatics](#sec-sysbio-northeastern-binf6250) | G | Online |  |
+| NYU | [BI-GY 7733 Translational Genomics and Computational Biology](#sec-sysbio-nyu-bigy7733) | G | online |  |
+| NYU | [BI-GY 7743 Machine Learning and Data Science for Bioinformatics](#sec-sysbio-nyu-bigy7743) | G | online |  |
+| Stanford | [BMDS 214 Representations and Algorithms for Computational Molecular Biology](#sec-sysbio-stanford-bmds214)† | G |  |  |
+| Stanford | [BMDS 210 Introduction to Biomedical Informatics: Fundamental Methods](#sec-sysbio-stanford-bmds210)† | G |  |  |
+| UIUC | [BIOE 432 Systems Biology](#sec-sysbio-uiuc-bioe432) |  | Online |  |
+| UTHealth Houston | [BMI 5333 Systems Medicine: Principles and Practice](#sec-sysbio-uthealth-bmi5333) | G | online |  |
+
+: Courses in Systems Biology {#tbl-sysbio tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## RBIF 108 Computational Systems Biology {#sec-sysbio-brandeis-rbif108 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RBIF 112 Mathematical Modeling for Bioinformatics {#sec-sysbio-brandeis-rbif112 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## RBIF 101 Structural Bioinformatics {#sec-sysbio-brandeis-rbif101 .unnumbered .unlisted}
+
+Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>
+
+## BIOS E-68 Systems Biology {#sec-sysbio-harvard-biose68 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/systems-biology/>
+
+{{< include /_chapters/sysbio.Harvard.BIOSE68.md >}}
+
+## EN.605.755 Systems Biology {#sec-sysbio-jhu-en605755 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.755>
+
+{{< include /_chapters/sysbio.JHU.EN605755.md >}}
+
+## EN.605.620 Algorithms for Bioinformatics {#sec-sysbio-jhu-en605620 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.620>
+
+{{< include /_chapters/sysbio.JHU.EN605620.md >}}
+
+## BINF 6200 Bioinformatics Programming {#sec-sysbio-northeastern-binf6200 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=6200&subj_code_in=BINF>
+
+{{< include /_chapters/sysbio.Northeastern.BINF6200.md >}}
+
+## BINF 6250 Algorithmic Foundations in Bioinformatics {#sec-sysbio-northeastern-binf6250 .unnumbered .unlisted}
+
+Northeastern · <https://bnrordsp.neu.edu/ssb-prod/bwckctlg.p_disp_course_detail?cat_term_in=202730&crse_numb_in=6250&subj_code_in=BINF>
+
+{{< include /_chapters/sysbio.Northeastern.BINF6250.md >}}
+
+## BI-GY 7733 Translational Genomics and Computational Biology {#sec-sysbio-nyu-bigy7733 .unnumbered .unlisted}
+
+NYU · <https://bulletins.nyu.edu/search/?P=BI-GY%207733>
+
+{{< include /_chapters/sysbio.NYU.BIGY7733.md >}}
+
+## BI-GY 7743 Machine Learning and Data Science for Bioinformatics {#sec-sysbio-nyu-bigy7743 .unnumbered .unlisted}
+
+NYU · listed in <https://bulletins.nyu.edu/graduate/engineering/programs/bioinformatics-online-ms/>
+
+{{< include /_chapters/sysbio.NYU.BIGY7743.md >}}
+
+## BMDS 214 Representations and Algorithms for Computational Molecular Biology {#sec-sysbio-stanford-bmds214 .unnumbered .unlisted}
+
+Stanford · <https://bulletin.stanford.edu/courses/bmds-214>
+
+{{< include /_chapters/sysbio.Stanford.BMDS214.md >}}
+
+## BMDS 210 Introduction to Biomedical Informatics: Fundamental Methods {#sec-sysbio-stanford-bmds210 .unnumbered .unlisted}
+
+Stanford · <https://bulletin.stanford.edu/courses/bmds-210>
+
+{{< include /_chapters/sysbio.Stanford.BMDS210.md >}}
+
+## BIOE 432 Systems Biology {#sec-sysbio-uiuc-bioe432 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-77246/>
+
+{{< include /_chapters/sysbio.UIUC.BIOE432.md >}}
+
+## BMI 5333 Systems Medicine: Principles and Practice {#sec-sysbio-uthealth-bmi5333 .unnumbered .unlisted}
+
+UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
+
+{{< include /_chapters/sysbio.UTHealth.BMI5333.md >}}
+

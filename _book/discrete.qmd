@@ -1,12 +1,62 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Discrete Mathematics
 
-```{r}
-#| results: asis
-.printChapter("discrete", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CSCI E-20 Discrete Mathematics for Computer Science](#sec-discrete-harvard-cscie20) | UG, G | Online Synchronous |  |
+| Johns Hopkins | [EN.605.203 Discrete Mathematics](#sec-discrete-jhu-en605203)† |  |  |  |
+| Johns Hopkins | [EN.605.624 Logic: Systems, Semantics, and Models](#sec-discrete-jhu-en605624)† |  |  |  |
+| Oregon State | [CS 225 Discrete Structures in Computer Science](#sec-discrete-osu-cs225) |  | Online |  |
+| UOC | [Lógica](#sec-discrete-uoc-logica) |  | 100% Online | 4 |
+
+: Courses in Discrete Mathematics {#tbl-discrete tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-discrete-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/discrete.bibliography.md >}}
+
+## CSCI E-20 Discrete Mathematics for Computer Science {#sec-discrete-harvard-cscie20 .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/discrete-mathematics-for-computer-science-2/>
+
+{{< include /_chapters/discrete.Harvard.CSCIE20.md >}}
+
+## EN.605.203 Discrete Mathematics {#sec-discrete-jhu-en605203 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.203>
+
+{{< include /_chapters/discrete.JHU.EN605203.md >}}
+
+## EN.605.624 Logic: Systems, Semantics, and Models {#sec-discrete-jhu-en605624 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.605.624>
+
+{{< include /_chapters/discrete.JHU.EN605624.md >}}
+
+## CS 225 Discrete Structures in Computer Science {#sec-discrete-osu-cs225 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CS&coursenumber=225&termcode=all>
+
+{{< include /_chapters/discrete.OSU.CS225.md >}}
+
+## Lógica {#sec-discrete-uoc-logica .unnumbered .unlisted}
+
+UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-logica>
+
+{{< include /_chapters/discrete.UOC.Logica.md >}}
+

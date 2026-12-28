@@ -1,0 +1,3 @@
+Study fundamental concepts of mammalian physiology (primarily human), including neural, muscular, cardiovascular, respiratory, renal, endocrine, digestive and reproductive physiology. Explore in detail homeostasis; molecular and cellular physiology; and the functions of tissues, organs and organ systems. At the end of the course, you understand current topics and key concepts of experimental research. Biology majors, premedical and prehealth students, and those looking for a career change or to refresh their physiological knowledge can benefit greatly from this course. [@Berkeley2026j]
+
+**Requirements.** One year of college-level general biology for majors and chemistry [@Berkeley2026j]

@@ -1,12 +1,81 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Organic Chemistry
 
-```{r}
-#| results: asis
-.printChapter("orgchem", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Harvard | [CHEM E-17x Principles of Organic Chemistry](#sec-orgchem-harvard-cheme17x) | UG | Online Synchronous |  |
+| Harvard | [CHEM E-27x Organic Chemistry of Life](#sec-orgchem-harvard-cheme27x) | UG | Online Synchronous |  |
+| Oregon State | [CH 331 Organic Chemistry](#sec-orgchem-osu-ch331) |  | Online |  |
+| UC San Diego | [CHEM-X400.10 Organic Chemistry I](#sec-orgchem-ucsd-chemx40010) |  | Online |  |
+| UC San Diego | [CHEM-X400.11 Organic Chemistry II](#sec-orgchem-ucsd-chemx40011) |  | Online |  |
+| UC San Diego | [CHEM-X400.12 Organic Chemistry Laboratory](#sec-orgchem-ucsd-chemx40012) |  | Online |  |
+| UCLA | [CHEM XL 14C Structure of Organic Molecules](#sec-orgchem-ucla-chemxl14c) |  | Live Online |  |
+| UCLA | [CHEM XL 14D Organic Reactions and Pharmaceuticals](#sec-orgchem-ucla-chemxl14d) |  | Live Online |  |
+
+: Courses in Organic Chemistry {#tbl-orgchem tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+## Bibliography {#sec-orgchem-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/orgchem.bibliography.md >}}
+
+## CHEM E-17x Principles of Organic Chemistry {#sec-orgchem-harvard-cheme17x .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/principles-of-organic-chemistry-2/>
+
+{{< include /_chapters/orgchem.Harvard.CHEME17x.md >}}
+
+## CHEM E-27x Organic Chemistry of Life {#sec-orgchem-harvard-cheme27x .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/organic-chemistry-of-life/>
+
+{{< include /_chapters/orgchem.Harvard.CHEME27x.md >}}
+
+## CH 331 Organic Chemistry {#sec-orgchem-osu-ch331 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=CH&coursenumber=331&termcode=all>
+
+{{< include /_chapters/orgchem.OSU.CH331.md >}}
+
+## CHEM-X400.10 Organic Chemistry I {#sec-orgchem-ucsd-chemx40010 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/organic-chemistry-i-chem-x400-10>
+
+{{< include /_chapters/orgchem.UCSD.CHEMX40010.md >}}
+
+## CHEM-X400.11 Organic Chemistry II {#sec-orgchem-ucsd-chemx40011 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/organic-chemistry-ii-chem-x400-11>
+
+{{< include /_chapters/orgchem.UCSD.CHEMX40011.md >}}
+
+## CHEM-X400.12 Organic Chemistry Laboratory {#sec-orgchem-ucsd-chemx40012 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/organic-chemistry-laboratory-chem-x400-12>
+
+{{< include /_chapters/orgchem.UCSD.CHEMX40012.md >}}
+
+## CHEM XL 14C Structure of Organic Molecules {#sec-orgchem-ucla-chemxl14c .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/structure-organic-molecules-chem-xl-14c>
+
+{{< include /_chapters/orgchem.UCLA.CHEMXL14C.md >}}
+
+## CHEM XL 14D Organic Reactions and Pharmaceuticals {#sec-orgchem-ucla-chemxl14d .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/organic-reactions-and-pharmaceuticals-chem-xl-14d>
+
+{{< include /_chapters/orgchem.UCLA.CHEMXL14D.md >}}
+

@@ -1,5 +1,5 @@
 ---
-title: "Bioengineering & BioTechnology (BIO)"
+title: "Bioscience"
 lang: en
 language: styles/_language-en.yml
 bibliography:

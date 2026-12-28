@@ -1,5 +1,5 @@
 ---
-title: "Computer Science (CS)"
+title: "Computer Science"
 lang: en
 language: styles/_language-en.yml
 bibliography:

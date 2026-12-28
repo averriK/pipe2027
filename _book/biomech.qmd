@@ -1,12 +1,88 @@
-```{r}
-#| include: false
-root <- normalizePath(here::here())
-source(file.path(root, "scripts", "setup", "book.R"))
-```
-
 # Biomechanics
 
-```{r}
-#| results: asis
-.printChapter("biomech", Book, root)
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
 ```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Columbia | [BMEN E4302 Biomechanics of Musculoskeletal Soft Tis.](#sec-biomech-columbia-bmene4302)† | G |  |  |
+| Columbia | [BMEN E4310 Solid Biomechanics](#sec-biomech-columbia-bmene4310)† | G |  |  |
+| Johns Hopkins | [EN.585.631 Introduction to Biomechanics](#sec-biomech-jhu-en585631)† |  |  |  |
+| Johns Hopkins | [EN.585.718 Biological Solid & Fluid Mechanics](#sec-biomech-jhu-en585718)† |  |  |  |
+| Johns Hopkins | [EN.585.720 Orthopedic Biomechanics](#sec-biomech-jhu-en585720)† |  |  |  |
+| Johns Hopkins | [EN.535.661 Biofluid Mechanics](#sec-biomech-jhu-en535661)† |  |  |  |
+| Johns Hopkins | [EN.535.663 Biosolid Mechanics](#sec-biomech-jhu-en535663)† |  |  |  |
+| Purdue | [BME54200 Cell and Tissue Mechanics](#sec-biomech-purdue-bme54200)† |  | Online | 16 |
+| UOC | [Biomecánica](#sec-biomech-uoc-biomecanica)† |  | online |  |
+
+: Courses in Biomechanics {#tbl-biomech tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-biomech-bibliography .unnumbered .unlisted}
+
+{{< include /_chapters/biomech.bibliography.md >}}
+
+## BMEN E4302 Biomechanics of Musculoskeletal Soft Tis. {#sec-biomech-columbia-bmene4302 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/biomech.Columbia.BMENE4302.md >}}
+
+## BMEN E4310 Solid Biomechanics {#sec-biomech-columbia-bmene4310 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/biomech.Columbia.BMENE4310.md >}}
+
+## EN.585.631 Introduction to Biomechanics {#sec-biomech-jhu-en585631 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.631>
+
+{{< include /_chapters/biomech.JHU.EN585631.md >}}
+
+## EN.585.718 Biological Solid & Fluid Mechanics {#sec-biomech-jhu-en585718 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.718>
+
+{{< include /_chapters/biomech.JHU.EN585718.md >}}
+
+## EN.585.720 Orthopedic Biomechanics {#sec-biomech-jhu-en585720 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.720>
+
+{{< include /_chapters/biomech.JHU.EN585720.md >}}
+
+## EN.535.661 Biofluid Mechanics {#sec-biomech-jhu-en535661 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.535.661>
+
+{{< include /_chapters/biomech.JHU.EN535661.md >}}
+
+## EN.535.663 Biosolid Mechanics {#sec-biomech-jhu-en535663 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.535.663>
+
+{{< include /_chapters/biomech.JHU.EN535663.md >}}
+
+## BME54200 Cell and Tissue Mechanics {#sec-biomech-purdue-bme54200 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/cell-and-tissue-mechanics>
+
+{{< include /_chapters/biomech.Purdue.BME54200.md >}}
+
+## Biomecánica {#sec-biomech-uoc-biomecanica .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+

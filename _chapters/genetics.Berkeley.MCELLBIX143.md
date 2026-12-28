@@ -1,0 +1,3 @@
+Learn to integrate the most important concepts in classical and molecular genetics into an overall picture of what a gene is, how it functions, how it may be altered and how it is inherited. Study the molecular basis of gene function and mutation, Mendelian genetics, transmission systems, regulation of cellular processes, developmental genetics, cytoplasmic inheritance, population genetics and multifactorial inheritance. Learn about recent advances in biotechnology that have genetic implications, including the Human Genome Project and advances in genetic engineering technology. [@Berkeley2026i]
+
+**Requirements.** One year of college-level general biology for majors [@Berkeley2026i]

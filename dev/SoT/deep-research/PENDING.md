@@ -270,3 +270,9 @@ What the Physiology blocks of the former form held and the common form does not 
 - OSU BI 254 — syllabus — line that quotes nothing, or of another course — For the BI 255 section in the Ecampus list the syllabus line reads "Syllabus: Available in Canvas to students enrolled in this course." [@OSU2026e]
 - UCLA PHYSCI XL 3 — syllabus — line that quotes nothing, or of another course — No syllabus document found.
 - UCSD BIOL-X403.40 — syllabus — line that quotes nothing, or of another course — No syllabus document found.
+
+## Subject pages after the recut
+
+- `scripts/lot/join.py` and `scripts/lot/block.py` write the former block form (`<chapter>.courses|syllabus|bibliography.<university>.md`), which the subject pages no longer read; a new lot needs them brought to the fragment form first.
+- UC San Diego BIOL-X402.36, BIOL-X403.64 and BIOL-X403.66: the lot took a notice of the site for the description; the fragments carry none.
+- UTHealth: the catalogue prints course codes without a label between the grading mode and the fee of five courses (BMI 5332, BMI 6331, BMI 6332 and others); the fragments leave them out.
