@@ -33,6 +33,13 @@
 
 † No current distance section confirmed in the pages read.
 
+## Bibliography {#sec-biotech-bibliography .unnumbered .unlisted}
+
+- Doran, Pauline M. *Bioprocess engineering principles*. 3rd ed. Academic Press, 2025. [@UAB2026k; @UAB2026i]
+- Doran, Pauline M. *Principios de ingeniería de los bioprocesos*. Acribia, 1998. [@UAB2026k; @UAB2026i]
+- Gòdia, F., López, J. *Ingeniería Bioquímica*. Editorial Síntesis, 1998. [@UAB2026i; @UAB2026z]
+- Blanch, H.W., Clark, D.S. *Biochemical Engineering*. Marcel Dekker, 1996. [@UAB2026i; @UAB2026z]
+
 ## RABE 110 Synthetic Biology and Genome Engineering {#sec-biotech-brandeis-rabe110 .unnumbered .unlisted}
 
 Brandeis · listed in <https://www.brandeis.edu/registrar/bulletin/2026-2027/rabb.html>

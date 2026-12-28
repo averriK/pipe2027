@@ -26,6 +26,7 @@ bibliography:
 - bib/Purdue.bib
 - bib/Queens.bib
 - bib/Stanford.bib
+- bib/UAB.bib
 - bib/UBA.bib
 - bib/UCSD.bib
 - bib/UCLA.bib

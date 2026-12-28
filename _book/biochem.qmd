@@ -38,6 +38,7 @@
 - Nelson, Cox. *Lehninger Principles of Biochemistry*. 8th edition. W. H. Freeman, 2021. ISBN 9781319228002. [@OSU2026ct; @Berkeley2026o]
 - Tymoczko, John L. & Berg, Jeremy M. *Biochemistry: A Short Course*. 4th. ISBN 9781319114633. [@UCSD2026ad]
 - Voet, Donald, Voet, Judith G. *Biochemistry*. Wiley & Sons, Incorporated, John. ISBN 9780470570951. [@UCLA2026aw]
+- Andreas Hofmann and Samuel Clokie. *Wilson and Walker's Principles and Techniques of Biochemistry and Molecular Biology*. 8th Edition. Cambridge University Press, 2018. ISBN 9781316614761. [@UAB2026g; @UAB2026ab]
 
 ## MCELLBI X115A Biochemistry {#sec-biochem-berkeley-mcellbix115a .unnumbered .unlisted}
 

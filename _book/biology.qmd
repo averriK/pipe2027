@@ -67,10 +67,11 @@
 - *Biology: How Life Works*. Macmillan, 2023. ISBN 9781319571788. [@UCLA2026am]
 - *Molecular Biology of the Cell*. Norton & Company, Incorporated, W. W., 2014. ISBN 9780815344322. [@UCLA2026ap]
 - Dalton. *Fundamentals Of Cell Biology*. ISBN 9781955101387. [@OSU2026cg]
-- Peter Parham. *The Immune System*. 5th edition. W. W. Norton & Company, 2021. ISBN 9780393533354. [@Berkeley2026n]
-- Punt et al. *Kuby Immunology*. 8th edition. W. H. Freeman, 2019. ISBN 9781319114756. [@Berkeley2026n]
+- Peter Parham. *The Immune System*. 5th edition. W. W. Norton & Company, 2021. ISBN 9780393533354. [@Berkeley2026n; @UAB2026w]
+- Punt et al. *Kuby Immunology*. 8th edition. W. H. Freeman, 2019. ISBN 9781319114756. [@Berkeley2026n; @UAB2026w]
 - Bruce Alberts, Rebecca Heald, Alexander Johnson, David Morgan, Martin Raff, Keith Roberts, Peter Wal. *Molecular Biology of the Cell*. 7th edition. W. W. Norton & Company, 2022. ISBN 9780393884821. [@Berkeley2026f]
 - Michael M. Cox, Jennifer Doudna, Michael O'Donnel. *Molecular Biology: Principles and Practice*. 2nd edition. W. H. Freeman, 2015. ISBN 9781464126147. [@Berkeley2026g]
+- Quesada, Emilia \[i altres\]. *Microbiología esencial*. Editorial Médica Panamericana, 2019. [@UAB2026n; @UAB2026ac]
 
 ## MCELLBI X116 Cell Biology {#sec-biology-berkeley-mcellbix116 .unnumbered .unlisted}
 
