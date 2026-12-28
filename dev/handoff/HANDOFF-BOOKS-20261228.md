@@ -2,7 +2,7 @@
 
 28 de diciembre de 2026. Lo escribe la sesión `pipe2027-23` (`eae33b12-2474-4518-a612-c3a3cd836ff7`), que lleva la rama CS y la arquitectura del libro. Es para el agente que investigue los libros de cada materia. No reemplaza al estado: el estado (`dev/SoT/deep-research/STATE.md`, seleccionado por `dev/SoT/ACTIVE.md`) es la autoridad. Este archivo es el mapa de esa tarea: qué pidió el owner, qué hay, dónde está, qué no se repite y qué falta decidir.
 
-Probado en frío con Codex ese día (`dev/SoT/deep-research/handoff.books.audit/FINDINGS.md`, dictamen "funciona con estas correcciones"); esta versión lleva sus diez correcciones.
+Probado en frío con Codex ese día (`dev/SoT/deep-research/handoff.books.audit/FINDINGS.md`, dictamen "funciona con estas correcciones"); esta versión lleva sus diez correcciones y, después, el cambio de ese mismo día a un libro por carrera.
 
 ## Quién lo toma y con qué estado
 
@@ -12,7 +12,7 @@ Probado en frío con Codex ese día (`dev/SoT/deep-research/handoff.books.audit/
 
 ## Sesiones en paralelo
 
-- En esta copia trabajan dos sesiones, con una sola rama `dev`, un solo índice de Git y un solo estado. `pipe2027-23` (en el estado, `pipe`) lleva CS y la arquitectura: `params.yml`, `scripts/setup/`, los masters, las portadas, `bib/` en lo que es estructura, `checks/lines.py`, `ledgers/` y los archivos de las 12 materias de CS. `pipe2027-b6` lleva BIO: los archivos de las 16 materias de BIO y el `Next`, el `Blocker` y el `Status` del estado.
+- En esta copia trabajan dos sesiones, con una sola rama `dev`, un solo índice de Git y un solo estado. `pipe2027-23` (en el estado, `pipe`) lleva CS y la arquitectura: `params.yml`, `scripts/setup/`, los masters, las portadas, `bib/` en lo que es estructura, `checks/lines.py`, `ledgers/` y los archivos de las 12 materias de CS. `pipe2027-b6` lleva las tres carreras de bio: los archivos de sus 16 materias y el `Next`, el `Blocker` y el `Status` del estado. En el estado y en este relevo, "BIO" nombra esa rama de trabajo y esas 16 materias; ya no es un libro.
 - El agente no escribe en el producto. No toca `_chapters/`, `bib/`, `params.yml`, los masters, `ledgers/` ni `_book/`, y no corre `Rscript scripts/setup/chapters.R`, un render ni `checks/lines.py` sobre `ledgers/lines.csv`: `chapters.R` reescribe las 28 páginas, los dos masters y los dos resúmenes, y el cotejo reescribe el ledger entero. Deja en su carpeta un archivo candidato por materia. Lo integra la sesión dueña de cada materia, y `chapters.R`, el cotejo y el render los corre `pipe2027-23`.
 - Canal: `SendMessage` a `pipe2027-23` y a `pipe2027-b6`, con esos nombres (`ListAgents` los muestra). El coordinador es quien les avisa que hay candidatos para integrar. Si una sesión no responde, los candidatos quedan en la carpeta y no se integran.
 - Subagentes: Claude Opus con esfuerzo máximo, nunca Fable, o Codex si el owner lo ordena. Antes de lanzar uno se le dice al owner el ejecutor y el costo esperado, y al cerrar, el medido. Un agente, una unidad chica: acá, una materia.
@@ -21,7 +21,7 @@ Probado en frío con Codex ese día (`dev/SoT/deep-research/handoff.books.audit/
 ## Qué es el proyecto
 
 - **Para qué.** El owner cursa Computer Science en UNCUYO y quiere la base de las materias duras de una carrera de ingeniería biomédica con cursos universitarios a distancia con crédito. Los libros son su mapa para decidir qué estudiar antes que dónde, y la base de conocimiento que después consulta con oracle.
-- **Qué se renderiza.** Dos libros HTML de NGR, en inglés: `cs` (master `_master/book.cs.en.qmd`, salida `html/book.cs.en/`) y `bio` (master `_master/book.bio.en.qmd`, salida `html/book.bio.en/`). El libro conjunto salió el 28 de diciembre por orden del owner.
+- **Qué se renderiza.** Cuatro libros HTML de NGR, en inglés, uno por carrera, que se renderizan por separado: `bioengineering` (Bioengineering), `biotechnology` (Biotechnology), `bioinformatics` (Bioinformatics) y `cs` (Computer Science). De cada alias, el master es `_master/book.<alias>.en.qmd` y la salida `html/book.<alias>.en/`; se renderiza con `ngr render --manifest manifest.json --only <alias>`. Los tres de bio llevan las mismas 16 materias, escritas una sola vez. El libro conjunto y el libro `bio` salieron el 28 de diciembre por orden del owner.
 - **La materia es la unidad.** Cada materia es un capítulo. Su página tiene la tabla de sus cursos, la sección Bibliography y una sección por curso con su ficha. El `README.md` de la raíz describe los archivos y el motor.
 
 ## Qué pidió el owner
@@ -164,7 +164,7 @@ Estructura para una fuente que no es una universidad del registro (definida por 
 
 Son decisiones del owner. Antes de escribir un solo libro nuevo se le llevan con una propuesta y un ejemplo armado, y se espera su palabra. Las recomendaciones son de `pipe2027-23` y no tienen su palabra.
 
-1. **De qué otras fuentes sale el estado del arte.** Los libros que declaran los cursos del libro ya entran. Falta decir qué más cuenta y en qué orden. Recomendación: fuentes que se puedan leer y citar; primero los programas públicos de las carreras de referencia que el libro ya tiene en `Bio Programs` y `CS Programs` (bloques `_chapters/bio.*.md` y `_chapters/cs.programs.*.md`), después las guías curriculares de las sociedades profesionales de cada disciplina.
+1. **De qué otras fuentes sale el estado del arte.** Los libros que declaran los cursos del libro ya entran. Falta decir qué más cuenta y en qué orden. Recomendación: fuentes que se puedan leer y citar; primero los programas públicos de las carreras de referencia que cada libro ya tiene en su capítulo Programs (bloques `_chapters/<alias>.programs.*.md`, con `bioengineering`, `biotechnology`, `bioinformatics` y `cs`), después las guías curriculares de las sociedades profesionales de cada disciplina.
 2. **Con qué forma se escribe un libro, y cómo se comprueba.** Hoy es el texto de la página, distinto en cada universidad. Recomendación: una referencia corriente (autor, título, edición, editorial, año, ISBN) con la cita de las fuentes que lo listan, y guardar aparte, por cada fuente, el texto que imprime, para que cada cita se pueda comprobar. Cambiar la forma pide cambiar antes el cotejo, que es de `pipe2027-23`: van juntas.
 3. **Qué pasa con los 144 renglones que hay.** Recomendación: pasan a la forma nueva, se unen los repetidos (los dos formatos de Rosen) conservando sus citas, y salen los que no son un libro.
 4. **Con qué criterio entra un libro nuevo, y cuántos.** No alcanza a los que declara un curso del libro, que entran con uno solo. Recomendación: un libro que viene de otra fuente entra cuando lo listan dos o más fuentes independientes.
@@ -174,11 +174,11 @@ Ya respondido, no se le pregunta: la cita de un libro lleva a la página que lo 
 
 ## Tareas
 
-1. **Lectura.** Su propio estado; este relevo; del estado común, los rulings del 2026-12-28; `README.md`; `params.yml`; dos bibliografías (`_chapters/biostat.bibliography.md` y `_chapters/security.bibliography.md`) y sus páginas ya renderizadas (`html/book.bio.en/_book/biostat.html` y `html/book.cs.en/_book/security.html`; no hace falta renderizar). Los skills, traídos con el comando del catálogo: `continuity`; `code` con `references/cards.md`, `python`, `r` y `sot` antes de un guion; `writing` antes de prosa.
+1. **Lectura.** Su propio estado; este relevo; del estado común, los rulings del 2026-12-28; `README.md`; `params.yml`; dos bibliografías (`_chapters/biostat.bibliography.md` y `_chapters/security.bibliography.md`) y sus páginas ya renderizadas (`html/book.bioengineering.en/_book/biostat.html` y `html/book.cs.en/_book/security.html`; no hace falta renderizar). Los skills, traídos con el comando del catálogo: `continuity`; `code` con `references/cards.md`, `python`, `r` y `sot` antes de un guion; `writing` antes de prosa.
 2. **Sin web: qué obras distintas hay.** De los 144 renglones, la lista de obras distintas por materia, separando obra, edición y formato, con su ISBN cuando lo imprimen, y los que no son un libro. De las copias guardadas y de los bloques de `da85820`, los libros que una página imprime y que no llegaron a una bibliografía, con su ruta y su línea. No se pide ninguna página. Se entrega en la carpeta del agente.
 3. **Propuesta al owner.** Las cinco decisiones de arriba, con un ejemplo armado en la carpeta del agente, sin tocar el producto. Sugerido: Biostatistics, que tiene 38 renglones en tres formas distintas, para mostrar la forma; y Operating Systems como la materia vacía, sin inventarle libros. Se espera su palabra. Para armar el ejemplo no se pide ninguna página.
 4. **Con web: la investigación, una materia por agente.** Solo de las fuentes que el owner apruebe. Un intento por dirección; una fuente que sirve a varias materias la pide una sola vez el coordinador antes de la tanda y los agentes leen su copia. Cada página leída se guarda con su índice. Antes de cada tanda se le dice al owner el ejecutor y el costo esperado, y al cerrarla el medido.
-5. **Entrega.** Un archivo candidato por materia en la carpeta del agente, con las referencias y la ruta de la copia de cada fuente. Las claves de cita nuevas las asigna quien integra. Integra la sesión dueña de cada materia; `pipe2027-23` corre `chapters.R`, el cotejo y el render de los dos libros. Si el cotejo no halla un renglón, ese renglón no entra.
+5. **Entrega.** Un archivo candidato por materia en la carpeta del agente, con las referencias y la ruta de la copia de cada fuente. Las claves de cita nuevas las asigna quien integra. Integra la sesión dueña de cada materia; `pipe2027-23` corre `chapters.R`, el cotejo y el render de los cuatro libros. Si el cotejo no halla un renglón, ese renglón no entra.
 6. **Cierre.** Por materia: cuántas obras, de qué fuentes, y qué se buscó y no se halló. Asentado en el estado propio. Un render sin errores no es el cierre: lo es que el owner haya mirado las páginas.
 
 Las tareas 1 y 2 no usan web ni esperan a nadie. La 3 espera al owner. La 4 es la única que pide páginas.
@@ -207,7 +207,7 @@ Están textuales en los Rulings del estado.
 
 - Cada una de las 28 materias tiene su bibliografía en la forma que el owner apruebe, o el estado dice qué fuentes aprobadas se leyeron sin hallar libros para ella.
 - Cada libro tiene la cita de una fuente guardada, y el cotejo que quede vigente para las bibliografías no deja ninguno sin hallar.
-- `chapters.R` termina sin error, los dos libros renderizan con exit 0 y sin avisos, y el owner miró las páginas.
+- `chapters.R` termina sin error, los cuatro libros renderizan con exit 0 y sin avisos, y el owner miró las páginas.
 
 ## Mensaje de arranque
 

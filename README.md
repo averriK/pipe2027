@@ -1,7 +1,7 @@
 # pipe2027
 
 Base de bloques de la que se renderizan libros HTML de NGR, en inglés, uno por
-rama de carreras. Los libros son el mapa de los cursos universitarios a
+carrera. Cada libro se renderiza por separado. Los libros son el mapa de los cursos universitarios a
 distancia con crédito que se pueden tomar mientras se cursa una carrera local
 de Computer Science, y la base de conocimiento que después se consulta con
 oracle. Dicen qué exige cada carrera, qué cursos se pueden tomar, con qué
@@ -14,13 +14,17 @@ página de la universidad, con su cita.
 
 ## Libros
 
-Son dos, alias de `manifest.json`, y se renderizan con el perfil `book`. El
-título de cada uno está en su master y en su portada.
+Son cuatro, uno por carrera, alias de `manifest.json`, y se renderizan con el
+perfil `book`. El título de cada uno es el nombre de su carrera y está en su
+master y en su portada.
 
-- `bio`: las carreras bio. Master `_master/book.bio.en.qmd`, portada
-  `index.book.bio.en.qmd`, salida `html/book.bio.en/`.
-- `cs`: Computer Science. Master `_master/book.cs.en.qmd`, portada
-  `index.book.cs.en.qmd`, salida `html/book.cs.en/`.
+- `bioengineering`: Bioengineering.
+- `biotechnology`: Biotechnology.
+- `bioinformatics`: Bioinformatics.
+- `cs`: Computer Science.
+
+De cada alias: master `_master/book.<alias>.en.qmd`, portada
+`index.book.<alias>.en.qmd` y salida `html/book.<alias>.en/`.
 
 La portada de un libro incluye su resumen, `_book/summary.<alias>.md`: una fila
 por materia con sus universidades, sus cursos, los cursos que traen temas y los
@@ -28,17 +32,19 @@ libros de su bibliografía, y una fila final con el total del libro.
 
 Cada libro tiene tres clases de capítulo:
 
-- Programas (`Bio Programs`, `CS Programs`): los planes de carrera de cada
-  universidad, que dicen qué exige cada carrera. En BIO van por familia:
-  Bioengineering, Biotechnology, Bioinformatics y Related Programs.
+- `Programs`: los planes de carrera de cada universidad, que dicen qué exige
+  la carrera del libro. Es un capítulo por libro, con la misma clave que su
+  alias, y tiene una sola sección, `programs`, sin título.
 - `Routes`: las condiciones para cursar en cada universidad (admisión, cursar
-  desde el exterior, idioma, exámenes, topes, reconocimiento del crédito), una
-  sola vez para los dos libros, en las secciones Open, Graduate y Degrees.
+  desde el exterior, idioma, exámenes, topes, reconocimiento del crédito),
+  escritas una sola vez para los cuatro libros, en las secciones Open, Graduate
+  y Degrees.
 - `Subjects`: un capítulo por materia. La página de una materia es la tabla de
   sus cursos, la bibliografía de la materia y una sección por curso con su
-  ficha.
+  ficha. Los tres libros de bio llevan las mismas 16 materias, escritas una
+  sola vez.
 
-Materias de BIO: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy,
+Materias de los tres libros de bio: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy,
 Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials,
 Instrumentation, Signals and Imaging, Transport, Bioinformatics, Systems
 Biology y Biotechnology.
@@ -105,8 +111,8 @@ Rscript scripts/setup/chapters.R
 Desde la raíz del repositorio:
 
 ```text
-ngr render --manifest manifest.json --only bio,cs --dry-run
-ngr render --manifest manifest.json --only bio,cs
+ngr render --manifest manifest.json --only bioengineering,biotechnology,bioinformatics,cs --dry-run
+ngr render --manifest manifest.json --only bioengineering,biotechnology,bioinformatics,cs
 ```
 
 La primera línea valida el manifiesto y la selección sin renderizar. La salida

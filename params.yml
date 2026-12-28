@@ -90,21 +90,26 @@ params:
     - key: UW
       label: Washington
     chapters:
-    - key: bio
-      title: Bio Programs
+    - key: bioengineering
+      title: Programs
       books:
-      - bio
+      - bioengineering
       sections:
-      - key: engineering
-        title: Bioengineering
-      - key: technology
-        title: Biotechnology
-      - key: informatics
-        title: Bioinformatics
-      - key: related
-        title: Related Programs
+      - key: programs
+    - key: biotechnology
+      title: Programs
+      books:
+      - biotechnology
+      sections:
+      - key: programs
+    - key: bioinformatics
+      title: Programs
+      books:
+      - bioinformatics
+      sections:
+      - key: programs
     - key: cs
-      title: CS Programs
+      title: Programs
       books:
       - cs
       sections:
@@ -112,7 +117,9 @@ params:
     - key: routes
       title: Routes
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
       - cs
       sections:
       - key: open
@@ -125,82 +132,114 @@ params:
       title: Biology
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: biochem
       title: Biochemistry
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: genetics
       title: Genetics
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: orgchem
       title: Organic Chemistry
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: anatomy
       title: Anatomy
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: physio
       title: Physiology
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: histopath
       title: Histology and Pathology
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: biostat
       title: Biostatistics
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: biomech
       title: Biomechanics
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: biomat
       title: Biomaterials
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: instrum
       title: Instrumentation
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: signals
       title: Signals and Imaging
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: transport
       title: Transport
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: bioinf
       title: Bioinformatics
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: sysbio
       title: Systems Biology
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: biotech
       title: Biotechnology
       part: Subjects
       books:
-      - bio
+      - bioengineering
+      - biotechnology
+      - bioinformatics
     - key: programming
       title: Programming
       part: Subjects

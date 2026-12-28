@@ -4,9 +4,9 @@ root <- normalizePath(here::here())
 source(file.path(root, "scripts", "setup", "book.R"))
 ```
 
-# Bio Programs
+# Programs
 
 ```{r}
 #| results: asis
-.printChapter("bio", Book, root)
+.printChapter("biotechnology", Book, root)
 ```

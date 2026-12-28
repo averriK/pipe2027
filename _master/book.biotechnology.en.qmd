@@ -1,17 +1,14 @@
 ---
-title: "Bioscience"
+title: "Biotechnology"
 lang: en
 language: styles/_language-en.yml
 bibliography:
 - bib/verri.bib
 - bib/ASU.bib
-- bib/UB.bib
 - bib/Berkeley.bib
 - bib/Brandeis.bib
-- bib/UNICAN.bib
 - bib/CWRU.bib
 - bib/Columbia.bib
-- bib/UCM.bib
 - bib/Edinburgh.bib
 - bib/UF.bib
 - bib/UGR.bib
@@ -19,13 +16,11 @@ bibliography:
 - bib/JHU.bib
 - bib/UNL.bib
 - bib/UMD.bib
-- bib/MIT.bib
 - bib/Northeastern.bib
 - bib/NYU.bib
 - bib/OU.bib
 - bib/OSU.bib
 - bib/Penn.bib
-- bib/UPF.bib
 - bib/Purdue.bib
 - bib/Queens.bib
 - bib/UNQ.bib
@@ -33,15 +28,10 @@ bibliography:
 - bib/USC.bib
 - bib/Stanford.bib
 - bib/UAB.bib
-- bib/UAM.bib
-- bib/UBA.bib
 - bib/UCSD.bib
 - bib/UCLA.bib
-- bib/UIC.bib
 - bib/UIUC.bib
-- bib/UNER.bib
 - bib/UOC.bib
-- bib/UPC.bib
 - bib/UPM.bib
 - bib/SouthernCalifornia.bib
 - bib/UTArlington.bib
@@ -50,8 +40,8 @@ bibliography:
 - bib/UW.bib
 toc-title: Contents
 chapters:
-- index.book.bio.en.qmd
-- _book/bio.qmd
+- index.book.biotechnology.en.qmd
+- _book/biotechnology.qmd
 - _book/routes.qmd
 - part: "Subjects"
   chapters:

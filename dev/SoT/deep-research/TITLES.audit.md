@@ -22,7 +22,7 @@ Los armados están casi todos en Routes: 51 de sus 60 títulos. De los 48 nombre
 - "Bio Programs": `Bio` suelto, mismo defecto que el título del libro; y el libro ya nombra la disciplina. Propuesta: "Degree Programs". Vale igual para "CS Programs".
 - "Routes": no es palabra de ninguna universidad y no dice qué agrupa. Propuesta de la otra sesión, que comparto: "Enrollment".
 - Secciones de Routes, "Open" y "Graduate": adjetivos sueltos. "Degrees" es un nombre. Propuesta: "Open Enrollment", "Non-Degree Graduate Study" y "Degrees". La propuesta "Graduate Non-Degree" de la otra sesión deja el título sin sustantivo.
-- "Related Programs": no nombra nada; es el resto. Sus 15 carreras son de dos disciplinas: Biochemistry (9, con Chemical and Physical Biology de Harvard) y Biomedical Sciences (6). Propuesta: dos secciones con esos nombres.
+- "Related Programs": no nombra nada; es el resto. Sus 15 carreras son de dos disciplinas: Biochemistry (10, con Chemical and Physical Biology de Harvard) y Biomedical Sciences (5, todas grados españoles en Ciencias Biomédicas). La primera versión de esta lista decía 9 y 6: estaba mal contado. Propuesta de ese día: dos secciones con esos nombres. Después el owner dijo que ese grupo no va como rama y que su lugar se discute.
 - "Transport": nombre cortado. La disciplina se llama "Transport Phenomena".
 - "Histology and Pathology" y "Signals and Imaging": dos cosas en un título. No hay corrección de palabra: o se parte el capítulo en dos o se acepta el par. Decisión de estructura.
 - "Bioinformatics" y "Biotechnology": cada uno nombra una sección de carreras y un capítulo de materia. Son objetos distintos; se arregla solo si cambia el nombre de las secciones.
