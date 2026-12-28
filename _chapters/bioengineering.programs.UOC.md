@@ -1,6 +1,6 @@
 **Grado en Ingenier&iacute;a Biom&eacute;dica** [@UOC2026a]
 
-**Required**
+**Required Courses**
 
 - Ingenier&iacute;a biom&eacute;dica y tecnolog&iacute;a digital, 6 [@UOC2026a]
 - Ingl&eacute;s B2.1, 6 [@UOC2026a]
@@ -24,6 +24,6 @@
 - Gesti&oacute;n de informaci&oacute;n biom&eacute;dica, 6 [@UOC2026a]
 - Trabajo final de grado, 12 [@UOC2026a]
 
-**Elective groups**
+**Electives**
 
 - Asignaturas optativas, 48 ECTS [@UOC2026a]

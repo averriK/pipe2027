@@ -1,6 +1,6 @@
 **Grado en Biotecnolog&iacute;a** [@UPM2026a]
 
-**Required**
+**Required Courses**
 
 - 20504111 Matem&aacute;ticas I, 6 [@UPM2026b]
 - 20504112 F&iacute;sica, 6 [@UPM2026b]
@@ -64,7 +64,7 @@
 - 20504430 Diagn&oacute;stico Molecular, 4 [@UPM2026b]
 - 20504431 Inmunolog&iacute;a Aplicada, 5 [@UPM2026b]
 
-**Elective groups**
+**Electives**
 
 - Optativas, 6 [@UPM2026b]
 - Optativa, 9 [@UPM2026b]

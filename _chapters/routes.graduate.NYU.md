@@ -1,4 +1,4 @@
-**Visiting or non-degree registration**
+**Visiting/Non-Degree Student**
 
 - Credit transfer applicants: "individuals from other universities wishing to transfer credit back to their university, but who do not want to earn a degree." [@NYU2026c]
 - Admission: "Applicants who are not enrolled in a graduate program elsewhere are required to submit a transcript which indicates completion of a bachelor's degree with a minimum GPA of 3.0." [@NYU2026e]

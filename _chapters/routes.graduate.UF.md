@@ -1,4 +1,4 @@
-**UF Medical Sciences Online, non-degree**
+**UF Medical Sciences Online**
 
 - Credit limit: "may take up to 6 credit hours in non-degree status" [@UF2026c]
 - Required degree: "A Bachelor of Arts (BA) or Bachelor of Science (BS) degree from one of the institutional accreditors (or international equivalent)" [@UF2026c]
@@ -33,7 +33,7 @@
 - Credit limit, Graduate Certificate in Medical Physiology: "Students taking non-degree coursework in the Graduate Certificate in Medical Physiology program may take up to 4 credit hours in non-degree status." [@UF2026c]
 - Application steps: "Step One: Application Intent Form" and "Step Two: Non-Degree Application" and "Step Three: Register for Courses" [@UF2026e]
 
-**Single courses of UF EDGE**
+**UF EDGE**
 
 - Individual enrollment: "Any UF EDGE online course can also be taken as an individual class without being part of a degree or certificate program." [@UF2026k]
 - Transfer to a master's degree: "You can complete up to three qualifying courses as a non-degree seeking student and have them later transferred (pending departmental approval) to count towards your master's degree" [@UF2026k]

@@ -1,6 +1,6 @@
 **Computer Science** [@Stanford2026b]
 
-**Required**
+**Required Courses**
 
 - CS 103 Mathematical Foundations of Computing, 3-5 Units [@Stanford2026b]
 - CS 109 Introduction to Probability for Computer Scientists, 3-5 Units [@Stanford2026b]
@@ -36,7 +36,7 @@
 - CS 194W Software Project (WIM), 3 Units [@Stanford2026b]
 - CS 210B Industry Innovation Lab, 3-4 Units [@Stanford2026b]
 
-**Elective groups**
+**Electives**
 
 - Math Electives [@Stanford2026b]
 - Science Elective [@Stanford2026b]

@@ -28,17 +28,20 @@ De cada alias: master `_master/book.<alias>.en.qmd`, portada
 
 La portada de un libro incluye su resumen, `_book/summary.<alias>.md`: una fila
 por materia con sus universidades, sus cursos, los cursos que traen temas y los
-libros de su bibliografía, y una fila final con el total del libro.
+libros de su bibliografía, y una fila final con el total del libro. Incluye
+también sus rankings, `_book/rankings.<alias>.md`: una fila por universidad que
+el libro cita, con su lugar en cada tabla de `rankings.tsv` que nombra al libro.
 
 Cada libro tiene tres clases de capítulo:
 
 - `Programs`: los planes de carrera de cada universidad, que dicen qué exige
   la carrera del libro. Es un capítulo por libro, con la misma clave que su
   alias, y tiene una sola sección, `programs`, sin título.
-- `Routes`: las condiciones para cursar en cada universidad (admisión, cursar
-  desde el exterior, idioma, exámenes, topes, reconocimiento del crédito),
-  escritas una sola vez para los cuatro libros, en las secciones Open, Graduate
-  y Degrees.
+- `Enrollment` (clave `routes`): las condiciones para cursar en cada
+  universidad (admisión, cursar desde el exterior, idioma, exámenes, topes,
+  reconocimiento del crédito), escritas una sola vez para los cuatro libros, en
+  las secciones Open Enrollment, Non-Degree Graduate Study y Degrees (claves
+  `open`, `graduate` y `degrees`).
 - `Subjects`: un capítulo por materia. La página de una materia es la tabla de
   sus cursos, la bibliografía de la materia y una sección por curso con su
   ficha. Los tres libros de bio llevan las mismas 16 materias, escritas una
@@ -46,7 +49,7 @@ Cada libro tiene tres clases de capítulo:
 
 Materias de los tres libros de bio: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy,
 Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials,
-Instrumentation, Signals and Imaging, Transport, Bioinformatics, Systems
+Instrumentation, Signals and Imaging, Transport Phenomena, Bioinformatics, Systems
 Biology y Biotechnology.
 
 Materias de CS: Programming, Discrete Mathematics, Algorithms, Theory of
@@ -59,11 +62,11 @@ La lista vigente de capítulos, secciones y universidades es la de `params.yml`.
 
 El contenido está en `_chapters/`, en dos formas.
 
-Los capítulos de programas y `Routes` están en bloques, un archivo por
+Los capítulos `Programs` y `Enrollment` están en bloques, un archivo por
 capítulo, sección y universidad: `_chapters/<capítulo>.<sección>.<Clave>.md`.
 Un bloque es lo que una universidad aporta a una sección, sin encabezado
 propio: `_chapters/routes.open.Harvard.md` es la pestaña Harvard de la sección
-Open de Routes.
+Open Enrollment de Enrollment.
 
 Los capítulos de materia están en fragmentos, un archivo por curso:
 `_chapters/<materia>.<Clave>.<curso>.md`. Un fragmento es la ficha de un curso
@@ -85,13 +88,20 @@ dirección de la página del curso y su ficha.
   modalidad, la clave de la página que enlaza (`page`), si esa página es la
   propia del curso o una que lo lista (`own`) y si tiene confirmada una sección
   a distancia vigente (`confirmed`).
+- `rankings.tsv`: un renglón por universidad y tabla de ranking que la lista:
+  universidad, ranking, edición, tabla, los libros cuya portada la muestra
+  (`books`, alias separados por un espacio; la tabla que nombra a todos va
+  primera), el lugar, el nombre y el país como los imprime la tabla, y la clave
+  de la página de la tabla. El orden de sus tablas es el de las columnas.
+  `bib/THE.bib` y `bib/ARWU.bib` tienen las referencias de esas páginas y cada
+  master los lista a mano.
 - `bib/<Clave>.bib`: las referencias de cada universidad. La clave de una cita
   es la clave de su universidad, el año y letras (`Harvard2026d`).
 - `scripts/setup/book.R`: arma en el render las secciones de un capítulo en
   bloques y sus pestañas, en el orden del registro. Un bloque que el registro
   no lista detiene el render con su nombre.
 - `scripts/setup/chapters.R`: escribe los callers `_book/<capítulo>.qmd`, el
-  resumen de cada libro y las listas de capítulos y de bibliografías de cada
+  resumen y los rankings de cada libro y las listas de capítulos y de bibliografías de cada
   master. El caller de un capítulo en bloques tiene su título y la llamada a
   `book.R`; el de una materia es la página entera, escrita desde `courses.tsv`
   y los fragmentos, con el include de la bibliografía de la materia y el de

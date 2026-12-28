@@ -1,45 +1,67 @@
-# Auditoría de títulos de BIO y restos del libro conjunto
+# Auditoría de títulos de los cuatro libros
 
-Hecha el 2026-12-28 por la sesión de BIO sobre el árbol de trabajo, con la lista de `TITLES.md` como base. Cada renglón da el título como está, el defecto y la corrección propuesta. Nada de esta lista está aplicado, salvo el título del libro. Un título se dio por bueno si es un nombre, breve, sin dato agregado, sin dos cosas, y si es de una página, como esa página lo imprime.
+Hecha el 2026-12-28 por la sesión de los libros de bio sobre el árbol de trabajo, después de separar un libro por carrera. Reemplaza la primera versión de ese día. Cubre los cuatro libros (Bioengineering, Biotechnology, Bioinformatics y Computer Science): títulos de libro, capítulos, secciones, pestañas, títulos de Routes, nombres de carrera y de curso, rótulos y tablas. Cada renglón da el título como está, el defecto y la corrección propuesta. Nada de la sección "Propuesto" está aplicado.
 
-## Aplicado
+Un título se dio por bueno si es un nombre, breve, sin dato agregado y sin dos cosas, y si es de una página, como esa página lo imprime.
 
-- Libro de BIO: "Bioengineering & BioTechnology (BIO)" pasó a "Bioscience", en `_master/book.bio.en.qmd` y en `index.book.bio.en.qmd`. El título anterior tenía tres defectos: una mayúscula dentro de la palabra, dos disciplinas unidas con `&` y la sigla entre paréntesis, que es metadata.
-- Gramática de "Bio Science": `bio` es un prefijo y en inglés no va suelto; la palabra es `bioscience`, junta y sin guion, como `bioengineering`, `biotechnology` y `bioinformatics` en este mismo libro. Va en singular, igual que "Computer Science". "Computer Science" está bien escrito.
+## Ya resuelto
+
+- Libros: cada uno lleva el nombre de su carrera. Salieron "Bioengineering & BioTechnology (BIO)", "Computer Science (CS)", "Remote Study Plan" y "Bioscience".
+- Capítulo de carreras: "Programs" en los cuatro libros. Salieron "Bio Programs" y "CS Programs".
+- Sección "Related Programs": salió con sus 15 carreras.
+- Nombres de archivo y alias de los libros: `bioengineering`, `biotechnology`, `bioinformatics`, por la objeción del owner a `engineering`, `technology` e `informatics`.
+
+## Aplicado el 2026-12-28
+
+Por la palabra del owner ("aplica"), con el guion `dev/SoT/deep-research/apply_titles.py`, que lleva la lista de cada título anterior y su nombre nuevo. Cada nombre nuevo de Routes se comprobó en la copia guardada de la página que cita su grupo.
+
+- Capítulo "Routes" → "Enrollment"; secciones "Open" → "Open Enrollment" y "Graduate" → "Non-Degree Graduate Study"; "Transport" → "Transport Phenomena".
+- Títulos de Routes: 43 renombrados con el nombre que imprime la página; los dos pares de Berkeley y de UCLA unidos en "UC Berkeley Extension" y "UCLA Extension"; el grupo de Washington partido en "Graduate Non-Matriculated", "Certificate in Basic Bioscience" y "Certificate in Applied Biostatistics".
+- Tres títulos de dos cosas cuyos datos eran comunes tomaron el nombre de la unidad en lugar de partirse: Harvard, "Graduate Degrees & Master's Programs" y "Graduate Certificates"; UT Austin, "Computer & Data Science Online".
+- Carreras: "Biomedical Engineering" (Harvard) y "Bachelor of Science in Biological Engineering" (Florida), con la especialización como dato debajo.
+- Rótulos: "Required Courses" (31) y "Electives" (30), en los cuatro libros.
+
+No aplicado:
+
+- Cuatro títulos de Routes sin copia legible de su página: Brandeis ("MS in Bioinformatics and MS in Applied Biotechnology and Enterprise" y "Take a Course") y Open University ("BSc (Hons) Biomedical Sciences and BSc (Hons) Biology" y "Single modules").
+- Lo que es estructura y no palabra: partir "Histology and Pathology" y "Signals and Imaging", sacar la parte "Subjects", unificar las etiquetas de las pestañas, sacar del registro las siete universidades sin contenido, y "UG" y "G" de la columna Level, que pide cambiar el motor.
+- Dos propuestas de esta lista estaban mal y se retiran: los nueve encabezados de Johns Hopkins y "Requirements." de las fichas son rótulos en línea, seguidos de su texto en el mismo renglón, y su punto está bien.
+- Los 15 nombres de curso que su página no imprime: no se corrigen de memoria.
+
+Lo que sigue en esta lista es el estado anterior a aplicar, como registro.
 
 ## Cotejo contra las páginas
 
-Cada título en negrita de Routes y de las carreras se buscó, entero, en la copia guardada de las páginas que cita su grupo. Son 118 títulos.
+Cada título se buscó, entero, en la copia guardada de la página que cita.
 
-- Impresos por la página: 55.
-- No impresos, armados por la sesión: 61.
-- Sin copia legible para cotejar: 2 (Open University y Queen's).
+- Títulos de Routes (60): 8 impresos por la página, 50 armados por la sesión y 2 sin copia legible (Open University y Queen's).
+- Nombres de carrera: todos impresos por su página en Biotechnology (12), Bioinformatics (6) y Computer Science (6). En Bioengineering, 2 armados (abajo) y los demás impresos.
+- Nombres de curso (503, son el título de cada ficha): 471 impresos por la página enlazada, 15 no y 17 sin copia legible.
 
-Los armados están casi todos en Routes: 51 de sus 60 títulos. De los 48 nombres de carrera, 46 son como los imprime la página.
+## Propuesto
 
-## Capítulos y secciones
+### Capítulos, secciones y parte
 
-- "Bio Programs": `Bio` suelto, mismo defecto que el título del libro; y el libro ya nombra la disciplina. Propuesta: "Degree Programs". Vale igual para "CS Programs".
-- "Routes": no es palabra de ninguna universidad y no dice qué agrupa. Propuesta de la otra sesión, que comparto: "Enrollment".
-- Secciones de Routes, "Open" y "Graduate": adjetivos sueltos. "Degrees" es un nombre. Propuesta: "Open Enrollment", "Non-Degree Graduate Study" y "Degrees". La propuesta "Graduate Non-Degree" de la otra sesión deja el título sin sustantivo.
-- "Related Programs": no nombra nada; es el resto. Sus 15 carreras son de dos disciplinas: Biochemistry (10, con Chemical and Physical Biology de Harvard) y Biomedical Sciences (5, todas grados españoles en Ciencias Biomédicas). La primera versión de esta lista decía 9 y 6: estaba mal contado. Propuesta de ese día: dos secciones con esos nombres. Después el owner dijo que ese grupo no va como rama y que su lugar se discute.
+- "Routes": no es palabra de ninguna universidad y no dice qué agrupa. Propuesta: "Enrollment".
+- Secciones de Routes, "Open" y "Graduate": adjetivos sueltos. Propuesta: "Open Enrollment" y "Non-Degree Graduate Study". "Degrees" es un nombre y queda.
 - "Transport": nombre cortado. La disciplina se llama "Transport Phenomena".
-- "Histology and Pathology" y "Signals and Imaging": dos cosas en un título. No hay corrección de palabra: o se parte el capítulo en dos o se acepta el par. Decisión de estructura.
-- "Bioinformatics" y "Biotechnology": cada uno nombra una sección de carreras y un capítulo de materia. Son objetos distintos; se arregla solo si cambia el nombre de las secciones.
-- Parte "Subjects": nombra la clase de capítulo y no un objeto, y es la única parte del libro. Propuesta: sacar la parte y dejar los capítulos de materia directos.
-- Sin defecto: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy, Physiology, Biostatistics, Biomechanics, Biomaterials, Instrumentation, Systems Biology, References, y las secciones Bioengineering, Biotechnology y Bioinformatics.
+- "Histology and Pathology" y "Signals and Imaging": dos cosas en un título. No hay corrección de palabra: o se parte el capítulo o se acepta el par. Decisión de estructura.
+- "Biotechnology" y "Bioinformatics" nombran un libro y, dentro de ese libro, un capítulo de materia. Son objetos distintos (la carrera y la materia); se arregla solo cambiando el nombre de la materia.
+- Parte "Subjects": nombra la clase de capítulo y no un objeto, y es la única parte de cada libro. Propuesta: sacar la parte y dejar los capítulos de materia directos.
+- Sin defecto: las otras 12 materias de bio; las 12 de Computer Science (Programming, Discrete Mathematics, Algorithms, Theory of Computation, Computer Architecture, Operating Systems, Networks, Databases, Software Engineering, Security, Data Science, Artificial Intelligence); "Programs"; "References".
 
-## Pestañas de universidad
+### Pestañas de universidad
 
-Las 44 etiquetas siguen tres criterios distintos: sigla, nombre y lugar.
+Las etiquetas siguen tres criterios distintos: sigla, nombre y lugar.
 
 - Ambiguas: "Washington" (hay otra universidad con ese nombre), "Santiago" (de Compostela, no de Chile) y "USC", que es Southern California mientras la clave `USC` del registro es Santiago.
-- Lugar usado como nombre: Barcelona, Berkeley, Cantabria, Edinburgh, Florida, Granada, Litoral, Maryland, Quilmes, Santiago, Washington.
-- Propuesta: un solo criterio, el nombre corto que la universidad usa para sí misma. No lo apliqué: cambia el registro, que comparten los dos libros.
+- Lugar usado como nombre: Berkeley, Edinburgh, Florida, Granada, Litoral, Maryland, Quilmes, Santiago, Washington.
+- Propuesta: un solo criterio, el nombre corto que la universidad usa para sí misma. Cambia el registro, que comparten los cuatro libros.
+- Siete universidades siguen en el registro sin contenido en ningún libro: Barcelona, Cantabria, Complutense, Pompeu Fabra, UAM, UBA y UIC.
 
-## Títulos de Routes
+### Títulos de Routes
 
-Tres defectos, todos de la sesión. La regla propuesta para los tres: el título es el nombre de la unidad o del programa como lo imprime su página; la condición del alumno, la modalidad y la serie de cursos son datos y van en la lista de abajo.
+Tres defectos, todos de la sesión. Regla propuesta para los tres: el título es el nombre de la unidad o del programa como lo imprime su página; la condición del alumno, la modalidad y la serie de cursos son datos y bajan a la lista.
 
 Unidad más una aclaración después de una coma (21). Queda la parte que la página imprime:
 
@@ -57,7 +79,7 @@ Unidad más una aclaración después de una coma (21). Queda la parte que la pá
 - "Online MCS courses, non-degree enrollment" → "Online MCS"
 - "Grainger Engineering Online, non-degree registration" → ninguna de las dos partes está en la página: hay que tomar el nombre de la copia
 - "University Extension, open enrollment" → "University Extension"
-- "Purdue: Online non-degree, course only" → "Online non-degree"
+- "Online non-degree, course only" (Purdue) → "Online non-degree"
 - "UF Medical Sciences Online, non-degree" → "UF Medical Sciences Online"
 - "Texas Engineering Executive Education, single graduate courses as a non-degree student" → "Texas Engineering Executive Education"
 - "McWilliams School of Biomedical Informatics, non-degree graduate courses" → "McWilliams School of Biomedical Informatics"
@@ -89,22 +111,34 @@ Además, en Degrees:
 - El grado está escrito de cuatro maneras (MS, M.S., M.Eng., master's) y ninguna de las 16 formas armadas está en su página. Propuesta: el nombre del título como lo imprime la página.
 - La modalidad va pegada al nombre en siete: "(Online)" en Case Western y Northeastern, "Online" delante en Purdue, UIUC y Edinburgh, "through CVN" en Columbia y "through DEN@Viterbi" en USC. Es un dato, no parte del nombre.
 
-## Carreras
+### Carreras
 
 - "Biomedical Engineering (A.B.)" (Harvard): la sigla del título agregada entre paréntesis. Propuesta: "Biomedical Engineering".
 - "Bachelor of Science in Biological Engineering; specialization: Biosystems Engineering" (Florida): dos cosas. Propuesta: "Bachelor of Science in Biological Engineering", y la especialización como dato.
-- Los otros 46 nombres son los de la página, cada uno en su forma y en su idioma ("BS, Biochemistry", "Bioinformatics (MS)", "Graduado o Graduada en Biotecnología"). Unificarlos sería escribir un nombre que ninguna página imprime. No propongo cambio.
 - Johns Hopkins, Bioengineering: nueve encabezados en negrita terminados en punto ("Design cornerstone.", "Basic sciences.", "Focus area."), que ninguna otra pestaña tiene y que la página no imprime así. Propuesta: sin punto y con las palabras de la página, o bajo los rótulos comunes.
+- Los demás nombres son los de la página, cada uno en su forma y en su idioma ("BS, Biochemistry", "Bioinformatics (MS)", "Graduado o Graduada en Biotecnología"). Unificarlos sería escribir un nombre que ninguna página imprime. No propongo cambio.
 
-## Rótulos
+### Cursos
 
-- "Required" (44 veces): adjetivo suelto. Propuesta: "Required Courses".
-- "Elective groups" (44) y "Alternatives" (25): son nombres; "Elective groups" va en minúscula donde los títulos del libro van con mayúscula inicial en cada palabra. Propuesta: "Electives" y "Alternatives".
-- En las fichas: "Requirements." lleva punto y los demás rótulos no; "Mandatory books" y "Required books" dicen lo mismo con dos palabras. Los rótulos de libros dejan de existir cuando la bibliografía pasa a la materia.
-- En la página de materia: el pie "† No current distance section confirmed in the pages read." es una oración y está bien como nota.
+Quince nombres de curso no están en la página que su ficha enlaza. No se corrigen de memoria: o se enlaza la página que sí lo imprime o se toma el nombre de la copia.
 
-## Restos del libro conjunto
+- Queen's (10): BCHM 218, MICR 270, BCHM 270, BCHM 370, ANAT 100, PHGY 170, PHGY 215, PHGY 216, PATH 310 y ANAT 309.
+- Berkeley (2): MCELLBI X121 Molecular Cell Biology y MCELLBI X475 Pathophysiology.
+- Case Western: EPOM 405 Applied Engineering Statistics. UT Austin: DSC395T Data Science for Health Discovery and Innovation. Washington: BIOST 513 Medical Biometry III.
 
-- En el producto no queda nada: el master `_master/book.en.qmd`, la portada `index.qmd`, el resumen `_book/summary.book.md`, la entrada `book` de `manifest.json` y las 31 líneas `- book` de `params.yml` salieron del árbol el 2026-12-28 (lo hizo la otra sesión; sin commit).
-- Queda la salida renderizada `html/book.en/`, fuera de Git. Borrarla pide la palabra del owner. También están `html/pilot/` y `html/prototype/`, muestras de formas anteriores.
-- En documentos de trabajo, que son registro de lo hecho y no producto: los dos relevos de `dev/handoff/`, `dev/SoT/deep-research/PLAN.md`, `dev/skills/studyplan/PENDIENTE.md` y `PROCEDENCIA.md`, y los informes de lotes cerrados (`masters.audit`, `page-audit`, `handoff-audit`, `handoff.cs.audit`, `scale-audit`, `prompt-test`). Nombran el libro conjunto o los títulos anteriores. Propuesta: no reescribirlos; los relevos y el plan se actualizan o se archivan cuando el owner lo pida.
+Otros 17 no se pudieron cotejar porque su página no tiene copia legible (Brandeis, Open University y Harvard BIOS E-40).
+
+### Rótulos y tablas
+
+- "Required" (31 veces): adjetivo suelto. Propuesta: "Required Courses".
+- "Elective groups" (30) y "Alternatives" (20): son nombres; "Elective groups" va en minúscula donde los títulos del libro llevan mayúscula inicial en cada palabra. Propuesta: "Electives" y "Alternatives".
+- En las fichas: "Requirements." lleva punto y los demás rótulos (Objectives, Topics, Examinations, Grading, Resources) no. Propuesta: sin punto.
+- En la tabla de cursos de cada materia, la columna Level usa "UG" y "G", siglas que el libro no explica. Propuesta: "Undergraduate" y "Graduate".
+- En la portada: "Subjects" y "Rankings" son nombres. Las siglas THE y ARWU de la tabla de rankings se explican en la nota de abajo.
+- Sin defecto: "Bibliography", el título "Courses in <materia>" de la tabla y el pie "† No current distance section confirmed in the pages read.", que es una oración y está bien como nota.
+
+## Restos de los libros anteriores
+
+- En el producto no queda nada del libro conjunto ni del libro "Bio": masters, portadas, manifiesto y registro salieron en los commits `1b13427` y `d0962bd`.
+- Las salidas renderizadas `html/book.bio.en/` y `html/book.en/` se borraron el 2026-12-28 por orden del owner. Quedan `html/pilot/` y `html/prototype/`, muestras de formas anteriores.
+- En documentos de trabajo, que son registro de lo hecho y no producto: `dev/handoff/HANDOFF-BIO-20261226.md` y `HANDOFF-CS-20261226.md`, `dev/SoT/deep-research/PLAN.md`, `dev/skills/studyplan/PENDIENTE.md` y `PROCEDENCIA.md`, y los informes de lotes cerrados. Nombran el libro conjunto o los títulos anteriores. Propuesta: no reescribirlos.

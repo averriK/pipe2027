@@ -2,7 +2,7 @@
 
 Leídos por `pipe` de `_master/`, `params.yml`, las portadas, `_book/`, `_chapters/`, `courses.tsv` y `scripts/setup/chapters.R`. Esta versión es del árbol del 2026-12-28 después de los cambios de ese día: salió el libro conjunto, la bibliografía pasó a la materia, salieron las carreras relacionadas y cada carrera pasó a ser un libro que se renderiza por separado. Cada título va como está escrito. Las marcas dicen solo lo que se ve en la forma del título. Qué imprime cada página y la corrección propuesta de cada uno están en `TITLES.audit.md`, de la sesión de BIO.
 
-Marcas: `[coma]` nombre con una aclaración agregada después de una coma; `[varios]` dos o tres cosas en un solo título; `[frase]` frase armada, no un nombre; `[repetido]` el mismo título en dos lugares del mismo libro.
+Marca: `[repetido]` el mismo título en dos lugares del mismo libro.
 
 ## Libros (4)
 
@@ -15,7 +15,7 @@ Escritos en `_master/book.<alias>.en.qmd` y repetidos en la portada de cada uno.
 
 ## Parte (1)
 
-Escrita en `params.yml`. Es la única parte de cada libro; Programs y Routes quedan fuera de toda parte.
+Escrita en `params.yml`. Es la única parte de cada libro; Programs y Enrollment quedan fuera de toda parte.
 
 - Subjects: 16 capítulos en cada libro de bio y 12 en Computer Science
 
@@ -24,8 +24,8 @@ Escrita en `params.yml`. Es la única parte de cada libro; Programs y Routes que
 Escritos en `params.yml`, salvo References (`_book/references.qmd`).
 
 - Programs: un capítulo en cada libro, con ese mismo título (cuatro capítulos)
-- Routes
-- Materias de los tres libros de bio: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy, Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials, Instrumentation, Signals and Imaging, Transport, Bioinformatics `[repetido]`, Systems Biology, Biotechnology `[repetido]`
+- Enrollment (clave `routes`)
+- Materias de los tres libros de bio: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy, Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials, Instrumentation, Signals and Imaging, Transport Phenomena, Bioinformatics `[repetido]`, Systems Biology, Biotechnology `[repetido]`
 - Materias de Computer Science: Programming, Discrete Mathematics, Algorithms, Theory of Computation, Computer Architecture, Operating Systems, Networks, Databases, Software Engineering, Security, Data Science, Artificial Intelligence
 - References
 
@@ -35,7 +35,7 @@ Escritos en `params.yml`, salvo References (`_book/references.qmd`).
 
 Escritas en `params.yml`. Los capítulos Programs tienen una sola sección, sin título.
 
-- En Routes: Open, Graduate, Degrees
+- En Enrollment: Open Enrollment, Non-Degree Graduate Study, Degrees
 
 ## Pestañas de universidad (44)
 
@@ -47,79 +47,77 @@ Escritas en `params.yml`. Unas son siglas, otras el nombre de la universidad y o
 
 Siete quedaron en el registro sin ningún archivo en `_chapters/`, porque solo tenían carreras relacionadas: Barcelona, Cantabria, Complutense, Pompeu Fabra, UAM, UBA y UIC.
 
-## Títulos dentro de Routes (60)
+## Títulos dentro de Enrollment (60)
 
-Renglones en negrita de `_chapters/routes.<sección>.<Universidad>.md`. Cada uno encabeza una lista de frases citadas.
+Renglones en negrita de `_chapters/routes.<sección>.<Universidad>.md`. Cada uno encabeza una lista de frases citadas. Después de las correcciones que el owner aprobó el 2026-12-28, cada uno es el nombre de la unidad o del programa como lo imprime su página, salvo los dos de Brandeis y los dos de Open University, que no tienen copia legible para cotejar.
 
-### Open (23)
+### Open Enrollment (21)
 
-- Arizona State: ASU Online, nondegree admission `[coma]`
-- Arizona State: Universal Learner Courses, per course `[coma]`
-- Berkeley: UC Berkeley Extension open enrollment in online X courses `[frase]`
-- Berkeley: UC Berkeley Extension open enrollment in online XB courses `[frase]`
+- Arizona State: ASU Online
+- Arizona State: Universal Learner Courses
+- Berkeley: UC Berkeley Extension
 - Columbia: Online Prerequisites for Entry to Nursing (OPEN)
-- Harvard: Harvard Extension School course registration `[frase]`
-- Harvard: Harvard Summer School courses for adult and college students `[frase]`
-- Johns Hopkins: School of Nursing, Online Prerequisites for Health Professions `[coma]`
-- Johns Hopkins: Engineering for Professionals, Visiting Special Student `[coma]`
-- Oregon State: Nondegree enrollment in Ecampus courses `[frase]`
+- Florida: College of Medicine
+- Florida: Non-Degree Application
+- Harvard: Harvard Extension School
+- Harvard: Summer Courses for Adult and College Students
+- Johns Hopkins: Online Prerequisites for Health Professions
+- Johns Hopkins: Engineering for Professionals
 - Open University: Single modules
-- Penn: Penn LPS Online, individual online courses `[coma]`
-- Queen's: Online Bachelor of Health Sciences, non-degree interest student `[coma]`
-- UCLA: UCLA Extension open enrollment in XL courses `[frase]`
-- UCLA: UCLA Extension open enrollment in X 400 courses `[frase]`
-- UC San Diego: Extended Studies, open enrollment in online 400-series courses `[coma]`
-- Florida: College of Medicine, nondegree enrollment `[coma]`
-- Florida: Non-degree application for semester courses `[frase]`
-- UIUC: Grainger Engineering Online, non-degree registration `[coma]`
-- UIUC: Illinois Online, campus-wide non-degree registration `[coma]`
-- UIUC: Online MCS courses, non-degree enrollment `[coma]`
+- Oregon State: Ecampus
+- Penn: Penn LPS Online
+- Queen's: Online Bachelor of Health Sciences
+- UC San Diego: Extended Studies
+- UCLA: UCLA Extension
+- UIUC: Grainger College of Engineering
+- UIUC: Illinois Online
+- UIUC: MCS Online
 - UOC: Asignaturas libres
-- UT Austin: University Extension, open enrollment `[coma]`
+- UT Austin: University Extension
 
-### Graduate (17)
+### Non-Degree Graduate Study (19)
 
 - Brandeis: Take a Course
-- Columbia: Nondegree courses of Columbia Video Network (CVN) `[frase]`
+- Columbia: Columbia Video Network
 - Edinburgh: Postgraduate Professional Development
-- Harvard: Harvard Extension School graduate certificates in Bioinformatics and Topics in Biomedical Science `[varios]`
-- Johns Hopkins: Engineering for Professionals, Special Student `[coma]`
-- Johns Hopkins: Advanced Academic Programs, non-degree student `[coma]`
-- Johns Hopkins: Bloomberg School of Public Health, certificate as a non-degree student `[coma]`
-- Northeastern: Special student (nondegree)
-- NYU: Visiting or non-degree registration `[frase]`
-- Purdue: Online non-degree, course only `[coma]`
+- Florida: UF Medical Sciences Online
+- Florida: UF EDGE
+- Harvard: Graduate Certificates
+- Johns Hopkins: Engineering for Professionals
+- Johns Hopkins: Advanced Academic Programs
+- Johns Hopkins: Bloomberg School of Public Health
+- Northeastern: Special Student
+- NYU: Visiting/Non-Degree Student
+- Purdue: Non-Degree Applications: Course Only
 - Stanford: Non-Degree Option (NDO)
-- Stanford: Graduate Certificate in Biomedical Data Science
-- Florida: UF Medical Sciences Online, non-degree `[coma]`
-- Florida: Single courses of UF EDGE `[frase]`
-- UT Austin: Texas Engineering Executive Education, single graduate courses as a non-degree student `[coma]`
-- UTHealth Houston: McWilliams School of Biomedical Informatics, non-degree graduate courses `[coma]`
-- Washington: Certificates in Basic Bioscience and Applied Biostatistics `[varios]`
+- Stanford: Biomedical Data Science Certificate
+- UT Austin: Texas Engineering Executive Education
+- UTHealth Houston: McWilliams School of Biomedical Informatics
+- Washington: Graduate Non-Matriculated
+- Washington: Certificate in Basic Bioscience
+- Washington: Certificate in Applied Biostatistics
 
 ### Degrees (20)
 
-El título de grado está escrito de cuatro maneras: MS, M.S., M.Eng. y "master's".
-
-- Brandeis: MS in Bioinformatics and MS in Applied Biotechnology and Enterprise `[varios]`
-- Columbia: M.S. in Biomedical Engineering through CVN
-- Case Western: MS in Biomedical Engineering (Online)
-- Edinburgh: Online master's in Data Science for Health and Social Care
-- Harvard: Harvard Extension School Master of Liberal Arts in Biology or Biotechnology `[varios]`
-- Johns Hopkins: MS in Applied Biomedical Engineering
+- Brandeis: MS in Bioinformatics and MS in Applied Biotechnology and Enterprise
+- Case Western: Biomedical Engineering, MS
+- Columbia: Biomedical Engineering
+- Edinburgh: MSc Data Science for Health and Social Care
+- Harvard: Graduate Degrees &amp; Master&rsquo;s Programs
+- Johns Hopkins: Applied Biomedical Engineering
 - Johns Hopkins: MS in Biotechnology
-- Northeastern: MS in Bioinformatics (Online)
-- NYU: MS in Bioinformatics
-- Open University: BSc (Hons) Biomedical Sciences and BSc (Hons) Biology `[varios]`
-- Purdue: Online MS in Biomedical Engineering
-- USC: MS in Biomedical Engineering through DEN@Viterbi
-- Stanford: MS in Biomedical Data Science, Honors Cooperative Program (HCP) `[coma]`
-- UIUC: Online M.Eng. in Bioengineering
-- Maryland: M.Eng. in Bioengineering
+- Maryland: Bioengineering, Master of Engineering (M.Eng.)
+- Northeastern: MS Bioinformatics
+- NYU: Bioinformatics (MS)
+- Open University: BSc (Hons) Biomedical Sciences and BSc (Hons) Biology
+- Purdue: Online Master's in Biomedical Engineering
+- Stanford: MS in Biomedical Data Science
+- UIUC: M.Eng. in Bioengineering
 - UOC: Grado en Ingeniería Biomédica
 - UOC: Máster universitario en Bioinformática y Bioestadística
-- UT Arlington: MS in Biology, non-thesis `[coma]`
-- UT Austin: MS in Computer Science, Data Science or Artificial Intelligence `[varios]`
+- USC: MS in Biomedical Engineering
+- UT Arlington: MS in Biology
+- UT Austin: Computer &amp; Data Science Online
 - Washington: Master of Pharmaceutical Bioengineering
 
 ## Títulos dentro de los capítulos Programs
@@ -130,12 +128,12 @@ Renglones en negrita de `_chapters/<capítulo>.programs.<Universidad>.md`, con `
 
 Bioengineering (9):
 
-- Harvard: Biomedical Engineering (A.B.)
+- Harvard: Biomedical Engineering
 - Johns Hopkins: Biomedical Engineering, Bachelor of Science
 - MIT: Master of Engineering in Biomedical Engineering
 - MIT: Bachelor of Science in Biological Engineering
 - Stanford: Bachelor of Science in Bioengineering
-- Florida: Bachelor of Science in Biological Engineering; specialization: Biosystems Engineering
+- Florida: Bachelor of Science in Biological Engineering
 - UOC: Grado en Ingeniería Biomédica
 - UPC: Bachelor's degree in Biosystems Engineering
 - UT Austin: Bachelor of Science in Biomedical Engineering (BSBiomedE)
@@ -177,8 +175,8 @@ Computer Science (6):
 
 Se repiten dentro de cada pestaña.
 
-- Required: 31 veces
-- Elective groups: 30 veces
+- Required Courses: 31 veces
+- Electives: 30 veces
 - Alternatives: 20 veces
 
 Además, la pestaña Johns Hopkins del libro Bioengineering tiene encabezados propios en negrita terminados en punto (Design cornerstone, Writing and communication, Creative expression and engagement with society, Mathematics, Basic sciences y otros).

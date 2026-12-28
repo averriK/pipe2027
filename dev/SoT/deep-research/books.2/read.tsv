@@ -1,0 +1,40 @@
+path	line	verdict	text
+da85820:_chapters/anatomy.bibliography.UCSD.md	5	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/anatomy.bibliography.UCSD.md	11	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/bioinf.bibliography.UCSD.md	5	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/biology.bibliography.UCSD.md	11	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/biology.bibliography.UCSD.md	17	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/biology.bibliography.UCSD.md	23	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/biostat.bibliography.UCSD.md	5	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/genetics.bibliography.UCSD.md	6	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/orgchem.bibliography.UCSD.md	19	notice	All course materials are included unless otherwise stated.
+da85820:_chapters/anatomy.bibliography.UF.md	5	listed	Principles of Human Anatomy, 14th or 15th Edition, by Tortora, G.J., Nielsen, M.
+da85820:_chapters/anatomy.bibliography.UF.md	11	listed	Principles of Human Anatomy, 14th or 15th Edition. Tortora, G.J., Nielsen, M.
+da85820:_chapters/histopath.bibliography.UF.md	5	listed	Principles of Human Anatomy, 14th or 15th Edition, Tortora, G.J., Nielsen, M.
+da85820:_chapters/biostat.bibliography.UW.md	48	listed	VanBelle G, Fisher L, Heagerty P, Lumley T: Biostatistics: A Methodology for the Health Sciences.
+evidence/edinburgh.ppd/text/cxbime11110.txt	94	book	Imaging Atlas of Human Anatomy. Weir & Abrahams Elsevier.
+evidence/edinburgh.ppd/text/cxbime11156.txt	93	book	Biomedical Engineering: Bridging Medicine and Technology. Saltzman. Cambridge Texts
+evidence/edinburgh.ppd/text/cxbime11156.txt	94	book	Tissue engineering for artificial organs: regenerative medicine, smart diagnostics and personalised medicine. Hasan. Wiley-VCH
+evidence/edinburgh.ppd/text/cxhein11039.txt	100	book	Julie Vu and David Harrington (2020). Introduction to Statistics for the Life and Biomedical Sciences. OpenIntro.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	191	book	BISHOP, Chistopher M. (2006). Pattern Recognition and Machine Learning. Springer.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	193	book	HASTIE, Trevor; FRIEDMAN, Jerome; TIBSHIRANI, Robert (2006).The Elements of Statistical Learning. Springer.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	199	book	DUDA, Richard O.; HART, Peter E.; STORK, David G. (2002, 2.ª ed.). Pattern Classification. Chichester John Wiley & Sons.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	201	book	LANGLEY, Pat (1996). Elements of Machine Learning. Nueva York: Morgan Kaufmann Publishers.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	203	book	SCHÖLKOPF, Bertnhard; SMOLA, Alexander J. (2002). Learning with Kernels. The MIT Press.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	205	book	WEISS, Gerhard (1999). Multiagent Systems: A Modern Approach to Distributed Artificial Intelligence. Cambridge: MIT Press.
+evidence/uoc.libres/text/asignatura-aprendizaje-computacional.txt	207	book	WOOLDRIDGE, Michael (2002). An Introduction to Multiagent Systems. Chichester: John Wiley & Sons.
+evidence/utaustin.nondegree/text/section-22320.txt	21	book	Curley JP & Milewski TM, PSY317L Guidebook
+evidence/utaustin.nondegree/text/section-22320.txt	22	book	Navarro D, Learning Statistics with R: A Tutorial for Psychology Students and Other Beginners
+evidence/utaustin.nondegree/text/section-22320.txt	23	book	Wilke C, Fundamentals of Data Visualization
+evidence/utaustin.nondegree/text/section-22320.txt	24	book	Grolemund G & Wickham H, R for Data Science
+evidence/utaustin.nondegree/text/section-22320.txt	21	listed	Curley JP & Milewski TM, PSY317L Guidebook
+evidence/utaustin.nondegree/text/section-22320.txt	22	listed	Navarro D, Learning Statistics with R
+evidence/utaustin.nondegree/text/section-22320.txt	23	listed	Wilke C, Fundamentals of Data Visualization
+evidence/utaustin.nondegree/text/section-22320.txt	24	listed	Grolemund G & Wickham H, R for Data Science
+evidence/uw.certificates/text/win2019.txt	75	book	Baldi, B and Moore DS. The Practice of Statistics in the Life Sciences, 4th edition. H. Freeman & Co., 2018.
+evidence/uw.certificates/text/win2019.txt	79	book	Vittinghoff E, Glidden DV, Shiboski SC, McCulloch CE. Regression Methods in Biostatistics: Linear, Logistic, Survival, and Repeated Measures Models, 2nd edition. Springer, 2012.
+evidence/uw.certificates/text/win2019.txt	83	book	van Belle G, Fisher L, Heagerty P, Lumley T. Biostatistics: A Methodology for the Health Sciences, 2nd edition. Wiley, 2004.
+evidence/uw.certificates/text/aut2019.txt	27	book	Baldi, B and Moore DS (2013) The Practice of Statistics in the Life Sciences – 4th edition. Freeman (3rd edition ok).
+evidence/uf.mso/text/5605.sample.txt	47	book	Principles of Human Anatomy, 14th or 15th Edition, by Tortora, G.J. and Nielsen, M., John Wiley & Sons, 2014.
+evidence/uf.mso/text/5605.syllabus.txt	45	book	Principles of Human Anatomy, 14th or 15th Edition, by Tortora, G.J.
+evidence/uf.mso/text/5630.syllabus.txt	51	book	Principles of Human Anatomy, 14th or 15th Edition, Tortora, G.J. and Nielsen, M., John Wiley & Sons, 2017.

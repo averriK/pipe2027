@@ -1,6 +1,6 @@
 **Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology** [@Harvard2026m]
 
-**Required**
+**Required Courses**
 
 - BIOT 100 Introduction to the Business & Science of Biotechnology [@Harvard2026m]
 - LSCI 100 Proseminar: Introduction to Graduate Studies in Biology and Biotechnology [@Harvard2026m]
@@ -13,7 +13,7 @@
 - BIOS 599 Capstone: Meta-Analysis: Implementation and Publication [@Harvard2026m]
 - Internship, 4-credit [@Harvard2026m]
 
-**Elective groups**
+**Electives**
 
 - Genetown applied active learning elective [@Harvard2026m]
 - business cross-train elective [@Harvard2026m]

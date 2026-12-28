@@ -1,6 +1,6 @@
 **Bachelor Degree in Bioinformatics** [@UPC2026c]
 
-**Required**
+**Required Courses**
 
 - BDA Biostatistics and Data Analysis, 6 ECTS [@UPC2026c]
 - GG Genetics and Genomics, 6 ECTS [@UPC2026c]
@@ -24,7 +24,7 @@
 - HPC High Performance Computing, 6 ECTS [@UPC2026c]
 - ESC Ethics and Scientific Communication, 6 ECTS [@UPC2026c]
 
-**Elective groups**
+**Electives**
 
 - Optional credits, 24 ECTS [@UPC2026c]
 - Optional credits, 6 ECTS [@UPC2026c]

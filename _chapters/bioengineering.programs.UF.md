@@ -1,6 +1,8 @@
-**Bachelor of Science in Biological Engineering; specialization: Biosystems Engineering** [@UF2026i]
+**Bachelor of Science in Biological Engineering** [@UF2026i]
 
-**Required**
+Specialization: Biosystems Engineering [@UF2026i]
+
+**Required Courses**
 
 - MAC 2311 Analytic Geometry and Calculus 1, 4 [@UF2026i]
 - BSC 2010 Integrated Principles of Biology 1, 3 [@UF2026i]
@@ -49,7 +51,7 @@
 - CHM 2210 Organic Chemistry 1 [@UF2026i]
 - EGN 3353C or CWR 3201 Fluid Mechanics or Hydrodynamics, 3-4 [@UF2026i]
 
-**Elective groups**
+**Electives**
 
 - Quest 1 (Writing Requirement, if needed), 3 [@UF2026i]
 - State Core Gen Ed Humanities with International; Writing Requirement, if needed, 3 [@UF2026i]

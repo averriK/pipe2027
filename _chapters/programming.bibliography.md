@@ -2,3 +2,4 @@
 - Murach’s Python Programming ISBN 978-1-943872-74-9 [@UCLA2026f]
 - Java For Everyone: Late Objects by Cay S. Horstmann ISBN 1118063317 [@UCLA2026g]
 - Head First Java by Kathy Sierra ISBN 0596009208 [@UCLA2026g]
+- Murach's Java Programming by Joel Murach ISBN 1943872872 [@UCLA2026g]

@@ -7,3 +7,5 @@ This book records the university courses that can be taken at a distance with cr
 This edition is a compilation draft: its chapters carry collected facts with their sources and have not been edited.
 
 {{< include /_book/summary.bioinformatics.md >}}
+
+{{< include /_book/rankings.bioinformatics.md >}}

@@ -1,4 +1,4 @@
-**MS in Computer Science, Data Science or Artificial Intelligence**
+**Computer &amp; Data Science Online**
 
 - Visa status: "Our programs do not offer visa status." [@UTAustin2026m]
 - MS in Data Science admission: "Application Required" [@UTAustin2026v]

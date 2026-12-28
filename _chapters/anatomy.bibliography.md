@@ -5,3 +5,4 @@
 - Principles of Human Anatomy, 14th or 15th Edition, by Tortora, G.J. and Nielsen, M., John Wiley & Sons, 2014. [@UF2026v]
 - Principles of Human Anatomy, 14th or 15th Edition. Tortora, G.J. and Nielsen, M., John Wiley & Sons, 2014. [@UF2026w]
 - Book: Human Anatomy ©2020 Pearson ISBN 9780135206195 [@UCLA2026at]
+- Human Anatomy by Saladin McGraw Hill 5th edition ISBN 978-0073403700 [@Berkeley2026e]

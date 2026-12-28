@@ -1,4 +1,4 @@
-**College of Medicine, nondegree enrollment**
+**College of Medicine**
 
 - Eligibility for the online section of BCH 4024: "Eligible students are those enrolled in a Distance Learning Degree Program at the University of Florida and those students with Nondegree Enrollment Status." [@UF2026j]
 - Gainesville campus students: "By UF Provost Policy and Florida Board of Governors Regulation (BOG 8.002), students who are currently enrolled in courses on the Gainesville campus are ineligible to take the online section of BCH4024." [@UF2026j]
@@ -8,7 +8,7 @@
 - Deadlines for both applications: "Fall: July 15", "Spring: December 1", "Summer C: April 15" [@UF2026j]
 - Enrollment request: "Request Enrollment in Course by Emailing Course Coordinators" [@UF2026j]
 
-**Non-degree application for semester courses**
+**Non-Degree Application**
 
 - Application and credit: "These courses can be taken for undergraduate or graduate credit and require a non-degree application." [@UF2026l]
 - Credit record: "Students receive a transcript awarding undergraduate or graduate credit." [@UF2026l]

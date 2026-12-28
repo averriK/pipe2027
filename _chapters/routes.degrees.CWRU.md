@@ -1,4 +1,4 @@
-**MS in Biomedical Engineering (Online)**
+**Biomedical Engineering, MS**
 
 - Online study: "The BME department offers the Master of Science in Biomedical Engineering entirely online." [@CWRU2026a]
 - Admission: "cumulative GPA of 3.0 or higher, or a class rank in the top third of your graduating class" [@CWRU2026c]

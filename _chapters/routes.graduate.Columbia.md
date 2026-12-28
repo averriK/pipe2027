@@ -1,4 +1,4 @@
-**Nondegree courses of Columbia Video Network (CVN)**
+**Columbia Video Network**
 
 - Course eligibility: "Any of the CVN courses listed on the CVN website may be taken as a nondegree course, provided that the student has met the prerequisites for that course." [@Columbia2026a]
 - First degree and credit limit: "Students who have earned an undergraduate degree in engineering, mathematics, or a related field may earn up to six credits." [@Columbia2026a]

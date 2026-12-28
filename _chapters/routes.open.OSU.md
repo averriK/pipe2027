@@ -1,4 +1,4 @@
-**Nondegree enrollment in Ecampus courses**
+**Ecampus**
 
 - Application: "You may apply for nondegree enrollment to take classes without pursuing a degree at Oregon State." [@OSU2026g]
 - College credit: "you can earn college credit without pursuing an OSU degree" [@OSU2026d]

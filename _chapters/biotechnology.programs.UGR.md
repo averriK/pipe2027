@@ -1,6 +1,6 @@
 **Graduado o Graduada en Biotecnolog&iacute;a** [@UGR2026a]
 
-**Required**
+**Required Courses**
 
 - F&iacute;sica, 6 [@UGR2026a]
 - Biolog&iacute;a Tisular, 6 [@UGR2026a]
@@ -9,6 +9,6 @@
 - Implicaciones Sociales de la Biotecnolog&iacute;a, 6 [@UGR2026a]
 - Trabajo Fin de Grado, 6 [@UGR2026a]
 
-**Elective groups**
+**Electives**
 
 - Optativas, 60 [@UGR2026a]

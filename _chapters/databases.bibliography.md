@@ -1,3 +1,4 @@
 - SQL in 10 Minutes, Sams Teach Yourself (4th Edition) ISBN 0672336073 [@UCLA2026l]
 - Murach's SQL Server 2016 for Developers Mike Murach & Associates ISBN 1890774960 [@UCLA2026m]
 - Hadoop: The Definitive Guide by Tom White ©2015 O'Reilly Media ISBN 1491901632 [@UCLA2026n]
+- Spark: The Definitive Guide: Big Data Processing Made Simple by Chambers & Zaharia ISBN 978-1491912218 [@UCLA2026n]

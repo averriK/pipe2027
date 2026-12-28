@@ -115,7 +115,7 @@ params:
       sections:
       - key: programs
     - key: routes
-      title: Routes
+      title: Enrollment
       books:
       - bioengineering
       - biotechnology
@@ -123,9 +123,9 @@ params:
       - cs
       sections:
       - key: open
-        title: Open
+        title: Open Enrollment
       - key: graduate
-        title: Graduate
+        title: Non-Degree Graduate Study
       - key: degrees
         title: Degrees
     - key: biology
@@ -213,7 +213,7 @@ params:
       - biotechnology
       - bioinformatics
     - key: transport
-      title: Transport
+      title: Transport Phenomena
       part: Subjects
       books:
       - bioengineering

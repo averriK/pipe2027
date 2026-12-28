@@ -1,4 +1,4 @@
-**Engineering for Professionals, Special Student**
+**Engineering for Professionals**
 
 - Prerequisites: "they may take courses under the Special Student (i.e., non-degree-seeking) designation if they have met program and course prerequisites" [@JHU2026e]
 - Prior study: "a bachelor's degree from a regionally accredited college or university (or a graduate degree in a technical discipline), or in the last year of undergraduate study" [@JHU2026e]
@@ -11,14 +11,14 @@
 - English proficiency: "All international applicants must submit proof of their proficiency in English via the Test of English as a Foreign Language (TOEFL) or the International English Language Testing System (IELTS) before they can be offered admission." [@JHU2026e]
 - Admission requirements: "Applicants (degree seeking and special student) must meet the general requirements for admission to graduate study, as outlined in the Admission Requirements section." [@JHU2026c]
 
-**Advanced Academic Programs, non-degree student**
+**Advanced Academic Programs**
 
 - Admission: "A non-degree-seeking or special student is one who would be eligible for admission as a degree or certificate candidate to the chosen program, but who is not interested in pursuing the credential" [@JHU2026s]
 - Course limit: "Permitted to take up to four courses" [@JHU2026s]
 - Degree admission: "Required to reapply to become degree-seeking (acceptance not guaranteed)" [@JHU2026s]
 - Online sections: "sections 80 to 89 and 800 to 899 are offered online" [@JHU2026t]
 
-**Bloomberg School of Public Health, certificate as a non-degree student**
+**Bloomberg School of Public Health**
 
 - Study from abroad: "Most international students are advised to consider certificate programs that can be completed online from their country of residence" [@JHU2026v]
 - Registration: "Non-degree students are not eligible to register interdivisionally" [@JHU2026w]

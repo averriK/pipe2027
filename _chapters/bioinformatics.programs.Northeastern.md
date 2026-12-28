@@ -1,6 +1,6 @@
 **Bioinformatics, MS (Online)** [@Northeastern2026b]
 
-**Required**
+**Required Courses**
 
 - BINF 6200 Bioinformatics Programming, 4 [@Northeastern2026b]
 - BINF 6310 Introduction to Bioinformatics, 4 [@Northeastern2026b]
@@ -12,7 +12,7 @@
 - BIOL 6381 Ethics in Biological Research [@Northeastern2026b]
 - NNMD 5310 Bioethics in the Age of Artificial Intelligence [@Northeastern2026b]
 
-**Elective groups**
+**Electives**
 
 - Coursework Pathway, 4 semester hours [@Northeastern2026b]
 - Bioinformatics Enterprise Concentration [@Northeastern2026b]

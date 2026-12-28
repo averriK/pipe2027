@@ -1,6 +1,6 @@
-**Biomedical Engineering (A.B.)** [@Harvard2026l]
+**Biomedical Engineering** [@Harvard2026l]
 
-**Required**
+**Required Courses**
 
 - Life Sciences 1b Genetics, Genomics, and Evolution [@Harvard2026l]
 - ES 53 Quantitative Physiology [@Harvard2026l]
@@ -20,7 +20,7 @@
 - Chemistry 17 Principles of Organic Chemistry [@Harvard2026l]
 - ES 181 Engineering Thermodynamics [@Harvard2026l]
 
-**Elective groups**
+**Electives**
 
 - Select one from the following courses: [@Harvard2026l]
 - Approved Elective, 1 course [@Harvard2026l]

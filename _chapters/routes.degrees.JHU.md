@@ -1,4 +1,4 @@
-**MS in Applied Biomedical Engineering**
+**Applied Biomedical Engineering**
 
 - Online completion: "The following programs can be completed fully online:" "Applied Biomedical Engineering" [@JHU2026a]
 - Prerequisites: "mathematics, through ordinary differential equations", "calculus-based physics", "chemistry", "one semester/term of a programming language (e.g., Python, Java, MatLab)" [@JHU2026c]

@@ -4,7 +4,7 @@ root <- normalizePath(here::here())
 source(file.path(root, "scripts", "setup", "book.R"))
 ```
 
-# Routes
+# Enrollment
 
 ```{r}
 #| results: asis

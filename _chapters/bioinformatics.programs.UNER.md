@@ -1,6 +1,6 @@
 **Licenciatura en Bioinform&aacute;tica** [@UNER2026a]
 
-**Required**
+**Required Courses**
 
 - &Aacute;lgebra y C&aacute;lculo 1, 9 CRED [@UNER2026b]
 - Qu&iacute;mica, 9 CRED [@UNER2026b]
@@ -37,7 +37,7 @@
 - Ingenier&iacute;a del Software, 7 CRED [@UNER2026b]
 - Bio&eacute;tica, 3 CRED [@UNER2026b]
 
-**Elective groups**
+**Electives**
 
 - Cr&eacute;ditos libres, VEINTIS&Eacute;IS (26) [@UNER2026b]
 - Unidades curriculares optativas, Al menos DIEZ (10) [@UNER2026b]

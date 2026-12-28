@@ -1,6 +1,6 @@
 **Licenciatura en Biotecnolog&iacute;a** [@UNQ2026a]
 
-**Required**
+**Required Courses**
 
 - Lectura y Escritura Acad&eacute;mica, 10 [@UNQ2026b]
 - Matem&aacute;tica, 10 [@UNQ2026b]
@@ -42,7 +42,7 @@
 - Ingenier&iacute;a Gen&eacute;tica II, 16 [@UNQ2026b]
 - Biolog&iacute;a Celular y Molecular, 16 [@UNQ2026b]
 
-**Elective groups**
+**Electives**
 
 - N&uacute;cleo Complementario Electivo del Ciclo Superior, Orientaci&oacute;n Gen&eacute;tica Molecular, 38 [@UNQ2026b]
 - N&uacute;cleo Complementario Electivo del Ciclo Superior, Orientaci&oacute;n Bioprocesos, 38 [@UNQ2026b]

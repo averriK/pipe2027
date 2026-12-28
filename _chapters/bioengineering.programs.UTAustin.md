@@ -1,6 +1,6 @@
 **Bachelor of Science in Biomedical Engineering (BSBiomedE)** [@UTAustin2026a]
 
-**Required**
+**Required Courses**
 
 - BME 214L Computational Fundamentals of Biomedical Engineering Design, 2 [@UTAustin2026a]
 - BME 245L Experimental Principles of Biomedical Engineering Design, 2 [@UTAustin2026a]
@@ -40,7 +40,7 @@
 - CH 320M Organic Chemistry I, 3 [@UTAustin2026a]
 - CH 328M Organic Chemistry I [@UTAustin2026a]
 
-**Elective groups**
+**Electives**
 
 - Biomedical Engineering, Biomedical Imaging and Instrumentation (BSBiomedE), 6 [@UTAustin2026a]
 - Biomedical Engineering, Biomedical Imaging and Instrumentation (BSBiomedE), 6 [@UTAustin2026a]

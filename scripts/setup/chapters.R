@@ -23,6 +23,11 @@
 # courses.tsv lists in it, the courses whose fragment lists topics and the books
 # of its bibliography, and a last row for the whole book.
 #
+# A cover also includes the rankings of its book, _book/rankings.<alias>.md:
+# one row for each university the book cites, with its place in each table of
+# rankings.tsv that lists the book, the tables of every book first and then
+# those of its discipline, in the order of rankings.tsv.
+#
 # A master keeps the entries it lists outside the registry (its cover before
 # the chapters and its references page after them) and the bibliographies that
 # belong to no university. It takes its chapters from the registry, in that
@@ -57,6 +62,11 @@ Courses[, file := paste(chapter, university, course, "md", sep = ".")]
 AUX <- Blocks[chapter %chin% Courses$chapter & !file %chin% c(Courses$file, paste0(Courses$chapter, ".bibliography.md")), file]
 if (length(AUX)) stop("chapters: file of a subject that courses.tsv does not list: ", paste(AUX, collapse = ", "), ".", call. = FALSE)
 Courses[, anchor := tolower(paste("sec", chapter, university, course, sep = "-"))]
+
+Rankings <- fread(file.path(root, "rankings.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = "character")
+if (!all(Rankings$university %chin% Universities$key)) stop("chapters: rankings.tsv lists a university that params.book.universities does not list.", call. = FALSE)
+# The note of the table of rankings of a cover.
+NOTE <- "THE is the ranking of Times Higher Education and ARWU that of ShanghaiRanking. A place is written as its table prints it; an empty cell is a university the table does not list."
 
 # The address of a page is the url of its entry in the bib of its university.
 Urls <- unlist(lapply(file.path(root, "bib", paste0(unique(Courses$university), ".bib")), function(path) {
@@ -128,8 +138,13 @@ for (Chapter in Book$chapters) {
   IDX + seq_len(which(!grepl("^(- | )", lines[-seq_len(IDX)]))[1L] - 1L)
 }
 
-Entries <- jsonlite::read_json(file.path(root, "manifest.json"))$artifacts
-for (Entry in Filter(function(x) identical(x$profile, "book"), Entries)) {
+Entries <- Filter(function(x) identical(x$profile, "book"), jsonlite::read_json(file.path(root, "manifest.json"))$artifacts)
+# A table of rankings.tsv names, separated by a space, the books whose cover prints it; one that names every book is general.
+Rankings[, c("books", "general") := {
+  AUX <- strsplit(books, " ", fixed = TRUE)
+  .(AUX, vapply(AUX, function(x) all(vapply(Entries, `[[`, character(1L), "alias") %chin% x), logical(1L)))
+}]
+for (Entry in Entries) {
   FILE <- file.path(root, Entry$renderSource)
   LINES <- readLines(FILE, encoding = "UTF-8")
   Mine <- Filter(function(x) Entry$alias %in% x$books, Book$chapters)
@@ -163,4 +178,17 @@ for (Entry in Filter(function(x) identical(x$profile, "book"), Entries)) {
     paste0("| All subjects | ", Courses[chapter %chin% Keys, uniqueN(university)], " | ", sum(Subjects$courses), " | ", sum(Subjects$topics), " | ", sum(Subjects$books), " |"),
     "", paste0(": Subjects {#tbl-subjects tbl-colwidths=\"[40,15,15,15,15]\"}")
   ), con = file.path(root, "_book", paste0("summary.", Entry$alias, ".md")), useBytes = TRUE)
+
+  Mine <- Rankings[vapply(books, function(x) Entry$alias %chin% x, logical(1L))]
+  if (!nrow(Mine)) next
+  Tables <- unique(Mine[, .(ranking, table, edition, page, general)])[order(!general)]
+  writeLines(c(
+    paste0("| University | ", paste(Tables[, fifelse(general, paste(ranking, edition), paste(ranking, table, edition))], collapse = " | "), " |"),
+    paste0("|:--|", strrep("--:|", nrow(Tables))),
+    Universities[key %chin% Cited, mapply(function(key, label) {
+      AUX <- Mine[Tables[, .(university = key, ranking, table)], on = .(university, ranking, table), place]
+      paste0("| ", label, " | ", paste(fifelse(is.na(AUX), "", AUX), collapse = " | "), " |")
+    }, key, label, USE.NAMES = FALSE)],
+    "", paste0(": Rankings [", paste0("@", Tables$page, collapse = "; "), "] {#tbl-rankings}"), "", NOTE
+  ), con = file.path(root, "_book", paste0("rankings.", Entry$alias, ".md")), useBytes = TRUE)
 }

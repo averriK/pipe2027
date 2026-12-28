@@ -1,4 +1,4 @@
-**ASU Online, nondegree admission**
+**ASU Online**
 
 - Enrollment levels: "A nondegree student takes individual courses without pursuing a full degree program at ASU. Nondegree students can study at the undergraduate or graduate level." [@ASU2026a]
 - Visiting students: "Visiting university students, who are enrolled in an undergraduate program at another college or university." [@ASU2026a]
@@ -10,7 +10,7 @@
 - Graduate nondegree limit: "Enroll in a limit of 18 credit hours in fall or spring semesters or 14 credit hours in summer semesters." [@ASU2026d]
 - Credit toward a degree: "Undergraduate students can transfer up to 15 credit hours and graduate students can transfer up to 12 credit hours." "However, be sure to check your intended program, as there may be some exceptions." [@ASU2026a]
 
-**Universal Learner Courses, per course**
+**Universal Learner Courses**
 
 - Payment for credit: "You only pay the $400 course cost if you pass" [@ASU2026b]
 - Enrollment: "Universal Learner Courses are individual online ASU courses that do not require an application or degree enrollment." [@ASU2026f]

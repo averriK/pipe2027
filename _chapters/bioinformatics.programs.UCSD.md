@@ -1,6 +1,6 @@
 **Bioinformatics Specialization** [@UCSD2026m]
 
-**Required**
+**Required Courses**
 
 - MATH 18, 20A-B-C Mathematics [@UCSD2026m]
 - CHEM 6A-B General Chemistry [@UCSD2026m]
@@ -25,6 +25,6 @@
 - BIBC 102 Metabolic Biochemistry [@UCSD2026m]
 - CHEM 114B Biochemical Energetics and Metabolism [@UCSD2026m]
 
-**Elective groups**
+**Electives**
 
 - Major electives, at least eight units [@UCSD2026m]

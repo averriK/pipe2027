@@ -1,4 +1,4 @@
-# Transport
+# Transport Phenomena
 
 ```{=html}
 <style>
@@ -21,7 +21,7 @@
 | UT Austin | [ME 383M Heat Transfer in Industrial Systems](#sec-transport-utaustin-me383m) | G | online |  |
 | UT Austin | [ME 384M Fluid Mechanics in Industrial Processes](#sec-transport-utaustin-me384m) | G | online |  |
 
-: Courses in Transport {#tbl-transport tbl-colwidths="[14,48,9,22,7]"}
+: Courses in Transport Phenomena {#tbl-transport tbl-colwidths="[14,48,9,22,7]"}
 
 :::
 

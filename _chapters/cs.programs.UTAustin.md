@@ -1,6 +1,6 @@
 **Bachelor of Science in Computer Science (BSCompSci)** [@UTAustin2026f]
 
-**Required**
+**Required Courses**
 
 - C S 312 Introduction to Programming, 3 [@UTAustin2026f]
 
@@ -53,7 +53,7 @@
 - C S 439 Principles of Computer Systems, 4 [@UTAustin2026f]
 - C S 439H Principles of Computer Systems: Honors [@UTAustin2026f]
 
-**Elective groups**
+**Electives**
 
 - Hours chosen from: upper-division computer science, 12 [@UTAustin2026f]
 - Free electives: Additional coursework to reach total hours required., 4 [@UTAustin2026f]

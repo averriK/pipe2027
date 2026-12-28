@@ -9,7 +9,7 @@
 - CHEM 40B Organic Chemistry for Life Sciences II, 4 [@UCSD2026f]
 - CHEM 41B Organic Chemistry II: Reactivity and Synthesis, 4 [@UCSD2026f]
 
-**Required**
+**Required Courses**
 
 - MATH 20A Calculus for Science and Engineering, 4 [@UCSD2026e]
 - MATH 20B Calculus for Science and Engineering, 4 [@UCSD2026e]
@@ -46,6 +46,6 @@
 - BENG 123 Dynamic Simulation in Bioengineering, 4 [@UCSD2026h]
 - BENG 162 Biotechnology Laboratory, 4 [@UCSD2026h]
 
-**Elective groups**
+**Electives**
 
 - TE Technical elective (TE) courses [@UCSD2026d]

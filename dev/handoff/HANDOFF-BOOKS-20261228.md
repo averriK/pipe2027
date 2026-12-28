@@ -100,7 +100,7 @@ Cada renglón es el libro como lo imprime la página, y al final la cita de las 
 - Book: Building Virtual Pentesting Labs for Advanced Penetration Testing - Second Edition by Kevin Cardwell ISBN 1785883496 [@UCLA2026u; @UCLA2026v]
 ```
 
-- 102 de los 144 renglones imprimen la palabra ISBN; algunos imprimen dos (Berkeley da el de la obra y el del texto). 7 renglones tienen más de una cita.
+- 102 de los 144 renglones imprimen la palabra ISBN; siete, de Berkeley, imprimen dos, que son el mismo número con 10 y con 13 cifras. 7 renglones tienen más de una cita.
 - No hay una forma común: la librería de Oregon State abrevia título y autor ("Discrete Math & Its Appl (Loose-Leaf) by Rosen"), UCLA a veces no imprime el autor, Edinburgh y Washington escriben una referencia corriente sin ISBN.
 - Hay renglones que no son un libro: en `biology`, un vale de un kit de laboratorio de Oregon State ("Bi 204 Lab Kit Voucher Access Code").
 - La librería de Oregon State imprime el mismo libro en dos formatos como dos renglones (Rosen, en `discrete`), y en `algorithms` hay dos renglones del libro de Erickson (el enlace al ebook gratuito y la edición impresa).

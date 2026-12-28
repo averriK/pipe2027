@@ -1,6 +1,6 @@
 **Biotechnology Major** [@Rutgers2026a]
 
-**Required**
+**Required Courses**
 
 - SEBS core curriculum requirements [@Rutgers2026a]
 - 01:355:101 Expository Writing, 3 [@Rutgers2026a]
@@ -50,7 +50,7 @@
 - 11:126:484 Tools for Bioinformatic Analysis, 3 [@Rutgers2026a]
 - 11:776:485 Functional Genomics for Research, 3 [@Rutgers2026a]
 
-**Elective groups**
+**Electives**
 
 - General Biotechnology, group 2, 3 [@Rutgers2026a]
 - General Biotechnology, Electives, 9-10 [@Rutgers2026a]

@@ -1,4 +1,4 @@
-**University Extension, open enrollment**
+**University Extension**
 
 - Admission: "UT Austin admission is not required to register and earn credit." [@UTAustin2026g]
 - Open enrollment: "These courses are flexible, open-enrollment versions of courses available at The University of Texas at Austin." [@UTAustin2026j]

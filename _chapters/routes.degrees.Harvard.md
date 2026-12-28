@@ -1,4 +1,4 @@
-**Harvard Extension School Master of Liberal Arts in Biology or Biotechnology**
+**Graduate Degrees &amp; Master&rsquo;s Programs**
 
 - Admission courses: "You complete 2 or 3 admission courses, all of which are offered online and count toward your degree." [@Harvard2026r]
 - Campus attendance: "Each program includes a required on-campus component, which varies by degree program and ranges from two weekends to three weeks." [@Harvard2026r]

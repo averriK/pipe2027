@@ -4,6 +4,8 @@ lang: en
 language: styles/_language-en.yml
 bibliography:
 - bib/verri.bib
+- bib/THE.bib
+- bib/ARWU.bib
 - bib/ASU.bib
 - bib/Berkeley.bib
 - bib/Brandeis.bib

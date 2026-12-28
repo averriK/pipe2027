@@ -1,6 +1,6 @@
 **Master of Engineering in Biomedical Engineering** [@MIT2026a]
 
-**Required**
+**Required Courses**
 
 - 18.03 Differential Equations, 12 [@MIT2026a]
 - 5.12 Organic Chemistry I, 12 [@MIT2026a]
@@ -24,7 +24,7 @@
 
 **Bachelor of Science in Biological Engineering** [@MIT2026b]
 
-**Required**
+**Required Courses**
 
 - 5.12 Organic Chemistry I, 12 [@MIT2026b]
 - 6.100A Introduction to Computer Science Programming in Python, 6 [@MIT2026b]
@@ -48,7 +48,7 @@
 - 5.07\[J\] Introduction to Biological Chemistry, 12 [@MIT2026b]
 - 7.05 General Biochemistry [@MIT2026b]
 
-**Elective groups**
+**Electives**
 
 - Restricted Electives in Science and Technology (REST) Requirement, 2 [@MIT2026b]
 - Restricted Electives, 33-36 [@MIT2026b]

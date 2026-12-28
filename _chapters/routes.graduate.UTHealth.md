@@ -1,4 +1,4 @@
-**McWilliams School of Biomedical Informatics, non-degree graduate courses**
+**McWilliams School of Biomedical Informatics**
 
 - Study from abroad: "International applicants are still eligible to apply for SBMI programs and can be enrolled at a distance." [@UTHealth2026c]
 - Credit limit and GPA: "can complete a maximum of 9 semester credit hours and must maintain a 3.0/4.0 grade point average." [@UTHealth2026a]

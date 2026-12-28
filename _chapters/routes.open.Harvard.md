@@ -1,4 +1,4 @@
-**Harvard Extension School course registration**
+**Harvard Extension School**
 
 - Admission: "There is no application required to enroll in classes at Harvard Extension School." [@Harvard2026g]
 - Credit options: "Courses are offered at one or more credit levels: undergraduate, graduate, or noncredit, as noted in course descriptions." [@Harvard2026g]
@@ -17,6 +17,6 @@
 - Registration, Spring 2027: "Register for Your Course: Nov. 5, 2026 – Jan. 19, 2027" [@Harvard2026g]
 - Payment deadline, Spring 2027: "If you register on or before January 7, 2027, you must pay your balance in full by January 7, 2027, the payment deadline." [@Harvard2026g]
 
-**Harvard Summer School courses for adult and college students**
+**Summer Courses for Adult and College Students**
 
 - Harvard College credit: "Courses that count for Harvard College degree credit have been reviewed and approved by the corresponding department or concentration in FAS or SEAS" [@Harvard2026u]

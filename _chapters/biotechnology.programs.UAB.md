@@ -1,6 +1,6 @@
 **Grado en Biotecnolog&iacute;a** [@UAB2026a]
 
-**Required**
+**Required Courses**
 
 - 100946 Biolog&iacute;a Animal y Vegetal, 3 [@UAB2026b]
 - 100945 Fisiolog&iacute;a Vegetal, 3 [@UAB2026c]
@@ -31,6 +31,6 @@
 - 100922 T&eacute;cnicas Instrumentales Avanzadas, 3 [@UAB2026ab]
 - 100951 Virolog&iacute;a, 6 [@UAB2026ac]
 
-**Elective groups**
+**Electives**
 
 - Asignaturas optativas [@UAB2026a]

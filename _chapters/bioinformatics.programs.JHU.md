@@ -1,6 +1,6 @@
 **MS in Bioinformatics** [@JHU2026j]
 
-**Required**
+**Required Courses**
 
 - AS.410.602 Molecular Biology [@JHU2026j]
 - AS.410.610 Epigenetics, Gene Organization & Expression [@JHU2026j]
@@ -36,7 +36,7 @@
 - EN.605.751 Algorithms for Structural Bioinformatics [@JHU2026j]
 - EN.605.755 Systems Biology [@JHU2026j]
 
-**Elective groups**
+**Electives**
 
 - One elective from computer science [@JHU2026j]
 - One elective from biotechnology [@JHU2026j]

@@ -1,4 +1,4 @@
-**Online non-degree, course only**
+**Non-Degree Applications: Course Only**
 
 - Non-degree admission: "If you wish to take a graduate-level engineering course without being formally admitted to an advanced degree program, you may do so under non-degree admission status." [@Purdue2026a]
 - Entry requirements: "You must hold a bachelor's degree and have the necessary background for any courses you wish to take." [@Purdue2026a]

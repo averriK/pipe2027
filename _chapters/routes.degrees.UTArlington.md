@@ -1,4 +1,4 @@
-**MS in Biology, non-thesis**
+**MS in Biology**
 
 - Online study: "The Master of Science in Biology Non-Thesis option is 100% online and asynchronous." [@UTArlington2026b]
 - Admission: "Admission to the program is determined solely by the Biology Graduate Studies Committee and the Graduate School and is based on an evaluation of all pertinent aspects of an applicant's record." [@UTArlington2026e]

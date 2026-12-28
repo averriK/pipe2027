@@ -1,6 +1,6 @@
 **Computer Science and Engineering (Course 6-3)** [@MIT2026d]
 
-**Required**
+**Required Courses**
 
 - Science Requirement, 6 [@MIT2026d]
 - Laboratory Requirement (12 units), 1 [@MIT2026d]
@@ -47,7 +47,7 @@
 - 18.06 Linear Algebra [@MIT2026d]
 - 18.C06\[J\] Linear Algebra and Optimization [@MIT2026d]
 
-**Elective groups**
+**Electives**
 
 - Restricted Electives in Science and Technology (REST) Requirement, 2 [@MIT2026d]
 - Select two subjects from a Computer Science track, 24 [@MIT2026d]

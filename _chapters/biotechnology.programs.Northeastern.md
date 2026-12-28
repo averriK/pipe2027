@@ -1,6 +1,6 @@
 **Bachelor of Science in Biotechnology** [@Northeastern2026a]
 
-**Required**
+**Required Courses**
 
 - CPS Undergraduate Core Requirements [@Northeastern2026a]
 - ENG 1105 and ENG 1106 College Writing 1 and Lab for ENG 1105, 4 [@Northeastern2026a]
@@ -38,7 +38,7 @@
 - ITC 1000 Computer Applications, 3 [@Northeastern2026a]
 - ITC 2016 End-User Data Analysis Tools [@Northeastern2026a]
 
-**Elective groups**
+**Electives**
 
 - Concentration or Electives Option [@Northeastern2026a]
 - Biological Science Concentration, 7 semester hours from a list, 7 [@Northeastern2026a]

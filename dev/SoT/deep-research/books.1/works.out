@@ -1,0 +1,72 @@
+OK   144 filas de 14 columnas con el encabezado
+OK   cada par subject y line una sola vez
+OK   text y keys rehacen el renglón de su archivo
+OK   cada valor de isbn está en text
+OK   un valor de isbn por cada ISBN impreso
+OK   filas por materia iguales a la tabla del relevo
+OK   cada campo impreso sale de text
+OK   lead es del autor y está donde dos títulos con autor son iguales
+campos armados con palabras no contiguas: orgchem:3 title
+
+materia filas obras no-libro
+programming 4 4 0
+discrete 3 2 0
+algorithms 3 2 1
+theory 3 3 0
+networks 1 1 0
+databases 3 3 0
+software 1 1 0
+security 6 6 0
+data 3 3 0
+ai 5 5 0
+biology 8 7 1
+biochem 5 4 0
+genetics 6 5 0
+orgchem 10 7 2
+anatomy 7 6 0
+physio 11 11 0
+histopath 7 6 0
+biostat 38 34 0
+biomech 3 3 0
+biomat 3 3 0
+signals 7 7 0
+transport 2 2 0
+bioinf 5 5 0
+total 144 124 4
+no-libro: algorithms:2 link, biology:2 access code, orgchem:1 kit, orgchem:6 kit
+
+obras de más de un renglón
+w005 title discrete:1 discrete:2 | Discrete Math & Its Appl 
+w010 isbn theory:1 security:1 | Cryptography & Network Security | varias materias
+w011 isbn theory:2 security:2 | Intro To Modern Cryptography | varias materias
+w012 isbn theory:3 security:3 | Understanding Cryptography | varias materias
+w034 isbn biology:6 genetics:5 physio:10 | Biology: How Life Works | varias materias
+w037 title biochem:1 biochem:2 | Lehninger Biochemistry 
+w042 title genetics:2 genetics:3 | Genetics 
+w047 isbn orgchem:3 orgchem:9 | Organic Chemistry as a Second Language: Second Semester Topics 
+w058 title anatomy:5 anatomy:6 histopath:2 | Principles of Human Anatomy | varias materias
+w071 title histopath:3 histopath:4 | Applied Pathophysiology 
+w082 title biostat:8 biostat:24 biostat:36 | Statistical Modeling for Biomedical Researchers 
+w089 title biostat:15 biostat:22 | The Practice of Statistics in the Life Sciences 
+w091 title biostat:17 biostat:28 | Fundamentals of Biostatistics 
+
+mismo título, obras distintas
+biology:4 (Morris) biology:6 (sin autor) | Biology: How Life Works
+orgchem:7 (VOLLHARDT, K. PETER C. AND SCHORE, NEIL E.) orgchem:10 (Mcmurry) | Organic Chemistry
+biostat:3 (Hadley Wickham & Garrett Grolemund) biostat:14 (Grolemund G & Wickham H) | R for Data Science
+biostat:16 (Fisher LD and Van Belle G) biostat:25 (van Belle G, Fisher L, Heagerty P, Lumley T) | Biostatistics: A Methodology for the Health Sciences
+
+ISBN
+renglones con ISBN: 102 | valores distintos: 103 | renglones con más de una cita: 7
+no válido por forma o dígito de control: 9781260026116 physio:3
+no válido por forma o dígito de control: B00AC1EGXE physio:5
+no válido por forma o dígito de control: B009LHFYNG physio:7
+no válido por forma o dígito de control: 978047141526 transport:1
+ISBN-10 1319208525 biology:1 = ISBN-13 9781319208523 biology:1
+ISBN-10 1319114784 genetics:1 = ISBN-13 9781319114787 genetics:1
+ISBN-10 0702051314 anatomy:1 = ISBN-13 9780702051319 anatomy:1
+ISBN-10 032363916X anatomy:2 = ISBN-13 9780323639163 anatomy:2
+ISBN-10 0321832019 anatomy:3 = ISBN-13 9780321832016 anatomy:3
+ISBN-10 0323393225 anatomy:4 = ISBN-13 9780323393225 anatomy:4
+ISBN-10 1609133692 histopath:1 = ISBN-13 9781609133696 histopath:1
+ISBN-10 sin su ISBN-13 en ningún renglón: 12 de 19

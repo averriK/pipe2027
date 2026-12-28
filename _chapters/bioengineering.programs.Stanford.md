@@ -1,6 +1,6 @@
 **Bachelor of Science in Bioengineering** [@Stanford2026a]
 
-**Required**
+**Required Courses**
 
 - MATH 19 Calculus, 3 Units [@Stanford2026a]
 - MATH 20 Calculus, 3 Units [@Stanford2026a]
@@ -39,7 +39,7 @@
 - CS 106A Programming Methodology, 3-5 Units [@Stanford2026a]
 - CS 106B Programming Abstractions, 3-5 Units [@Stanford2026a]
 
-**Elective groups**
+**Electives**
 
 - Fundamentals Elective [@Stanford2026a]
 - Depth Electives [@Stanford2026a]

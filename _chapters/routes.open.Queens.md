@@ -1,4 +1,4 @@
-**Online Bachelor of Health Sciences, non-degree interest student**
+**Online Bachelor of Health Sciences**
 
 - Application: "consider applying for admission to take individual courses from the program as an online student." [@Queens2026b]
 - Course limit: "You can apply as a non-degree interest student and take up to two courses per term." [@Queens2026b]

@@ -1,12 +1,12 @@
 **Computer Science concentration** [@Harvard2026o]
 
-**Required**
+**Required Courses**
 
 - Pre-calculus and single-variable calculus [@Harvard2026o]
 - Linear algebra [@Harvard2026o]
 - Probability [@Harvard2026o]
 
-**Elective groups**
+**Electives**
 
 - Computer Science core, 9 courses [@Harvard2026o]
 - Programming 1 and Programming 2 tags, 2 courses in the computer science core [@Harvard2026o]

@@ -1,6 +1,6 @@
 **Computer Science, Bachelor of Science** [@JHU2026l]
 
-**Required**
+**Required Courses**
 
 - EN.661.250 Oral Presentations, 3 [@JHU2026l]
 - Probability & Statistics Course(s), see table below for options (FA2 requirement), 4-8 [@JHU2026l]
@@ -43,7 +43,7 @@
 - EN.553.172 Honors Discrete Mathematics [@JHU2026l]
 - EN.601.431 Theory of Computation, 3 [@JHU2026l]
 
-**Elective groups**
+**Electives**
 
 - One FYS or Design Cornerstone course, 2-3 [@JHU2026l]
 - EN Foundational Ability tag FA3, 3 [@JHU2026l]

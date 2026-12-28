@@ -1,6 +1,6 @@
 **Computer Science (BSc Hons)** [@Edinburgh2026c]
 
-**Required**
+**Required Courses**
 
 - INFR07003 Informatics 1 - Critical Skills and Practice, 20 credits [@Edinburgh2026c]
 - INFR08035 Informatics 1 - Foundations of Computing, 20 credits [@Edinburgh2026c]
@@ -21,7 +21,7 @@
 - INFR07004 Informatics 1 - Introduction to Programming, 20 credits [@Edinburgh2026c]
 - MATH07005 Calculus and Algebra Fundamentals for Informatics, 20 credits [@Edinburgh2026c]
 
-**Elective groups**
+**Electives**
 
 - Challenge Courses: Engaging with complex problems through interdisciplinary collaboration, between 0 and 20 credits [@Edinburgh2026c]
 - Level 7 and 8 courses in Schedules A to T, W and Y, between 0 and 60 credits [@Edinburgh2026c]

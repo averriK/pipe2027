@@ -1,6 +1,6 @@
 **Master of Science in Biotechnology** [@JHU2026i]
 
-**Required**
+**Required Courses**
 
 - AS.410.604 Cellular Signal Transduction [@JHU2026i]
 - AS.410.605 Experimental Design in Biotechnology [@JHU2026i]
@@ -23,7 +23,7 @@
 - AS.410.800 Independent Research in Biotechnology [@JHU2026i]
 - AS.410.801 Biotechnology Thesis [@JHU2026i]
 
-**Elective groups**
+**Electives**
 
 - Core Courses - Customizable (Concentration in Biodefense), 4 [@JHU2026i]
 - Electives (Concentration in Biodefense), 12 [@JHU2026i]

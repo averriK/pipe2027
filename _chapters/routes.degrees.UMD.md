@@ -1,4 +1,4 @@
-**M.Eng. in Bioengineering**
+**Bioengineering, Master of Engineering (M.Eng.)**
 
 - Admission: "A bachelor's degree, GPA of 3.0 or better, in a STEM field from an accredited institution." [@UMD2026d]
 - Entrance exam: "No GRE is required for admission, and no thesis or research is required to complete your degree." [@UMD2026e]

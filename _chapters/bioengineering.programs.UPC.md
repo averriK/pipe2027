@@ -1,6 +1,6 @@
 **Bachelor's degree in Biosystems Engineering** [@UPC2026a]
 
-**Required**
+**Required Courses**
 
 - Chemistry I, 6 [@UPC2026a]
 - Drawing for Engineering, 6 [@UPC2026a]
@@ -36,7 +36,7 @@
 - Modelling and Simulation of Biological Systems, 6 [@UPC2026a]
 - Design of Biosystems Facilities, 6 [@UPC2026a]
 
-**Elective groups**
+**Electives**
 
 - Climate and Climate Change in Agri-Food and Biological Systems, 6 [@UPC2026a]
 - Entrepreneurship, 3 [@UPC2026a]

@@ -4,3 +4,5 @@
 - The Official CompTIA Security+ Certification Self-Paced Study Guide (Exam SY0-701) by James Pengelly ISBN 164274509X [@UCLA2026r]
 - CISM Review Manual by Isaca ISBN 1604209011 [@UCLA2026s]
 - Book: Building Virtual Pentesting Labs for Advanced Penetration Testing - Second Edition by Kevin Cardwell ISBN 1785883496 [@UCLA2026u; @UCLA2026v]
+- (Optional) Fundamentals of Information Systems Security (2021) by David Kim & Michael G. Solomon ©2021 Jones and Bartlet Learning ISBN 978-1-284-22073-5 [@UCLA2026s]
+- Principles of Incident Response and Disaster Recovery by Michael E. Whitman & Herbert J. Mattord ©2021 Cengage Learning ISBN 978-0357508329 [@UCLA2026s]

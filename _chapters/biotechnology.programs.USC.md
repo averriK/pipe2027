@@ -1,6 +1,6 @@
 **Graduado o Graduada en Biotecnolog&iacute;a** [@USC2026a]
 
-**Required**
+**Required Courses**
 
 - Bioinform&aacute;tica, 6 [@USC2026a]
 - Biorreactores, 6 [@USC2026a]
@@ -29,6 +29,6 @@
 - Pr&aacute;cticas externas obligatorias, 4,5 [@USC2026a]
 - Trabajo fin de grado, 15 [@USC2026a]
 
-**Elective groups**
+**Electives**
 
 - Optativas (OP), 31,5 [@USC2026a]

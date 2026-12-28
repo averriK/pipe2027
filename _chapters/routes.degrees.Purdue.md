@@ -1,4 +1,4 @@
-**Online MS in Biomedical Engineering**
+**Online Master's in Biomedical Engineering**
 
 - Credit requirement: "This degree requires 30 credit hours of graduate-level coursework." [@Purdue2026b]
 - Course availability: "No, all courses are not available every term." [@Purdue2026c]

@@ -10,7 +10,7 @@
 - Admission priority: "should not anticipate special priority because of work completed as a non-matriculated student." [@Stanford2026c]
 - Master's credit: "Up to 18 units of coursework taken through NDO may be applied toward the master's degree requirements at Stanford, if the student later applies and is admitted to the Honors Cooperative Program or full-time MS program." [@Stanford2026g]
 
-**Graduate Certificate in Biomedical Data Science**
+**Biomedical Data Science Certificate**
 
 - Admission: "A bachelor's degree with a 3.0 (B) grade point average or better." [@Stanford2026f]
 - Campus attendance: "All of the coursework is on-line; no time at Stanford is required." [@Stanford2026f]
