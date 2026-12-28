@@ -15,11 +15,11 @@
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
 | Case Western | [EBME 406 Polymers in Medicine](#sec-biomat-cwru-ebme406) |  | online |  |
-| Columbia | [BMEN E4501 Biomaterials and Scaffold Design](#sec-biomat-columbia-bmene4501)† | G |  |  |
-| Columbia | [BMEN E6505 Advanced Biomaterials for Tissue Engineering](#sec-biomat-columbia-bmene6505)† | G |  |  |
-| Edinburgh | [BIME11156 Artificial Organs](#sec-biomat-edinburgh-bime11156) | G | Online Distance Learning | 1 |
-| Florida | [EMA 6580 Science of Biomaterials I](#sec-biomat-uf-ema6580)† | G | online |  |
-| Florida | [EMA 6581 Polymeric Biomaterials](#sec-biomat-uf-ema6581)† | G | online |  |
+| Columbia | [BMEN E4501 Biomaterials and Scaffold Design](#sec-biomat-columbia-bmene4501)† | Graduate |  |  |
+| Columbia | [BMEN E6505 Advanced Biomaterials for Tissue Engineering](#sec-biomat-columbia-bmene6505)† | Graduate |  |  |
+| Edinburgh | [BIME11156 Artificial Organs](#sec-biomat-edinburgh-bime11156) | Graduate | Online Distance Learning | 1 |
+| Florida | [EMA 6580 Science of Biomaterials I](#sec-biomat-uf-ema6580)† | Graduate | online |  |
+| Florida | [EMA 6581 Polymeric Biomaterials](#sec-biomat-uf-ema6581)† | Graduate | online |  |
 | Johns Hopkins | [EN.585.708 Biomaterials](#sec-biomat-jhu-en585708)† |  |  |  |
 | Johns Hopkins | [EN.515.607 Introductory Biomaterials](#sec-biomat-jhu-en515607)† |  |  |  |
 | Purdue | [MSE52700 Introduction to Biomaterials](#sec-biomat-purdue-mse52700)† |  | Online | 22 |

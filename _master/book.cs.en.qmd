@@ -7,10 +7,12 @@ bibliography:
 - bib/THE.bib
 - bib/ARWU.bib
 - bib/ASU.bib
+- bib/UB.bib
 - bib/Berkeley.bib
 - bib/Brandeis.bib
 - bib/CWRU.bib
 - bib/Columbia.bib
+- bib/UCM.bib
 - bib/Edinburgh.bib
 - bib/UF.bib
 - bib/Harvard.bib
@@ -22,9 +24,11 @@ bibliography:
 - bib/OU.bib
 - bib/OSU.bib
 - bib/Penn.bib
+- bib/UPF.bib
 - bib/Purdue.bib
 - bib/Queens.bib
 - bib/Stanford.bib
+- bib/UBA.bib
 - bib/UCSD.bib
 - bib/UCLA.bib
 - bib/UIUC.bib

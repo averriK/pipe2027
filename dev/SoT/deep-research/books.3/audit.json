@@ -1,0 +1,598 @@
+{
+  "candidate_sha256": "854999b11a18f3d9530eb7e288a97c0426ce53c128827f7d5a4174c0da0102a4",
+  "reviewer": "Codex, books.3",
+  "records": {
+    "contract": {
+      "path": "review.md",
+      "sha256": "9ca79c1bca7a4f2d529b0097806eb17096842eb8e12a2109539d4a59df59e7f4"
+    },
+    "provenance": {
+      "path": "review.md",
+      "sha256": "9ca79c1bca7a4f2d529b0097806eb17096842eb8e12a2109539d4a59df59e7f4"
+    },
+    "entities": {
+      "path": "FINDINGS.md.entities.txt",
+      "sha256": "6dc67c1ab390800ec6e4370751de45059a78576539bf2855623cb1e1aa0b5881"
+    },
+    "formal": {
+      "path": "review.md",
+      "sha256": "9ca79c1bca7a4f2d529b0097806eb17096842eb8e12a2109539d4a59df59e7f4"
+    }
+  },
+  "baseline": {
+    "path": "baseline.md",
+    "sha256": "7d3fe082beff45dda261a3a2ab8f4825b76aa94b6fae2328f6d96ccd9322a35c"
+  },
+  "units": [
+    {
+      "text": "# Fuentes por materia",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "El título coincide con el objetivo del estado, línea 2."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Identifica la materia como criterio de agrupación."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Nombra las fuentes sin prometer obras."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Título nominal breve en español."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Mantiene el término del encargo."
+        }
+      }
+    },
+    {
+      "text": "De las 20 universidades con cursos asignados a una materia, 12 aportan enlaces a **264 direcciones distintas**. Hay 35 con copia local. De las **229 pendientes de comprobar**, 125 corresponden a asignaciones seguras y 104 a dudosas. La selección para consultar en la web queda pendiente de aprobación.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L3 distingue 20 con asignación y 12 con URL. 264 menos 35 da 229, desglosadas en 125 y 104."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Se necesita la base de universidades y el número neto de páginas para evaluar el trabajo pendiente. La última oración evita suponer aprobación."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Las dos categorías de seguridad califican la asignación, no el contenido del enlace."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Pendientes de comprobar limita la afirmación al cotejo local."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se precisó el denominador de universidades manteniendo el conjunto de direcciones."
+        }
+      }
+    },
+    {
+      "text": "De 1081 renglones de Programs, 878 nombran cursos. [La lectura](read.tsv) desglosa 969 filas, una por curso y renglón. Quedaron 497 fuera de las materias de su libro. [Las fuentes](sources.tsv) reúnen las otras 472, con 261 asignaciones seguras y 211 dudosas según el título. Un curso repetido en otro renglón cuenta de nuevo.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L5 separa 1081 líneas, 878 con nombre y 969 pares curso y línea. Las 497 sin materia y las 261 más 211 con materia agotan esos pares."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "El origen, los dos enlaces a registros y la regla de repetición permiten reconstruir por qué las filas superan las direcciones."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Un curso repetido conserva su origen en cada línea, incluso en alternativas."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Seguras y dudosas se refieren explícitamente al título."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Conserva la lectura de cursos ajenos a las materias de su libro."
+        }
+      }
+    },
+    {
+      "text": "## Cobertura",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Cobertura presenta el recuento solicitado en el punto 7."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Señala el cambio de direcciones distintas a filas por materia."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Apartado común a los cuatro libros."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Sustantivo descriptivo. El aviso de entidad se resolvió como título común."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se mantiene la separación entre conteo y guías."
+        }
+      }
+    },
+    {
+      "text": "Hay 274 filas con enlace y 36 con copia. En las 30 materias hay 0 enlaces a hosts marcados como `refused` o `browser`. **Networks y Anatomy** tienen 0 cursos identificados en los bloques. Artificial Intelligence tiene tres asignaciones dudosas. Histology e Imaging tienen cursos, pero faltan enlaces.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L9.1-5 y las líneas 19, 24, 32, 34 y 41 establecen los dos totales de filas, los hosts y los tres casos de cobertura."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Distingue ausencia de curso, clasificación incierta y falta de URL. El cero común evita repetir el estado de acceso en 30 líneas."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La ausencia se restringe a estos bloques. Un host fuera de la lista sigue sin probarse."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Se explicita el cero en Networks y Anatomy con el alcance local."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "El recuento por filas de 274 y 36 conserva las repeticiones."
+        }
+      }
+    },
+    {
+      "text": "### Computer Science",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "La línea 10 del estado nombra Computer Science."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Delimita las primeras doce entradas."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Separa las materias válidas para cs."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Se conserva el nombre inglés del libro."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se respeta el orden indicado."
+        }
+      }
+    },
+    {
+      "text": "- `programming` · 5 universidades · 11 seguras y 0 dudosas · 11 con enlace y 0 con copia\n- `discrete` · 5 universidades · 5 seguras y 3 dudosas · 8 con enlace y 0 con copia\n- `algorithms` · 5 universidades · 7 seguras y 3 dudosas · 10 con enlace y 0 con copia\n- `theory` · 3 universidades · 2 seguras y 1 dudosa · 3 con enlace y 0 con copia\n- `architecture` · 5 universidades · 3 seguras y 4 dudosas · 7 con enlace y 0 con copia\n- `os` · 3 universidades · 2 seguras y 3 dudosas · 5 con enlace y 0 con copia\n- `networks` · 0 universidades · 0 seguras y 0 dudosas · 0 con enlace y 0 con copia\n- `databases` · 1 universidad · 1 segura y 0 dudosas · 1 con enlace y 0 con copia\n- `software` · 2 universidades · 2 seguras y 0 dudosas · 2 con enlace y 0 con copia\n- `security` · 1 universidad · 1 segura y 0 dudosas · 1 con enlace y 0 con copia\n- `data` · 3 universidades · 2 seguras y 3 dudosas · 5 con enlace y 0 con copia\n- `ai` · 2 universidades · 0 seguras y 3 dudosas · 3 con enlace y 0 con copia",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Las referencias L13-24 verifican las cinco cifras por entrada. Las 11 de programación, 8 de discreta, 10 de algoritmos, 3 de teoría, 7 de arquitectura y 5 de sistemas operativos tienen enlace. Redes queda en cero. Las 1, 2, 1, 5 y 3 restantes también tienen enlace."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Las doce filas distinguen concentración universitaria y certeza. Bases de datos y seguridad tienen una universidad, a diferencia de las cinco de programación. El cero de copias se aplica a las doce."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Corresponden a los bloques cs. Las asignaciones dobles se evitan incluso ante títulos amplios."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Claves literales, singular cuando corresponde y orden fijo de recuentos."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Cotejo numérico completo incluidos los ceros. La fila ai conserva sus tres dudas."
+        }
+      }
+    },
+    {
+      "text": "### Bioengineering, Biotechnology y Bioinformatics",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "La línea 11 del estado agrupa los tres alias de bio."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Explica por qué la lista siguiente aparece una sola vez."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Abarca las materias comunes a las tres carreras."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Se usan las denominaciones de los masters."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "El título incluye Bioinformatics aunque también sea una materia."
+        }
+      }
+    },
+    {
+      "text": "- `biology` · 17 universidades · 40 seguras y 29 dudosas · 36 con enlace y 6 con copia\n- `biochem` · 15 universidades · 23 seguras y 11 dudosas · 14 con enlace y 1 con copia\n- `genetics` · 16 universidades · 24 seguras y 20 dudosas · 23 con enlace y 3 con copia\n- `orgchem` · 10 universidades · 20 seguras y 5 dudosas · 13 con enlace y 0 con copia\n- `anatomy` · 0 universidades · 0 seguras y 0 dudosas · 0 con enlace y 0 con copia\n- `physio` · 12 universidades · 15 seguras y 2 dudosas · 7 con enlace y 1 con copia\n- `histology` · 2 universidades · 1 segura y 1 dudosa · 0 con enlace y 0 con copia\n- `pathology` · 3 universidades · 3 seguras y 3 dudosas · 2 con enlace y 0 con copia\n- `biostat` · 15 universidades · 4 seguras y 27 dudosas · 19 con enlace y 1 con copia\n- `biomech` · 3 universidades · 3 seguras y 0 dudosas · 2 con enlace y 0 con copia\n- `biomat` · 6 universidades · 5 seguras y 2 dudosas · 4 con enlace y 0 con copia\n- `instrum` · 10 universidades · 4 seguras y 9 dudosas · 9 con enlace y 2 con copia\n- `signals` · 2 universidades · 2 seguras y 1 dudosa · 3 con enlace y 0 con copia\n- `imaging` · 1 universidad · 1 segura y 0 dudosas · 0 con enlace y 0 con copia\n- `transport` · 7 universidades · 7 seguras y 10 dudosas · 12 con enlace y 0 con copia\n- `bioinf` · 13 universidades · 36 seguras y 16 dudosas · 33 con enlace y 13 con copia\n- `sysbio` · 10 universidades · 4 seguras y 12 dudosas · 10 con enlace y 1 con copia\n- `biotech` · 17 universidades · 33 seguras y 43 dudosas · 31 con enlace y 8 con copia",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L28-45 verifican los cinco campos de las 18 filas. Los enlaces por fila son 36,14,23,13,0,7,0,2,19,2,4,9,3,0,12,33,10,31. El recuento de copias suma 36."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Las cuatro primeras filas distinguen formación básica. Anatomía, fisiología, histología y patología diferencian faltantes. Las siete siguientes sitúan estadística, mecánica, materiales, instrumentación, señales, imágenes y transporte. Las tres últimas distinguen las fuentes computacionales, de sistemas y biotecnológicas."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Se cuentan universidades distintas dentro de la materia, incluso si figuran en varios programas."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Nombres de clave y cifras preservan el vínculo con los archivos sin introducir una tabla de texto."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se mantienen las cuatro materias resultantes de la separación y los valores nulos de anatomía, histología e imagen."
+        }
+      }
+    },
+    {
+      "text": "## Guías curriculares",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L47 recoge la segunda clase de material de la misión local, STATE.md:18."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Distingue fuentes institucionales del listado de cursos."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Se limita a guías candidatas."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Encabezado nominal del encargo."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "No introduce una selección de sociedades."
+        }
+      }
+    },
+    {
+      "text": "[Las guías](guides.tsv) separan 9 menciones en páginas de 4 propuestas de memoria pendientes de verificación. Las menciones identifican organismos y criterios de acreditación. La selección de bibliografía sigue pendiente.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L49 y guides.tsv:2-14 separan nueve menciones y cuatro propuestas. La selección posterior procede del estado."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "La distinción protege al lector de tomar una acreditación por una bibliografía."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Los organismos se mencionan como pistas documentales."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "El texto describe en positivo qué identifican las menciones."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se conserva la incertidumbre sobre los títulos de memoria."
+        }
+      }
+    },
+    {
+      "text": "- **Computer Science**. JHU cita criterios de ABET para Computer Science. Se propone verificar *Computer Science Curricula* de ACM, IEEE Computer Society y AAAI.\n- **Bioengineering**. JHU y UF citan criterios de ABET para ingeniería biomédica y biológica, respectivamente. Se propone verificar *Criteria for Accrediting Engineering Programs* de ABET.\n- **Biotechnology**. UCSD cita criterios de ABET para bioingeniería e ingeniería biomédica. Se propone verificar *Curriculum Guidelines for Undergraduate Microbiology* de American Society for Microbiology.\n- **Bioinformatics**. En las páginas de esta disciplina queda pendiente identificar una guía. Se propone verificar *ISCB Competency Framework for Bioinformatics* de International Society for Computational Biology.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L51-54 identifican los criterios de JHU2026l, JHU2026h, UF2026i y UCSD2026d, las cuatro propuestas y el vacío entre las páginas de Bioinformatics."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Cada disciplina tiene un candidato diferenciado. Las dos ramas de ingeniería mantienen su origen y la cuarta disciplina explicita que carece de guía identificada en la muestra."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "No se atribuye al programa de Bioinformatics la acreditación de Biotechnology. Los nombres en cursiva son hipótesis."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Se propone verificar limita las cuatro menciones a la oferta admitida de memoria."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se acotó la ausencia a las páginas de la disciplina y a la identificación de una guía."
+        }
+      }
+    },
+    {
+      "text": "## Límites",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L56 corresponde a los topes y casos no resueltos del estado."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Distingue el alcance de la búsqueda de sus resultados positivos."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Agrupa límites de enlaces y de lectura."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Límites es un encabezado común, no una entidad externa."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Permite mantener la justificación de los vacíos."
+        }
+      }
+    },
+    {
+      "text": "En 198 filas falta la dirección del curso. De ellas, 82 citan un PDF y 116 citan un HTML que carece de enlace identificable por código o título. Las 36 filas con copia corresponden a UAB (20), JHU (8) y NYU (8). La URL de UCSD para BENG 158 lleva el fragmento `#BENG158`. La copia de la página general carece de esa ancla y queda fuera del recuento de copias.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L58.1-5. Las 198 filas se reparten en 82 y 116. Las copias en 20, 8 y 8. UCSD2026l enlaza el fragmento ausente en UCSD2026h."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Explica la diferencia entre 472 y 274 y aporta un caso de igualdad de URL que alteraría el total si se recortara."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "El alcance HTML está limitado a código o título. La suma de archivos corresponde a filas que repiten copias."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Falta y carece delimitan un dato ausente de una página específica."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se conserva el fragmento literal y se distingue el documento general del enlace al curso."
+        }
+      }
+    },
+    {
+      "text": "La lectura de guías llegó al tope de 200 coincidencias en `UTAustin2026a`. Se omitieron menciones que formaban parte de referencias de libros. La copia de `UNQ2026b` carece de texto extraído en el registro.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L60 guarda el tope que se alcanzó en UTAustin2026a, la exclusión de referencias y la falta de extracción de UNQ2026b."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Distingue un límite de muestra, un descarte por alcance y un problema de disponibilidad."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Las 200 coincidencias no se presentan como un barrido exhaustivo."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "La ausencia de texto se restringe al registro local."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se mantiene la clave de corte y se omiten datos editoriales."
+        }
+      }
+    },
+    {
+      "text": "## Observaciones sobre el relevo",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "El estado exige un apartado propio para lo hallado al usar el relevo, línea 19."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Señala el fin de los datos de investigación y el comienzo de las observaciones."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La comparación se ciñe a la tarea 2."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Observaciones es un nombre común, resuelto en el registro de entidades."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se preserva el carácter independiente de esta revisión."
+        }
+      }
+    },
+    {
+      "text": "En `dev/handoff/HANDOFF-BOOKS-20261228.md`, las líneas 16, 24 y 102 mantienen 16 materias de bio y 28 en total. Los tres masters de bio ya separan Histology de Pathology y Signals de Imaging, con 18 materias de bio y 30 en total.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L64 coteja el 16 y el 28 del relevo con las inclusiones de los tres masters y las 12 claves cs."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "La diferencia de dos cambia la lista a investigar, y los cuatro nombres identifican el cambio."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "El informe se refiere a la estructura leída, sin modificarla."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "La discrepancia se describe con números y ubicaciones."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se conservan los nombres de las materias separadas y los dos totales."
+        }
+      }
+    },
+    {
+      "text": "Las líneas 12 y 18 prevén que el coordinador guarde el informe y que un agente cubra una materia. El estado de esta delegación pide guardar el informe aquí y cubrir las 30. La línea 90 deja abierta la unidad de recuento. Para estimar pedidos importan las direcciones distintas, pues una página puede corresponder a varios cursos o materias.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L66 contrasta el relevo:12,18,90 con el estado:2,9-19 y comprueba la repetición con EN.553.413."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Identifica quién escribe el informe, cuántas materias abarca y por qué el coste se estima por URL."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La unidad sugerida corresponde al intento por dirección del relevo:91,101."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Se exponen diferencias concretas sin recomendar cambiar el producto."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se respeta la instrucción especial de esta delegación y queda explícita la omisión del relevo."
+        }
+      }
+    },
+    {
+      "text": "El informe, los tres registros y `sources.py` están en `dev/SoT/deep-research/books.3/`. La investigación usó copias locales. Antes de leer los topes de la delegación, el arranque ejecutó el instalador de `continuity` con resultado `unchanged` y procesó el estado común completo en memoria para localizar la entrada. La instrucción local limitaba esa lectura a la sección Delegations.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "L68 remite al directorio comprobado, al instalador con respuesta unchanged y a la lectura del índice frente a STATE.md:7."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Ubica los archivos y revela las dos operaciones de arranque anteriores a conocer las restricciones."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La lectura de fuentes fue local. Se distingue el uso del instalador sin asegurar que no accediera a red."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "La nota de ejecución es pertinente a la entrega interna por el límite expreso de red e índice."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se conserva el orden de los hechos y el alcance excesivo de la lectura común."
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "uni",
+      "fragment": "Los planes de 20 universidades aportan",
+      "rule": "scope",
+      "diagnosis": "La frase podía leerse como 20 universidades con enlaces.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "De las 20 universidades con cursos asignados a una materia, 12 aportan enlaces",
+        "verified": true,
+        "evidence": "El recuento por universidad y URL en L3 confirma 12. Se conserva el universo de 20."
+      }
+    },
+    {
+      "id": "absence",
+      "fragment": "quedaron sin cursos identificados",
+      "rule": "register",
+      "diagnosis": "La ausencia documental debe leerse como dato del recuento.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "tienen 0 cursos identificados",
+        "verified": true,
+        "evidence": "L9, L19 y L32. El cero conserva el límite de los bloques."
+      }
+    },
+    {
+      "id": "org",
+      "fragment": "La mención de una sociedad o de un organismo de acreditación por sí sola no acredita que recomiende bibliografía.",
+      "rule": "register",
+      "diagnosis": "Redacción negativa y repetición del verbo acreditar.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "Las menciones identifican organismos y criterios de acreditación.",
+        "verified": true,
+        "evidence": "L49 describe el contenido de las páginas y distingue la selección pendiente."
+      }
+    },
+    {
+      "id": "bio",
+      "fragment": "En la muestra faltan menciones específicas.",
+      "rule": "scope",
+      "diagnosis": "Se podía entender que otra disciplina tampoco menciona Bioinformatics.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "En las páginas de esta disciplina queda pendiente identificar una guía.",
+        "verified": true,
+        "evidence": "L54 se refiere a las páginas de esta disciplina. UCSD2026d corresponde al bloque de Biotechnology."
+      }
+    },
+    {
+      "id": "html",
+      "fragment": "donde no se identificó un enlace por código o título",
+      "rule": "register",
+      "diagnosis": "Redacción impersonal sobre la búsqueda.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "que carece de enlace identificable por código o título",
+        "verified": true,
+        "evidence": "L58 conserva la regla de identificación, limitada a la copia local."
+      }
+    },
+    {
+      "id": "heading0",
+      "fragment": "Cobertura",
+      "rule": "register",
+      "diagnosis": "El cotejo inicial interpretó el título como nombre propio.",
+      "resolution": {
+        "action": "retain",
+        "verified": true,
+        "evidence": "La cobertura separa el conteo de filas de las URL únicas según L7-9."
+      }
+    },
+    {
+      "id": "heading1",
+      "fragment": "Límites",
+      "rule": "register",
+      "diagnosis": "El cotejo inicial interpretó el título como nombre propio.",
+      "resolution": {
+        "action": "retain",
+        "verified": true,
+        "evidence": "En L56 se distingue información ausente de casos fuera de alcance."
+      }
+    },
+    {
+      "id": "heading2",
+      "fragment": "Observaciones",
+      "rule": "register",
+      "diagnosis": "El cotejo inicial interpretó el título como nombre propio.",
+      "resolution": {
+        "action": "retain",
+        "verified": true,
+        "evidence": "L62 introduce la revisión del relevo exigida aparte."
+      }
+    }
+  ]
+}

@@ -14,16 +14,16 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Brandeis | [RABE 110 Synthetic Biology and Genome Engineering](#sec-biotech-brandeis-rabe110)† | G | online |  |
-| Brandeis | [RABE 115 Bioprocessing and Biomanufacturing](#sec-biotech-brandeis-rabe115)† | G | online |  |
-| Harvard | [BIOS E-245 CRISPR: Gene Editing Applications for Health Care and Biotechnology](#sec-biotech-harvard-biose245) | G | Online Synchronous |  |
-| Harvard | [BIOT E-206 Emerging Technologies in Biotechnology: Therapeutic Modalities and Drug Development](#sec-biotech-harvard-biote206) | G | Online Synchronous |  |
+| Brandeis | [RABE 110 Synthetic Biology and Genome Engineering](#sec-biotech-brandeis-rabe110)† | Graduate | online |  |
+| Brandeis | [RABE 115 Bioprocessing and Biomanufacturing](#sec-biotech-brandeis-rabe115)† | Graduate | online |  |
+| Harvard | [BIOS E-245 CRISPR: Gene Editing Applications for Health Care and Biotechnology](#sec-biotech-harvard-biose245) | Graduate | Online Synchronous |  |
+| Harvard | [BIOT E-206 Emerging Technologies in Biotechnology: Therapeutic Modalities and Drug Development](#sec-biotech-harvard-biote206) | Graduate | Online Synchronous |  |
 | Johns Hopkins | [EN.585.746 Biochemical and Cellular Engineering](#sec-biotech-jhu-en585746)† |  |  |  |
 | Johns Hopkins | [AS.410.656 Recombinant DNA Laboratory](#sec-biotech-jhu-as410656)† |  |  |  |
 | Maryland | [BIOE658G Genome Editing and Synthetic Biology](#sec-biotech-umd-bioe658g) |  | online |  |
-| Northeastern | [BIOT 5120 Foundations in Biotechnology](#sec-biotech-northeastern-biot5120) | G | Online |  |
-| Northeastern | [BIOT 5750 Molecular Approaches in Biotechnology](#sec-biotech-northeastern-biot5750) | G | Online |  |
-| NYU | [BI-GY 7683 Biology and Biotechnology for Bioinformatics](#sec-biotech-nyu-bigy7683) | G | online |  |
+| Northeastern | [BIOT 5120 Foundations in Biotechnology](#sec-biotech-northeastern-biot5120) | Graduate | Online |  |
+| Northeastern | [BIOT 5750 Molecular Approaches in Biotechnology](#sec-biotech-northeastern-biot5750) | Graduate | Online |  |
+| NYU | [BI-GY 7683 Biology and Biotechnology for Bioinformatics](#sec-biotech-nyu-bigy7683) | Graduate | online |  |
 | Purdue | [BME52300 Stem Cell Technologies](#sec-biotech-purdue-bme52300)† |  | Online | 49 |
 | UIUC | [BIOE 487 Stem Cell Bioengineering](#sec-biotech-uiuc-bioe487) |  | Online |  |
 

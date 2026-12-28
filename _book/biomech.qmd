@@ -14,8 +14,8 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Columbia | [BMEN E4302 Biomechanics of Musculoskeletal Soft Tis.](#sec-biomech-columbia-bmene4302)† | G |  |  |
-| Columbia | [BMEN E4310 Solid Biomechanics](#sec-biomech-columbia-bmene4310)† | G |  |  |
+| Columbia | [BMEN E4302 Biomechanics of Musculoskeletal Soft Tis.](#sec-biomech-columbia-bmene4302)† | Graduate |  |  |
+| Columbia | [BMEN E4310 Solid Biomechanics](#sec-biomech-columbia-bmene4310)† | Graduate |  |  |
 | Johns Hopkins | [EN.585.631 Introduction to Biomechanics](#sec-biomech-jhu-en585631)† |  |  |  |
 | Johns Hopkins | [EN.585.718 Biological Solid & Fluid Mechanics](#sec-biomech-jhu-en585718)† |  |  |  |
 | Johns Hopkins | [EN.585.720 Orthopedic Biomechanics](#sec-biomech-jhu-en585720)† |  |  |  |

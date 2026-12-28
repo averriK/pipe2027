@@ -14,14 +14,14 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity](#sec-security-harvard-cscie11) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-117 Secure Applications: Managing the Deployment Infrastructure](#sec-security-harvard-cscie117) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-147A Fundamentals of the Law and Cybersecurity](#sec-security-harvard-cscie147a) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-149A Software Applications: Security Lifecycle Threats](#sec-security-harvard-cscie149a) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-155 Networks and Cloud Security](#sec-security-harvard-cscie155) | G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-159 Introduction to Cybersecurity](#sec-security-harvard-cscie159) | G | Online Asynchronous |  |
-| Harvard | [CSCI E-177 Introduction to Data Security](#sec-security-harvard-cscie177) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-288 Cloud and Generative Artificial Intelligence Security Architectures](#sec-security-harvard-cscie288) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity](#sec-security-harvard-cscie11) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-117 Secure Applications: Managing the Deployment Infrastructure](#sec-security-harvard-cscie117) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-147A Fundamentals of the Law and Cybersecurity](#sec-security-harvard-cscie147a) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-149A Software Applications: Security Lifecycle Threats](#sec-security-harvard-cscie149a) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-155 Networks and Cloud Security](#sec-security-harvard-cscie155) | Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-159 Introduction to Cybersecurity](#sec-security-harvard-cscie159) | Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-177 Introduction to Data Security](#sec-security-harvard-cscie177) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-288 Cloud and Generative Artificial Intelligence Security Architectures](#sec-security-harvard-cscie288) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
 | Johns Hopkins | [EN.605.731 Survey of Cloud Computing Security](#sec-security-jhu-en605731)† |  |  |  |
 | Oregon State | [CS 370 Introduction to Security](#sec-security-osu-cs370) |  | Online |  |
 | Oregon State | [CS 425 Cybersecurity Practicum II](#sec-security-osu-cs425) |  | Online |  |
@@ -41,6 +41,8 @@
 | UOC | [Fundamentos de ciberseguridad](#sec-security-uoc-fundamentosdeciberseguridad) |  | 100% Online | 4 |
 | UOC | [Criptografía](#sec-security-uoc-criptografia) |  | 100% Online | 8 |
 | UOC | [Seguridad en redes de computadores](#sec-security-uoc-seguridadenredesdecomputadores) |  | 100% Online | 5 |
+| Complutense | [Ciberseguridad y Hacking Ético](#sec-security-ucm-m1982702) |  | Online |  |
+| Complutense | [Introducción a la Ciberseguridad](#sec-security-ucm-m0802701) |  | ONLINE |  |
 
 : Courses in Security {#tbl-security tbl-colwidths="[14,48,9,22,7]"}
 
@@ -220,4 +222,16 @@ UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-criptograf
 UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-seguridad-redes-computadores>
 
 {{< include /_chapters/security.UOC.Seguridadenredesdecomputadores.md >}}
+
+## Ciberseguridad y Hacking Ético {#sec-security-ucm-m1982702 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/microcredenciales-ciberseguridadonline2702-detalles>
+
+{{< include /_chapters/security.UCM.M1982702.md >}}
+
+## Introducción a la Ciberseguridad {#sec-security-ucm-m0802701 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/microcredenciales-introdcibersegvirt27-detalles>
+
+{{< include /_chapters/security.UCM.M0802701.md >}}
 

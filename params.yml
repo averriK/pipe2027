@@ -9,8 +9,6 @@ params:
       label: Berkeley
     - key: Brandeis
       label: Brandeis
-    - key: UNICAN
-      label: Cantabria
     - key: CWRU
       label: Case Western
     - key: Columbia
@@ -54,13 +52,11 @@ params:
     - key: Rutgers
       label: Rutgers
     - key: USC
-      label: Santiago
+      label: Santiago de Compostela
     - key: Stanford
       label: Stanford
     - key: UAB
       label: UAB
-    - key: UAM
-      label: UAM
     - key: UBA
       label: UBA
     - key: UCSD
@@ -80,7 +76,7 @@ params:
     - key: UPM
       label: UPM
     - key: SouthernCalifornia
-      label: USC
+      label: Southern California
     - key: UTArlington
       label: UT Arlington
     - key: UTAustin
@@ -88,7 +84,7 @@ params:
     - key: UTHealth
       label: UTHealth Houston
     - key: UW
-      label: Washington
+      label: University of Washington
     chapters:
     - key: bioengineering
       title: Programs
@@ -170,8 +166,15 @@ params:
       - bioengineering
       - biotechnology
       - bioinformatics
-    - key: histopath
-      title: Histology and Pathology
+    - key: histology
+      title: Histology
+      part: Subjects
+      books:
+      - bioengineering
+      - biotechnology
+      - bioinformatics
+    - key: pathology
+      title: Pathology
       part: Subjects
       books:
       - bioengineering
@@ -206,7 +209,14 @@ params:
       - biotechnology
       - bioinformatics
     - key: signals
-      title: Signals and Imaging
+      title: Signals
+      part: Subjects
+      books:
+      - bioengineering
+      - biotechnology
+      - bioinformatics
+    - key: imaging
+      title: Imaging
       part: Subjects
       books:
       - bioengineering

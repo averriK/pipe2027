@@ -15,18 +15,18 @@
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
 | Berkeley | [STAT X471 Introduction to Biostatistics](#sec-biostat-berkeley-statx471) |  | Online |  |
-| Brandeis | [RBIF 111 Biomedical Statistics with R](#sec-biostat-brandeis-rbif111)† | G | online |  |
+| Brandeis | [RBIF 111 Biomedical Statistics with R](#sec-biostat-brandeis-rbif111)† | Graduate | online |  |
 | Case Western | [EPOM 405 Applied Engineering Statistics](#sec-biostat-cwru-epom405) |  | online | 2 |
-| Columbia | [NURS4112N Biostatistics](#sec-biostat-columbia-nurs4112n) | UG | fully online |  |
-| Columbia | [BMEN E4110 Biostatistics for Engineers](#sec-biostat-columbia-bmene4110)† | G |  |  |
-| Edinburgh | [HEIN11039 Introduction to statistics in health and social care](#sec-biostat-edinburgh-hein11039) | G | Online Distance Learning | 1 |
-| Edinburgh | [PUHR11064 Statistical Modelling for Epidemiology](#sec-biostat-edinburgh-puhr11064) | G | Online Distance Learning | 7 |
-| Harvard | [STAT E-102 Fundamentals of Biostatistics](#sec-biostat-harvard-state102) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Johns Hopkins | [NR.110.202 Biostatistics](#sec-biostat-jhu-nr110202)† | UG | online |  |
+| Columbia | [NURS4112N Biostatistics](#sec-biostat-columbia-nurs4112n) | Undergraduate | fully online |  |
+| Columbia | [BMEN E4110 Biostatistics for Engineers](#sec-biostat-columbia-bmene4110)† | Graduate |  |  |
+| Edinburgh | [HEIN11039 Introduction to statistics in health and social care](#sec-biostat-edinburgh-hein11039) | Graduate | Online Distance Learning | 1 |
+| Edinburgh | [PUHR11064 Statistical Modelling for Epidemiology](#sec-biostat-edinburgh-puhr11064) | Graduate | Online Distance Learning | 7 |
+| Harvard | [STAT E-102 Fundamentals of Biostatistics](#sec-biostat-harvard-state102) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [NR.110.202 Biostatistics](#sec-biostat-jhu-nr110202)† | Undergraduate | online |  |
 | Johns Hopkins | [EN.625.603 Statistical Methods and Data Analysis](#sec-biostat-jhu-en625603)† |  |  |  |
 | Johns Hopkins | [AS.410.645 Biostatistics](#sec-biostat-jhu-as410645)† |  |  |  |
-| Northeastern | [MATH 7340 Statistics for Bioinformatics](#sec-biostat-northeastern-math7340) | G | Online |  |
-| NYU | [BI-GY 7673 Applied Biostatistics for Bioinformatics](#sec-biostat-nyu-bigy7673) | G | online |  |
+| Northeastern | [MATH 7340 Statistics for Bioinformatics](#sec-biostat-northeastern-math7340) | Graduate | Online |  |
+| NYU | [BI-GY 7673 Applied Biostatistics for Bioinformatics](#sec-biostat-nyu-bigy7673) | Graduate | online |  |
 | Purdue | [BME50100 Biostatistics](#sec-biostat-purdue-bme50100)† |  | Online | 10 |
 | UC San Diego | [BIOL-X404.05 Biostatistics](#sec-biostat-ucsd-biolx40405) |  | Online | 14 |
 | UCLA | [STATS XL 13 Introduction to Statistical Methods for Life and Health Sciences](#sec-biostat-ucla-statsxl13) |  | Live Online |  |
@@ -40,12 +40,14 @@
 | UOC | [Estadística](#sec-biostat-uoc-estadistica) |  | 100% Online | 8 |
 | UOC | [Fundamentos de estadística](#sec-biostat-uoc-fundamentosdeestadistica) |  | 100% Online | 5 |
 | UOC | [Bioestadística](#sec-biostat-uoc-bioestadistica)† |  | online |  |
-| UT Austin | [PSY 317L Introduction to Statistics for the Behavioral Sciences](#sec-biostat-utaustin-psy317l) | UG | Self-Paced Online | 12 |
-| UT Austin | [DSC395T Data Science for Health Discovery and Innovation](#sec-biostat-utaustin-dsc395t) | G | online | 4 |
-| UTHealth Houston | [BMI 5352 Statistical Methods in Biomedical Informatics](#sec-biostat-uthealth-bmi5352) | G | online |  |
-| Washington | [BIOST 511 Medical Biometry I](#sec-biostat-uw-biost511) |  | Online | 24 |
-| Washington | [BIOST 512 Medical Biometry II](#sec-biostat-uw-biost512) |  | Online |  |
-| Washington | [BIOST 513 Medical Biometry III](#sec-biostat-uw-biost513) |  | Online |  |
+| UT Austin | [PSY 317L Introduction to Statistics for the Behavioral Sciences](#sec-biostat-utaustin-psy317l) | Undergraduate | Self-Paced Online | 12 |
+| UT Austin | [DSC395T Data Science for Health Discovery and Innovation](#sec-biostat-utaustin-dsc395t) | Graduate | online | 4 |
+| UTHealth Houston | [BMI 5352 Statistical Methods in Biomedical Informatics](#sec-biostat-uthealth-bmi5352) | Graduate | online |  |
+| University of Washington | [BIOST 511 Medical Biometry I](#sec-biostat-uw-biost511) |  | Online | 24 |
+| University of Washington | [BIOST 512 Medical Biometry II](#sec-biostat-uw-biost512) |  | Online |  |
+| University of Washington | [BIOST 513 Medical Biometry III](#sec-biostat-uw-biost513) |  | Online |  |
+| UIC | [Bioestadística 1](#sec-biostat-uic-bioestadistica1) |  | Modalidad totalmente online | 19 |
+| UIC | [Bioestadística 2](#sec-biostat-uic-bioestadistica2) |  | Modalidad totalmente online | 6 |
 
 : Courses in Biostatistics {#tbl-biostat tbl-colwidths="[14,48,9,22,7]"}
 
@@ -86,6 +88,9 @@
 - Collett. *Modelling Survival Data in Medical Research*. 3rd Edition. Chapman and Hall, 2014. [@UW2026n]
 - Hosmer, Lemeshow and Sturdivant. *Applied Logistic Regression*. 3rd edition. Wiley, 2009. [@UW2026n]
 - Hosmer, Lemeshow and May. *Applied Survival Analysis*. 2nd edition. Wiley, 2008. [@UW2026n]
+- Martínez-González MA, Sánchez-Villegas A, Faulín Fajardo FJ. *Bioestadística amigable*. 4ª ED. Díaz de Santos, 2020. [@UIC2026b; @UIC2026c]
+- Piédrola Gil, et al. *Medicina Preventiva y Salud Pública*. 12ª Edición. Masson, 2015. [@UIC2026b; @UIC2026c]
+- Pardo A, Ruiz MA. *Análisis de datos en ciencias sociales y de la salud*. 1ª Ed. Editorial Síntesis, 2012. [@UIC2026b; @UIC2026c]
 
 ## STAT X471 Introduction to Biostatistics {#sec-biostat-berkeley-statx471 .unnumbered .unlisted}
 
@@ -259,19 +264,31 @@ UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/co
 
 ## BIOST 511 Medical Biometry I {#sec-biostat-uw-biost511 .unnumbered .unlisted}
 
-Washington · <https://www.biostat.washington.edu/academics/courses/biost/511>
+University of Washington · <https://www.biostat.washington.edu/academics/courses/biost/511>
 
 {{< include /_chapters/biostat.UW.BIOST511.md >}}
 
 ## BIOST 512 Medical Biometry II {#sec-biostat-uw-biost512 .unnumbered .unlisted}
 
-Washington · <https://www.biostat.washington.edu/academics/courses/biost/512>
+University of Washington · <https://www.biostat.washington.edu/academics/courses/biost/512>
 
 {{< include /_chapters/biostat.UW.BIOST512.md >}}
 
 ## BIOST 513 Medical Biometry III {#sec-biostat-uw-biost513 .unnumbered .unlisted}
 
-Washington · <https://courses.washington.edu/b513/>
+University of Washington · <https://courses.washington.edu/b513/>
 
 {{< include /_chapters/biostat.UW.BIOST513.md >}}
+
+## Bioestadística 1 {#sec-biostat-uic-bioestadistica1 .unnumbered .unlisted}
+
+UIC · <https://www.uic.es/es/subject/12184/2026>
+
+{{< include /_chapters/biostat.UIC.Bioestadistica1.md >}}
+
+## Bioestadística 2 {#sec-biostat-uic-bioestadistica2 .unnumbered .unlisted}
+
+UIC · <https://www.uic.es/es/subject/12186/2026>
+
+{{< include /_chapters/biostat.UIC.Bioestadistica2.md >}}
 

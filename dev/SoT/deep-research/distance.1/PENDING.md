@@ -1,0 +1,49 @@
+- UB — web.ub.edu refused the microcredential catalogue (HTTP 403). https://web.ub.edu/es/web/estudis/microcredenciales
+- UB — UB describes an ECTS equivalent for a curso propio. Official status or degree recognition remains unverified. https://www.il3.ub.edu/microcredenciales-inteligencia-artificial-gestion-datos-bioinformatica-en-ambito-salud
+- UB — UB describes an ECTS equivalent for a curso propio. Official status or degree recognition remains unverified. https://www.il3.ub.edu/microcredenciales-bases-integracion-ia-generativa-programa-r-en-investigacion-medicina-ciencias-salud
+- UB — UB describes an ECTS equivalent for a curso propio. Official status or degree recognition remains unverified. https://www.il3.ub.edu/curso-ciencia-datos-data-science-aplicaciones-biologia-medicina-python-r
+- UB — UB describes an ECTS equivalent for a curso propio. Official status or degree recognition remains unverified. https://www.il3.ub.edu/microcredenciales-radioterapia-guiada-por-imagen
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/microcredenciales-analisisphytononline2701-detalles
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/microcredenciales-fundamentosiaonline2701-detalles
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/certificado-datasciencephytononline2701-detalles
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/microcredenciales-ciberseguridadonline2702-detalles
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/microcredenciales-tecnicasphyton2701-detalles
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/microcredenciales-contenerizaciononline2701-detalles
+- UCM — Continuing education ECTS are stated. Official status or degree recognition remains unverified. https://www.ucm.es/estudios/2026-27/microcredenciales-introdcibersegvirt27-detalles
+- UCM — The catalogue includes forensic genetics and neonatal pathophysiology without a clear remote label. The twelve-request limit precluded further checks. https://www.ucm.es/estudios/2026-27/microcredenciales
+- UPF — Presencial&Live does not establish remote attendance for the full course. https://www.bsm.upf.edu/es/ia-talento-liderando-transformacion
+- UPF — No separate enrolment verified for a single course within the online master’s. https://www.bsm.upf.edu/es/master-universitario-data-analytics-business-online
+- UBA — Redirect to a different URL. Excluded under the evidence rule. https://www.fbmc.fcen.uba.ar/materias/genomica-y-bioinformatica-aplicada-al-estudio-de-parasitos/
+- UBA — Redirect to a different URL. Excluded under the evidence rule. https://www.fbmc.fcen.uba.ar/estudiantes/graduados/doctorado/
+- UBA — Hours and a teaching location appear without explicit distance credit. https://posgrado.odontologia.uba.ar/curso/bioestadistica-inscripcion-y-pago-a-partir-del-11-01-2027-2529
+- UBA — Statistics programmes specify in-person attendance. https://ic.fcen.uba.ar/PEM/index.html
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://web.unican.es/estudios/microcredenciales/Paginas/informacion-relevante.aspx
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://web.unican.es/estudios/estudios-propios/informacion-estudios-propios-de-posgrado/detalle-estudios-propios?e=1485
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://web.unican.es/estudios/estudios-propios/informacion-estudios-propios-de-posgrado/detalle-estudios-propios?e=951
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://web.unican.es/eunice/formacion/microcredenciales
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://web.unican.es/estudios/estudios-propios/informacion-estudios-propios-de-posgrado/detalle-estudios-propios?e=1174
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://web.unican.es/estudios/estudios-propios/informacion-estudios-propios-de-posgrado/detalle-estudios-propios?e=1134
+- UNICAN — Connection timed out after 60 seconds. No response was saved by fetch. https://aulavirtual.unican.es/
+- UPF — www.upf.edu refused the catalogue (HTTP 403). No further request to that host. https://www.upf.edu/es/web/masters/microcredencials
+- UPF — The introduction to bioinformatics shows 6 ECTS without a distance statement. https://www.esci.upf.edu/es/asignatura/introduccion-a-la-bioinformatica-5303
+- UPF — Not requested after the catalogue returned HTTP 403 on www.upf.edu. https://www.upf.edu/en/web/enginyeria/microcredencial
+- UAM — 24 ECTS for the programming microdegree. No remote format found. https://uam.es/uam/microtitulo-programacion
+- UAM — The 200 response is not valid UTF-8. fetch saved raw/21-UAM.html and the index entry but could not create a text copy. https://secretaria-virtual.uam.es/cowep/control/consultaEPTipo?ano=2026&centro=403&entradaPublica=true&idioma=es.ES
+- UBA — The AI specialisation page yielded too little text to verify modality or credit. https://lse-posgrados.fi.uba.ar/posgrados/especializaciones/ceia
+- UBA — The biochemistry department lists courses but provides no course-level distance and credit evidence in the HTML. PDF syllabi were outside the HTML extraction method. https://qb.fcen.uba.ar/actividad-academica/cursos-de-posgrado/
+- UIC — Bioinformatics and AI for Health is taught on campus. https://www.uic.es/es/estudis-uic/medicina-y-ciencias-de-la-salud/master-de-formacion-permanente-en-bioinformatica-e-ia
+- UIC — Visiting status is described without confirmation of online access. https://www.uic.es/es/internacional/estudia-en-la-uic/preguntas-frecuentes-para-estudiar-en-la-uic
+- UAM — Recognition is conditional for UAM students. No specific credit was confirmed for the online AI offering. https://www.uam.es/uam/oficina-practicas-externas/formacion/cursos
+- UAM — The online AI course links to an ECTS lookup without stating a credit award. https://fuam.es/curso-corto/microcredencial-usos-aplicados-de-la-ia-en-la-empresa-digital-be-digital-iii-ciedi-ed-1/
+- UAM — The online AI course links to an ECTS lookup without stating a credit award. https://fuam.es/curso-corto/microcredencial-gestion-eficaz-de-proyectos-de-ia-en-empresas-ed-1/
+- UAM — Connection timed out after 60 seconds. No response was saved by fetch. https://soayae.ti.uam.es/ofertalibreconfiguracion/
+- UAM — The AI course states Presencial (en aula). https://fuam.es/curso-corto/microcredencial-universitaria-en-aplicaciones-de-ia-para-analisis-estadistico-y-de-textos-ed-2/
+- UAM — The AI course states Presencial (en aula). https://fuam.es/curso-corto/microcredencial-universitaria-en-aplicaciones-de-ia-para-formacion-e-investigacion-ed-2/
+- UAM — The AI course states Presencial (en aula). https://fuam.es/curso-corto/microcredencial-aplicaciones-de-ia-para-formacion-e-investigacion-ed-1/
+- UBA — UBA XXI requires in-person examinations. No individual page combining remote delivery and credit was verified. https://ubaxxi.uba.ar/estudiantes/
+- UBA — External graduates may apply. Specific remote courses with explicit points were not verified within the twelve requests. https://exactas.uba.ar/ensenanza/cursos-de-posgrado/
+- UIC — AI research tools carries 0.5 ECTS on campus. https://www.uic.es/es/estudis-uic/ade/herramientas-basadas-en-ia-para-apoyar-el-proceso-de-investigacion
+- UIC — The business AI master’s requires attendance on campus. https://www.uic.es/es/estudis-uic/ade/master-en-data-science-y-analitica-avanzada
+- UIC — No individual enrolment provision found for the clinical research master’s. Its semester order conflicts with the two course pages. https://www.uic.es/es/estudis-uic/medicina-y-ciencias-de-la-salud/master-universitario-en-investigacion-clinica-online
+- UIC — Bioestadística 1 lists the second semester. The programme lists the first. Separate enrolment remains unverified. https://www.uic.es/es/subject/12184/2026
+- UIC — Bioestadística 2 lists the first semester. The programme lists the second. Separate enrolment remains unverified. https://www.uic.es/es/subject/12186/2026

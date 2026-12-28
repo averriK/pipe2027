@@ -7,6 +7,7 @@ bibliography:
 - bib/THE.bib
 - bib/ARWU.bib
 - bib/ASU.bib
+- bib/UB.bib
 - bib/Berkeley.bib
 - bib/Brandeis.bib
 - bib/CWRU.bib
@@ -25,8 +26,10 @@ bibliography:
 - bib/Purdue.bib
 - bib/Queens.bib
 - bib/Stanford.bib
+- bib/UBA.bib
 - bib/UCSD.bib
 - bib/UCLA.bib
+- bib/UIC.bib
 - bib/UIUC.bib
 - bib/UOC.bib
 - bib/UPC.bib
@@ -48,12 +51,14 @@ chapters:
   - _book/orgchem.qmd
   - _book/anatomy.qmd
   - _book/physio.qmd
-  - _book/histopath.qmd
+  - _book/histology.qmd
+  - _book/pathology.qmd
   - _book/biostat.qmd
   - _book/biomech.qmd
   - _book/biomat.qmd
   - _book/instrum.qmd
   - _book/signals.qmd
+  - _book/imaging.qmd
   - _book/transport.qmd
   - _book/bioinf.qmd
   - _book/sysbio.qmd

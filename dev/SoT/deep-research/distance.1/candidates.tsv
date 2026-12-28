@@ -1,0 +1,15 @@
+university	subject	course	route	url	distance	credit	copy
+UB	bioinf	Inteligencia Artificial, Gestión de Datos y Bioinformática en el Ámbito de la Salud	Certificado de Microcredencial Universitaria	https://www.il3.ub.edu/microcredenciales-inteligencia-artificial-gestion-datos-bioinformatica-en-ambito-salud	Online	2 ECTS	04-UB.txt
+UB	ai	Bases para la Integración de la IA Generativa y el Programa R en Investigación de Medicina y Ciencias de la Salud	Certificado de Microcredencial Universitaria	https://www.il3.ub.edu/microcredenciales-bases-integracion-ia-generativa-programa-r-en-investigacion-medicina-ciencias-salud	Online	3 ECTS	30-UB.txt
+UB	data	Ciencia de los Datos (Data Science), Aplicaciones en Biología y Medicina con Python y R	Certificado Superior Universitario	https://www.il3.ub.edu/curso-ciencia-datos-data-science-aplicaciones-biologia-medicina-python-r	Online	9 ECTS	33-UB.txt
+UB	signals	Radioterapia Guiada por Imagen	Certificado de Microcredencial Universitaria	https://www.il3.ub.edu/microcredenciales-radioterapia-guiada-por-imagen	Online	3 ECTS	41-UB.txt
+UCM	data	Análisis de datos con Python	Formación Permanente - Microcredenciales	https://www.ucm.es/estudios/2026-27/microcredenciales-analisisphytononline2701-detalles	Online	3 ECTS	05-UCM.txt
+UCM	ai	Fundamentos de Inteligencia Artificial	Formación Permanente - Microcredenciales	https://www.ucm.es/estudios/2026-27/microcredenciales-fundamentosiaonline2701-detalles	Online	3 ECTS	06-UCM.txt
+UCM	data	Data Science: Python para análisis de datos e Inteligencia Artificial	Formación Permanente - Certificados	https://www.ucm.es/estudios/2026-27/certificado-datasciencephytononline2701-detalles	VIRTUAL	8 ECTS	07-UCM.txt
+UCM	security	Ciberseguridad y Hacking Ético	Formación Permanente - Microcredenciales	https://www.ucm.es/estudios/2026-27/microcredenciales-ciberseguridadonline2702-detalles	Online	8 ECTS	35-UCM.txt
+UCM	ai	Técnicas de aprendizaje automático con Python	Formación Permanente - Microcredenciales	https://www.ucm.es/estudios/2026-27/microcredenciales-tecnicasphyton2701-detalles	Online	2 ECTS	36-UCM.txt
+UCM		Contenerización de Aplicaciones Usando Docker en Linux	Formación Permanente - Microcredenciales	https://www.ucm.es/estudios/2026-27/microcredenciales-contenerizaciononline2701-detalles	Online	4 ECTS	37-UCM.txt
+UCM	security	Introducción a la Ciberseguridad	Formación Permanente - Microcredenciales	https://www.ucm.es/estudios/2026-27/microcredenciales-introdcibersegvirt27-detalles	ONLINE	4 ECTS	42-UCM.txt
+UPF	ai	Microcredential in AI for Leaders	Microcredential	https://www.bsm.upf.edu/en/ai-for-leaders	ModalityOnline	ECTS credits3	49-UPF.txt
+UIC	biostat	Bioestadística 1	Máster Universitario en Investigación Clínica (Online)	https://www.uic.es/es/subject/12184/2026	Modalidad totalmente online	Créditos: 3	64-UIC.txt
+UIC	biostat	Bioestadística 2	Máster Universitario en Investigación Clínica (Online)	https://www.uic.es/es/subject/12186/2026	Modalidad totalmente online	Créditos: 3	65-UIC.txt

@@ -14,8 +14,8 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-59 Designing and Developing Relational and NoSQL Databases](#sec-databases-harvard-cscie59) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-151 Introduction to Databases with SQL](#sec-databases-harvard-cscie151) | UG, G | Online Asynchronous |  |
+| Harvard | [CSCI E-59 Designing and Developing Relational and NoSQL Databases](#sec-databases-harvard-cscie59) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-151 Introduction to Databases with SQL](#sec-databases-harvard-cscie151) | Undergraduate, Graduate | Online Asynchronous |  |
 | Johns Hopkins | [EN.605.641 Principles of Database Systems](#sec-databases-jhu-en605641)† |  |  |  |
 | Johns Hopkins | [EN.605.741 Large-Scale Database Systems](#sec-databases-jhu-en605741)† |  |  |  |
 | Johns Hopkins | [EN.605.748 AI and Database Systems](#sec-databases-jhu-en605748)† |  |  |  |

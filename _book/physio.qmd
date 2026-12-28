@@ -18,31 +18,31 @@
 | Berkeley | [INTEGBI X109 Mammalian Systemic Physiology](#sec-physio-berkeley-integbix109) |  | Online |  |
 | Case Western | [EBME 451 Cellular and Molecular Physiology](#sec-physio-cwru-ebme451) |  | online |  |
 | Case Western | [EBME 432 Quantitative Analysis of Physiological Systems](#sec-physio-cwru-ebme432) |  | online | 1 |
-| Columbia | [NURS4105N Human Anatomy & Physiology I with Lab](#sec-physio-columbia-nurs4105n) | UG | fully online |  |
-| Columbia | [NURS4106N Human Anatomy & Physiology II with Lab](#sec-physio-columbia-nurs4106n) | UG | fully online |  |
-| Columbia | [BMEN E4001 Quantitative Physiology I](#sec-physio-columbia-bmene4001)† | G |  |  |
-| Columbia | [BMEN E4002 Quant Physiology II:Organ Syst.](#sec-physio-columbia-bmene4002)† | G |  |  |
-| Columbia | [BMEN E6003 Comp Modeling-Physiol Systems](#sec-physio-columbia-bmene6003)† | G |  |  |
+| Columbia | [NURS4105N Human Anatomy & Physiology I with Lab](#sec-physio-columbia-nurs4105n) | Undergraduate | fully online |  |
+| Columbia | [NURS4106N Human Anatomy & Physiology II with Lab](#sec-physio-columbia-nurs4106n) | Undergraduate | fully online |  |
+| Columbia | [BMEN E4001 Quantitative Physiology I](#sec-physio-columbia-bmene4001)† | Graduate |  |  |
+| Columbia | [BMEN E4002 Quant Physiology II:Organ Syst.](#sec-physio-columbia-bmene4002)† | Graduate |  |  |
+| Columbia | [BMEN E6003 Comp Modeling-Physiol Systems](#sec-physio-columbia-bmene6003)† | Graduate |  |  |
 | Florida | [GMS 6440 Fundamentals of Medical Physiology](#sec-physio-uf-gms6440) |  | self-paced |  |
 | Florida | [GMS 6474 Medical Cardiovascular and Muscle Physiology](#sec-physio-uf-gms6474) |  | self-paced | 13 |
 | Florida | [GMS 6401 Medical Renal Physiology](#sec-physio-uf-gms6401) |  | Online |  |
 | Florida | [GMS 6419 Medical Endocrinology and Reproduction](#sec-physio-uf-gms6419) |  | Online |  |
 | Florida | [GMS 6479 Medical Gastrointestinal Physiology](#sec-physio-uf-gms6479) |  | Online |  |
-| Harvard | [BIOS E-65d Clinical Anatomy and Physiology II](#sec-physio-harvard-biose65d) | UG, G | Online Synchronous |  |
-| Harvard | [BIOS E-65c Clinical Anatomy and Physiology I](#sec-physio-harvard-biose65c) | UG, G | Live Attendance Web Conference | 14 |
-| Harvard | [BIOS E-163 Human Endocrine Physiology](#sec-physio-harvard-biose163) | UG, G | Flexible Attendance Web Conference |  |
-| Johns Hopkins | [NR.110.205 Physiology with Lab](#sec-physio-jhu-nr110205)† | UG | online |  |
+| Harvard | [BIOS E-65d Clinical Anatomy and Physiology II](#sec-physio-harvard-biose65d) | Undergraduate, Graduate | Online Synchronous |  |
+| Harvard | [BIOS E-65c Clinical Anatomy and Physiology I](#sec-physio-harvard-biose65c) | Undergraduate, Graduate | Live Attendance Web Conference | 14 |
+| Harvard | [BIOS E-163 Human Endocrine Physiology](#sec-physio-harvard-biose163) | Undergraduate, Graduate | Flexible Attendance Web Conference |  |
+| Johns Hopkins | [NR.110.205 Physiology with Lab](#sec-physio-jhu-nr110205)† | Undergraduate | online |  |
 | Johns Hopkins | [EN.585.602 Physiology for Applied Biomedical Engineering II](#sec-physio-jhu-en585602)† |  |  |  |
 | Johns Hopkins | [EN.585.762 Computational Biomechanics and Physiological Modeling](#sec-physio-jhu-en585762)† |  |  |  |
 | Johns Hopkins | [EN.585.601 Physiology for Applied Biomedical Engineering I](#sec-physio-jhu-en585601)† |  |  |  |
-| Maryland | [BIOE654 Physiology for Bioengineers](#sec-physio-umd-bioe654) | G | ONLINE |  |
+| Maryland | [BIOE654 Physiology for Bioengineers](#sec-physio-umd-bioe654) | Graduate | ONLINE |  |
 | Oregon State | [BI 255 Principles of Human Anatomy and Physiology](#sec-physio-osu-bi255) |  | Online |  |
 | Oregon State | [BI 256 Principles of Human Anatomy and Physiology](#sec-physio-osu-bi256) |  | Online |  |
 | Oregon State | [BI 254 Principles of Human Anatomy and Physiology](#sec-physio-osu-bi254)† |  |  |  |
 | Purdue | [BME51000 Neural Mechanisms of Health and Disease](#sec-physio-purdue-bme51000)† |  | Online | 13 |
-| Queen's | [PHGY 170 Human Cell Physiology](#sec-physio-queens-phgy170) | UG | online |  |
-| Queen's | [PHGY 215 Principles of Mammalian Physiology I](#sec-physio-queens-phgy215) | UG | online |  |
-| Queen's | [PHGY 216 Principles of Mammalian Physiology II](#sec-physio-queens-phgy216) | UG | online |  |
+| Queen's | [PHGY 170 Human Cell Physiology](#sec-physio-queens-phgy170) | Undergraduate | online |  |
+| Queen's | [PHGY 215 Principles of Mammalian Physiology I](#sec-physio-queens-phgy215) | Undergraduate | online |  |
+| Queen's | [PHGY 216 Principles of Mammalian Physiology II](#sec-physio-queens-phgy216) | Undergraduate | online |  |
 | UC San Diego | [BIOL-X403.68 Human Physiology with Lab](#sec-physio-ucsd-biolx40368) |  | Online | 7 |
 | UC San Diego | [BIOL-X403.40 Human Physiology](#sec-physio-ucsd-biolx40340) |  | Online |  |
 | UCLA | [LIFESCI XL 7C Physiology and Human Biology](#sec-physio-ucla-lifescixl7c) |  | Live Online |  |
@@ -52,10 +52,10 @@
 | UOC | [Fisiología](#sec-physio-uoc-fisiologia)† |  | online |  |
 | UOC | [Biofísica](#sec-physio-uoc-biofisica)† |  | online |  |
 | UOC | [Modelización de sistemas biológicos](#sec-physio-uoc-modelizaciondesistemasbiologicos)† |  | online |  |
-| USC | [BME 501 Advanced Topics in Biomedical Systems](#sec-physio-southerncalifornia-bme501) |  | online |  |
-| USC | [BME 511 Physiological Control Systems](#sec-physio-southerncalifornia-bme511) |  | online |  |
-| USC | [BME 502 Advanced Studies of the Nervous System](#sec-physio-southerncalifornia-bme502) |  | online |  |
-| UT Arlington | [BIOL 5366 Advanced Organismal Physiology](#sec-physio-utarlington-biol5366) | G | online and asynchronous |  |
+| Southern California | [BME 501 Advanced Topics in Biomedical Systems](#sec-physio-southerncalifornia-bme501) |  | online |  |
+| Southern California | [BME 511 Physiological Control Systems](#sec-physio-southerncalifornia-bme511) |  | online |  |
+| Southern California | [BME 502 Advanced Studies of the Nervous System](#sec-physio-southerncalifornia-bme502) |  | online |  |
+| UT Arlington | [BIOL 5366 Advanced Organismal Physiology](#sec-physio-utarlington-biol5366) | Graduate | online and asynchronous |  |
 
 : Courses in Physiology {#tbl-physio tbl-colwidths="[14,48,9,22,7]"}
 
@@ -295,19 +295,19 @@ UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomed
 
 ## BME 501 Advanced Topics in Biomedical Systems {#sec-physio-southerncalifornia-bme501 .unnumbered .unlisted}
 
-USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+Southern California · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
 
 {{< include /_chapters/physio.SouthernCalifornia.BME501.md >}}
 
 ## BME 511 Physiological Control Systems {#sec-physio-southerncalifornia-bme511 .unnumbered .unlisted}
 
-USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+Southern California · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
 
 {{< include /_chapters/physio.SouthernCalifornia.BME511.md >}}
 
 ## BME 502 Advanced Studies of the Nervous System {#sec-physio-southerncalifornia-bme502 .unnumbered .unlisted}
 
-USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+Southern California · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
 
 {{< include /_chapters/physio.SouthernCalifornia.BME502.md >}}
 

@@ -15,8 +15,8 @@
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
 | Case Western | [EBME 401D Biomedical Instrumentation & Signal Processing](#sec-instrum-cwru-ebme401d) |  | online |  |
-| Columbia | [BMEE E4740 Bioinstrumentation](#sec-instrum-columbia-bmeee4740)† | G |  |  |
-| Florida | [BME 5580 Introduction to Microfluidics and BioMEMS](#sec-instrum-uf-bme5580)† | G | online |  |
+| Columbia | [BMEE E4740 Bioinstrumentation](#sec-instrum-columbia-bmeee4740)† | Graduate |  |  |
+| Florida | [BME 5580 Introduction to Microfluidics and BioMEMS](#sec-instrum-uf-bme5580)† | Graduate | online |  |
 | Johns Hopkins | [EN.585.616 Principles of Medical Instrumentation and Devices](#sec-instrum-jhu-en585616)† |  |  |  |
 | Johns Hopkins | [EN.585.613 Medical Sensors & Devices](#sec-instrum-jhu-en585613)† |  |  |  |
 | Maryland | [BIOE658W Biosensor Techniques, Instrumentation, and Applications](#sec-instrum-umd-bioe658w) |  | online |  |

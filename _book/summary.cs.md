@@ -8,10 +8,10 @@
 | [Operating Systems](_book/os.qmd) | 3 | 5 | 2 | 0 |
 | [Networks](_book/networks.qmd) | 4 | 11 | 2 | 1 |
 | [Databases](_book/databases.qmd) | 6 | 13 | 2 | 4 |
-| [Software Engineering](_book/software.qmd) | 5 | 22 | 2 | 1 |
-| [Security](_book/security.qmd) | 6 | 27 | 3 | 8 |
-| [Data Science](_book/data.qmd) | 6 | 29 | 2 | 4 |
-| [Artificial Intelligence](_book/ai.qmd) | 6 | 43 | 2 | 12 |
-| All subjects | 6 | 205 | 23 | 42 |
+| [Software Engineering](_book/software.qmd) | 6 | 23 | 2 | 1 |
+| [Security](_book/security.qmd) | 7 | 29 | 3 | 8 |
+| [Data Science](_book/data.qmd) | 8 | 32 | 4 | 4 |
+| [Artificial Intelligence](_book/ai.qmd) | 9 | 47 | 6 | 12 |
+| All subjects | 9 | 215 | 29 | 42 |
 
 : Subjects {#tbl-subjects tbl-colwidths="[40,15,15,15,15]"}

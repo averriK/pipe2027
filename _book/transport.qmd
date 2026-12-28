@@ -15,11 +15,11 @@
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
 | Case Western | [EBME 432 Quantitative Analysis of Physiological Systems](#sec-transport-cwru-ebme432) |  | online | 1 |
-| Florida | [EMA 6136 Diffusion, Kinetics, and Transport Phenomena](#sec-transport-uf-ema6136)† | G | online |  |
-| Florida | [EML 6934 Energy Transport at the Nanoscale](#sec-transport-uf-eml6934)† | G | online | 5 |
+| Florida | [EMA 6136 Diffusion, Kinetics, and Transport Phenomena](#sec-transport-uf-ema6136)† | Graduate | online |  |
+| Florida | [EML 6934 Energy Transport at the Nanoscale](#sec-transport-uf-eml6934)† | Graduate | online | 5 |
 | Johns Hopkins | [EN.545.604 Transport Phenomena in Practice](#sec-transport-jhu-en545604)† |  |  |  |
-| UT Austin | [ME 383M Heat Transfer in Industrial Systems](#sec-transport-utaustin-me383m) | G | online |  |
-| UT Austin | [ME 384M Fluid Mechanics in Industrial Processes](#sec-transport-utaustin-me384m) | G | online |  |
+| UT Austin | [ME 383M Heat Transfer in Industrial Systems](#sec-transport-utaustin-me383m) | Graduate | online |  |
+| UT Austin | [ME 384M Fluid Mechanics in Industrial Processes](#sec-transport-utaustin-me384m) | Graduate | online |  |
 
 : Courses in Transport Phenomena {#tbl-transport tbl-colwidths="[14,48,9,22,7]"}
 

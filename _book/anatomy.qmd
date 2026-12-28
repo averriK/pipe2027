@@ -16,19 +16,19 @@
 |:--|:--|:--|:--|--:|
 | Arizona State | [BIO 160 Introduction to Anatomy and Physiology](#sec-anatomy-asu-bio160) |  | online |  |
 | Berkeley | [INTEGBI X104 General Human Anatomy](#sec-anatomy-berkeley-integbix104) |  | Online |  |
-| Columbia | [NURS4105N Human Anatomy & Physiology I with Lab](#sec-anatomy-columbia-nurs4105n) | UG | fully online |  |
-| Columbia | [NURS4106N Human Anatomy & Physiology II with Lab](#sec-anatomy-columbia-nurs4106n) | UG | fully online |  |
-| Columbia | [APBM E4650 Anatomy for Physicists and Engineers](#sec-anatomy-columbia-apbme4650)† | G |  |  |
-| Edinburgh | [BIME11108 Advanced Human Anatomy 1](#sec-anatomy-edinburgh-bime11108) | G | Online Distance Learning | 1 |
-| Edinburgh | [BIME11109 Advanced Human Anatomy 2](#sec-anatomy-edinburgh-bime11109) | G | Online Distance Learning | 1 |
-| Florida | [GMS 5605 Medical Human Anatomy](#sec-anatomy-uf-gms5605) | G | Online | 16 |
-| Florida | [GMS 5606L Medical Anatomy Lab](#sec-anatomy-uf-gms5606l) | G | Online | 17 |
-| Harvard | [BIOS E-65c Clinical Anatomy and Physiology I](#sec-anatomy-harvard-biose65c) | UG, G | Live Attendance Web Conference | 14 |
-| Harvard | [BIOS E-65d Clinical Anatomy and Physiology II](#sec-anatomy-harvard-biose65d) | UG, G | Online Synchronous |  |
-| Johns Hopkins | [NR.110.204 Anatomy with Lab](#sec-anatomy-jhu-nr110204)† | UG | online |  |
+| Columbia | [NURS4105N Human Anatomy & Physiology I with Lab](#sec-anatomy-columbia-nurs4105n) | Undergraduate | fully online |  |
+| Columbia | [NURS4106N Human Anatomy & Physiology II with Lab](#sec-anatomy-columbia-nurs4106n) | Undergraduate | fully online |  |
+| Columbia | [APBM E4650 Anatomy for Physicists and Engineers](#sec-anatomy-columbia-apbme4650)† | Graduate |  |  |
+| Edinburgh | [BIME11108 Advanced Human Anatomy 1](#sec-anatomy-edinburgh-bime11108) | Graduate | Online Distance Learning | 1 |
+| Edinburgh | [BIME11109 Advanced Human Anatomy 2](#sec-anatomy-edinburgh-bime11109) | Graduate | Online Distance Learning | 1 |
+| Florida | [GMS 5605 Medical Human Anatomy](#sec-anatomy-uf-gms5605) | Graduate | Online | 16 |
+| Florida | [GMS 5606L Medical Anatomy Lab](#sec-anatomy-uf-gms5606l) | Graduate | Online | 17 |
+| Harvard | [BIOS E-65c Clinical Anatomy and Physiology I](#sec-anatomy-harvard-biose65c) | Undergraduate, Graduate | Live Attendance Web Conference | 14 |
+| Harvard | [BIOS E-65d Clinical Anatomy and Physiology II](#sec-anatomy-harvard-biose65d) | Undergraduate, Graduate | Online Synchronous |  |
+| Johns Hopkins | [NR.110.204 Anatomy with Lab](#sec-anatomy-jhu-nr110204)† | Undergraduate | online |  |
 | Oregon State | [BI 255 Principles of Human Anatomy and Physiology](#sec-anatomy-osu-bi255) |  | Online |  |
 | Oregon State | [BI 256 Principles of Human Anatomy and Physiology](#sec-anatomy-osu-bi256) |  | Online |  |
-| Queen's | [ANAT 100 Anatomy of the Human Body](#sec-anatomy-queens-anat100) | UG | online with a virtual cadaver |  |
+| Queen's | [ANAT 100 Anatomy of the Human Body](#sec-anatomy-queens-anat100) | Undergraduate | online with a virtual cadaver |  |
 | UC San Diego | [BIOL-X403.66 Human Anatomy](#sec-anatomy-ucsd-biolx40366) |  | Online | 9 |
 | UC San Diego | [FPM-X406.84 Human Anatomy with Lab](#sec-anatomy-ucsd-fpmx40684) |  | Online | 2 |
 | UCLA | [PHYSCI XL 13 Introduction to Human Anatomy](#sec-anatomy-ucla-physcixl13) |  | Live Online |  |

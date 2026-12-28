@@ -14,7 +14,7 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-20 Discrete Mathematics for Computer Science](#sec-discrete-harvard-cscie20) | UG, G | Online Synchronous |  |
+| Harvard | [CSCI E-20 Discrete Mathematics for Computer Science](#sec-discrete-harvard-cscie20) | Undergraduate, Graduate | Online Synchronous |  |
 | Johns Hopkins | [EN.605.203 Discrete Mathematics](#sec-discrete-jhu-en605203)† |  |  |  |
 | Johns Hopkins | [EN.605.624 Logic: Systems, Semantics, and Models](#sec-discrete-jhu-en605624)† |  |  |  |
 | Oregon State | [CS 225 Discrete Structures in Computer Science](#sec-discrete-osu-cs225) |  | Online |  |

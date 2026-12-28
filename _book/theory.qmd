@@ -14,7 +14,7 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-120 Introduction to Algorithms and Their Limitations](#sec-theory-harvard-cscie120) | UG, G | Online Asynchronous |  |
+| Harvard | [CSCI E-120 Introduction to Algorithms and Their Limitations](#sec-theory-harvard-cscie120) | Undergraduate, Graduate | Online Asynchronous |  |
 | Johns Hopkins | [EN.605.630 Theory of Computation](#sec-theory-jhu-en605630)† |  |  |  |
 | Johns Hopkins | [EN.605.729 Formal Methods](#sec-theory-jhu-en605729)† |  |  |  |
 | Oregon State | [CS 321 Introduction to Theory of Computation](#sec-theory-osu-cs321) |  | Online |  |

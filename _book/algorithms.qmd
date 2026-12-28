@@ -14,9 +14,9 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-22 Data Structures](#sec-algorithms-harvard-cscie22) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-120 Introduction to Algorithms and Their Limitations](#sec-algorithms-harvard-cscie120) | UG, G | Online Asynchronous |  |
-| Harvard | [CSCI E-300 Probabilistic Analysis and Algorithms](#sec-algorithms-harvard-cscie300) | G | Online Asynchronous |  |
+| Harvard | [CSCI E-22 Data Structures](#sec-algorithms-harvard-cscie22) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-120 Introduction to Algorithms and Their Limitations](#sec-algorithms-harvard-cscie120) | Undergraduate, Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-300 Probabilistic Analysis and Algorithms](#sec-algorithms-harvard-cscie300) | Graduate | Online Asynchronous |  |
 | Johns Hopkins | [EN.605.202 Data Structures](#sec-algorithms-jhu-en605202)† |  |  |  |
 | Johns Hopkins | [EN.605.621 Foundations of Algorithms](#sec-algorithms-jhu-en605621)† |  |  |  |
 | Johns Hopkins | [EN.605.721 Design and Analysis of Algorithms](#sec-algorithms-jhu-en605721)† |  |  |  |

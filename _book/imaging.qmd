@@ -1,0 +1,174 @@
+# Imaging
+
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
+```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Case Western | [EBME 410 Medical Imaging Fundamentals](#sec-imaging-cwru-ebme410) |  | online |  |
+| Columbia | [BMEN E4410 Prin of Ultrasound in Medicine](#sec-imaging-columbia-bmene4410)† | Graduate |  |  |
+| Columbia | [BMEN E4430 Principles of Magnetic Resonance Imaging](#sec-imaging-columbia-bmene4430)† | Graduate |  |  |
+| Edinburgh | [BIME11110 Imaging](#sec-imaging-edinburgh-bime11110) | Graduate | Online Distance Learning | 1 |
+| Florida | [EEE 6512 Image Processing and Computer Vision](#sec-imaging-uf-eee6512)† | Graduate | online |  |
+| Johns Hopkins | [EN.585.703 Applied Medical Image Processing](#sec-imaging-jhu-en585703)† |  |  |  |
+| Johns Hopkins | [EN.585.704 Principles of Medical Imaging](#sec-imaging-jhu-en585704)† |  |  |  |
+| Johns Hopkins | [EN.585.741 MR Imaging in Medicine](#sec-imaging-jhu-en585741)† |  |  |  |
+| Maryland | [BIOE658B Introduction to Medical Image Analysis](#sec-imaging-umd-bioe658b) |  | online |  |
+| Purdue | [BME53000 Medical Imaging Diagnostic Technologies](#sec-imaging-purdue-bme53000)† |  | Online | 10 |
+| Purdue | [BME55500/ECE59500 Magnetic Resonance Imaging (MRI) Theory](#sec-imaging-purdue-bme55500ece59500)† |  | Online | 20 |
+| Stanford | [BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation](#sec-imaging-stanford-bmds260)† | Graduate |  |  |
+| UIUC | [BIOE 484 Stat Analys Biomed Images](#sec-imaging-uiuc-bioe484) |  | Online |  |
+| UIUC | [BIOE 486 Appl Deep Learn Biomed Imaging](#sec-imaging-uiuc-bioe486) |  | Online |  |
+| UIUC | [BIOE 580 Foundations of Imaging Science](#sec-imaging-uiuc-bioe580) |  | Online |  |
+| UOC | [Sistemas de imagen biomédica](#sec-imaging-uoc-sistemasdeimagenbiomedica)† |  | online |  |
+| UOC | [Procesamiento de imágenes biomédicas](#sec-imaging-uoc-procesamientodeimagenesbiomedicas)† |  | online |  |
+| Southern California | [BME 525 Advanced Biomedical Imaging](#sec-imaging-southerncalifornia-bme525) |  | online |  |
+| Southern California | [BME 527 Integration of Medical Imaging Systems](#sec-imaging-southerncalifornia-bme527) |  | online | 13 |
+| UTHealth Houston | [BMI 6331 Medical Imaging and Signal Pattern Recognition](#sec-imaging-uthealth-bmi6331) | Graduate | online |  |
+| Barcelona | [Radioterapia Guiada por Imagen](#sec-imaging-ub-radioterapiaguiadaporimagen) |  | Online | 22 |
+
+: Courses in Imaging {#tbl-imaging tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-imaging-bibliography .unnumbered .unlisted}
+
+- Weir & Abrahams. *Imaging Atlas of Human Anatomy*. Elsevier. [@Edinburgh2026i]
+- Douglas B. Murphy. *Fundamentals of Light Microscopy and Electronic Imaging*. 2nd. Wiley-Blackwell. ISBN 9780471692140. [@Purdue2026m]
+- Andrew G. Webb. *Introduction to Biomedical Imaging*. 1st. Wiley-IEEE Press. ISBN 9780471237662. [@Purdue2026m]
+- Jerrold T. Bushberg. *The Essential Physics of Medical Imaging*. Third Edition. LWW. ISBN 9780781780575. [@Purdue2026m]
+- Robert Brown, Yu-Chung Cheng, Mark Haacke, Michael Thompson, Ramesh Venkatesan. *Magnetic Resonance Imaging: Physical Principles and Sequence Design*. 2nd Edition. Wiley, 2014. ISBN 9780471720850. [@Purdue2026n]
+- Dwight Nishimura. *Principles of Magnetic Resonance Imaging*. 1.2 Edition. Lulu.com, 2016. [@Purdue2026n]
+- H.K. Huang. *PACS and Imaging Informatics*. 2nd edition. Wiley & Sons, 2010. [@SouthernCalifornia2026g]
+
+## EBME 410 Medical Imaging Fundamentals {#sec-imaging-cwru-ebme410 .unnumbered .unlisted}
+
+Case Western · <https://webapps.case.edu/registrar/course-listings?subject=EBME&term=2268>
+
+{{< include /_chapters/imaging.CWRU.EBME410.md >}}
+
+## BMEN E4410 Prin of Ultrasound in Medicine {#sec-imaging-columbia-bmene4410 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/imaging.Columbia.BMENE4410.md >}}
+
+## BMEN E4430 Principles of Magnetic Resonance Imaging {#sec-imaging-columbia-bmene4430 .unnumbered .unlisted}
+
+Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
+
+{{< include /_chapters/imaging.Columbia.BMENE4430.md >}}
+
+## BIME11110 Imaging {#sec-imaging-edinburgh-bime11110 .unnumbered .unlisted}
+
+Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxbime11110.htm>
+
+{{< include /_chapters/imaging.Edinburgh.BIME11110.md >}}
+
+## EEE 6512 Image Processing and Computer Vision {#sec-imaging-uf-eee6512 .unnumbered .unlisted}
+
+Florida · <https://gradcatalog.ufl.edu/search/?P=EEE%206512>
+
+{{< include /_chapters/imaging.UF.EEE6512.md >}}
+
+## EN.585.703 Applied Medical Image Processing {#sec-imaging-jhu-en585703 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.703>
+
+{{< include /_chapters/imaging.JHU.EN585703.md >}}
+
+## EN.585.704 Principles of Medical Imaging {#sec-imaging-jhu-en585704 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.704>
+
+{{< include /_chapters/imaging.JHU.EN585704.md >}}
+
+## EN.585.741 MR Imaging in Medicine {#sec-imaging-jhu-en585741 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.741>
+
+{{< include /_chapters/imaging.JHU.EN585741.md >}}
+
+## BIOE658B Introduction to Medical Image Analysis {#sec-imaging-umd-bioe658b .unnumbered .unlisted}
+
+Maryland · listed in <https://academiccatalog.umd.edu/graduate/programs/bioengineering-online-mebi/bioengineering-meng/>
+
+## BME53000 Medical Imaging Diagnostic Technologies {#sec-imaging-purdue-bme53000 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/medical-imaging-diagnostic-technologies>
+
+{{< include /_chapters/imaging.Purdue.BME53000.md >}}
+
+## BME55500/ECE59500 Magnetic Resonance Imaging (MRI) Theory {#sec-imaging-purdue-bme55500ece59500 .unnumbered .unlisted}
+
+Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/magnetic-resonance-imaging-mri-theory>
+
+{{< include /_chapters/imaging.Purdue.BME55500ECE59500.md >}}
+
+## BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation {#sec-imaging-stanford-bmds260 .unnumbered .unlisted}
+
+Stanford · <https://bulletin.stanford.edu/courses/bmds-260>
+
+{{< include /_chapters/imaging.Stanford.BMDS260.md >}}
+
+## BIOE 484 Stat Analys Biomed Images {#sec-imaging-uiuc-bioe484 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-76030/>
+
+{{< include /_chapters/imaging.UIUC.BIOE484.md >}}
+
+## BIOE 486 Appl Deep Learn Biomed Imaging {#sec-imaging-uiuc-bioe486 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-76031/>
+
+{{< include /_chapters/imaging.UIUC.BIOE486.md >}}
+
+## BIOE 580 Foundations of Imaging Science {#sec-imaging-uiuc-bioe580 .unnumbered .unlisted}
+
+UIUC · <https://online.illinois.edu/online-courses/section/120271-77093/>
+
+{{< include /_chapters/imaging.UIUC.BIOE580.md >}}
+
+## Sistemas de imagen biomédica {#sec-imaging-uoc-sistemasdeimagenbiomedica .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## Procesamiento de imágenes biomédicas {#sec-imaging-uoc-procesamientodeimagenesbiomedicas .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## BME 525 Advanced Biomedical Imaging {#sec-imaging-southerncalifornia-bme525 .unnumbered .unlisted}
+
+Southern California · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+
+{{< include /_chapters/imaging.SouthernCalifornia.BME525.md >}}
+
+## BME 527 Integration of Medical Imaging Systems {#sec-imaging-southerncalifornia-bme527 .unnumbered .unlisted}
+
+Southern California · <https://datascience.usc.edu/courses/>
+
+{{< include /_chapters/imaging.SouthernCalifornia.BME527.md >}}
+
+## BMI 6331 Medical Imaging and Signal Pattern Recognition {#sec-imaging-uthealth-bmi6331 .unnumbered .unlisted}
+
+UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
+
+{{< include /_chapters/imaging.UTHealth.BMI6331.md >}}
+
+## Radioterapia Guiada por Imagen {#sec-imaging-ub-radioterapiaguiadaporimagen .unnumbered .unlisted}
+
+Barcelona · <https://www.il3.ub.edu/microcredenciales-radioterapia-guiada-por-imagen>
+
+{{< include /_chapters/imaging.UB.RadioterapiaGuiadaporImagen.md >}}
+

@@ -1,7 +1,7 @@
 chapter	university	course	name	level	format	page	own	confirmed
-programming	Harvard	CSCIE7	CSCI E-7 Introduction to Computer Science with Python	UG, G	Online Synchronous	Harvard2026av	TRUE	TRUE
-programming	Harvard	CSCIE10B	CSCI E-10B Introduction to Computer Science Using Java II	UG, G	Online Asynchronous	Harvard2026aw	TRUE	TRUE
-programming	Harvard	CSCIE50	CSCI E-50 Intensive Introduction to Computer Science	UG, G	Online Asynchronous	Harvard2026bg	TRUE	TRUE
+programming	Harvard	CSCIE7	CSCI E-7 Introduction to Computer Science with Python	Undergraduate, Graduate	Online Synchronous	Harvard2026av	TRUE	TRUE
+programming	Harvard	CSCIE10B	CSCI E-10B Introduction to Computer Science Using Java II	Undergraduate, Graduate	Online Asynchronous	Harvard2026aw	TRUE	TRUE
+programming	Harvard	CSCIE50	CSCI E-50 Intensive Introduction to Computer Science	Undergraduate, Graduate	Online Asynchronous	Harvard2026bg	TRUE	TRUE
 programming	JHU	EN605201	EN.605.201 Introduction to Programming Using Java			JHU2026x	TRUE	FALSE
 programming	JHU	EN605206	EN.605.206 Introduction to Programming Using Python			JHU2026y	TRUE	FALSE
 programming	JHU	EN605207	EN.605.207 Introduction to Programming Using C++			JHU2026z	TRUE	FALSE
@@ -24,14 +24,14 @@ programming	UOC	Fundamentosdeprogramacionparalaingenieri	Fundamentos de programa
 programming	UOC	ProgramacionenCparainiciadosenlaprograma	Programación en C para iniciados en la programación		100% Online	UOC2026k	TRUE	TRUE
 programming	UOC	ProgramacionenPythonparainiciadosenlapro	Programación en Python para iniciados en la programación		100% Online	UOC2026l	TRUE	TRUE
 programming	UOC	Disenoyprogramacionorientadaalobjeto	Diseño y programación orientada al objeto		100% Online	UOC2026ae	TRUE	TRUE
-discrete	Harvard	CSCIE20	CSCI E-20 Discrete Mathematics for Computer Science	UG, G	Online Synchronous	Harvard2026az	TRUE	TRUE
+discrete	Harvard	CSCIE20	CSCI E-20 Discrete Mathematics for Computer Science	Undergraduate, Graduate	Online Synchronous	Harvard2026az	TRUE	TRUE
 discrete	JHU	EN605203	EN.605.203 Discrete Mathematics			JHU2026af	TRUE	FALSE
 discrete	JHU	EN605624	EN.605.624 Logic: Systems, Semantics, and Models			JHU2026ag	TRUE	FALSE
 discrete	OSU	CS225	CS 225 Discrete Structures in Computer Science		Online	OSU2026l	TRUE	TRUE
 discrete	UOC	Logica	Lógica		100% Online	UOC2026m	TRUE	TRUE
-algorithms	Harvard	CSCIE22	CSCI E-22 Data Structures	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ba	TRUE	TRUE
-algorithms	Harvard	CSCIE120	CSCI E-120 Introduction to Algorithms and Their Limitations	UG, G	Online Asynchronous	Harvard2026cd	TRUE	TRUE
-algorithms	Harvard	CSCIE300	CSCI E-300 Probabilistic Analysis and Algorithms	G	Online Asynchronous	Harvard2026dj	TRUE	TRUE
+algorithms	Harvard	CSCIE22	CSCI E-22 Data Structures	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ba	TRUE	TRUE
+algorithms	Harvard	CSCIE120	CSCI E-120 Introduction to Algorithms and Their Limitations	Undergraduate, Graduate	Online Asynchronous	Harvard2026cd	TRUE	TRUE
+algorithms	Harvard	CSCIE300	CSCI E-300 Probabilistic Analysis and Algorithms	Graduate	Online Asynchronous	Harvard2026dj	TRUE	TRUE
 algorithms	JHU	EN605202	EN.605.202 Data Structures			JHU2026ah	TRUE	FALSE
 algorithms	JHU	EN605621	EN.605.621 Foundations of Algorithms			JHU2026ai	TRUE	FALSE
 algorithms	JHU	EN605721	EN.605.721 Design and Analysis of Algorithms			JHU2026aj	TRUE	FALSE
@@ -40,7 +40,7 @@ algorithms	OSU	CS261	CS 261 Data Structures		Online	OSU2026m	TRUE	TRUE
 algorithms	OSU	CS261H	CS 261H Data Structures		Online	OSU2026ai	TRUE	TRUE
 algorithms	OSU	CS325	CS 325 Analysis of Algorithms		Online	OSU2026o	TRUE	TRUE
 algorithms	UCLA	COMSCIX4144	COM SCI X 414.4 Data Structures and Algorithms for Software Development		Online	UCLA2026k	TRUE	TRUE
-theory	Harvard	CSCIE120	CSCI E-120 Introduction to Algorithms and Their Limitations	UG, G	Online Asynchronous	Harvard2026cd	TRUE	TRUE
+theory	Harvard	CSCIE120	CSCI E-120 Introduction to Algorithms and Their Limitations	Undergraduate, Graduate	Online Asynchronous	Harvard2026cd	TRUE	TRUE
 theory	JHU	EN605630	EN.605.630 Theory of Computation			JHU2026al	TRUE	FALSE
 theory	JHU	EN605729	EN.605.729 Formal Methods			JHU2026am	TRUE	FALSE
 theory	OSU	CS321	CS 321 Introduction to Theory of Computation		Online	OSU2026ak	TRUE	TRUE
@@ -70,8 +70,8 @@ networks	OSU	CS576	CS 576 Advanced Computer Networking		Online	OSU2026aw	TRUE	TR
 networks	UIUC	CS435	CS 435 Cloud Networking		ONL	UIUC2026q	TRUE	TRUE
 networks	UOC	Fundamentosderedesyarquitecturas	Fundamentos de redes y arquitecturas		100% Online	UOC2026r	TRUE	TRUE
 networks	UOC	Disenoderedesdecomputadores	Diseño de redes de computadores		100% Online	UOC2026s	TRUE	TRUE
-databases	Harvard	CSCIE59	CSCI E-59 Designing and Developing Relational and NoSQL Databases	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bh	TRUE	TRUE
-databases	Harvard	CSCIE151	CSCI E-151 Introduction to Databases with SQL	UG, G	Online Asynchronous	Harvard2026cm	TRUE	TRUE
+databases	Harvard	CSCIE59	CSCI E-59 Designing and Developing Relational and NoSQL Databases	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bh	TRUE	TRUE
+databases	Harvard	CSCIE151	CSCI E-151 Introduction to Databases with SQL	Undergraduate, Graduate	Online Asynchronous	Harvard2026cm	TRUE	TRUE
 databases	JHU	EN605641	EN.605.641 Principles of Database Systems			JHU2026ax	TRUE	FALSE
 databases	JHU	EN605741	EN.605.741 Large-Scale Database Systems			JHU2026ay	TRUE	FALSE
 databases	JHU	EN605748	EN.605.748 AI and Database Systems			JHU2026az	TRUE	FALSE
@@ -105,14 +105,14 @@ software	UCLA	COMSCIX440	COM SCI X 440 Systems Analysis Fundamentals		Online	UCL
 software	UIUC	CS427	CS 427 Software Engineering I		ONL	UIUC2026o	TRUE	TRUE
 software	UOC	IngenieriadelSoftware	Ingeniería del Software		100% Online	UOC2026v	TRUE	TRUE
 software	UOC	Ingdelsoftwaredecomponentesysistemasdist	Ing. del software de componentes y sistemas distribuidos		100% Online	UOC2026w	TRUE	TRUE
-security	Harvard	CSCIE11	CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ay	TRUE	TRUE
-security	Harvard	CSCIE117	CSCI E-117 Secure Applications: Managing the Deployment Infrastructure	UG, G	Online Asynchronous or Online Synchronous	Harvard2026cc	TRUE	TRUE
-security	Harvard	CSCIE147A	CSCI E-147A Fundamentals of the Law and Cybersecurity	UG, G	Online Asynchronous or Online Synchronous	Harvard2026cj	TRUE	TRUE
-security	Harvard	CSCIE149A	CSCI E-149A Software Applications: Security Lifecycle Threats	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ck	TRUE	TRUE
-security	Harvard	CSCIE155	CSCI E-155 Networks and Cloud Security	G	Online Asynchronous or Online Synchronous	Harvard2026cn	TRUE	TRUE
-security	Harvard	CSCIE159	CSCI E-159 Introduction to Cybersecurity	G	Online Asynchronous	Harvard2026cq	TRUE	TRUE
-security	Harvard	CSCIE177	CSCI E-177 Introduction to Data Security	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ct	TRUE	TRUE
-security	Harvard	CSCIE288	CSCI E-288 Cloud and Generative Artificial Intelligence Security Architectures	UG, G	Online Asynchronous or Online Synchronous	Harvard2026dh	TRUE	TRUE
+security	Harvard	CSCIE11	CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ay	TRUE	TRUE
+security	Harvard	CSCIE117	CSCI E-117 Secure Applications: Managing the Deployment Infrastructure	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026cc	TRUE	TRUE
+security	Harvard	CSCIE147A	CSCI E-147A Fundamentals of the Law and Cybersecurity	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026cj	TRUE	TRUE
+security	Harvard	CSCIE149A	CSCI E-149A Software Applications: Security Lifecycle Threats	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ck	TRUE	TRUE
+security	Harvard	CSCIE155	CSCI E-155 Networks and Cloud Security	Graduate	Online Asynchronous or Online Synchronous	Harvard2026cn	TRUE	TRUE
+security	Harvard	CSCIE159	CSCI E-159 Introduction to Cybersecurity	Graduate	Online Asynchronous	Harvard2026cq	TRUE	TRUE
+security	Harvard	CSCIE177	CSCI E-177 Introduction to Data Security	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ct	TRUE	TRUE
+security	Harvard	CSCIE288	CSCI E-288 Cloud and Generative Artificial Intelligence Security Architectures	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026dh	TRUE	TRUE
 security	JHU	EN605731	EN.605.731 Survey of Cloud Computing Security			JHU2026bj	TRUE	FALSE
 security	OSU	CS370	CS 370 Introduction to Security		Online	OSU2026bj	TRUE	TRUE
 security	OSU	CS425	CS 425 Cybersecurity Practicum II		Online	OSU2026bk	TRUE	TRUE
@@ -132,18 +132,18 @@ security	UIUC	CS463	CS 463 Computer Security II		ONL	UIUC2026ab	TRUE	TRUE
 security	UOC	Fundamentosdeciberseguridad	Fundamentos de ciberseguridad		100% Online	UOC2026x	TRUE	TRUE
 security	UOC	Criptografia	Criptografía		100% Online	UOC2026y	TRUE	TRUE
 security	UOC	Seguridadenredesdecomputadores	Seguridad en redes de computadores		100% Online	UOC2026z	TRUE	TRUE
-data	Harvard	CSCIE83	CSCI E-83 Fundamentals of Data Science II	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bj	TRUE	TRUE
-data	Harvard	CSCIE101	CSCI E-101 Foundations of Data Science and Engineering	G	Online Asynchronous	Harvard2026bp	TRUE	TRUE
-data	Harvard	CSCIE102	CSCI E-102 Econometrics and Causal Inference with R	UG, G	Online Asynchronous or Online Synchronous	Harvard2026br	TRUE	TRUE
-data	Harvard	CSCIE103	CSCI E-103 Data Engineering for Analytics to Solve Business Challenges	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bs	TRUE	TRUE
-data	Harvard	CSCIE106	CSCI E-106 Statistical Data Modeling	G	Online Asynchronous or Online Synchronous	Harvard2026bu	TRUE	TRUE
-data	Harvard	CSCIE108	CSCI E-108 Data Mining, Discovery, and Exploration	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bw	TRUE	TRUE
-data	Harvard	CSCIE109A	CSCI E-109A Introduction to Data Science	G	Online Asynchronous	Harvard2026bx	TRUE	TRUE
-data	Harvard	CSCIE109B	CSCI E-109B Advanced Topics in Data Science	G	Online Asynchronous	Harvard2026by	TRUE	TRUE
-data	Harvard	CSCIE115	CSCI E-115 Advanced Practical Data Science	G	Online Asynchronous	Harvard2026bz	TRUE	TRUE
-data	Harvard	CSCIE116	CSCI E-116 Dynamic Modeling and Forecasting in Big Data	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ca	TRUE	TRUE
-data	Harvard	CSCIE161	CSCI E-161 Computational Bayesian Inference	UG, G	Online Asynchronous or Online Synchronous	Harvard2026cs	TRUE	TRUE
-data	Harvard	CSCIE192	CSCI E-192 Modern Data Analytics	UG, G	Online Asynchronous or Online Synchronous	Harvard2026db	TRUE	TRUE
+data	Harvard	CSCIE83	CSCI E-83 Fundamentals of Data Science II	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bj	TRUE	TRUE
+data	Harvard	CSCIE101	CSCI E-101 Foundations of Data Science and Engineering	Graduate	Online Asynchronous	Harvard2026bp	TRUE	TRUE
+data	Harvard	CSCIE102	CSCI E-102 Econometrics and Causal Inference with R	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026br	TRUE	TRUE
+data	Harvard	CSCIE103	CSCI E-103 Data Engineering for Analytics to Solve Business Challenges	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bs	TRUE	TRUE
+data	Harvard	CSCIE106	CSCI E-106 Statistical Data Modeling	Graduate	Online Asynchronous or Online Synchronous	Harvard2026bu	TRUE	TRUE
+data	Harvard	CSCIE108	CSCI E-108 Data Mining, Discovery, and Exploration	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bw	TRUE	TRUE
+data	Harvard	CSCIE109A	CSCI E-109A Introduction to Data Science	Graduate	Online Asynchronous	Harvard2026bx	TRUE	TRUE
+data	Harvard	CSCIE109B	CSCI E-109B Advanced Topics in Data Science	Graduate	Online Asynchronous	Harvard2026by	TRUE	TRUE
+data	Harvard	CSCIE115	CSCI E-115 Advanced Practical Data Science	Graduate	Online Asynchronous	Harvard2026bz	TRUE	TRUE
+data	Harvard	CSCIE116	CSCI E-116 Dynamic Modeling and Forecasting in Big Data	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ca	TRUE	TRUE
+data	Harvard	CSCIE161	CSCI E-161 Computational Bayesian Inference	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026cs	TRUE	TRUE
+data	Harvard	CSCIE192	CSCI E-192 Modern Data Analytics	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026db	TRUE	TRUE
 data	JHU	EN605631	EN.605.631 Statistical Methods for Computer Science			JHU2026bk	TRUE	FALSE
 data	JHU	EN605632	EN.605.632 Graph Analytics			JHU2026bl	TRUE	FALSE
 data	JHU	EN605633	EN.605.633 Social Media Analytics			JHU2026bm	TRUE	FALSE
@@ -161,15 +161,15 @@ data	UIUC	STAT420	STAT 420 Methods of Applied Statistics		ONL	UIUC2026m	TRUE	TRU
 data	UIUC	CS598	CS 598 Advanced Bayesian Modeling		ONL	UIUC2026n	TRUE	TRUE
 data	UOC	Fundamentosdeprogramacionparalacienciade	Fundamentos de programación para la ciencia de datos, en Python		100% Online	UOC2026aa	TRUE	TRUE
 data	UOC	Mineriadedatos	Minería de datos		100% Online	UOC2026ab	TRUE	TRUE
-ai	Harvard	CSCIE11	CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ay	TRUE	TRUE
-ai	Harvard	CSCIE25	CSCI E-25 Computer Vision	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bc	TRUE	TRUE
-ai	Harvard	CSCIE80	CSCI E-80 Introduction to Artificial Intelligence with Python	UG, G	Online Asynchronous	Harvard2026bi	TRUE	TRUE
-ai	Harvard	CSCIE89	CSCI E-89 Deep Learning	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bm	TRUE	TRUE
-ai	Harvard	CSCIE89B	CSCI E-89B Introduction to Natural Language Processing	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bn	TRUE	TRUE
-ai	Harvard	CSCIE104	CSCI E-104 Advanced Deep Learning	UG, G	Online Asynchronous or Online Synchronous	Harvard2026bt	TRUE	TRUE
-ai	Harvard	CSCIE221	CSCI E-221 Artificial Intelligence and Human Cognition: An Exploration	UG, G	Online Asynchronous or Online Synchronous	Harvard2026dd	TRUE	TRUE
-ai	Harvard	CSCIE222	CSCI E-222 Foundations of Large Language Models	UG, G	Online Asynchronous or Online Synchronous	Harvard2026de	TRUE	TRUE
-ai	Harvard	DGMDE17	DGMD E-17 Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ds	TRUE	TRUE
+ai	Harvard	CSCIE11	CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ay	TRUE	TRUE
+ai	Harvard	CSCIE25	CSCI E-25 Computer Vision	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bc	TRUE	TRUE
+ai	Harvard	CSCIE80	CSCI E-80 Introduction to Artificial Intelligence with Python	Undergraduate, Graduate	Online Asynchronous	Harvard2026bi	TRUE	TRUE
+ai	Harvard	CSCIE89	CSCI E-89 Deep Learning	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bm	TRUE	TRUE
+ai	Harvard	CSCIE89B	CSCI E-89B Introduction to Natural Language Processing	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bn	TRUE	TRUE
+ai	Harvard	CSCIE104	CSCI E-104 Advanced Deep Learning	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026bt	TRUE	TRUE
+ai	Harvard	CSCIE221	CSCI E-221 Artificial Intelligence and Human Cognition: An Exploration	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026dd	TRUE	TRUE
+ai	Harvard	CSCIE222	CSCI E-222 Foundations of Large Language Models	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026de	TRUE	TRUE
+ai	Harvard	DGMDE17	DGMD E-17 Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ds	TRUE	TRUE
 ai	JHU	EN605645	EN.605.645 Artificial Intelligence			JHU2026bp	TRUE	FALSE
 ai	JHU	EN605646	EN.605.646 Natural Language Processing			JHU2026bq	TRUE	FALSE
 ai	JHU	EN605647	EN.605.647 Neural Networks			JHU2026br	TRUE	FALSE
@@ -207,27 +207,27 @@ ai	UOC	aprendizajecomputacional	aprendizaje computacional		100% Online	UOC2026ad
 biology	Berkeley	MCELLBIX116	MCELLBI X116 Cell Biology		Online	Berkeley2026f	TRUE	TRUE
 biology	Berkeley	MCELLBIX121	MCELLBI X121 Molecular Cell Biology		Online	Berkeley2026g	TRUE	TRUE
 biology	Berkeley	MCELLBIX110	MCELLBI X110 Immunology		Online	Berkeley2026n	TRUE	TRUE
-biology	Brandeis	RBIF102	RBIF 102 Molecular Biology, Genetics, and Disease	G	online	Brandeis2026c	FALSE	FALSE
-biology	Brandeis	RABE105	RABE 105 Molecular and Cellular Biology	G	online	Brandeis2026c	FALSE	FALSE
+biology	Brandeis	RBIF102	RBIF 102 Molecular Biology, Genetics, and Disease	Graduate	online	Brandeis2026c	FALSE	FALSE
+biology	Brandeis	RABE105	RABE 105 Molecular and Cellular Biology	Graduate	online	Brandeis2026c	FALSE	FALSE
 biology	CWRU	EBME451	EBME 451 Cellular and Molecular Physiology		online	CWRU2026b	FALSE	TRUE
-biology	Columbia	NURS4110N	NURS4110N Microbiology with Lab	UG	fully online	Columbia2026h	TRUE	TRUE
-biology	Harvard	BIOSE1ax	BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture)	UG	Online Synchronous	Harvard2026w	TRUE	TRUE
-biology	Harvard	BIOSE1bx	BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture)	UG	Online Synchronous	Harvard2026y	TRUE	TRUE
-biology	Harvard	BIOSE1axl	BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab)	UG	Online Synchronous	Harvard2026x	TRUE	TRUE
-biology	Harvard	BIOSE1bxl	BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab)	UG	Online Synchronous	Harvard2026z	TRUE	TRUE
-biology	Harvard	BIOSE16	BIOS E-16 Cell Biology	UG, G	Online Synchronous	Harvard2026aa	TRUE	TRUE
-biology	Harvard	BIOSE12	BIOS E-12 Principles and Techniques of Molecular Biology	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ab	TRUE	TRUE
-biology	JHU	NR110208	NR.110.208 Introduction to Biology with Lab	UG	online	JHU2026m	FALSE	FALSE
+biology	Columbia	NURS4110N	NURS4110N Microbiology with Lab	Undergraduate	fully online	Columbia2026h	TRUE	TRUE
+biology	Harvard	BIOSE1ax	BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture)	Undergraduate	Online Synchronous	Harvard2026w	TRUE	TRUE
+biology	Harvard	BIOSE1bx	BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture)	Undergraduate	Online Synchronous	Harvard2026y	TRUE	TRUE
+biology	Harvard	BIOSE1axl	BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab)	Undergraduate	Online Synchronous	Harvard2026x	TRUE	TRUE
+biology	Harvard	BIOSE1bxl	BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab)	Undergraduate	Online Synchronous	Harvard2026z	TRUE	TRUE
+biology	Harvard	BIOSE16	BIOS E-16 Cell Biology	Undergraduate, Graduate	Online Synchronous	Harvard2026aa	TRUE	TRUE
+biology	Harvard	BIOSE12	BIOS E-12 Principles and Techniques of Molecular Biology	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ab	TRUE	TRUE
+biology	JHU	NR110208	NR.110.208 Introduction to Biology with Lab	Undergraduate	online	JHU2026m	FALSE	FALSE
 biology	JHU	EN585607	EN.585.607 Molecular Biology			JHU2026ch	TRUE	FALSE
 biology	JHU	AS410602	AS.410.602 Molecular Biology			JHU2026ci	TRUE	FALSE
 biology	JHU	AS410603	AS.410.603 Advanced Cell Biology			JHU2026cj	TRUE	FALSE
-biology	NYU	BIGY7683	BI-GY 7683 Biology and Biotechnology for Bioinformatics	G	online	NYU2026j	TRUE	TRUE
-biology	OU	S296	S296 Cell and molecular biology	UG	online	OU2026b	TRUE	TRUE
+biology	NYU	BIGY7683	BI-GY 7683 Biology and Biotechnology for Bioinformatics	Graduate	online	NYU2026j	TRUE	TRUE
+biology	OU	S296	S296 Cell and molecular biology	Undergraduate	online	OU2026b	TRUE	TRUE
 biology	OSU	BI204	BI 204 Introductory Biology I		Online	OSU2026cd	TRUE	TRUE
 biology	OSU	BB314	BB 314 Cell and Molecular Biology		Online	OSU2026cf	TRUE	TRUE
-biology	Penn	PHYL1200	PHYL 1200 Foundations of Life Sciences	UG	online	Penn2026d	TRUE	FALSE
-biology	Queens	BCHM218	BCHM 218 Molecular Biology	UG	online	Queens2026a	FALSE	TRUE
-biology	Queens	MICR270	MICR 270 Infection, Immunity and Inflammation	UG	online	Queens2026a	FALSE	TRUE
+biology	Penn	PHYL1200	PHYL 1200 Foundations of Life Sciences	Undergraduate	online	Penn2026d	TRUE	FALSE
+biology	Queens	BCHM218	BCHM 218 Molecular Biology	Undergraduate	online	Queens2026a	FALSE	TRUE
+biology	Queens	MICR270	MICR 270 Infection, Immunity and Inflammation	Undergraduate	online	Queens2026a	FALSE	TRUE
 biology	UCSD	BIOLX40348	BIOL-X403.48 General Biology with Lab		Online	UCSD2026p	TRUE	TRUE
 biology	UCSD	BIOLX40364	BIOL-X403.64 General Biology II with Lab		Online	UCSD2026q	TRUE	TRUE
 biology	UCSD	BIOLX40358	BIOL-X403.58 Cell and Molecular Biology		Online	UCSD2026r	TRUE	TRUE
@@ -237,35 +237,35 @@ biology	UCLA	MCDBIOXL100	MCD BIO XL 100 Introduction to Cell Biology		Live Onlin
 biology	UOC	M0150	M0.150 Biología molecular			UOC2026ag	TRUE	TRUE
 biology	UOC	81679	81.679 Biología celular			UOC2026af	TRUE	TRUE
 biology	UOC	Biologiamolecular	Biología molecular		online	UOC2026a	FALSE	FALSE
-biology	UTArlington	BIOL5359	BIOL 5359 Medical Molecular Biology	G	online and asynchronous	UTArlington2026a	FALSE	TRUE
-biology	UW	PHARBE500	PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I	G	online	UW2026c	FALSE	TRUE
+biology	UTArlington	BIOL5359	BIOL 5359 Medical Molecular Biology	Graduate	online and asynchronous	UTArlington2026a	FALSE	TRUE
+biology	UW	PHARBE500	PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I	Graduate	online	UW2026c	FALSE	TRUE
 biochem	Berkeley	MCELLBIX115A	MCELLBI X115A Biochemistry		Online	Berkeley2026o	TRUE	TRUE
-biochem	UF	BCH4024	BCH 4024 Introduction to Biochemistry and Molecular Biology	UG	Online	UF2026j	TRUE	TRUE
-biochem	Harvard	BIOSE10	BIOS E-10 Introduction to Biochemistry	UG, G	Online Synchronous	Harvard2026ad	TRUE	TRUE
-biochem	JHU	NR110207	NR.110.207 Biochemistry with Lab	UG	online	JHU2026m	FALSE	FALSE
+biochem	UF	BCH4024	BCH 4024 Introduction to Biochemistry and Molecular Biology	Undergraduate	Online	UF2026j	TRUE	TRUE
+biochem	Harvard	BIOSE10	BIOS E-10 Introduction to Biochemistry	Undergraduate, Graduate	Online Synchronous	Harvard2026ad	TRUE	TRUE
+biochem	JHU	NR110207	NR.110.207 Biochemistry with Lab	Undergraduate	online	JHU2026m	FALSE	FALSE
 biochem	OSU	BB450	BB 450 General Biochemistry		Online	OSU2026cq	TRUE	TRUE
 biochem	OSU	BB451	BB 451 General Biochemistry		Online	OSU2026cs	TRUE	TRUE
-biochem	Penn	PHYL2200	PHYL 2200 Biochemistry – Chemical Principles of Living Systems	UG	online	Penn2026f	TRUE	FALSE
-biochem	Queens	BCHM270	BCHM 270 Biochemical Basis of Health and Disease	UG	online	Queens2026a	FALSE	TRUE
+biochem	Penn	PHYL2200	PHYL 2200 Biochemistry – Chemical Principles of Living Systems	Undergraduate	online	Penn2026f	TRUE	FALSE
+biochem	Queens	BCHM270	BCHM 270 Biochemical Basis of Health and Disease	Undergraduate	online	Queens2026a	FALSE	TRUE
 biochem	UCSD	BIOLX40357	BIOL-X403.57 Biochemistry		Online	UCSD2026ad	TRUE	TRUE
 biochem	UCLA	CHEMXL153A	CHEM XL 153A Biochemistry: Introduction to Structure, Enzymes and Metabolism		Live Online	UCLA2026aw	TRUE	TRUE
 biochem	UOC	Bioquimica	Bioquímica		online	UOC2026a	FALSE	FALSE
 genetics	Berkeley	MCELLBIX143	MCELLBI X143 Genetics		Online	Berkeley2026i	TRUE	TRUE
-genetics	Brandeis	RBIF102	RBIF 102 Molecular Biology, Genetics, and Disease	G	online	Brandeis2026c	FALSE	FALSE
-genetics	Brandeis	RABE105	RABE 105 Molecular and Cellular Biology	G	online	Brandeis2026c	FALSE	FALSE
-genetics	Harvard	BIOSE14	BIOS E-14 Principles of Genetics	UG, G	Online Synchronous	Harvard2026ac	TRUE	TRUE
+genetics	Brandeis	RBIF102	RBIF 102 Molecular Biology, Genetics, and Disease	Graduate	online	Brandeis2026c	FALSE	FALSE
+genetics	Brandeis	RABE105	RABE 105 Molecular and Cellular Biology	Graduate	online	Brandeis2026c	FALSE	FALSE
+genetics	Harvard	BIOSE14	BIOS E-14 Principles of Genetics	Undergraduate, Graduate	Online Synchronous	Harvard2026ac	TRUE	TRUE
 genetics	JHU	AS410612	AS.410.612 Human Molecular Genetics			JHU2026cv	TRUE	FALSE
 genetics	JHU	AS410629	AS.410.629 Genes & Disease			JHU2026cw	TRUE	FALSE
-genetics	NYU	BIGY7693	BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics	G	online	NYU2026a	FALSE	TRUE
-genetics	OU	S296	S296 Cell and molecular biology	UG	online	OU2026b	TRUE	TRUE
+genetics	NYU	BIGY7693	BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics	Graduate	online	NYU2026a	FALSE	TRUE
+genetics	OU	S296	S296 Cell and molecular biology	Undergraduate	online	OU2026b	TRUE	TRUE
 genetics	OSU	BI311	BI 311 Genetics		Online	OSU2026ch	TRUE	TRUE
-genetics	Queens	BCHM370	BCHM 370 Genetics and Genomics	UG	online	Queens2026a	FALSE	TRUE
-genetics	Stanford	BMDS224	BMDS 224 Principles of Pharmacogenomics	G		Stanford2026k	TRUE	FALSE
+genetics	Queens	BCHM370	BCHM 370 Genetics and Genomics	Undergraduate	online	Queens2026a	FALSE	TRUE
+genetics	Stanford	BMDS224	BMDS 224 Principles of Pharmacogenomics	Graduate		Stanford2026k	TRUE	FALSE
 genetics	UCSD	BIOLX40338	BIOL-X403.38 Genetics		Online	UCSD2026t	TRUE	TRUE
 genetics	UCLA	LIFESCIXL7B	LIFESCI XL 7B Genetics, Evolution and Ecology		Live Online	UCLA2026an	TRUE	TRUE
 genetics	UCLA	LIFESCIXL107	LIFESCI XL 107 Genetics		Live Online	UCLA2026aq	TRUE	TRUE
-orgchem	Harvard	CHEME17x	CHEM E-17x Principles of Organic Chemistry	UG	Online Synchronous	Harvard2026ah	TRUE	TRUE
-orgchem	Harvard	CHEME27x	CHEM E-27x Organic Chemistry of Life	UG	Online Synchronous	Harvard2026ai	TRUE	TRUE
+orgchem	Harvard	CHEME17x	CHEM E-17x Principles of Organic Chemistry	Undergraduate	Online Synchronous	Harvard2026ah	TRUE	TRUE
+orgchem	Harvard	CHEME27x	CHEM E-27x Organic Chemistry of Life	Undergraduate	Online Synchronous	Harvard2026ai	TRUE	TRUE
 orgchem	OSU	CH331	CH 331 Organic Chemistry		Online	OSU2026cj	TRUE	TRUE
 orgchem	UCSD	CHEMX40010	CHEM-X400.10 Organic Chemistry I		Online	UCSD2026u	TRUE	TRUE
 orgchem	UCSD	CHEMX40011	CHEM-X400.11 Organic Chemistry II		Online	UCSD2026v	TRUE	TRUE
@@ -274,19 +274,19 @@ orgchem	UCLA	CHEMXL14C	CHEM XL 14C Structure of Organic Molecules		Live Online	U
 orgchem	UCLA	CHEMXL14D	CHEM XL 14D Organic Reactions and Pharmaceuticals		Live Online	UCLA2026as	TRUE	TRUE
 anatomy	ASU	BIO160	BIO 160 Introduction to Anatomy and Physiology		online	ASU2026b	TRUE	TRUE
 anatomy	Berkeley	INTEGBIX104	INTEGBI X104 General Human Anatomy		Online	Berkeley2026e	TRUE	TRUE
-anatomy	Columbia	NURS4105N	NURS4105N Human Anatomy & Physiology I with Lab	UG	fully online	Columbia2026e	TRUE	TRUE
-anatomy	Columbia	NURS4106N	NURS4106N Human Anatomy & Physiology II with Lab	UG	fully online	Columbia2026f	TRUE	TRUE
-anatomy	Columbia	APBME4650	APBM E4650 Anatomy for Physicists and Engineers	G		Columbia2026b	FALSE	FALSE
-anatomy	Edinburgh	BIME11108	BIME11108 Advanced Human Anatomy 1	G	Online Distance Learning	Edinburgh2026g	TRUE	TRUE
-anatomy	Edinburgh	BIME11109	BIME11109 Advanced Human Anatomy 2	G	Online Distance Learning	Edinburgh2026h	TRUE	TRUE
-anatomy	UF	GMS5605	GMS 5605 Medical Human Anatomy	G	Online	UF2026q	TRUE	TRUE
-anatomy	UF	GMS5606L	GMS 5606L Medical Anatomy Lab	G	Online	UF2026r	TRUE	TRUE
-anatomy	Harvard	BIOSE65c	BIOS E-65c Clinical Anatomy and Physiology I	UG, G	Live Attendance Web Conference	Harvard2026ar	TRUE	TRUE
-anatomy	Harvard	BIOSE65d	BIOS E-65d Clinical Anatomy and Physiology II	UG, G	Online Synchronous	Harvard2026af	TRUE	TRUE
-anatomy	JHU	NR110204	NR.110.204 Anatomy with Lab	UG	online	JHU2026m	FALSE	FALSE
+anatomy	Columbia	NURS4105N	NURS4105N Human Anatomy & Physiology I with Lab	Undergraduate	fully online	Columbia2026e	TRUE	TRUE
+anatomy	Columbia	NURS4106N	NURS4106N Human Anatomy & Physiology II with Lab	Undergraduate	fully online	Columbia2026f	TRUE	TRUE
+anatomy	Columbia	APBME4650	APBM E4650 Anatomy for Physicists and Engineers	Graduate		Columbia2026b	FALSE	FALSE
+anatomy	Edinburgh	BIME11108	BIME11108 Advanced Human Anatomy 1	Graduate	Online Distance Learning	Edinburgh2026g	TRUE	TRUE
+anatomy	Edinburgh	BIME11109	BIME11109 Advanced Human Anatomy 2	Graduate	Online Distance Learning	Edinburgh2026h	TRUE	TRUE
+anatomy	UF	GMS5605	GMS 5605 Medical Human Anatomy	Graduate	Online	UF2026q	TRUE	TRUE
+anatomy	UF	GMS5606L	GMS 5606L Medical Anatomy Lab	Graduate	Online	UF2026r	TRUE	TRUE
+anatomy	Harvard	BIOSE65c	BIOS E-65c Clinical Anatomy and Physiology I	Undergraduate, Graduate	Live Attendance Web Conference	Harvard2026ar	TRUE	TRUE
+anatomy	Harvard	BIOSE65d	BIOS E-65d Clinical Anatomy and Physiology II	Undergraduate, Graduate	Online Synchronous	Harvard2026af	TRUE	TRUE
+anatomy	JHU	NR110204	NR.110.204 Anatomy with Lab	Undergraduate	online	JHU2026m	FALSE	FALSE
 anatomy	OSU	BI255	BI 255 Principles of Human Anatomy and Physiology		Online	OSU2026cl	TRUE	TRUE
 anatomy	OSU	BI256	BI 256 Principles of Human Anatomy and Physiology		Online	OSU2026cn	TRUE	TRUE
-anatomy	Queens	ANAT100	ANAT 100 Anatomy of the Human Body	UG	online with a virtual cadaver	Queens2026a	FALSE	TRUE
+anatomy	Queens	ANAT100	ANAT 100 Anatomy of the Human Body	Undergraduate	online with a virtual cadaver	Queens2026a	FALSE	TRUE
 anatomy	UCSD	BIOLX40366	BIOL-X403.66 Human Anatomy		Online	UCSD2026x	TRUE	TRUE
 anatomy	UCSD	FPMX40684	FPM-X406.84 Human Anatomy with Lab		Online	UCSD2026y	TRUE	TRUE
 anatomy	UCLA	PHYSCIXL13	PHYSCI XL 13 Introduction to Human Anatomy		Live Online	UCLA2026at	TRUE	TRUE
@@ -295,31 +295,31 @@ physio	ASU	BIO160	BIO 160 Introduction to Anatomy and Physiology		online	ASU2026
 physio	Berkeley	INTEGBIX109	INTEGBI X109 Mammalian Systemic Physiology		Online	Berkeley2026j	TRUE	TRUE
 physio	CWRU	EBME451	EBME 451 Cellular and Molecular Physiology		online	CWRU2026b	FALSE	TRUE
 physio	CWRU	EBME432	EBME 432 Quantitative Analysis of Physiological Systems		online	CWRU2026b	FALSE	TRUE
-physio	Columbia	NURS4105N	NURS4105N Human Anatomy & Physiology I with Lab	UG	fully online	Columbia2026e	TRUE	TRUE
-physio	Columbia	NURS4106N	NURS4106N Human Anatomy & Physiology II with Lab	UG	fully online	Columbia2026f	TRUE	TRUE
-physio	Columbia	BMENE4001	BMEN E4001 Quantitative Physiology I	G		Columbia2026b	FALSE	FALSE
-physio	Columbia	BMENE4002	BMEN E4002 Quant Physiology II:Organ Syst.	G		Columbia2026b	FALSE	FALSE
-physio	Columbia	BMENE6003	BMEN E6003 Comp Modeling-Physiol Systems	G		Columbia2026b	FALSE	FALSE
+physio	Columbia	NURS4105N	NURS4105N Human Anatomy & Physiology I with Lab	Undergraduate	fully online	Columbia2026e	TRUE	TRUE
+physio	Columbia	NURS4106N	NURS4106N Human Anatomy & Physiology II with Lab	Undergraduate	fully online	Columbia2026f	TRUE	TRUE
+physio	Columbia	BMENE4001	BMEN E4001 Quantitative Physiology I	Graduate		Columbia2026b	FALSE	FALSE
+physio	Columbia	BMENE4002	BMEN E4002 Quant Physiology II:Organ Syst.	Graduate		Columbia2026b	FALSE	FALSE
+physio	Columbia	BMENE6003	BMEN E6003 Comp Modeling-Physiol Systems	Graduate		Columbia2026b	FALSE	FALSE
 physio	UF	GMS6440	GMS 6440 Fundamentals of Medical Physiology		self-paced	UF2026d	TRUE	TRUE
 physio	UF	GMS6474	GMS 6474 Medical Cardiovascular and Muscle Physiology		self-paced	UF2026h	TRUE	TRUE
 physio	UF	GMS6401	GMS 6401 Medical Renal Physiology		Online	UF2026an	TRUE	TRUE
 physio	UF	GMS6419	GMS 6419 Medical Endocrinology and Reproduction		Online	UF2026ao	TRUE	TRUE
 physio	UF	GMS6479	GMS 6479 Medical Gastrointestinal Physiology		Online	UF2026ap	TRUE	TRUE
-physio	Harvard	BIOSE65d	BIOS E-65d Clinical Anatomy and Physiology II	UG, G	Online Synchronous	Harvard2026af	TRUE	TRUE
-physio	Harvard	BIOSE65c	BIOS E-65c Clinical Anatomy and Physiology I	UG, G	Live Attendance Web Conference	Harvard2026ar	TRUE	TRUE
-physio	Harvard	BIOSE163	BIOS E-163 Human Endocrine Physiology	UG, G	Flexible Attendance Web Conference	Harvard2026j	TRUE	TRUE
-physio	JHU	NR110205	NR.110.205 Physiology with Lab	UG	online	JHU2026m	FALSE	FALSE
+physio	Harvard	BIOSE65d	BIOS E-65d Clinical Anatomy and Physiology II	Undergraduate, Graduate	Online Synchronous	Harvard2026af	TRUE	TRUE
+physio	Harvard	BIOSE65c	BIOS E-65c Clinical Anatomy and Physiology I	Undergraduate, Graduate	Live Attendance Web Conference	Harvard2026ar	TRUE	TRUE
+physio	Harvard	BIOSE163	BIOS E-163 Human Endocrine Physiology	Undergraduate, Graduate	Flexible Attendance Web Conference	Harvard2026j	TRUE	TRUE
+physio	JHU	NR110205	NR.110.205 Physiology with Lab	Undergraduate	online	JHU2026m	FALSE	FALSE
 physio	JHU	EN585602	EN.585.602 Physiology for Applied Biomedical Engineering II			JHU2026da	TRUE	FALSE
 physio	JHU	EN585762	EN.585.762 Computational Biomechanics and Physiological Modeling			JHU2026db	TRUE	FALSE
 physio	JHU	EN585601	EN.585.601 Physiology for Applied Biomedical Engineering I			JHU2026b	TRUE	FALSE
-physio	UMD	BIOE654	BIOE654 Physiology for Bioengineers	G	ONLINE	UMD2026f	TRUE	TRUE
+physio	UMD	BIOE654	BIOE654 Physiology for Bioengineers	Graduate	ONLINE	UMD2026f	TRUE	TRUE
 physio	OSU	BI255	BI 255 Principles of Human Anatomy and Physiology		Online	OSU2026cl	TRUE	TRUE
 physio	OSU	BI256	BI 256 Principles of Human Anatomy and Physiology		Online	OSU2026cn	TRUE	TRUE
 physio	OSU	BI254	BI 254 Principles of Human Anatomy and Physiology			OSU2026a	TRUE	FALSE
 physio	Purdue	BME51000	BME51000 Neural Mechanisms of Health and Disease		Online	Purdue2026o	TRUE	FALSE
-physio	Queens	PHGY170	PHGY 170 Human Cell Physiology	UG	online	Queens2026a	FALSE	TRUE
-physio	Queens	PHGY215	PHGY 215 Principles of Mammalian Physiology I	UG	online	Queens2026a	FALSE	TRUE
-physio	Queens	PHGY216	PHGY 216 Principles of Mammalian Physiology II	UG	online	Queens2026a	FALSE	TRUE
+physio	Queens	PHGY170	PHGY 170 Human Cell Physiology	Undergraduate	online	Queens2026a	FALSE	TRUE
+physio	Queens	PHGY215	PHGY 215 Principles of Mammalian Physiology I	Undergraduate	online	Queens2026a	FALSE	TRUE
+physio	Queens	PHGY216	PHGY 216 Principles of Mammalian Physiology II	Undergraduate	online	Queens2026a	FALSE	TRUE
 physio	UCSD	BIOLX40368	BIOL-X403.68 Human Physiology with Lab		Online	UCSD2026z	TRUE	TRUE
 physio	UCSD	BIOLX40340	BIOL-X403.40 Human Physiology		Online	UCSD2026a	TRUE	TRUE
 physio	UCLA	LIFESCIXL7C	LIFESCI XL 7C Physiology and Human Biology		Live Online	UCLA2026ao	TRUE	TRUE
@@ -332,34 +332,34 @@ physio	UOC	Modelizaciondesistemasbiologicos	Modelización de sistemas biológico
 physio	SouthernCalifornia	BME501	BME 501 Advanced Topics in Biomedical Systems		online	SouthernCalifornia2026b	FALSE	TRUE
 physio	SouthernCalifornia	BME511	BME 511 Physiological Control Systems		online	SouthernCalifornia2026b	FALSE	TRUE
 physio	SouthernCalifornia	BME502	BME 502 Advanced Studies of the Nervous System		online	SouthernCalifornia2026b	FALSE	TRUE
-physio	UTArlington	BIOL5366	BIOL 5366 Advanced Organismal Physiology	G	online and asynchronous	UTArlington2026a	FALSE	TRUE
-histopath	Berkeley	MCELLBIX475	MCELLBI X475 Pathophysiology		Online	Berkeley2026k	TRUE	TRUE
-histopath	Edinburgh	BIME11111	BIME11111 Histology	G	Online Distance Learning	Edinburgh2026e	TRUE	TRUE
-histopath	UF	GMS5630	GMS 5630 Medical Histology	G	Online	UF2026s	TRUE	TRUE
-histopath	Harvard	BIOSE162b	BIOS E-162b Human Pathophysiology II	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ag	TRUE	TRUE
-histopath	JHU	AS410614	AS.410.614 Clinicopathologic Foundations of Cancer			JHU2026cx	TRUE	FALSE
-histopath	OSU	BHS329	BHS 329 Mechanisms of Disease: Introduction to General Pathology		Online	OSU2026co	TRUE	TRUE
-histopath	Queens	PATH310	PATH 310 Foundational Pathology and Molecular Medicine	UG	online	Queens2026a	FALSE	TRUE
-histopath	Queens	ANAT309	ANAT 309 Functional Histology	UG		Queens2026a	FALSE	FALSE
-histopath	UCSD	FPMX40617	FPM-X406.17 Pathophysiology of Human Disease		Online	UCSD2026aa	TRUE	TRUE
-histopath	UCLA	PATHX406	PATH X 406 Histology for the Health Sciences: Organ Systems		Online	UCLA2026e	TRUE	TRUE
-histopath	UCLA	PHYSCIX45910	PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body		Online	UCLA2026au	TRUE	TRUE
-histopath	UOC	Fisiopatologia	Fisiopatología		online	UOC2026a	FALSE	FALSE
-histopath	UTArlington	BIOL5341	BIOL 5341 Histology	G	online and asynchronous	UTArlington2026a	FALSE	TRUE
-histopath	UW	PHARBE505	PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering	G	online	UW2026c	FALSE	TRUE
+physio	UTArlington	BIOL5366	BIOL 5366 Advanced Organismal Physiology	Graduate	online and asynchronous	UTArlington2026a	FALSE	TRUE
+pathology	Berkeley	MCELLBIX475	MCELLBI X475 Pathophysiology		Online	Berkeley2026k	TRUE	TRUE
+histology	Edinburgh	BIME11111	BIME11111 Histology	Graduate	Online Distance Learning	Edinburgh2026e	TRUE	TRUE
+histology	UF	GMS5630	GMS 5630 Medical Histology	Graduate	Online	UF2026s	TRUE	TRUE
+pathology	Harvard	BIOSE162b	BIOS E-162b Human Pathophysiology II	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ag	TRUE	TRUE
+pathology	JHU	AS410614	AS.410.614 Clinicopathologic Foundations of Cancer			JHU2026cx	TRUE	FALSE
+pathology	OSU	BHS329	BHS 329 Mechanisms of Disease: Introduction to General Pathology		Online	OSU2026co	TRUE	TRUE
+pathology	Queens	PATH310	PATH 310 Foundational Pathology and Molecular Medicine	Undergraduate	online	Queens2026a	FALSE	TRUE
+histology	Queens	ANAT309	ANAT 309 Functional Histology	Undergraduate		Queens2026a	FALSE	FALSE
+pathology	UCSD	FPMX40617	FPM-X406.17 Pathophysiology of Human Disease		Online	UCSD2026aa	TRUE	TRUE
+histology	UCLA	PATHX406	PATH X 406 Histology for the Health Sciences: Organ Systems		Online	UCLA2026e	TRUE	TRUE
+pathology	UCLA	PHYSCIX45910	PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body		Online	UCLA2026au	TRUE	TRUE
+pathology	UOC	Fisiopatologia	Fisiopatología		online	UOC2026a	FALSE	FALSE
+histology	UTArlington	BIOL5341	BIOL 5341 Histology	Graduate	online and asynchronous	UTArlington2026a	FALSE	TRUE
+pathology	UW	PHARBE505	PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering	Graduate	online	UW2026c	FALSE	TRUE
 biostat	Berkeley	STATX471	STAT X471 Introduction to Biostatistics		Online	Berkeley2026m	TRUE	TRUE
-biostat	Brandeis	RBIF111	RBIF 111 Biomedical Statistics with R	G	online	Brandeis2026c	FALSE	FALSE
+biostat	Brandeis	RBIF111	RBIF 111 Biomedical Statistics with R	Graduate	online	Brandeis2026c	FALSE	FALSE
 biostat	CWRU	EPOM405	EPOM 405 Applied Engineering Statistics		online	CWRU2026e	TRUE	TRUE
-biostat	Columbia	NURS4112N	NURS4112N Biostatistics	UG	fully online	Columbia2026g	TRUE	TRUE
-biostat	Columbia	BMENE4110	BMEN E4110 Biostatistics for Engineers	G		Columbia2026b	FALSE	FALSE
-biostat	Edinburgh	HEIN11039	HEIN11039 Introduction to statistics in health and social care	G	Online Distance Learning	Edinburgh2026k	TRUE	TRUE
-biostat	Edinburgh	PUHR11064	PUHR11064 Statistical Modelling for Epidemiology	G	Online Distance Learning	Edinburgh2026l	TRUE	TRUE
-biostat	Harvard	STATE102	STAT E-102 Fundamentals of Biostatistics	UG, G	Online Asynchronous or Online Synchronous	Harvard2026aj	TRUE	TRUE
-biostat	JHU	NR110202	NR.110.202 Biostatistics	UG	online	JHU2026m	FALSE	FALSE
+biostat	Columbia	NURS4112N	NURS4112N Biostatistics	Undergraduate	fully online	Columbia2026g	TRUE	TRUE
+biostat	Columbia	BMENE4110	BMEN E4110 Biostatistics for Engineers	Graduate		Columbia2026b	FALSE	FALSE
+biostat	Edinburgh	HEIN11039	HEIN11039 Introduction to statistics in health and social care	Graduate	Online Distance Learning	Edinburgh2026k	TRUE	TRUE
+biostat	Edinburgh	PUHR11064	PUHR11064 Statistical Modelling for Epidemiology	Graduate	Online Distance Learning	Edinburgh2026l	TRUE	TRUE
+biostat	Harvard	STATE102	STAT E-102 Fundamentals of Biostatistics	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026aj	TRUE	TRUE
+biostat	JHU	NR110202	NR.110.202 Biostatistics	Undergraduate	online	JHU2026m	FALSE	FALSE
 biostat	JHU	EN625603	EN.625.603 Statistical Methods and Data Analysis			JHU2026cr	TRUE	FALSE
 biostat	JHU	AS410645	AS.410.645 Biostatistics			JHU2026cs	TRUE	FALSE
-biostat	Northeastern	MATH7340	MATH 7340 Statistics for Bioinformatics	G	Online	Northeastern2026m	TRUE	TRUE
-biostat	NYU	BIGY7673	BI-GY 7673 Applied Biostatistics for Bioinformatics	G	online	NYU2026k	TRUE	TRUE
+biostat	Northeastern	MATH7340	MATH 7340 Statistics for Bioinformatics	Graduate	Online	Northeastern2026m	TRUE	TRUE
+biostat	NYU	BIGY7673	BI-GY 7673 Applied Biostatistics for Bioinformatics	Graduate	online	NYU2026k	TRUE	TRUE
 biostat	Purdue	BME50100	BME50100 Biostatistics		Online	Purdue2026h	TRUE	FALSE
 biostat	UCSD	BIOLX40405	BIOL-X404.05 Biostatistics		Online	UCSD2026ab	TRUE	TRUE
 biostat	UCLA	STATSXL13	STATS XL 13 Introduction to Statistical Methods for Life and Health Sciences		Live Online	UCLA2026av	TRUE	TRUE
@@ -373,14 +373,14 @@ biostat	UOC	M0165	M0.165 Análisis multivariante			UOC2026as	TRUE	TRUE
 biostat	UOC	Estadistica	Estadística		100% Online	UOC2026e	TRUE	TRUE
 biostat	UOC	Fundamentosdeestadistica	Fundamentos de estadística		100% Online	UOC2026f	TRUE	TRUE
 biostat	UOC	Bioestadistica	Bioestadística		online	UOC2026a	FALSE	FALSE
-biostat	UTAustin	PSY317L	PSY 317L Introduction to Statistics for the Behavioral Sciences	UG	Self-Paced Online	UTAustin2026p	TRUE	TRUE
-biostat	UTAustin	DSC395T	DSC395T Data Science for Health Discovery and Innovation	G	online	UTAustin2026l	TRUE	TRUE
-biostat	UTHealth	BMI5352	BMI 5352 Statistical Methods in Biomedical Informatics	G	online	UTHealth2026b	FALSE	TRUE
+biostat	UTAustin	PSY317L	PSY 317L Introduction to Statistics for the Behavioral Sciences	Undergraduate	Self-Paced Online	UTAustin2026p	TRUE	TRUE
+biostat	UTAustin	DSC395T	DSC395T Data Science for Health Discovery and Innovation	Graduate	online	UTAustin2026l	TRUE	TRUE
+biostat	UTHealth	BMI5352	BMI 5352 Statistical Methods in Biomedical Informatics	Graduate	online	UTHealth2026b	FALSE	TRUE
 biostat	UW	BIOST511	BIOST 511 Medical Biometry I		Online	UW2026i	TRUE	TRUE
 biostat	UW	BIOST512	BIOST 512 Medical Biometry II		Online	UW2026j	TRUE	TRUE
 biostat	UW	BIOST513	BIOST 513 Medical Biometry III		Online	UW2026k	TRUE	TRUE
-biomech	Columbia	BMENE4302	BMEN E4302 Biomechanics of Musculoskeletal Soft Tis.	G		Columbia2026b	FALSE	FALSE
-biomech	Columbia	BMENE4310	BMEN E4310 Solid Biomechanics	G		Columbia2026b	FALSE	FALSE
+biomech	Columbia	BMENE4302	BMEN E4302 Biomechanics of Musculoskeletal Soft Tis.	Graduate		Columbia2026b	FALSE	FALSE
+biomech	Columbia	BMENE4310	BMEN E4310 Solid Biomechanics	Graduate		Columbia2026b	FALSE	FALSE
 biomech	JHU	EN585631	EN.585.631 Introduction to Biomechanics			JHU2026cm	TRUE	FALSE
 biomech	JHU	EN585718	EN.585.718 Biological Solid & Fluid Mechanics			JHU2026cn	TRUE	FALSE
 biomech	JHU	EN585720	EN.585.720 Orthopedic Biomechanics			JHU2026co	TRUE	FALSE
@@ -389,19 +389,19 @@ biomech	JHU	EN535663	EN.535.663 Biosolid Mechanics			JHU2026cq	TRUE	FALSE
 biomech	Purdue	BME54200	BME54200 Cell and Tissue Mechanics		Online	Purdue2026i	TRUE	FALSE
 biomech	UOC	Biomecanica	Biomecánica		online	UOC2026a	FALSE	FALSE
 biomat	CWRU	EBME406	EBME 406 Polymers in Medicine		online	CWRU2026g	TRUE	TRUE
-biomat	Columbia	BMENE4501	BMEN E4501 Biomaterials and Scaffold Design	G		Columbia2026b	FALSE	FALSE
-biomat	Columbia	BMENE6505	BMEN E6505 Advanced Biomaterials for Tissue Engineering	G		Columbia2026b	FALSE	FALSE
-biomat	Edinburgh	BIME11156	BIME11156 Artificial Organs	G	Online Distance Learning	Edinburgh2026j	TRUE	TRUE
-biomat	UF	EMA6580	EMA 6580 Science of Biomaterials I	G	online	UF2026ah	TRUE	FALSE
-biomat	UF	EMA6581	EMA 6581 Polymeric Biomaterials	G	online	UF2026ai	TRUE	FALSE
+biomat	Columbia	BMENE4501	BMEN E4501 Biomaterials and Scaffold Design	Graduate		Columbia2026b	FALSE	FALSE
+biomat	Columbia	BMENE6505	BMEN E6505 Advanced Biomaterials for Tissue Engineering	Graduate		Columbia2026b	FALSE	FALSE
+biomat	Edinburgh	BIME11156	BIME11156 Artificial Organs	Graduate	Online Distance Learning	Edinburgh2026j	TRUE	TRUE
+biomat	UF	EMA6580	EMA 6580 Science of Biomaterials I	Graduate	online	UF2026ah	TRUE	FALSE
+biomat	UF	EMA6581	EMA 6581 Polymeric Biomaterials	Graduate	online	UF2026ai	TRUE	FALSE
 biomat	JHU	EN585708	EN.585.708 Biomaterials			JHU2026ck	TRUE	FALSE
 biomat	JHU	EN515607	EN.515.607 Introductory Biomaterials			JHU2026cl	TRUE	FALSE
 biomat	Purdue	MSE52700	MSE52700 Introduction to Biomaterials		Online	Purdue2026j	TRUE	FALSE
 biomat	UOC	Ingenieriadematerialesybiomateriales	Ingeniería de materiales y biomateriales		online	UOC2026a	FALSE	FALSE
 biomat	UOC	Ingenieriadetejidos	Ingeniería de tejidos		online	UOC2026a	FALSE	FALSE
 instrum	CWRU	EBME401D	EBME 401D Biomedical Instrumentation & Signal Processing		online	CWRU2026b	FALSE	TRUE
-instrum	Columbia	BMEEE4740	BMEE E4740 Bioinstrumentation	G		Columbia2026b	FALSE	FALSE
-instrum	UF	BME5580	BME 5580 Introduction to Microfluidics and BioMEMS	G	online	UF2026ag	TRUE	FALSE
+instrum	Columbia	BMEEE4740	BMEE E4740 Bioinstrumentation	Graduate		Columbia2026b	FALSE	FALSE
+instrum	UF	BME5580	BME 5580 Introduction to Microfluidics and BioMEMS	Graduate	online	UF2026ag	TRUE	FALSE
 instrum	JHU	EN585616	EN.585.616 Principles of Medical Instrumentation and Devices			JHU2026cy	TRUE	FALSE
 instrum	JHU	EN585613	EN.585.613 Medical Sensors & Devices			JHU2026cz	TRUE	FALSE
 instrum	UMD	BIOE658W	BIOE658W Biosensor Techniques, Instrumentation, and Applications		online	UMD2026g	TRUE	TRUE
@@ -410,59 +410,60 @@ instrum	UIUC	BIOE572	BIOE 572 Biological Measurement II		Online	UIUC2026aq	TRUE	
 instrum	UOC	Teoriadecircuitos	Teoría de circuitos		100% Online	UOC2026d	TRUE	TRUE
 instrum	UOC	Electronicaaplicada	Electrónica aplicada		online	UOC2026a	FALSE	FALSE
 instrum	UOC	Biosensores	Biosensores		online	UOC2026a	FALSE	FALSE
-signals	CWRU	EBME410	EBME 410 Medical Imaging Fundamentals		online	CWRU2026h	TRUE	TRUE
+imaging	CWRU	EBME410	EBME 410 Medical Imaging Fundamentals		online	CWRU2026h	TRUE	TRUE
 signals	CWRU	EBME421	EBME 421 Bioelectric Phenomena		online	CWRU2026b	FALSE	TRUE
-signals	Columbia	BMENE4410	BMEN E4410 Prin of Ultrasound in Medicine	G		Columbia2026b	FALSE	FALSE
-signals	Columbia	BMENE4420	BMEN E4420 Signal Modeling	G		Columbia2026b	FALSE	FALSE
-signals	Columbia	BMENE4430	BMEN E4430 Principles of Magnetic Resonance Imaging	G		Columbia2026b	FALSE	FALSE
-signals	Edinburgh	BIME11110	BIME11110 Imaging	G	Online Distance Learning	Edinburgh2026i	TRUE	TRUE
-signals	UF	EEE6512	EEE 6512 Image Processing and Computer Vision	G	online	UF2026ak	TRUE	FALSE
+imaging	Columbia	BMENE4410	BMEN E4410 Prin of Ultrasound in Medicine	Graduate		Columbia2026b	FALSE	FALSE
+signals	Columbia	BMENE4420	BMEN E4420 Signal Modeling	Graduate		Columbia2026b	FALSE	FALSE
+imaging	Columbia	BMENE4430	BMEN E4430 Principles of Magnetic Resonance Imaging	Graduate		Columbia2026b	FALSE	FALSE
+imaging	Edinburgh	BIME11110	BIME11110 Imaging	Graduate	Online Distance Learning	Edinburgh2026i	TRUE	TRUE
+imaging	UF	EEE6512	EEE 6512 Image Processing and Computer Vision	Graduate	online	UF2026ak	TRUE	FALSE
 signals	JHU	EN585732	EN.585.732 Advanced Signal Processing for Biomedical Engineers			JHU2026dc	TRUE	FALSE
-signals	JHU	EN585703	EN.585.703 Applied Medical Image Processing			JHU2026dd	TRUE	FALSE
-signals	JHU	EN585704	EN.585.704 Principles of Medical Imaging			JHU2026de	TRUE	FALSE
-signals	JHU	EN585741	EN.585.741 MR Imaging in Medicine			JHU2026df	TRUE	FALSE
-signals	UMD	BIOE658B	BIOE658B Introduction to Medical Image Analysis		online	UMD2026b	FALSE	TRUE
+imaging	JHU	EN585703	EN.585.703 Applied Medical Image Processing			JHU2026dd	TRUE	FALSE
+imaging	JHU	EN585704	EN.585.704 Principles of Medical Imaging			JHU2026de	TRUE	FALSE
+imaging	JHU	EN585741	EN.585.741 MR Imaging in Medicine			JHU2026df	TRUE	FALSE
+imaging	UMD	BIOE658B	BIOE658B Introduction to Medical Image Analysis		online	UMD2026b	FALSE	TRUE
 signals	Purdue	BME51100	BME51100 Biomedical Signal Processing		Online	Purdue2026l	TRUE	FALSE
-signals	Purdue	BME53000	BME53000 Medical Imaging Diagnostic Technologies		Online	Purdue2026m	TRUE	FALSE
-signals	Purdue	BME55500ECE59500	BME55500/ECE59500 Magnetic Resonance Imaging (MRI) Theory		Online	Purdue2026n	TRUE	FALSE
-signals	Stanford	BMDS260	BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation	G		Stanford2026l	TRUE	FALSE
-signals	UIUC	BIOE484	BIOE 484 Stat Analys Biomed Images		Online	UIUC2026an	TRUE	TRUE
-signals	UIUC	BIOE486	BIOE 486 Appl Deep Learn Biomed Imaging		Online	UIUC2026ao	TRUE	TRUE
-signals	UIUC	BIOE580	BIOE 580 Foundations of Imaging Science		Online	UIUC2026ap	TRUE	TRUE
-signals	UOC	Sistemasdeimagenbiomedica	Sistemas de imagen biomédica		online	UOC2026a	FALSE	FALSE
-signals	UOC	Procesamientodeimagenesbiomedicas	Procesamiento de imágenes biomédicas		online	UOC2026a	FALSE	FALSE
+imaging	Purdue	BME53000	BME53000 Medical Imaging Diagnostic Technologies		Online	Purdue2026m	TRUE	FALSE
+imaging	Purdue	BME55500ECE59500	BME55500/ECE59500 Magnetic Resonance Imaging (MRI) Theory		Online	Purdue2026n	TRUE	FALSE
+imaging	Stanford	BMDS260	BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation	Graduate		Stanford2026l	TRUE	FALSE
+imaging	UIUC	BIOE484	BIOE 484 Stat Analys Biomed Images		Online	UIUC2026an	TRUE	TRUE
+imaging	UIUC	BIOE486	BIOE 486 Appl Deep Learn Biomed Imaging		Online	UIUC2026ao	TRUE	TRUE
+imaging	UIUC	BIOE580	BIOE 580 Foundations of Imaging Science		Online	UIUC2026ap	TRUE	TRUE
+imaging	UOC	Sistemasdeimagenbiomedica	Sistemas de imagen biomédica		online	UOC2026a	FALSE	FALSE
+imaging	UOC	Procesamientodeimagenesbiomedicas	Procesamiento de imágenes biomédicas		online	UOC2026a	FALSE	FALSE
 signals	SouthernCalifornia	BME513	BME 513 Signal and Systems Analysis		online	SouthernCalifornia2026b	FALSE	TRUE
-signals	SouthernCalifornia	BME525	BME 525 Advanced Biomedical Imaging		online	SouthernCalifornia2026b	FALSE	TRUE
-signals	SouthernCalifornia	BME527	BME 527 Integration of Medical Imaging Systems		online	SouthernCalifornia2026h	TRUE	TRUE
-signals	UTHealth	BMI6331	BMI 6331 Medical Imaging and Signal Pattern Recognition	G	online	UTHealth2026b	FALSE	TRUE
+imaging	SouthernCalifornia	BME525	BME 525 Advanced Biomedical Imaging		online	SouthernCalifornia2026b	FALSE	TRUE
+imaging	SouthernCalifornia	BME527	BME 527 Integration of Medical Imaging Systems		online	SouthernCalifornia2026h	TRUE	TRUE
+signals	UTHealth	BMI6331	BMI 6331 Medical Imaging and Signal Pattern Recognition	Graduate	online	UTHealth2026b	FALSE	TRUE
+imaging	UTHealth	BMI6331	BMI 6331 Medical Imaging and Signal Pattern Recognition	Graduate	online	UTHealth2026b	FALSE	TRUE
 transport	CWRU	EBME432	EBME 432 Quantitative Analysis of Physiological Systems		online	CWRU2026b	FALSE	TRUE
-transport	UF	EMA6136	EMA 6136 Diffusion, Kinetics, and Transport Phenomena	G	online	UF2026aj	TRUE	FALSE
-transport	UF	EML6934	EML 6934 Energy Transport at the Nanoscale	G	online	UF2026al	TRUE	FALSE
+transport	UF	EMA6136	EMA 6136 Diffusion, Kinetics, and Transport Phenomena	Graduate	online	UF2026aj	TRUE	FALSE
+transport	UF	EML6934	EML 6934 Energy Transport at the Nanoscale	Graduate	online	UF2026al	TRUE	FALSE
 transport	JHU	EN545604	EN.545.604 Transport Phenomena in Practice			JHU2026di	TRUE	FALSE
-transport	UTAustin	ME383M	ME 383M Heat Transfer in Industrial Systems	G	online	UTAustin2026o	FALSE	TRUE
-transport	UTAustin	ME384M	ME 384M Fluid Mechanics in Industrial Processes	G	online	UTAustin2026o	FALSE	TRUE
-bioinf	Brandeis	RBIF100	RBIF 100 Bioinformatics Scripting and Databases with Python	G	online	Brandeis2026c	FALSE	FALSE
-bioinf	Brandeis	RBIF109	RBIF 109 Biological Sequence Analysis	G	online	Brandeis2026c	FALSE	FALSE
-bioinf	Brandeis	RBIF114	RBIF 114 Molecular Profiling and Biomarker Discovery	G	online	Brandeis2026c	FALSE	FALSE
-bioinf	Brandeis	RBIF115	RBIF 115 Statistical Genetics	G	online	Brandeis2026c	FALSE	FALSE
-bioinf	Harvard	BIOTE104	BIOT E-104 Introductory Bioinformatics	G	Online Asynchronous or Online Synchronous	Harvard2026al	TRUE	TRUE
-bioinf	Harvard	BIOTE105	BIOT E-105 Bioinformatics: Fundamentals of Sequence Analysis	G	Online Synchronous	Harvard2026am	TRUE	TRUE
-bioinf	Harvard	BIOSE45	BIOS E-45 Introduction to Genomics	UG, G	Online Asynchronous or Online Synchronous	Harvard2026an	TRUE	TRUE
-bioinf	Harvard	BIOSE40	BIOS E-40 Introduction to Proteomics	UG, G	online	Harvard2026t	TRUE	TRUE
+transport	UTAustin	ME383M	ME 383M Heat Transfer in Industrial Systems	Graduate	online	UTAustin2026o	FALSE	TRUE
+transport	UTAustin	ME384M	ME 384M Fluid Mechanics in Industrial Processes	Graduate	online	UTAustin2026o	FALSE	TRUE
+bioinf	Brandeis	RBIF100	RBIF 100 Bioinformatics Scripting and Databases with Python	Graduate	online	Brandeis2026c	FALSE	FALSE
+bioinf	Brandeis	RBIF109	RBIF 109 Biological Sequence Analysis	Graduate	online	Brandeis2026c	FALSE	FALSE
+bioinf	Brandeis	RBIF114	RBIF 114 Molecular Profiling and Biomarker Discovery	Graduate	online	Brandeis2026c	FALSE	FALSE
+bioinf	Brandeis	RBIF115	RBIF 115 Statistical Genetics	Graduate	online	Brandeis2026c	FALSE	FALSE
+bioinf	Harvard	BIOTE104	BIOT E-104 Introductory Bioinformatics	Graduate	Online Asynchronous or Online Synchronous	Harvard2026al	TRUE	TRUE
+bioinf	Harvard	BIOTE105	BIOT E-105 Bioinformatics: Fundamentals of Sequence Analysis	Graduate	Online Synchronous	Harvard2026am	TRUE	TRUE
+bioinf	Harvard	BIOSE45	BIOS E-45 Introduction to Genomics	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026an	TRUE	TRUE
+bioinf	Harvard	BIOSE40	BIOS E-40 Introduction to Proteomics	Undergraduate, Graduate	online	Harvard2026t	TRUE	TRUE
 bioinf	JHU	EN605651	EN.605.651 Principles of Bioinformatics			JHU2026cd	TRUE	FALSE
 bioinf	JHU	EN605653	EN.605.653 Computational Genomics			JHU2026ce	TRUE	FALSE
 bioinf	JHU	AS410633	AS.410.633 Introduction to Bioinformatics			JHU2026cf	TRUE	FALSE
 bioinf	JHU	AS410666	AS.410.666 Next Generation DNA Sequencing and Analysis			JHU2026cg	TRUE	FALSE
 bioinf	UMD	BIOE658F	BIOE658F Applications of Bioinformatics		online	UMD2026b	FALSE	TRUE
-bioinf	Northeastern	BINF6310	BINF 6310 Introduction to Bioinformatics	G	Online	Northeastern2026i	TRUE	TRUE
-bioinf	Northeastern	BINF6400	BINF 6400 Genomics in Bioinformatics	G	Online	Northeastern2026j	TRUE	TRUE
-bioinf	Northeastern	BINF6420	BINF 6420 Omics in Bioinformatics	G	Online	Northeastern2026k	TRUE	TRUE
-bioinf	Northeastern	BINF6430	BINF 6430 Transcriptomics in Bioinformatics	G	Online	Northeastern2026l	TRUE	TRUE
-bioinf	NYU	BIGY7453	BI-GY 7453 Algorithms and Data Structures for Bioinformatics	G	online	NYU2026f	TRUE	TRUE
-bioinf	NYU	BIGY7653	BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics	G	online	NYU2026g	TRUE	TRUE
-bioinf	NYU	BIGY7633	BI-GY 7633 Transcriptomics	G	online	NYU2026h	TRUE	TRUE
-bioinf	NYU	BIGY7543	BI-GY 7543 Proteomics for Bioinformatics	G	online	NYU2026i	TRUE	TRUE
-bioinf	Stanford	BMDS214	BMDS 214 Representations and Algorithms for Computational Molecular Biology	G		Stanford2026j	TRUE	FALSE
+bioinf	Northeastern	BINF6310	BINF 6310 Introduction to Bioinformatics	Graduate	Online	Northeastern2026i	TRUE	TRUE
+bioinf	Northeastern	BINF6400	BINF 6400 Genomics in Bioinformatics	Graduate	Online	Northeastern2026j	TRUE	TRUE
+bioinf	Northeastern	BINF6420	BINF 6420 Omics in Bioinformatics	Graduate	Online	Northeastern2026k	TRUE	TRUE
+bioinf	Northeastern	BINF6430	BINF 6430 Transcriptomics in Bioinformatics	Graduate	Online	Northeastern2026l	TRUE	TRUE
+bioinf	NYU	BIGY7453	BI-GY 7453 Algorithms and Data Structures for Bioinformatics	Graduate	online	NYU2026f	TRUE	TRUE
+bioinf	NYU	BIGY7653	BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics	Graduate	online	NYU2026g	TRUE	TRUE
+bioinf	NYU	BIGY7633	BI-GY 7633 Transcriptomics	Graduate	online	NYU2026h	TRUE	TRUE
+bioinf	NYU	BIGY7543	BI-GY 7543 Proteomics for Bioinformatics	Graduate	online	NYU2026i	TRUE	TRUE
+bioinf	Stanford	BMDS214	BMDS 214 Representations and Algorithms for Computational Molecular Biology	Graduate		Stanford2026j	TRUE	FALSE
 bioinf	UCSD	BIOLX40236	BIOL-X402.36 Bioinformatics Fundamentals		Online	UCSD2026ac	TRUE	TRUE
 bioinf	UOC	M0151	M0.151 Herramientas informáticas para la bioinformática			UOC2026ah	TRUE	TRUE
 bioinf	UOC	M0152	M0.152 Programación para la bioinformática			UOC2026ai	TRUE	TRUE
@@ -471,34 +472,51 @@ bioinf	UOC	M0157	M0.157 Análisis de datos ómicos			UOC2026an	TRUE	TRUE
 bioinf	UOC	M0159	M0.159 Biología estructural			UOC2026ao	TRUE	TRUE
 bioinf	UOC	M0163	M0.163 Machine Learning			UOC2026ar	TRUE	TRUE
 bioinf	UOC	Bioinformatica	Bioinformática		online	UOC2026a	FALSE	FALSE
-bioinf	UTArlington	BIOL5340	BIOL 5340 Bioinformatics	G	online and asynchronous	UTArlington2026a	FALSE	TRUE
-bioinf	UTArlington	BIOL5335	BIOL 5335 Essentials of Genomics	G	online and asynchronous	UTArlington2026a	FALSE	TRUE
-bioinf	UTHealth	BMI5330	BMI 5330 Introduction to Bioinformatics	G	online	UTHealth2026b	FALSE	TRUE
-bioinf	UTHealth	BMI5332	BMI 5332 Statistical Analysis of Genomic Data	G	online	UTHealth2026b	FALSE	TRUE
-bioinf	UTHealth	BMI6332	BMI 6332 Genomics and Precision Medicine	G	online	UTHealth2026b	FALSE	TRUE
-sysbio	Brandeis	RBIF108	RBIF 108 Computational Systems Biology	G	online	Brandeis2026c	FALSE	FALSE
-sysbio	Brandeis	RBIF112	RBIF 112 Mathematical Modeling for Bioinformatics	G	online	Brandeis2026c	FALSE	FALSE
-sysbio	Brandeis	RBIF101	RBIF 101 Structural Bioinformatics	G	online	Brandeis2026c	FALSE	FALSE
-sysbio	Harvard	BIOSE68	BIOS E-68 Systems Biology	UG, G	Online Asynchronous or Online Synchronous	Harvard2026ak	TRUE	TRUE
+bioinf	UTArlington	BIOL5340	BIOL 5340 Bioinformatics	Graduate	online and asynchronous	UTArlington2026a	FALSE	TRUE
+bioinf	UTArlington	BIOL5335	BIOL 5335 Essentials of Genomics	Graduate	online and asynchronous	UTArlington2026a	FALSE	TRUE
+bioinf	UTHealth	BMI5330	BMI 5330 Introduction to Bioinformatics	Graduate	online	UTHealth2026b	FALSE	TRUE
+bioinf	UTHealth	BMI5332	BMI 5332 Statistical Analysis of Genomic Data	Graduate	online	UTHealth2026b	FALSE	TRUE
+bioinf	UTHealth	BMI6332	BMI 6332 Genomics and Precision Medicine	Graduate	online	UTHealth2026b	FALSE	TRUE
+sysbio	Brandeis	RBIF108	RBIF 108 Computational Systems Biology	Graduate	online	Brandeis2026c	FALSE	FALSE
+sysbio	Brandeis	RBIF112	RBIF 112 Mathematical Modeling for Bioinformatics	Graduate	online	Brandeis2026c	FALSE	FALSE
+sysbio	Brandeis	RBIF101	RBIF 101 Structural Bioinformatics	Graduate	online	Brandeis2026c	FALSE	FALSE
+sysbio	Harvard	BIOSE68	BIOS E-68 Systems Biology	Undergraduate, Graduate	Online Asynchronous or Online Synchronous	Harvard2026ak	TRUE	TRUE
 sysbio	JHU	EN605755	EN.605.755 Systems Biology			JHU2026dg	TRUE	FALSE
 sysbio	JHU	EN605620	EN.605.620 Algorithms for Bioinformatics			JHU2026dh	TRUE	FALSE
-sysbio	Northeastern	BINF6200	BINF 6200 Bioinformatics Programming	G	Online	Northeastern2026g	TRUE	TRUE
-sysbio	Northeastern	BINF6250	BINF 6250 Algorithmic Foundations in Bioinformatics	G	Online	Northeastern2026h	TRUE	TRUE
-sysbio	NYU	BIGY7733	BI-GY 7733 Translational Genomics and Computational Biology	G	online	NYU2026l	TRUE	TRUE
-sysbio	NYU	BIGY7743	BI-GY 7743 Machine Learning and Data Science for Bioinformatics	G	online	NYU2026a	FALSE	TRUE
-sysbio	Stanford	BMDS214	BMDS 214 Representations and Algorithms for Computational Molecular Biology	G		Stanford2026j	TRUE	FALSE
-sysbio	Stanford	BMDS210	BMDS 210 Introduction to Biomedical Informatics: Fundamental Methods	G		Stanford2026i	TRUE	FALSE
+sysbio	Northeastern	BINF6200	BINF 6200 Bioinformatics Programming	Graduate	Online	Northeastern2026g	TRUE	TRUE
+sysbio	Northeastern	BINF6250	BINF 6250 Algorithmic Foundations in Bioinformatics	Graduate	Online	Northeastern2026h	TRUE	TRUE
+sysbio	NYU	BIGY7733	BI-GY 7733 Translational Genomics and Computational Biology	Graduate	online	NYU2026l	TRUE	TRUE
+sysbio	NYU	BIGY7743	BI-GY 7743 Machine Learning and Data Science for Bioinformatics	Graduate	online	NYU2026a	FALSE	TRUE
+sysbio	Stanford	BMDS214	BMDS 214 Representations and Algorithms for Computational Molecular Biology	Graduate		Stanford2026j	TRUE	FALSE
+sysbio	Stanford	BMDS210	BMDS 210 Introduction to Biomedical Informatics: Fundamental Methods	Graduate		Stanford2026i	TRUE	FALSE
 sysbio	UIUC	BIOE432	BIOE 432 Systems Biology		Online	UIUC2026f	TRUE	TRUE
-sysbio	UTHealth	BMI5333	BMI 5333 Systems Medicine: Principles and Practice	G	online	UTHealth2026b	FALSE	TRUE
-biotech	Brandeis	RABE110	RABE 110 Synthetic Biology and Genome Engineering	G	online	Brandeis2026c	FALSE	FALSE
-biotech	Brandeis	RABE115	RABE 115 Bioprocessing and Biomanufacturing	G	online	Brandeis2026c	FALSE	FALSE
-biotech	Harvard	BIOSE245	BIOS E-245 CRISPR: Gene Editing Applications for Health Care and Biotechnology	G	Online Synchronous	Harvard2026ap	TRUE	TRUE
-biotech	Harvard	BIOTE206	BIOT E-206 Emerging Technologies in Biotechnology: Therapeutic Modalities and Drug Development	G	Online Synchronous	Harvard2026aq	TRUE	TRUE
+sysbio	UTHealth	BMI5333	BMI 5333 Systems Medicine: Principles and Practice	Graduate	online	UTHealth2026b	FALSE	TRUE
+biotech	Brandeis	RABE110	RABE 110 Synthetic Biology and Genome Engineering	Graduate	online	Brandeis2026c	FALSE	FALSE
+biotech	Brandeis	RABE115	RABE 115 Bioprocessing and Biomanufacturing	Graduate	online	Brandeis2026c	FALSE	FALSE
+biotech	Harvard	BIOSE245	BIOS E-245 CRISPR: Gene Editing Applications for Health Care and Biotechnology	Graduate	Online Synchronous	Harvard2026ap	TRUE	TRUE
+biotech	Harvard	BIOTE206	BIOT E-206 Emerging Technologies in Biotechnology: Therapeutic Modalities and Drug Development	Graduate	Online Synchronous	Harvard2026aq	TRUE	TRUE
 biotech	JHU	EN585746	EN.585.746 Biochemical and Cellular Engineering			JHU2026ct	TRUE	FALSE
 biotech	JHU	AS410656	AS.410.656 Recombinant DNA Laboratory			JHU2026cu	TRUE	FALSE
 biotech	UMD	BIOE658G	BIOE658G Genome Editing and Synthetic Biology		online	UMD2026b	FALSE	TRUE
-biotech	Northeastern	BIOT5120	BIOT 5120 Foundations in Biotechnology	G	Online	Northeastern2026n	TRUE	TRUE
-biotech	Northeastern	BIOT5750	BIOT 5750 Molecular Approaches in Biotechnology	G	Online	Northeastern2026o	TRUE	TRUE
-biotech	NYU	BIGY7683	BI-GY 7683 Biology and Biotechnology for Bioinformatics	G	online	NYU2026j	TRUE	TRUE
+biotech	Northeastern	BIOT5120	BIOT 5120 Foundations in Biotechnology	Graduate	Online	Northeastern2026n	TRUE	TRUE
+biotech	Northeastern	BIOT5750	BIOT 5750 Molecular Approaches in Biotechnology	Graduate	Online	Northeastern2026o	TRUE	TRUE
+biotech	NYU	BIGY7683	BI-GY 7683 Biology and Biotechnology for Bioinformatics	Graduate	online	NYU2026j	TRUE	TRUE
 biotech	Purdue	BME52300	BME52300 Stem Cell Technologies		Online	Purdue2026p	TRUE	FALSE
 biotech	UIUC	BIOE487	BIOE 487 Stem Cell Bioengineering		Online	UIUC2026ar	TRUE	TRUE
+bioinf	UB	InteligenciaArtificialSalud	Inteligencia Artificial, Gestión de Datos y Bioinformática en el Ámbito de la Salud		Online	UB2026b	TRUE	TRUE
+imaging	UB	RadioterapiaGuiadaporImagen	Radioterapia Guiada por Imagen		Online	UB2026c	TRUE	TRUE
+biostat	UIC	Bioestadistica1	Bioestadística 1		Modalidad totalmente online	UIC2026b	TRUE	TRUE
+biostat	UIC	Bioestadistica2	Bioestadística 2		Modalidad totalmente online	UIC2026c	TRUE	TRUE
+biology	UBA	Biologia008	Biología (008)			UBA2026b	FALSE	TRUE
+biology	UBA	Biologia054	Biología e Introducción a la Biología Celular (054)			UBA2026b	FALSE	TRUE
+biology	UBA	Biologia091	Biología e Introducción a la Biología Celular B (091)			UBA2026b	FALSE	TRUE
+ai	UB	IAGenerativaProgramaR	Bases para la Integración de la IA Generativa y el Programa R en Investigación de Medicina y Ciencias de la Salud		Online	UB2026d	TRUE	TRUE
+data	UB	CienciadelosDatos	Ciencia de los Datos (Data Science), Aplicaciones en Biología y Medicina con Python y R		Online	UB2026e	TRUE	TRUE
+data	UCM	M0682702	Análisis de datos con Python		Online	UCM2026c	TRUE	TRUE
+ai	UCM	M0702701	Fundamentos de Inteligencia Artificial		Online	UCM2026d	TRUE	TRUE
+data	UCM	C8732701	Data Science: Python para análisis de datos e Inteligencia Artificial		VIRTUAL	UCM2026e	TRUE	TRUE
+security	UCM	M1982702	Ciberseguridad y Hacking Ético		Online	UCM2026f	TRUE	TRUE
+ai	UCM	M0672701	Técnicas de aprendizaje automático con Python		Online	UCM2026g	TRUE	TRUE
+software	UCM	M0282701	Contenerización de Aplicaciones Usando Docker en Linux		Online	UCM2026h	TRUE	TRUE
+security	UCM	M0802701	Introducción a la Ciberseguridad		ONLINE	UCM2026i	TRUE	TRUE
+ai	UPF	AIforLeaders	Microcredential in AI for Leaders		Online	UPF2026b	TRUE	TRUE

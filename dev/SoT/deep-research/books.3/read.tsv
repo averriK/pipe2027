@@ -1,0 +1,970 @@
+path	line	program	course	page	subject	match
+_chapters/bioengineering.programs.Harvard.md	5	Biomedical Engineering	Life Sciences 1b Genetics, Genomics, and Evolution	Harvard2026l	genetics	sure
+_chapters/bioengineering.programs.Harvard.md	6	Biomedical Engineering	ES 53 Quantitative Physiology	Harvard2026l	physio	sure
+_chapters/bioengineering.programs.Harvard.md	7	Biomedical Engineering	BE 110 Physiological Systems	Harvard2026l	physio	sure
+_chapters/bioengineering.programs.Harvard.md	8	Biomedical Engineering	ES 123 Fluid Mechanics	Harvard2026l	transport	doubtful
+_chapters/bioengineering.programs.Harvard.md	13	Biomedical Engineering	Math 1a Introduction to Calculus I	Harvard2026l		
+_chapters/bioengineering.programs.Harvard.md	14	Biomedical Engineering	Math 21a Multivariable Calculus	Harvard2026l		
+_chapters/bioengineering.programs.Harvard.md	15	Biomedical Engineering	Math 21b Linear Algebra and Differential Equations	Harvard2026l		
+_chapters/bioengineering.programs.Harvard.md	16	Biomedical Engineering	AM 101 Statistical Inference for Scientists & Engineers	Harvard2026l	biostat	doubtful
+_chapters/bioengineering.programs.Harvard.md	17	Biomedical Engineering	AP 50a Physics as a Foundation for Sci. & Eng. Part I	Harvard2026l		
+_chapters/bioengineering.programs.Harvard.md	18	Biomedical Engineering	AP 50b Physics as a Foundation for Sci. & Eng. Part II	Harvard2026l		
+_chapters/bioengineering.programs.Harvard.md	19	Biomedical Engineering	Life Sciences 1a Chemistry, Molecular Biology, and Cell Biology	Harvard2026l	biology	sure
+_chapters/bioengineering.programs.Harvard.md	20	Biomedical Engineering	Chemistry 17 Principles of Organic Chemistry	Harvard2026l	orgchem	sure
+_chapters/bioengineering.programs.Harvard.md	21	Biomedical Engineering	ES 181 Engineering Thermodynamics	Harvard2026l		
+_chapters/bioengineering.programs.JHU.md	7	Biomedical Engineering, Bachelor of Science	EN.501.124 FYS: Design Cornerstone	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	11	Biomedical Engineering, Bachelor of Science	AS.004.101 Reintroduction to Writing	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	11	Biomedical Engineering, Bachelor of Science	EN.661.110 Professional Writing and Ethics	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	12	Biomedical Engineering, Bachelor of Science	EN.661.250 Oral Presentations	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	22	Biomedical Engineering, Bachelor of Science	AS.110.108 Calculus I (Physical Sciences & Engineering)	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	23	Biomedical Engineering, Bachelor of Science	AS.110.109 Calculus II (For Physical Sciences and Engineering)	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	24	Biomedical Engineering, Bachelor of Science	AS.110.202 Calculus III	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	24	Biomedical Engineering, Bachelor of Science	AS.110.211 Honors Multivariable Calculus	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	25	Biomedical Engineering, Bachelor of Science	EN.553.291 Linear Algebra and Differential Equations	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	25	Biomedical Engineering, Bachelor of Science	AS.110.201 Linear Algebra	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	25	Biomedical Engineering, Bachelor of Science	AS.110.302 Differential Equations and Applications	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	25	Biomedical Engineering, Bachelor of Science	AS.110.212 Honors Linear Algebra	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	25	Biomedical Engineering, Bachelor of Science	EN.553.295 Linear Algebra for Data Science	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.311 Intermediate Probability and Statistics	JHU2026h	biostat	doubtful
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.433 Monte Carlo Methods	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.420 Probability	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.430 Mathematical Statistics	JHU2026h	biostat	doubtful
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.421 Honors Probability	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.431 Honors Mathematical Statistics	JHU2026h	biostat	doubtful
+_chapters/bioengineering.programs.JHU.md	26	Biomedical Engineering, Bachelor of Science	EN.553.413 Applied Statistics & Data Analysis I	JHU2026h	biostat	doubtful
+_chapters/bioengineering.programs.JHU.md	30	Biomedical Engineering, Bachelor of Science	AS.030.101 Introductory Chemistry I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	31	Biomedical Engineering, Bachelor of Science	AS.030.102 Introductory Chemistry II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	32	Biomedical Engineering, Bachelor of Science	AS.030.105 Introductory Chemistry Laboratory I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	33	Biomedical Engineering, Bachelor of Science	AS.030.106 Introductory Chemistry Laboratory II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	34	Biomedical Engineering, Bachelor of Science	AS.171.101 General Physics: Physical Science Major I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	34	Biomedical Engineering, Bachelor of Science	AS.171.107 General Physics for Physical Sciences Majors (AL)	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	35	Biomedical Engineering, Bachelor of Science	AS.171.102 General Physics: Physical Science Major II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	35	Biomedical Engineering, Bachelor of Science	AS.171.108 General Physics for Physical Science Majors (AL)	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	36	Biomedical Engineering, Bachelor of Science	AS.173.111 General Physics Laboratory I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	37	Biomedical Engineering, Bachelor of Science	AS.173.112 General Physics Laboratory II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	41	Biomedical Engineering, Bachelor of Science	EN.500.113 Gateway Computing: Python	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	41	Biomedical Engineering, Bachelor of Science	EN.500.112 Gateway Computing: JAVA	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	42	Biomedical Engineering, Bachelor of Science	EN.580.111 Biomedical Engineering: Health and Human Physiology	JHU2026h	physio	sure
+_chapters/bioengineering.programs.JHU.md	43	Biomedical Engineering, Bachelor of Science	EN.580.151 Cellular and Molecular Foundations	JHU2026h	biology	doubtful
+_chapters/bioengineering.programs.JHU.md	44	Biomedical Engineering, Bachelor of Science	EN.580.231 Biochemistry and Molecular Engineering	JHU2026h	biochem	sure
+_chapters/bioengineering.programs.JHU.md	45	Biomedical Engineering, Bachelor of Science	EN.580.233 Biochemistry and Molecular Engineering Laboratory	JHU2026h	biochem	sure
+_chapters/bioengineering.programs.JHU.md	46	Biomedical Engineering, Bachelor of Science	EN.580.240 Introduction to Biomedical Data Science	JHU2026h	bioinf	doubtful
+_chapters/bioengineering.programs.JHU.md	47	Biomedical Engineering, Bachelor of Science	EN.580.241 Statistical Physics	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	48	Biomedical Engineering, Bachelor of Science	EN.580.242 Biological Models and Simulations	JHU2026h	sysbio	doubtful
+_chapters/bioengineering.programs.JHU.md	49	Biomedical Engineering, Bachelor of Science	EN.580.243 Linear Signals and Systems	JHU2026h	signals	sure
+_chapters/bioengineering.programs.JHU.md	50	Biomedical Engineering, Bachelor of Science	EN.580.246 Systems and Controls	JHU2026h	signals	doubtful
+_chapters/bioengineering.programs.JHU.md	51	Biomedical Engineering, Bachelor of Science	EN.580.248 Systems Biology of the Cell	JHU2026h	sysbio	sure
+_chapters/bioengineering.programs.JHU.md	57	Biomedical Engineering, Bachelor of Science	EN.530.403 MechE Senior Design Project I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	57	Biomedical Engineering, Bachelor of Science	EN.530.404 MechE Senior Design Project II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	58	Biomedical Engineering, Bachelor of Science	EN.580.311 Design Team Health-Tech Project I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	58	Biomedical Engineering, Bachelor of Science	EN.580.312 Design Team Health-Tech Project II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	59	Biomedical Engineering, Bachelor of Science	EN.580.411 Design Team Health-Tech Project I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	59	Biomedical Engineering, Bachelor of Science	EN.580.412 Design Team Health-Tech Project II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	60	Biomedical Engineering, Bachelor of Science	EN.580.437 Biomedical Data Design	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	60	Biomedical Engineering, Bachelor of Science	EN.580.438 Biomedical Data Design II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	61	Biomedical Engineering, Bachelor of Science	EN.580.471 Principles of Design of BME Instrumentation	JHU2026h	instrum	sure
+_chapters/bioengineering.programs.JHU.md	61	Biomedical Engineering, Bachelor of Science	EN.580.472 Advanced Projects in Biomedical Instrumentation	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	62	Biomedical Engineering, Bachelor of Science	EN.580.480 Precision Care Medicine I	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	62	Biomedical Engineering, Bachelor of Science	EN.580.481 Precision Care Medicine II	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	63	Biomedical Engineering, Bachelor of Science	EN.660.345 Multidisciplinary Engineering Design 1	JHU2026h		
+_chapters/bioengineering.programs.JHU.md	63	Biomedical Engineering, Bachelor of Science	EN.660.346 Multidisciplinary Engineering Design 2	JHU2026h		
+_chapters/bioengineering.programs.MIT.md	5	Master of Engineering in Biomedical Engineering	18.03 Differential Equations	MIT2026a		
+_chapters/bioengineering.programs.MIT.md	6	Master of Engineering in Biomedical Engineering	5.12 Organic Chemistry I	MIT2026a	orgchem	sure
+_chapters/bioengineering.programs.MIT.md	13	Master of Engineering in Biomedical Engineering	5.07[J] Introduction to Biological Chemistry	MIT2026a	biochem	sure
+_chapters/bioengineering.programs.MIT.md	14	Master of Engineering in Biomedical Engineering	7.05 General Biochemistry	MIT2026a	biochem	sure
+_chapters/bioengineering.programs.MIT.md	15	Master of Engineering in Biomedical Engineering	2.005 Thermal-Fluids Engineering I	MIT2026a	transport	doubtful
+_chapters/bioengineering.programs.MIT.md	16	Master of Engineering in Biomedical Engineering	6.2000 Electrical Circuits: Modeling and Design of Physical Systems	MIT2026a		
+_chapters/bioengineering.programs.MIT.md	17	Master of Engineering in Biomedical Engineering	1.010 Probability and Causal Inference	MIT2026a	biostat	doubtful
+_chapters/bioengineering.programs.MIT.md	18	Master of Engineering in Biomedical Engineering	2.086 Numerical Computation for Mechanical Engineers	MIT2026a		
+_chapters/bioengineering.programs.MIT.md	19	Master of Engineering in Biomedical Engineering	6.3700 Introduction to Probability	MIT2026a		
+_chapters/bioengineering.programs.MIT.md	20	Master of Engineering in Biomedical Engineering	18.05 Introduction to Probability and Statistics	MIT2026a	biostat	doubtful
+_chapters/bioengineering.programs.MIT.md	21	Master of Engineering in Biomedical Engineering	20.410[J] Molecular, Cellular, and Tissue Biomechanics	MIT2026a	biomech	sure
+_chapters/bioengineering.programs.MIT.md	22	Master of Engineering in Biomedical Engineering	20.420[J] Principles of Molecular Bioengineering	MIT2026a	biotech	doubtful
+_chapters/bioengineering.programs.MIT.md	23	Master of Engineering in Biomedical Engineering	20.430[J] Fields, Forces, and Flows in Biological Systems	MIT2026a	transport	doubtful
+_chapters/bioengineering.programs.MIT.md	29	Bachelor of Science in Biological Engineering	5.12 Organic Chemistry I	MIT2026b	orgchem	sure
+_chapters/bioengineering.programs.MIT.md	30	Bachelor of Science in Biological Engineering	6.100A Introduction to Computer Science Programming in Python	MIT2026b		
+_chapters/bioengineering.programs.MIT.md	31	Bachelor of Science in Biological Engineering	6.100B Introduction to Computational Thinking and Data Science	MIT2026b		
+_chapters/bioengineering.programs.MIT.md	32	Bachelor of Science in Biological Engineering	7.03 Genetics	MIT2026b	genetics	sure
+_chapters/bioengineering.programs.MIT.md	33	Bachelor of Science in Biological Engineering	18.03 Differential Equations	MIT2026b		
+_chapters/bioengineering.programs.MIT.md	34	Bachelor of Science in Biological Engineering	20.110[J] Thermodynamics of Biomolecular Systems	MIT2026b	biochem	doubtful
+_chapters/bioengineering.programs.MIT.md	35	Bachelor of Science in Biological Engineering	7.06 Cell Biology	MIT2026b	biology	sure
+_chapters/bioengineering.programs.MIT.md	36	Bachelor of Science in Biological Engineering	20.109 Laboratory Fundamentals in Biological Engineering (CI-M)	MIT2026b		
+_chapters/bioengineering.programs.MIT.md	37	Bachelor of Science in Biological Engineering	20.309[J] Instrumentation and Measurement for Biological Systems	MIT2026b	instrum	sure
+_chapters/bioengineering.programs.MIT.md	38	Bachelor of Science in Biological Engineering	20.320 Analysis of Biomolecular and Cellular Systems	MIT2026b	sysbio	doubtful
+_chapters/bioengineering.programs.MIT.md	39	Bachelor of Science in Biological Engineering	20.330[J] Fields, Forces and Flows in Biological Systems	MIT2026b	transport	doubtful
+_chapters/bioengineering.programs.MIT.md	40	Bachelor of Science in Biological Engineering	20.380 Biological Engineering Design (CI-M)	MIT2026b		
+_chapters/bioengineering.programs.MIT.md	44	Bachelor of Science in Biological Engineering	3.091 Chemistry	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	44	Bachelor of Science in Biological Engineering	5.111 Chemistry	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	44	Bachelor of Science in Biological Engineering	5.112 Chemistry	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.01 Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.011 Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.012 Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.01L Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.02 Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.021 Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	45	Bachelor of Science in Biological Engineering	8.022 Physics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	46	Bachelor of Science in Biological Engineering	18.01 Mathematics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	46	Bachelor of Science in Biological Engineering	18.01A Mathematics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	46	Bachelor of Science in Biological Engineering	18.01L Mathematics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	46	Bachelor of Science in Biological Engineering	18.02 Mathematics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	46	Bachelor of Science in Biological Engineering	18.02A Mathematics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	46	Bachelor of Science in Biological Engineering	18.022 Mathematics	MIT2026c		
+_chapters/bioengineering.programs.MIT.md	47	Bachelor of Science in Biological Engineering	7.012 Biology	MIT2026c	biology	sure
+_chapters/bioengineering.programs.MIT.md	47	Bachelor of Science in Biological Engineering	7.014 Biology	MIT2026c	biology	sure
+_chapters/bioengineering.programs.MIT.md	47	Bachelor of Science in Biological Engineering	7.015 Biology	MIT2026c	biology	sure
+_chapters/bioengineering.programs.MIT.md	47	Bachelor of Science in Biological Engineering	7.016 Biology	MIT2026c	biology	sure
+_chapters/bioengineering.programs.MIT.md	48	Bachelor of Science in Biological Engineering	5.07[J] Introduction to Biological Chemistry	MIT2026b	biochem	sure
+_chapters/bioengineering.programs.MIT.md	49	Bachelor of Science in Biological Engineering	7.05 General Biochemistry	MIT2026b	biochem	sure
+_chapters/bioengineering.programs.Stanford.md	5	Bachelor of Science in Bioengineering	MATH 19 Calculus	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	6	Bachelor of Science in Bioengineering	MATH 20 Calculus	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	7	Bachelor of Science in Bioengineering	MATH 21 Calculus	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	8	Bachelor of Science in Bioengineering	BIO 84 Physiology	Stanford2026a	physio	sure
+_chapters/bioengineering.programs.Stanford.md	9	Bachelor of Science in Bioengineering	CHEM 33 Structure and Reactivity of Carbon-Based Molecules	Stanford2026a	orgchem	doubtful
+_chapters/bioengineering.programs.Stanford.md	10	Bachelor of Science in Bioengineering	BIOE 131 Ethics in Bioengineering	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	11	Bachelor of Science in Bioengineering	BIOE 80 Introduction to Bioengineering (Engineering Living Matter)	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	12	Bachelor of Science in Bioengineering	BIOE 44 Fundamentals for Engineering Biology Lab	Stanford2026a	biotech	doubtful
+_chapters/bioengineering.programs.Stanford.md	13	Bachelor of Science in Bioengineering	BIOE 101 Systems Biology	Stanford2026a	sysbio	sure
+_chapters/bioengineering.programs.Stanford.md	14	Bachelor of Science in Bioengineering	BIOE 102 Physical Biology	Stanford2026a	biology	sure
+_chapters/bioengineering.programs.Stanford.md	15	Bachelor of Science in Bioengineering	BIOE 103 Systems Physiology and Design	Stanford2026a	physio	sure
+_chapters/bioengineering.programs.Stanford.md	16	Bachelor of Science in Bioengineering	BIOE 123 Bioengineering Systems Prototyping Lab	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	17	Bachelor of Science in Bioengineering	BIOE 141A Senior Capstone Design I	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	18	Bachelor of Science in Bioengineering	BIOE 141B Senior Capstone Design II	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	22	Bachelor of Science in Bioengineering	CME 100 Vector Calculus for Engineers	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	23	Bachelor of Science in Bioengineering	CME 102 Ordinary Differential Equations for Engineers	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	24	Bachelor of Science in Bioengineering	MATH 51 Linear Algebra, Multivariable Calculus, and Modern Applications	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	25	Bachelor of Science in Bioengineering	MATH 53 Differential Equations with Linear Algebra, Fourier Methods, and Modern Applications	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	26	Bachelor of Science in Bioengineering	CME 106 Introduction to Probability and Statistics for Engineers	Stanford2026a	biostat	doubtful
+_chapters/bioengineering.programs.Stanford.md	27	Bachelor of Science in Bioengineering	STATS 110 Introduction to Statistics for Engineering and the Sciences	Stanford2026a	biostat	doubtful
+_chapters/bioengineering.programs.Stanford.md	28	Bachelor of Science in Bioengineering	STATS 141 Introduction to Statistics for Biology	Stanford2026a	biostat	sure
+_chapters/bioengineering.programs.Stanford.md	29	Bachelor of Science in Bioengineering	BIO 82 Genetics	Stanford2026a	genetics	sure
+_chapters/bioengineering.programs.Stanford.md	30	Bachelor of Science in Bioengineering	BIO 83 Biochemistry & Molecular Biology	Stanford2026a	biochem	doubtful
+_chapters/bioengineering.programs.Stanford.md	31	Bachelor of Science in Bioengineering	PHYSICS 41 Mechanics	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	32	Bachelor of Science in Bioengineering	PHYSICS 41E Mechanics, Concepts, Calculations, and Context	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	33	Bachelor of Science in Bioengineering	PHYSICS 61 Mechanics and Special Relativity	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	34	Bachelor of Science in Bioengineering	PHYSICS 43 Electricity and Magnetism	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	35	Bachelor of Science in Bioengineering	PHYSICS 81 Electricity and Magnetism Using Special Relativity and Vector Calculus	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	36	Bachelor of Science in Bioengineering	CHEM 31A Chemical Principles I	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	37	Bachelor of Science in Bioengineering	CHEM 31B Chemical Principles II	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	38	Bachelor of Science in Bioengineering	CHEM 31E Chemical Foundations and 21st Century Problems	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	39	Bachelor of Science in Bioengineering	CS 106A Programming Methodology	Stanford2026a		
+_chapters/bioengineering.programs.Stanford.md	40	Bachelor of Science in Bioengineering	CS 106B Programming Abstractions	Stanford2026a		
+_chapters/bioengineering.programs.UF.md	7	Bachelor of Science in Biological Engineering	MAC 2311 Analytic Geometry and Calculus 1	UF2026i		
+_chapters/bioengineering.programs.UF.md	8	Bachelor of Science in Biological Engineering	BSC 2010 Integrated Principles of Biology 1	UF2026i	biology	sure
+_chapters/bioengineering.programs.UF.md	9	Bachelor of Science in Biological Engineering	MAC 2312 Analytic Geometry and Calculus 2	UF2026i		
+_chapters/bioengineering.programs.UF.md	10	Bachelor of Science in Biological Engineering	ABE 2012C Introduction to Biological Engineering	UF2026i		
+_chapters/bioengineering.programs.UF.md	11	Bachelor of Science in Biological Engineering	MAC 2313 Analytic Geometry and Calculus 3	UF2026i		
+_chapters/bioengineering.programs.UF.md	12	Bachelor of Science in Biological Engineering	PHY 2048 Physics with Calculus 1	UF2026i		
+_chapters/bioengineering.programs.UF.md	12	Bachelor of Science in Biological Engineering	PHY 2048L Laboratory for PHY 2048	UF2026i		
+_chapters/bioengineering.programs.UF.md	13	Bachelor of Science in Biological Engineering	EGM 2511 Engineering Mechanics: Statics	UF2026i		
+_chapters/bioengineering.programs.UF.md	14	Bachelor of Science in Biological Engineering	EGN 2020C Engineering Design & Society	UF2026i		
+_chapters/bioengineering.programs.UF.md	15	Bachelor of Science in Biological Engineering	EML 3007 Elements of Thermodynamics and Heat Transfer	UF2026i	transport	doubtful
+_chapters/bioengineering.programs.UF.md	16	Bachelor of Science in Biological Engineering	MAP 2302 Elementary Differential Equations	UF2026i		
+_chapters/bioengineering.programs.UF.md	17	Bachelor of Science in Biological Engineering	PHY 2049 Physics with Calculus 2	UF2026i		
+_chapters/bioengineering.programs.UF.md	17	Bachelor of Science in Biological Engineering	PHY 2049L Laboratory for PHY 2049	UF2026i		
+_chapters/bioengineering.programs.UF.md	18	Bachelor of Science in Biological Engineering	ABE 3612C Heat and Mass Transfer in Biological Systems	UF2026i	transport	sure
+_chapters/bioengineering.programs.UF.md	19	Bachelor of Science in Biological Engineering	EGM 3400 Elements of Dynamics	UF2026i		
+_chapters/bioengineering.programs.UF.md	20	Bachelor of Science in Biological Engineering	EGM 3520 Mechanics of Materials	UF2026i		
+_chapters/bioengineering.programs.UF.md	21	Bachelor of Science in Biological Engineering	ABE 3000C Applications in Biological Engineering	UF2026i		
+_chapters/bioengineering.programs.UF.md	22	Bachelor of Science in Biological Engineering	ABE 4042C Biological Engineering Design 1	UF2026i		
+_chapters/bioengineering.programs.UF.md	23	Bachelor of Science in Biological Engineering	ABE 4171 Power and Machines for Biological Systems	UF2026i		
+_chapters/bioengineering.programs.UF.md	24	Bachelor of Science in Biological Engineering	ABE 4662 Quantification of Biological Processes	UF2026i	sysbio	doubtful
+_chapters/bioengineering.programs.UF.md	25	Bachelor of Science in Biological Engineering	ENC 2256 Writing in the Disciplines	UF2026i		
+_chapters/bioengineering.programs.UF.md	26	Bachelor of Science in Biological Engineering	ABE 3212C Land and Water Resources Engineering	UF2026i		
+_chapters/bioengineering.programs.UF.md	27	Bachelor of Science in Biological Engineering	ABE 4033 Fundamentals and Applications of Biosensors	UF2026i	instrum	doubtful
+_chapters/bioengineering.programs.UF.md	28	Bachelor of Science in Biological Engineering	ABE 4043C Biological Engineering Design 2	UF2026i		
+_chapters/bioengineering.programs.UF.md	29	Bachelor of Science in Biological Engineering	ABE 4931 Professional Issues in Agricultural and Biological Engineering	UF2026i		
+_chapters/bioengineering.programs.UF.md	34	Bachelor of Science in Biological Engineering	CHM 2045 General Chemistry 1	UF2026i		
+_chapters/bioengineering.programs.UF.md	34	Bachelor of Science in Biological Engineering	CHM 2045L General Chemistry Laboratory	UF2026i		
+_chapters/bioengineering.programs.UF.md	35	Bachelor of Science in Biological Engineering	CHM 2095 Applied General Chemistry 1	UF2026i		
+_chapters/bioengineering.programs.UF.md	35	Bachelor of Science in Biological Engineering	CHM 2045L General Chemistry Laboratory	UF2026i		
+_chapters/bioengineering.programs.UF.md	37	Bachelor of Science in Biological Engineering	CHM 2046 General Chemistry 2	UF2026i		
+_chapters/bioengineering.programs.UF.md	37	Bachelor of Science in Biological Engineering	CHM 2046L General Chemistry 2 Laboratory	UF2026i		
+_chapters/bioengineering.programs.UF.md	38	Bachelor of Science in Biological Engineering	CHM 2096 Applied General Chemistry 2	UF2026i		
+_chapters/bioengineering.programs.UF.md	38	Bachelor of Science in Biological Engineering	CHM 2046L General Chemistry 2 Laboratory	UF2026i		
+_chapters/bioengineering.programs.UF.md	39	Bachelor of Science in Biological Engineering	CGN 2328 Technical Drawing and Visualization	UF2026i		
+_chapters/bioengineering.programs.UF.md	39	Bachelor of Science in Biological Engineering	EML 2023 Computer Aided Graphics and Design	UF2026i		
+_chapters/bioengineering.programs.UF.md	41	Bachelor of Science in Biological Engineering	ENC 1101 Expository and Argumentative Writing	UF2026i		
+_chapters/bioengineering.programs.UF.md	42	Bachelor of Science in Biological Engineering	ENC 1102 Argument and Persuasion	UF2026i		
+_chapters/bioengineering.programs.UF.md	44	Bachelor of Science in Biological Engineering	COP 2271 Computer Programming for Engineers	UF2026i		
+_chapters/bioengineering.programs.UF.md	44	Bachelor of Science in Biological Engineering	COP 2271L Computer Programming for Engineers Laboratory	UF2026i		
+_chapters/bioengineering.programs.UF.md	45	Bachelor of Science in Biological Engineering	COP 2273 Python Programming for Engineers	UF2026i		
+_chapters/bioengineering.programs.UF.md	46	Bachelor of Science in Biological Engineering	CGN 3710 Experimentation and Instrumentation in Civil Engineering	UF2026i	instrum	doubtful
+_chapters/bioengineering.programs.UF.md	46	Bachelor of Science in Biological Engineering	EEL 3003 Elements of Electrical Engineering	UF2026i		
+_chapters/bioengineering.programs.UF.md	47	Bachelor of Science in Biological Engineering	ABE 3652C Physical and Rheological Properties of Biological Materials	UF2026i	biomat	doubtful
+_chapters/bioengineering.programs.UF.md	47	Bachelor of Science in Biological Engineering	CGN 3501C Civil Engineering Materials	UF2026i		
+_chapters/bioengineering.programs.UF.md	49	Bachelor of Science in Biological Engineering	BCH 3023 Elementary Organic and Biological Chemistry	UF2026i	orgchem	doubtful
+_chapters/bioengineering.programs.UF.md	50	Bachelor of Science in Biological Engineering	CHM 2200 Fundamentals of Organic Chemistry	UF2026i	orgchem	sure
+_chapters/bioengineering.programs.UF.md	50	Bachelor of Science in Biological Engineering	BCH 3023 Elementary Organic and Biological Chemistry	UF2026i	orgchem	doubtful
+_chapters/bioengineering.programs.UF.md	51	Bachelor of Science in Biological Engineering	CHM 2210 Organic Chemistry 1	UF2026i	orgchem	sure
+_chapters/bioengineering.programs.UF.md	52	Bachelor of Science in Biological Engineering	EGN 3353C Fluid Mechanics	UF2026i	transport	doubtful
+_chapters/bioengineering.programs.UF.md	52	Bachelor of Science in Biological Engineering	CWR 3201 Hydrodynamics	UF2026i	transport	doubtful
+_chapters/bioengineering.programs.UOC.md	5	Grado en Ingeniería Biomédica	Ingeniería biomédica y tecnología digital	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	6	Grado en Ingeniería Biomédica	Inglés B2.1	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	7	Grado en Ingeniería Biomédica	Inglés B2.2	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	8	Grado en Ingeniería Biomédica	Bioestadística	UOC2026a	biostat	sure
+_chapters/bioengineering.programs.UOC.md	9	Grado en Ingeniería Biomédica	Fisiología	UOC2026a	physio	sure
+_chapters/bioengineering.programs.UOC.md	10	Grado en Ingeniería Biomédica	Bioinformática	UOC2026a	bioinf	sure
+_chapters/bioengineering.programs.UOC.md	11	Grado en Ingeniería Biomédica	Programación avanzada	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	12	Grado en Ingeniería Biomédica	Biomecánica	UOC2026a	biomech	sure
+_chapters/bioengineering.programs.UOC.md	13	Grado en Ingeniería Biomédica	Teoría de circuitos	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	14	Grado en Ingeniería Biomédica	Fisiopatología	UOC2026a	pathology	sure
+_chapters/bioengineering.programs.UOC.md	15	Grado en Ingeniería Biomédica	Electrónica aplicada	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	16	Grado en Ingeniería Biomédica	Ingenieria computacional	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	17	Grado en Ingeniería Biomédica	Bioética	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	18	Grado en Ingeniería Biomédica	Ingenieria clínica	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	19	Grado en Ingeniería Biomédica	Gestión de proyectos	UOC2026a		
+_chapters/bioengineering.programs.UOC.md	20	Grado en Ingeniería Biomédica	Sistemas de imagen biomédica	UOC2026a	imaging	sure
+_chapters/bioengineering.programs.UOC.md	21	Grado en Ingeniería Biomédica	Modelización de sistemas biológicos	UOC2026a	sysbio	doubtful
+_chapters/bioengineering.programs.UOC.md	22	Grado en Ingeniería Biomédica	Ingeniería de materiales y biomateriales	UOC2026a	biomat	sure
+_chapters/bioengineering.programs.UOC.md	23	Grado en Ingeniería Biomédica	Biosensores	UOC2026a	instrum	doubtful
+_chapters/bioengineering.programs.UOC.md	24	Grado en Ingeniería Biomédica	Gestión de información biomédica	UOC2026a	bioinf	doubtful
+_chapters/bioengineering.programs.UOC.md	25	Grado en Ingeniería Biomédica	Trabajo final de grado	UOC2026a		
+_chapters/bioengineering.programs.UPC.md	5	Bachelor's degree in Biosystems Engineering	Chemistry I	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	6	Bachelor's degree in Biosystems Engineering	Drawing for Engineering	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	7	Bachelor's degree in Biosystems Engineering	General Biology	UPC2026a	biology	sure
+_chapters/bioengineering.programs.UPC.md	8	Bachelor's degree in Biosystems Engineering	Mathematics I	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	9	Bachelor's degree in Biosystems Engineering	Physics I	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	10	Bachelor's degree in Biosystems Engineering	Chemistry II	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	11	Bachelor's degree in Biosystems Engineering	Earth Sciences	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	12	Bachelor's degree in Biosystems Engineering	Mathematics II	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	13	Bachelor's degree in Biosystems Engineering	Physics II	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	14	Bachelor's degree in Biosystems Engineering	Plant Biology	UPC2026a	biology	sure
+_chapters/bioengineering.programs.UPC.md	15	Bachelor's degree in Biosystems Engineering	Business Economics and Management	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	16	Bachelor's degree in Biosystems Engineering	Energy Systems and Components	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	17	Bachelor's degree in Biosystems Engineering	Geomatics	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	18	Bachelor's degree in Biosystems Engineering	Hydraulics	UPC2026a	transport	doubtful
+_chapters/bioengineering.programs.UPC.md	19	Bachelor's degree in Biosystems Engineering	Statistics	UPC2026a	biostat	doubtful
+_chapters/bioengineering.programs.UPC.md	20	Bachelor's degree in Biosystems Engineering	Biochemistry	UPC2026a	biochem	sure
+_chapters/bioengineering.programs.UPC.md	21	Bachelor's degree in Biosystems Engineering	Electronic Circuits and Systems	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	22	Bachelor's degree in Biosystems Engineering	Heat Transfer in Biological Systems	UPC2026a	transport	sure
+_chapters/bioengineering.programs.UPC.md	23	Bachelor's degree in Biosystems Engineering	Microbiology and Microbial Metabolism	UPC2026a	biology	doubtful
+_chapters/bioengineering.programs.UPC.md	24	Bachelor's degree in Biosystems Engineering	Molecular Biology and Biotechnology Tools	UPC2026a	biotech	doubtful
+_chapters/bioengineering.programs.UPC.md	25	Bachelor's degree in Biosystems Engineering	Bioinstrumentation and Control	UPC2026a	instrum	sure
+_chapters/bioengineering.programs.UPC.md	26	Bachelor's degree in Biosystems Engineering	Bioreactors	UPC2026a	biotech	doubtful
+_chapters/bioengineering.programs.UPC.md	27	Bachelor's degree in Biosystems Engineering	Environmental Bioremediation	UPC2026a	biotech	doubtful
+_chapters/bioengineering.programs.UPC.md	28	Bachelor's degree in Biosystems Engineering	Genomics and Breeding	UPC2026a	genetics	doubtful
+_chapters/bioengineering.programs.UPC.md	29	Bachelor's degree in Biosystems Engineering	Mass Transfer in Biological Systems	UPC2026a	transport	sure
+_chapters/bioengineering.programs.UPC.md	30	Bachelor's degree in Biosystems Engineering	Aquatic Organism Production	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	31	Bachelor's degree in Biosystems Engineering	Biological Treatment of Waste	UPC2026a	biotech	doubtful
+_chapters/bioengineering.programs.UPC.md	32	Bachelor's degree in Biosystems Engineering	Ecology and Environmental Management Systems	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	33	Bachelor's degree in Biosystems Engineering	Non-Food Biomass	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	34	Bachelor's degree in Biosystems Engineering	Programming and Problem Solving in Bioengineering	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	35	Bachelor's degree in Biosystems Engineering	Biotechnology for Production	UPC2026a	biotech	sure
+_chapters/bioengineering.programs.UPC.md	36	Bachelor's degree in Biosystems Engineering	Modelling and Simulation of Biological Systems	UPC2026a	sysbio	doubtful
+_chapters/bioengineering.programs.UPC.md	37	Bachelor's degree in Biosystems Engineering	Design of Biosystems Facilities	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	41	Bachelor's degree in Biosystems Engineering	Climate and Climate Change in Agri-Food and Biological Systems	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	42	Bachelor's degree in Biosystems Engineering	Entrepreneurship	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	43	Bachelor's degree in Biosystems Engineering	Entrepreneurship and Innovation in Agri-Food and Biosystems	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	44	Bachelor's degree in Biosystems Engineering	Life-Cycle Assessment of Products and Processes	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	45	Bachelor's degree in Biosystems Engineering	Waves and Biological Systems	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	46	Bachelor's degree in Biosystems Engineering	Work Placement	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	47	Bachelor's degree in Biosystems Engineering	Data Analysis and Visualization	UPC2026a	biostat	doubtful
+_chapters/bioengineering.programs.UPC.md	48	Bachelor's degree in Biosystems Engineering	Digital Agro Food and Farming	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	49	Bachelor's degree in Biosystems Engineering	Integrated Wastewater Management	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	50	Bachelor's degree in Biosystems Engineering	Introduction to Digitalization in Agrofood Industry 4.0	UPC2026a		
+_chapters/bioengineering.programs.UPC.md	51	Bachelor's degree in Biosystems Engineering	Introduction to Fluid Modelling in Bio-Engineering	UPC2026a	transport	doubtful
+_chapters/bioengineering.programs.UPC.md	52	Bachelor's degree in Biosystems Engineering	Properties and Applications of Biological Materials	UPC2026a	biomat	doubtful
+_chapters/bioengineering.programs.UPC.md	53	Bachelor's degree in Biosystems Engineering	Sensors and Digital Mapping in Agriculture and Environmental Sciences	UPC2026a	instrum	doubtful
+_chapters/bioengineering.programs.UTAustin.md	5	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 214L Computational Fundamentals of Biomedical Engineering Design	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	6	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 245L Experimental Principles of Biomedical Engineering Design	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	7	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 261L Development and Analysis in Biomedical Engineering Design	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	8	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 303 Introduction to Computing	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	9	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 303L Introduction to Biomedical Engineering Design	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	10	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 311 Network Analysis in Biomedical Engineering	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	11	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 313L Introduction to Numerical Methods in Biomedical Engineering	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	12	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 335 Engineering Probability and Statistics	UTAustin2026a	biostat	doubtful
+_chapters/bioengineering.programs.UTAustin.md	13	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 343 Biomedical Engineering Signal and Systems Analysis	UTAustin2026a	signals	sure
+_chapters/bioengineering.programs.UTAustin.md	14	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 344 Biomechanics	UTAustin2026a	biomech	sure
+_chapters/bioengineering.programs.UTAustin.md	15	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 349 Biomedical Instrumentation	UTAustin2026a	instrum	sure
+_chapters/bioengineering.programs.UTAustin.md	16	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 352 Engineering Biomaterials	UTAustin2026a	biomat	sure
+_chapters/bioengineering.programs.UTAustin.md	17	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 353 Transport Phenomena in Living Systems	UTAustin2026a	transport	sure
+_chapters/bioengineering.programs.UTAustin.md	18	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 355 Molecular Engineering	UTAustin2026a	biotech	doubtful
+_chapters/bioengineering.programs.UTAustin.md	19	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 365R Quantitative Engineering Physiology I	UTAustin2026a	physio	sure
+_chapters/bioengineering.programs.UTAustin.md	20	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 365S Quantitative Engineering Physiology II	UTAustin2026a	physio	sure
+_chapters/bioengineering.programs.UTAustin.md	21	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 370 Biomedical Engineering Capstone Design I	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	22	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 371 Biomedical Engineering Capstone Design II	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	23	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BCH 369 Fundamentals of Biochemistry	UTAustin2026a	biochem	sure
+_chapters/bioengineering.programs.UTAustin.md	24	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BIO 206L Introductory Laboratory Experiments in Biology	UTAustin2026a	biology	sure
+_chapters/bioengineering.programs.UTAustin.md	25	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BIO 311C Introductory Biology I	UTAustin2026a	biology	sure
+_chapters/bioengineering.programs.UTAustin.md	26	Bachelor of Science in Biomedical Engineering (BSBiomedE)	CH 401 Principles of Chemistry I	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	27	Bachelor of Science in Biomedical Engineering (BSBiomedE)	CH 402 Principles of Chemistry II	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	28	Bachelor of Science in Biomedical Engineering (BSBiomedE)	M 408C Differential and Integral Calculus	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	29	Bachelor of Science in Biomedical Engineering (BSBiomedE)	M 408D Sequences, Series, and Multivariable Calculus	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	30	Bachelor of Science in Biomedical Engineering (BSBiomedE)	M 427J Differential Equations with Linear Algebra	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	31	Bachelor of Science in Biomedical Engineering (BSBiomedE)	PHY 105M Laboratory For Physics 302K, 303K, and 317K	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	32	Bachelor of Science in Biomedical Engineering (BSBiomedE)	PHY 105N Laboratory For Physics 302L, 303L, and 317L	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	33	Bachelor of Science in Biomedical Engineering (BSBiomedE)	PHY 303K Engineering Physics I	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	34	Bachelor of Science in Biomedical Engineering (BSBiomedE)	PHY 303L Engineering Physics II	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	35	Bachelor of Science in Biomedical Engineering (BSBiomedE)	RHE 306 Rhetoric and Writing	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	36	Bachelor of Science in Biomedical Engineering (BSBiomedE)	E S 333T Engineering Communication	UTAustin2026a		
+_chapters/bioengineering.programs.UTAustin.md	40	Bachelor of Science in Biomedical Engineering (BSBiomedE)	CH 320M Organic Chemistry I	UTAustin2026a	orgchem	sure
+_chapters/bioengineering.programs.UTAustin.md	41	Bachelor of Science in Biomedical Engineering (BSBiomedE)	CH 328M Organic Chemistry I	UTAustin2026a	orgchem	sure
+_chapters/bioinformatics.programs.JHU.md	5	MS in Bioinformatics	AS.410.602 Molecular Biology	JHU2026j	biology	sure
+_chapters/bioinformatics.programs.JHU.md	6	MS in Bioinformatics	AS.410.610 Epigenetics, Gene Organization & Expression	JHU2026j	genetics	sure
+_chapters/bioinformatics.programs.JHU.md	7	MS in Bioinformatics	EN.705.601 Applied Machine Learning	JHU2026j		
+_chapters/bioinformatics.programs.JHU.md	11	MS in Bioinformatics	AS.410.633 Introduction to Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	12	MS in Bioinformatics	EN.605.652 Biological Databases and Database Tools	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	13	MS in Bioinformatics	AS.410.634 Practical Computer Concepts for Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	14	MS in Bioinformatics	EN.605.641 Principles of Database Systems	JHU2026j		
+_chapters/bioinformatics.programs.JHU.md	15	MS in Bioinformatics	EN.605.620 Algorithms for Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	16	MS in Bioinformatics	EN.605.621 Foundations of Algorithms	JHU2026j		
+_chapters/bioinformatics.programs.JHU.md	17	MS in Bioinformatics	AS.410.635 Bioinformatics: Tools for Genome Analysis	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	18	MS in Bioinformatics	AS.410.639 Protein Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	19	MS in Bioinformatics	AS.410.640 Molecular Phylogenetic Techniques	JHU2026j	genetics	doubtful
+_chapters/bioinformatics.programs.JHU.md	20	MS in Bioinformatics	AS.410.662 Molecular Modeling for Drug Discovery Lab	JHU2026j	bioinf	doubtful
+_chapters/bioinformatics.programs.JHU.md	21	MS in Bioinformatics	AS.410.666 Next Generation DNA Sequencing and Analysis	JHU2026j	bioinf	doubtful
+_chapters/bioinformatics.programs.JHU.md	22	MS in Bioinformatics	AS.410.671 Gene Expression Data Analysis and Visualization	JHU2026j	bioinf	doubtful
+_chapters/bioinformatics.programs.JHU.md	23	MS in Bioinformatics	AS.410.709 Cancer Genomics	JHU2026j	genetics	doubtful
+_chapters/bioinformatics.programs.JHU.md	24	MS in Bioinformatics	AS.410.712 Advanced Practical Computer Concepts for Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	25	MS in Bioinformatics	AS.410.713 Advanced Genomics and Genetics Analyses	JHU2026j	genetics	sure
+_chapters/bioinformatics.programs.JHU.md	26	MS in Bioinformatics	AS.410.733 Library Preparation in Next Generation Sequencing	JHU2026j	genetics	doubtful
+_chapters/bioinformatics.programs.JHU.md	27	MS in Bioinformatics	AS.410.734 Practical Introduction to Metagenomics	JHU2026j	genetics	doubtful
+_chapters/bioinformatics.programs.JHU.md	28	MS in Bioinformatics	AS.410.736 Genomic and Personalized Medicine	JHU2026j	genetics	doubtful
+_chapters/bioinformatics.programs.JHU.md	29	MS in Bioinformatics	EN.605.643 Linked Data and the Semantic Web	JHU2026j		
+_chapters/bioinformatics.programs.JHU.md	30	MS in Bioinformatics	EN.605.647 Neural Networks	JHU2026j		
+_chapters/bioinformatics.programs.JHU.md	31	MS in Bioinformatics	EN.605.651 Principles of Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	32	MS in Bioinformatics	EN.605.653 Computational Genomics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	33	MS in Bioinformatics	EN.605.656 Computational Drug Discovery,Dev	JHU2026j	bioinf	doubtful
+_chapters/bioinformatics.programs.JHU.md	34	MS in Bioinformatics	EN.605.657 Statistics for Bioinformatics	JHU2026j	biostat	doubtful
+_chapters/bioinformatics.programs.JHU.md	35	MS in Bioinformatics	EN.605.716 Modeling and Simulation of Complex Systems	JHU2026j	sysbio	doubtful
+_chapters/bioinformatics.programs.JHU.md	36	MS in Bioinformatics	EN.605.751 Algorithms for Structural Bioinformatics	JHU2026j	bioinf	sure
+_chapters/bioinformatics.programs.JHU.md	37	MS in Bioinformatics	EN.605.755 Systems Biology	JHU2026j	sysbio	sure
+_chapters/bioinformatics.programs.NYU.md	5	Bioinformatics (MS)	BI-GY 7453 Algorithms and Data Structures for Bioinformatics	NYU2026a	bioinf	sure
+_chapters/bioinformatics.programs.NYU.md	6	Bioinformatics (MS)	BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics	NYU2026a	bioinf	sure
+_chapters/bioinformatics.programs.NYU.md	7	Bioinformatics (MS)	BI-GY 7663 Problem Solving For Bioinformatics	NYU2026a	bioinf	sure
+_chapters/bioinformatics.programs.NYU.md	8	Bioinformatics (MS)	BI-GY 7673 Applied Biostatistics for Bioinformatics	NYU2026a	biostat	doubtful
+_chapters/bioinformatics.programs.NYU.md	9	Bioinformatics (MS)	BI-GY 7683 Biology and Biotechnology for Bioinformatics	NYU2026a	biotech	doubtful
+_chapters/bioinformatics.programs.NYU.md	10	Bioinformatics (MS)	BI-GY 7743 Machine Learning and Data Science for Bioinformatics	NYU2026a	bioinf	sure
+_chapters/bioinformatics.programs.NYU.md	11	Bioinformatics (MS)	BI-GY 810X Bioinformatics Capstone	NYU2026a		
+_chapters/bioinformatics.programs.NYU.md	15	Bioinformatics (MS)	BI-GY 7543 Proteomics for Bioinformatics	NYU2026a	bioinf	sure
+_chapters/bioinformatics.programs.NYU.md	16	Bioinformatics (MS)	BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics	NYU2026a	genetics	doubtful
+_chapters/bioinformatics.programs.NYU.md	17	Bioinformatics (MS)	BI-GY 7733 Translational Genomics and Computational Biology	NYU2026a	bioinf	doubtful
+_chapters/bioinformatics.programs.Northeastern.md	5	Bioinformatics, MS (Online)	BINF 6200 Bioinformatics Programming	Northeastern2026b	bioinf	sure
+_chapters/bioinformatics.programs.Northeastern.md	6	Bioinformatics, MS (Online)	BINF 6310 Introduction to Bioinformatics	Northeastern2026b	bioinf	sure
+_chapters/bioinformatics.programs.Northeastern.md	7	Bioinformatics, MS (Online)	MATH 7340 Statistics for Bioinformatics	Northeastern2026b	biostat	doubtful
+_chapters/bioinformatics.programs.Northeastern.md	8	Bioinformatics, MS (Online)	EESC 6500 Pathways to Professional Success	Northeastern2026b		
+_chapters/bioinformatics.programs.Northeastern.md	12	Bioinformatics, MS (Online)	BIOL 6381 Ethics in Biological Research	Northeastern2026b		
+_chapters/bioinformatics.programs.Northeastern.md	13	Bioinformatics, MS (Online)	NNMD 5310 Bioethics in the Age of Artificial Intelligence	Northeastern2026b		
+_chapters/bioinformatics.programs.UCSD.md	5	Bioinformatics Specialization	MATH 18 Mathematics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	5	Bioinformatics Specialization	MATH 20A Mathematics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	5	Bioinformatics Specialization	MATH 20B Mathematics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	5	Bioinformatics Specialization	MATH 20C Mathematics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	6	Bioinformatics Specialization	CHEM 6A General Chemistry	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	6	Bioinformatics Specialization	CHEM 6B General Chemistry	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	7	Bioinformatics Specialization	CHEM 40A Organic Chemistry	UCSD2026m	orgchem	sure
+_chapters/bioinformatics.programs.UCSD.md	7	Bioinformatics Specialization	CHEM 40B Organic Chemistry	UCSD2026m	orgchem	sure
+_chapters/bioinformatics.programs.UCSD.md	8	Bioinformatics Specialization	PHYS 2A Physics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	8	Bioinformatics Specialization	PHYS 2B Physics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	8	Bioinformatics Specialization	PHYS 2C Physics	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	9	Bioinformatics Specialization	BILD 1 Biology	UCSD2026m	biology	sure
+_chapters/bioinformatics.programs.UCSD.md	9	Bioinformatics Specialization	BILD 3 Biology	UCSD2026m	biology	sure
+_chapters/bioinformatics.programs.UCSD.md	9	Bioinformatics Specialization	BILD 4 Biology	UCSD2026m	biology	sure
+_chapters/bioinformatics.programs.UCSD.md	9	Bioinformatics Specialization	BILD 5 Biology	UCSD2026m	biology	sure
+_chapters/bioinformatics.programs.UCSD.md	10	Bioinformatics Specialization	CSE 11 Computer Science	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	10	Bioinformatics Specialization	CSE 12 Computer Science	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	10	Bioinformatics Specialization	CSE 21* Computer Science	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	11	Bioinformatics Specialization	CSE 100* Advanced Data Structure	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	12	Bioinformatics Specialization	CSE 101 Design and Analysis of Algorithms	UCSD2026m		
+_chapters/bioinformatics.programs.UCSD.md	13	Bioinformatics Specialization	BICD 100 Genetics	UCSD2026m	genetics	sure
+_chapters/bioinformatics.programs.UCSD.md	14	Bioinformatics Specialization	BIMM 100 Molecular Biology	UCSD2026m	biology	sure
+_chapters/bioinformatics.programs.UCSD.md	15	Bioinformatics Specialization	BIMM 181 Molecular Sequence Analysis	UCSD2026m	bioinf	doubtful
+_chapters/bioinformatics.programs.UCSD.md	16	Bioinformatics Specialization	BIMM 182 Biological Databases	UCSD2026m	bioinf	sure
+_chapters/bioinformatics.programs.UCSD.md	17	Bioinformatics Specialization	BENG 183 Applied Genomic Technologies	UCSD2026m	genetics	doubtful
+_chapters/bioinformatics.programs.UCSD.md	18	Bioinformatics Specialization	CSE 185 Bioinformatics Lab	UCSD2026m	bioinf	sure
+_chapters/bioinformatics.programs.UCSD.md	19	Bioinformatics Specialization	MATH 186 Probability and Statistics	UCSD2026m	biostat	doubtful
+_chapters/bioinformatics.programs.UCSD.md	23	Bioinformatics Specialization	BIBC 100 Structural Biochemistry	UCSD2026m	biochem	sure
+_chapters/bioinformatics.programs.UCSD.md	24	Bioinformatics Specialization	CHEM 114A Biochemical Structure and Function	UCSD2026m	biochem	sure
+_chapters/bioinformatics.programs.UCSD.md	25	Bioinformatics Specialization	BIBC 102 Metabolic Biochemistry	UCSD2026m	biochem	sure
+_chapters/bioinformatics.programs.UCSD.md	26	Bioinformatics Specialization	CHEM 114B Biochemical Energetics and Metabolism	UCSD2026m	biochem	sure
+_chapters/bioinformatics.programs.UNER.md	5	Licenciatura en Bioinformática	Álgebra y Cálculo 1	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	6	Licenciatura en Bioinformática	Química	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	7	Licenciatura en Bioinformática	Aspectos Legales del Uso de la Información	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	8	Licenciatura en Bioinformática	Fundamentos de Computación y Redes	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	9	Licenciatura en Bioinformática	Introducción a la Bioinformática	UNER2026b	bioinf	sure
+_chapters/bioinformatics.programs.UNER.md	10	Licenciatura en Bioinformática	Álgebra y Cálculo 2	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	11	Licenciatura en Bioinformática	Introducción a la Física	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	12	Licenciatura en Bioinformática	Fundamentos de Programación	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	13	Licenciatura en Bioinformática	Ecuaciones Diferenciales	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	14	Licenciatura en Bioinformática	Probabilidad y Estadística	UNER2026b	biostat	doubtful
+_chapters/bioinformatics.programs.UNER.md	15	Licenciatura en Bioinformática	Algoritmos y Estructuras de Datos	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	16	Licenciatura en Bioinformática	Biología Molecular y Celular	UNER2026b	biology	sure
+_chapters/bioinformatics.programs.UNER.md	17	Licenciatura en Bioinformática	Inglés 1	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	18	Licenciatura en Bioinformática	Biofísica y Bioquímica	UNER2026b	biochem	sure
+_chapters/bioinformatics.programs.UNER.md	19	Licenciatura en Bioinformática	Cálculo Vectorial	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	20	Licenciatura en Bioinformática	Bases de Datos	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	21	Licenciatura en Bioinformática	Bioinformática 1	UNER2026b	bioinf	sure
+_chapters/bioinformatics.programs.UNER.md	22	Licenciatura en Bioinformática	Genética	UNER2026b	genetics	sure
+_chapters/bioinformatics.programs.UNER.md	23	Licenciatura en Bioinformática	Métodos Estadísticos	UNER2026b	biostat	doubtful
+_chapters/bioinformatics.programs.UNER.md	24	Licenciatura en Bioinformática	Aprendizaje Automático para la Extracción de Conocimiento	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	25	Licenciatura en Bioinformática	Bioinformática 2	UNER2026b	bioinf	sure
+_chapters/bioinformatics.programs.UNER.md	26	Licenciatura en Bioinformática	Inglés 2	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	27	Licenciatura en Bioinformática	Exploración de Datos Multivariados	UNER2026b	biostat	doubtful
+_chapters/bioinformatics.programs.UNER.md	28	Licenciatura en Bioinformática	Programación Orientada a Objetos	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	29	Licenciatura en Bioinformática	Modelado de Sistemas Biológicos	UNER2026b	sysbio	doubtful
+_chapters/bioinformatics.programs.UNER.md	30	Licenciatura en Bioinformática	Bioinformática 3	UNER2026b	bioinf	sure
+_chapters/bioinformatics.programs.UNER.md	31	Licenciatura en Bioinformática	Taller de Bioinformática	UNER2026b	bioinf	sure
+_chapters/bioinformatics.programs.UNER.md	32	Licenciatura en Bioinformática	Inmunoinformática	UNER2026b	bioinf	doubtful
+_chapters/bioinformatics.programs.UNER.md	33	Licenciatura en Bioinformática	Modelado y Simulación De Estructuras Biomoleculares	UNER2026b	bioinf	doubtful
+_chapters/bioinformatics.programs.UNER.md	34	Licenciatura en Bioinformática	Epistemología	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	35	Licenciatura en Bioinformática	Gestión de Proyectos de Bioinformática	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	36	Licenciatura en Bioinformática	Tesina	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	37	Licenciatura en Bioinformática	Ingeniería del Software	UNER2026b		
+_chapters/bioinformatics.programs.UNER.md	38	Licenciatura en Bioinformática	Bioética	UNER2026b		
+_chapters/bioinformatics.programs.UPC.md	5	Bachelor Degree in Bioinformatics	BDA Biostatistics and Data Analysis	UPC2026c	biostat	sure
+_chapters/bioinformatics.programs.UPC.md	6	Bachelor Degree in Bioinformatics	GG Genetics and Genomics	UPC2026c	genetics	sure
+_chapters/bioinformatics.programs.UPC.md	7	Bachelor Degree in Bioinformatics	DMO Discrete Mathematics and Optimization	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	8	Bachelor Degree in Bioinformatics	AP3 Applied Programming III	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	9	Bachelor Degree in Bioinformatics	DB Databases	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	10	Bachelor Degree in Bioinformatics	PN Physiology and Neurobiology	UPC2026c	physio	doubtful
+_chapters/bioinformatics.programs.UPC.md	11	Bachelor Degree in Bioinformatics	AB Algorithms in Biology	UPC2026c	bioinf	doubtful
+_chapters/bioinformatics.programs.UPC.md	12	Bachelor Degree in Bioinformatics	NSB Networks and Systems Biology	UPC2026c	sysbio	sure
+_chapters/bioinformatics.programs.UPC.md	13	Bachelor Degree in Bioinformatics	DV Data Visualization	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	14	Bachelor Degree in Bioinformatics	SMSP Statistical Models and Stochastic Processes	UPC2026c	biostat	doubtful
+_chapters/bioinformatics.programs.UPC.md	15	Bachelor Degree in Bioinformatics	ADS Algorithms and Data Structures	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	16	Bachelor Degree in Bioinformatics	PGME Population Genetics and Molecular Evolution	UPC2026c	genetics	sure
+_chapters/bioinformatics.programs.UPC.md	17	Bachelor Degree in Bioinformatics	SL Statistical Learning	UPC2026c	biostat	doubtful
+_chapters/bioinformatics.programs.UPC.md	18	Bachelor Degree in Bioinformatics	BP Biophysics	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	19	Bachelor Degree in Bioinformatics	CG Computational Genomics	UPC2026c	bioinf	sure
+_chapters/bioinformatics.programs.UPC.md	20	Bachelor Degree in Bioinformatics	OT Omics Techniques	UPC2026c	bioinf	doubtful
+_chapters/bioinformatics.programs.UPC.md	21	Bachelor Degree in Bioinformatics	SB Structural Bioinformatics	UPC2026c	bioinf	sure
+_chapters/bioinformatics.programs.UPC.md	22	Bachelor Degree in Bioinformatics	PCG Phylogenomics and Comparative Genomics	UPC2026c	genetics	doubtful
+_chapters/bioinformatics.programs.UPC.md	23	Bachelor Degree in Bioinformatics	ML Machine Learning	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	24	Bachelor Degree in Bioinformatics	HPC High Performance Computing	UPC2026c		
+_chapters/bioinformatics.programs.UPC.md	25	Bachelor Degree in Bioinformatics	ESC Ethics and Scientific Communication	UPC2026c		
+_chapters/biotechnology.programs.Edinburgh.md	5	Biological Sciences (Biotechnology) (BSc Hons)	BILG08020 Biology 1A: Variation	Edinburgh2026a	biology	sure
+_chapters/biotechnology.programs.Edinburgh.md	6	Biological Sciences (Biotechnology) (BSc Hons)	BILG08021 Biology 1B: Life	Edinburgh2026a	biology	sure
+_chapters/biotechnology.programs.Edinburgh.md	7	Biological Sciences (Biotechnology) (BSc Hons)	BILG08022 Biology 1C: Discovery	Edinburgh2026a	biology	sure
+_chapters/biotechnology.programs.Edinburgh.md	8	Biological Sciences (Biotechnology) (BSc Hons)	BILG08023 Biology 1D: Environment	Edinburgh2026a	biology	sure
+_chapters/biotechnology.programs.Edinburgh.md	9	Biological Sciences (Biotechnology) (BSc Hons)	BILG08024 Biology 2A: Data Exploration in Biology	Edinburgh2026a	biostat	doubtful
+_chapters/biotechnology.programs.Edinburgh.md	10	Biological Sciences (Biotechnology) (BSc Hons)	BILG08025 Biology 2B: Genetics and Evolution	Edinburgh2026a	genetics	sure
+_chapters/biotechnology.programs.Edinburgh.md	11	Biological Sciences (Biotechnology) (BSc Hons)	BILG08026 Biology 2C: Systems and Regulation	Edinburgh2026a	sysbio	doubtful
+_chapters/biotechnology.programs.Edinburgh.md	12	Biological Sciences (Biotechnology) (BSc Hons)	BILG09014 Biotechnology 3	Edinburgh2026a	biotech	sure
+_chapters/biotechnology.programs.Edinburgh.md	13	Biological Sciences (Biotechnology) (BSc Hons)	BILG09013 Molecular Microbiology 3	Edinburgh2026a	biology	doubtful
+_chapters/biotechnology.programs.Edinburgh.md	14	Biological Sciences (Biotechnology) (BSc Hons)	BILG09002 Molecular Genetics 3	Edinburgh2026a	genetics	sure
+_chapters/biotechnology.programs.Edinburgh.md	15	Biological Sciences (Biotechnology) (BSc Hons)	BITE10006 Biotechnology Synoptic Examination	Edinburgh2026a		
+_chapters/biotechnology.programs.Edinburgh.md	16	Biological Sciences (Biotechnology) (BSc Hons)	BITE10007 Biotechnology Industrial Visits and Core Skills	Edinburgh2026a		
+_chapters/biotechnology.programs.Edinburgh.md	17	Biological Sciences (Biotechnology) (BSc Hons)	BITE10001 Enzymology and Biological Production	Edinburgh2026a	biochem	doubtful
+_chapters/biotechnology.programs.Edinburgh.md	18	Biological Sciences (Biotechnology) (BSc Hons)	BITE10002 Novel Approaches	Edinburgh2026a		
+_chapters/biotechnology.programs.Edinburgh.md	19	Biological Sciences (Biotechnology) (BSc Hons)	BITE10013 Biotechnology Research Project	Edinburgh2026a		
+_chapters/biotechnology.programs.Harvard.md	5	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOT 100 Introduction to the Business & Science of Biotechnology	Harvard2026m	biotech	sure
+_chapters/biotechnology.programs.Harvard.md	6	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	LSCI 100 Proseminar: Introduction to Graduate Studies in Biology and Biotechnology	Harvard2026m	biotech	doubtful
+_chapters/biotechnology.programs.Harvard.md	10	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOT 597 Precapstone: Business Ideas and Entrepreneurial Innovation	Harvard2026m		
+_chapters/biotechnology.programs.Harvard.md	11	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOT 599 Capstone: Business Ideas and Entrepreneurial Innovation	Harvard2026m		
+_chapters/biotechnology.programs.Harvard.md	12	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOS 597 Precapstone: Meta-Analysis: From Theory to Practice	Harvard2026m	biostat	doubtful
+_chapters/biotechnology.programs.Harvard.md	13	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOS 599 Capstone: Meta-Analysis: Implementation and Publication	Harvard2026m		
+_chapters/biotechnology.programs.Harvard.md	20	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	EXPO 42c Writing for the Sciences	Harvard2026m		
+_chapters/biotechnology.programs.JHU.md	5	Master of Science in Biotechnology	AS.410.604 Cellular Signal Transduction	JHU2026i	biology	doubtful
+_chapters/biotechnology.programs.JHU.md	6	Master of Science in Biotechnology	AS.410.605 Experimental Design in Biotechnology	JHU2026i	biotech	sure
+_chapters/biotechnology.programs.JHU.md	7	Master of Science in Biotechnology	AS.410.606 Emerging Applications in Biotechnology	JHU2026i	biotech	sure
+_chapters/biotechnology.programs.JHU.md	8	Master of Science in Biotechnology	AS.410.607 The Biotechnology Enterprise	JHU2026i	biotech	sure
+_chapters/biotechnology.programs.JHU.md	10	Master of Science in Biotechnology	AS.410.605 Experimental Design in Biotechnology	JHU2026i	biotech	sure
+_chapters/biotechnology.programs.JHU.md	11	Master of Science in Biotechnology	AS.410.606 Emerging Applications in Biotechnology	JHU2026i	biotech	sure
+_chapters/biotechnology.programs.JHU.md	12	Master of Science in Biotechnology	AS.410.613 Microbiological Threats & Emerging Infectious Diseases	JHU2026i	pathology	doubtful
+_chapters/biotechnology.programs.JHU.md	13	Master of Science in Biotechnology	AS.410.633 Introduction to Bioinformatics	JHU2026i	bioinf	sure
+_chapters/biotechnology.programs.JHU.md	14	Master of Science in Biotechnology	AS.410.692 Biological & Chemical Threat Response & Forensics	JHU2026i		
+_chapters/biotechnology.programs.JHU.md	15	Master of Science in Biotechnology	AS.410.693 Science, Medicine & Policy in Biodefense	JHU2026i		
+_chapters/biotechnology.programs.JHU.md	17	Master of Science in Biotechnology	AS.410.696 Bioassay Development	JHU2026i	biotech	doubtful
+_chapters/biotechnology.programs.JHU.md	18	Master of Science in Biotechnology	AS.410.750 Molecular Targets & Cancer	JHU2026i	pathology	doubtful
+_chapters/biotechnology.programs.JHU.md	19	Master of Science in Biotechnology	AS.410.751 Drug Design and Chemical Libraries	JHU2026i	biotech	doubtful
+_chapters/biotechnology.programs.JHU.md	20	Master of Science in Biotechnology	AS.410.630 Gene Therapy	JHU2026i	genetics	doubtful
+_chapters/biotechnology.programs.JHU.md	21	Master of Science in Biotechnology	AS.410.653 Regenerative Medicine: from Bench to Bedside	JHU2026i	biotech	doubtful
+_chapters/biotechnology.programs.JHU.md	22	Master of Science in Biotechnology	AS.410.753 Stem Cell Biology	JHU2026i	biology	sure
+_chapters/biotechnology.programs.JHU.md	23	Master of Science in Biotechnology	AS.410.800 Independent Research in Biotechnology	JHU2026i		
+_chapters/biotechnology.programs.JHU.md	24	Master of Science in Biotechnology	AS.410.801 Biotechnology Thesis	JHU2026i		
+_chapters/biotechnology.programs.Northeastern.md	6	Bachelor of Science in Biotechnology	ENG 1105 College Writing 1	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	6	Bachelor of Science in Biotechnology	ENG 1106 Lab for ENG 1105	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	7	Bachelor of Science in Biotechnology	ENG 1107 College Writing 2	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	7	Bachelor of Science in Biotechnology	ENG 1108 Lab for ENG 1107	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	8	Bachelor of Science in Biotechnology	ENG 3105 Writing for the Professions: Science and Engineering	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	8	Bachelor of Science in Biotechnology	ENG 3106 Lab for ENG 3105	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	9	Bachelor of Science in Biotechnology	MTH 2310 Statistics for the Behavioral and Social Sciences	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	10	Bachelor of Science in Biotechnology	BIO 1100 Principles of Biology 1	Northeastern2026a	biology	sure
+_chapters/biotechnology.programs.Northeastern.md	10	Bachelor of Science in Biotechnology	BIO 1101 Lab for BIO 1100	Northeastern2026a	biology	doubtful
+_chapters/biotechnology.programs.Northeastern.md	11	Bachelor of Science in Biotechnology	BIO 1200 Principles of Biology 2	Northeastern2026a	biology	sure
+_chapters/biotechnology.programs.Northeastern.md	11	Bachelor of Science in Biotechnology	BIO 1201 Lab for BIO 1200	Northeastern2026a	biology	doubtful
+_chapters/biotechnology.programs.Northeastern.md	12	Bachelor of Science in Biotechnology	CHM 1100 General Chemistry 1	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	12	Bachelor of Science in Biotechnology	CHM 1101 Lab for CHM 1100	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	13	Bachelor of Science in Biotechnology	CHM 1200 General Chemistry 2	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	13	Bachelor of Science in Biotechnology	CHM 1201 Lab for CHM 1200	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	14	Bachelor of Science in Biotechnology	PHL 2140 Ethical Issues in Science and Engineering	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	15	Bachelor of Science in Biotechnology	BTC 1300 Introduction to Biotechnology	Northeastern2026a	biotech	sure
+_chapters/biotechnology.programs.Northeastern.md	15	Bachelor of Science in Biotechnology	BTC 1301 Lab for BTC 1300	Northeastern2026a	biotech	doubtful
+_chapters/biotechnology.programs.Northeastern.md	16	Bachelor of Science in Biotechnology	BTC 4300 Biotechnology and Pharmaceutical Processing	Northeastern2026a	biotech	sure
+_chapters/biotechnology.programs.Northeastern.md	16	Bachelor of Science in Biotechnology	BTC 4301 Lab for BTC 4300	Northeastern2026a	biotech	doubtful
+_chapters/biotechnology.programs.Northeastern.md	17	Bachelor of Science in Biotechnology	BTC 4450 Quality Control and Validation Issues	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	18	Bachelor of Science in Biotechnology	CHM 2110 Organic Chemistry 1	Northeastern2026a	orgchem	sure
+_chapters/biotechnology.programs.Northeastern.md	18	Bachelor of Science in Biotechnology	CHM 2111 Lab for CHM 2110	Northeastern2026a	orgchem	doubtful
+_chapters/biotechnology.programs.Northeastern.md	19	Bachelor of Science in Biotechnology	CHM 2200 Organic Chemistry 2	Northeastern2026a	orgchem	sure
+_chapters/biotechnology.programs.Northeastern.md	19	Bachelor of Science in Biotechnology	CHM 2201 Lab for CHM 2200	Northeastern2026a	orgchem	doubtful
+_chapters/biotechnology.programs.Northeastern.md	20	Bachelor of Science in Biotechnology	CHM 2300 Analytical Chemistry	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	20	Bachelor of Science in Biotechnology	CHM 2301 Lab for CHM 2300	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	21	Bachelor of Science in Biotechnology	BIO 2100 Microbiology	Northeastern2026a	biology	doubtful
+_chapters/biotechnology.programs.Northeastern.md	21	Bachelor of Science in Biotechnology	BIO 2101 Lab for BIO 2100	Northeastern2026a	biology	doubtful
+_chapters/biotechnology.programs.Northeastern.md	22	Bachelor of Science in Biotechnology	BIO 2300 Cell Biology	Northeastern2026a	biology	sure
+_chapters/biotechnology.programs.Northeastern.md	23	Bachelor of Science in Biotechnology	BIO 2500 Genetics and Molecular Biology	Northeastern2026a	genetics	doubtful
+_chapters/biotechnology.programs.Northeastern.md	23	Bachelor of Science in Biotechnology	BIO 2501 Lab for BIO 2500	Northeastern2026a	genetics	doubtful
+_chapters/biotechnology.programs.Northeastern.md	24	Bachelor of Science in Biotechnology	BIO 3100 Biochemistry	Northeastern2026a	biochem	sure
+_chapters/biotechnology.programs.Northeastern.md	24	Bachelor of Science in Biotechnology	BIO 3101 Lab for BIO 3100	Northeastern2026a	biochem	doubtful
+_chapters/biotechnology.programs.Northeastern.md	25	Bachelor of Science in Biotechnology	BTC 4850 Biotechnology Senior Project	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	26	Bachelor of Science in Biotechnology	BTC 3210 Immunology	Northeastern2026a	biology	doubtful
+_chapters/biotechnology.programs.Northeastern.md	27	Bachelor of Science in Biotechnology	MTH 2100 Calculus 1	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	28	Bachelor of Science in Biotechnology	PHY 1200 Physics 1	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	28	Bachelor of Science in Biotechnology	PHY 1201 Lab for PHY 1200	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	29	Bachelor of Science in Biotechnology	BTC 3210 Immunology	Northeastern2026a	biology	doubtful
+_chapters/biotechnology.programs.Northeastern.md	30	Bachelor of Science in Biotechnology	RGA 1010 U.S. Regulatory Systems and Agencies	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	31	Bachelor of Science in Biotechnology	RGA 1050 Regulatory Policy Development	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	32	Bachelor of Science in Biotechnology	RGA 1080 Pharmaceutical Regulatory Affairs	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	33	Bachelor of Science in Biotechnology	RGA 3000 Introduction to Safety Science	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	34	Bachelor of Science in Biotechnology	RGA 3300 Strategic Planning and Project Management for Regulatory Affairs	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	38	Bachelor of Science in Biotechnology	ITC 1000 Computer Applications	Northeastern2026a		
+_chapters/biotechnology.programs.Northeastern.md	39	Bachelor of Science in Biotechnology	ITC 2016 End-User Data Analysis Tools	Northeastern2026a		
+_chapters/biotechnology.programs.Rutgers.md	6	Biotechnology Major	01:355:101 Expository Writing	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	7	Biotechnology Major	01:119:115 General Biology 1	Rutgers2026a	biology	sure
+_chapters/biotechnology.programs.Rutgers.md	8	Biotechnology Major	01:119:116 General Biology 2	Rutgers2026a	biology	sure
+_chapters/biotechnology.programs.Rutgers.md	9	Biotechnology Major	01:119:117 General Biology Laboratory	Rutgers2026a	biology	sure
+_chapters/biotechnology.programs.Rutgers.md	10	Biotechnology Major	01:160:161 General Chemistry 1	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	11	Biotechnology Major	01:160:162 General Chemistry 2	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	12	Biotechnology Major	01:160:170 Introduction to Experimentation	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	13	Biotechnology Major	01:640:135 Calculus 1	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	14	Biotechnology Major	11:126:383 Nucleotide Sequence Analysis	Rutgers2026a	bioinf	doubtful
+_chapters/biotechnology.programs.Rutgers.md	15	Biotechnology Major	11:680:390 General Microbiology	Rutgers2026a	biology	doubtful
+_chapters/biotechnology.programs.Rutgers.md	16	Biotechnology Major	01:750:193 Physics for the Sciences	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	16	Biotechnology Major	01:750:194 Physics for the Sciences	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	17	Biotechnology Major	01:160:307 Organic Chemistry	Rutgers2026a	orgchem	sure
+_chapters/biotechnology.programs.Rutgers.md	17	Biotechnology Major	01:160:308 Organic Chemistry	Rutgers2026a	orgchem	sure
+_chapters/biotechnology.programs.Rutgers.md	18	Biotechnology Major	11:115:403 General Biochemistry	Rutgers2026a	biochem	sure
+_chapters/biotechnology.programs.Rutgers.md	18	Biotechnology Major	11:115:404 General Biochemistry	Rutgers2026a	biochem	sure
+_chapters/biotechnology.programs.Rutgers.md	19	Biotechnology Major	11:115:313 Introductory Biochemistry Laboratory	Rutgers2026a	biochem	sure
+_chapters/biotechnology.programs.Rutgers.md	20	Biotechnology Major	11:126:481 Molecular Genetics	Rutgers2026a	genetics	sure
+_chapters/biotechnology.programs.Rutgers.md	21	Biotechnology Major	11:126:482 Molecular Genetics Laboratory	Rutgers2026a	genetics	sure
+_chapters/biotechnology.programs.Rutgers.md	22	Biotechnology Major	11:126:401 Seminar in Biotechnology	Rutgers2026a	biotech	sure
+_chapters/biotechnology.programs.Rutgers.md	23	Biotechnology Major	11:126:427 Methods and Applications in Molecular Biology	Rutgers2026a	biology	sure
+_chapters/biotechnology.programs.Rutgers.md	24	Biotechnology Major	11:067:430 Animal Microtechniques and Tissue Culture	Rutgers2026a	biotech	doubtful
+_chapters/biotechnology.programs.Rutgers.md	25	Biotechnology Major	01:198:111 Introduction to Computer Science	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	26	Biotechnology Major	01:198:112 Data Structures	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	27	Biotechnology Major	11:126:485 Bioinformatics	Rutgers2026a	bioinf	sure
+_chapters/biotechnology.programs.Rutgers.md	28	Biotechnology Major	11:373:121 Principles and Applications of Microeconomics	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	29	Biotechnology Major	11:373:231 Introduction to Marketing	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	30	Biotechnology Major	11:373:241 Introduction to Management	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	31	Biotechnology Major	11:373:403 Innovation and Entrepreneurship	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	32	Biotechnology Major	10:833:210 Principles of Public Policy	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	33	Biotechnology Major	11:680:494 Applied Microbiology	Rutgers2026a	biology	doubtful
+_chapters/biotechnology.programs.Rutgers.md	34	Biotechnology Major	11:776:242 Plant Science	Rutgers2026a	biology	doubtful
+_chapters/biotechnology.programs.Rutgers.md	35	Biotechnology Major	11:776:452 Plant Tissue Culture and Engineering	Rutgers2026a	biotech	doubtful
+_chapters/biotechnology.programs.Rutgers.md	39	Biotechnology Major	01:960:401 Basic Statistics for Research	Rutgers2026a	biostat	doubtful
+_chapters/biotechnology.programs.Rutgers.md	40	Biotechnology Major	01:640:136 Calculus 2	Rutgers2026a		
+_chapters/biotechnology.programs.Rutgers.md	41	Biotechnology Major	01:960:212 Statistics II	Rutgers2026a	biostat	doubtful
+_chapters/biotechnology.programs.Rutgers.md	42	Biotechnology Major	11:126:111 Ethical and Scientific Challenges in Biotechnology	Rutgers2026a	biotech	doubtful
+_chapters/biotechnology.programs.Rutgers.md	43	Biotechnology Major	11:126:110 Concepts and Issues in Biotechnology	Rutgers2026a	biotech	sure
+_chapters/biotechnology.programs.Rutgers.md	44	Biotechnology Major	01:447:380 Genetics	Rutgers2026a	genetics	sure
+_chapters/biotechnology.programs.Rutgers.md	45	Biotechnology Major	11:776:305 Plant Genetics	Rutgers2026a	genetics	sure
+_chapters/biotechnology.programs.Rutgers.md	46	Biotechnology Major	11:067:430 Animal Microtechniques and Tissue Culture	Rutgers2026a	biotech	doubtful
+_chapters/biotechnology.programs.Rutgers.md	47	Biotechnology Major	11:776:452 Plant Tissue Culture	Rutgers2026a	biotech	doubtful
+_chapters/biotechnology.programs.Rutgers.md	48	Biotechnology Major	11:067:300 Integrative Physiology	Rutgers2026a	physio	sure
+_chapters/biotechnology.programs.Rutgers.md	49	Biotechnology Major	11:067:492 Molecular and Cellular Physiology	Rutgers2026a	physio	sure
+_chapters/biotechnology.programs.Rutgers.md	50	Biotechnology Major	11:126:484 Tools for Bioinformatic Analysis	Rutgers2026a	bioinf	sure
+_chapters/biotechnology.programs.Rutgers.md	51	Biotechnology Major	11:776:485 Functional Genomics for Research	Rutgers2026a	genetics	doubtful
+_chapters/biotechnology.programs.UAB.md	5	Grado en Biotecnología	100946 Biología Animal y Vegetal	UAB2026b	biology	sure
+_chapters/biotechnology.programs.UAB.md	6	Grado en Biotecnología	100945 Fisiología Vegetal	UAB2026c	physio	sure
+_chapters/biotechnology.programs.UAB.md	7	Grado en Biotecnología	100944 Genética	UAB2026d	genetics	sure
+_chapters/biotechnology.programs.UAB.md	8	Grado en Biotecnología	100928 Laboratorio Integrado 1	UAB2026e		
+_chapters/biotechnology.programs.UAB.md	9	Grado en Biotecnología	100927 Laboratorio Integrado 2	UAB2026f		
+_chapters/biotechnology.programs.UAB.md	10	Grado en Biotecnología	100921 Técnicas Instrumentales Básicas	UAB2026g	instrum	doubtful
+_chapters/biotechnology.programs.UAB.md	11	Grado en Biotecnología	100936 Biología y Genética Molecular	UAB2026h	genetics	doubtful
+_chapters/biotechnology.programs.UAB.md	12	Grado en Biotecnología	100961 Biorreactores	UAB2026i	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	13	Grado en Biotecnología	100969 Economía y Gestión de Empresa	UAB2026j		
+_chapters/biotechnology.programs.UAB.md	14	Grado en Biotecnología	100960 Fundamentos de Ingeniería de Bioprocesos	UAB2026k	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	15	Grado en Biotecnología	100926 Laboratorio Integrado 3	UAB2026l		
+_chapters/biotechnology.programs.UAB.md	16	Grado en Biotecnología	100925 Laboratorio Integrado 4	UAB2026m		
+_chapters/biotechnology.programs.UAB.md	17	Grado en Biotecnología	100953 Microbiología	UAB2026n	biology	doubtful
+_chapters/biotechnology.programs.UAB.md	18	Grado en Biotecnología	100952 Microbiología Molecular	UAB2026o	biology	doubtful
+_chapters/biotechnology.programs.UAB.md	19	Grado en Biotecnología	100934 Tecnología del DNA Recombinante	UAB2026p	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	20	Grado en Biotecnología	100962 Análisis y Síntesis de Bioprocesos	UAB2026q	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	21	Grado en Biotecnología	100971 Aspectos Legales de la Biotecnología	UAB2026r		
+_chapters/biotechnology.programs.UAB.md	22	Grado en Biotecnología	100948 Bioinformática	UAB2026s	bioinf	sure
+_chapters/biotechnology.programs.UAB.md	23	Grado en Biotecnología	100970 Biotecnología y Sociedad	UAB2026t	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	24	Grado en Biotecnología	100929 Cultivos Celulares	UAB2026u	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	25	Grado en Biotecnología	100947 Genómica, Proteómica E Interactómica	UAB2026v	bioinf	doubtful
+_chapters/biotechnology.programs.UAB.md	26	Grado en Biotecnología	100918 Inmunología	UAB2026w	biology	doubtful
+_chapters/biotechnology.programs.UAB.md	27	Grado en Biotecnología	100924 Laboratorio Integrado 5	UAB2026x		
+_chapters/biotechnology.programs.UAB.md	28	Grado en Biotecnología	100923 Laboratorio Integrado 6	UAB2026y		
+_chapters/biotechnology.programs.UAB.md	29	Grado en Biotecnología	100959 Procesos de Separación y Purificación	UAB2026z	biotech	doubtful
+_chapters/biotechnology.programs.UAB.md	30	Grado en Biotecnología	100935 Química E Ingeniería de Proteínas	UAB2026aa	biochem	doubtful
+_chapters/biotechnology.programs.UAB.md	31	Grado en Biotecnología	100922 Técnicas Instrumentales Avanzadas	UAB2026ab	instrum	doubtful
+_chapters/biotechnology.programs.UAB.md	32	Grado en Biotecnología	100951 Virología	UAB2026ac	biology	doubtful
+_chapters/biotechnology.programs.UCSD.md	3	BS in bioengineering: biotechnology	CHEM 7L General Chemistry Laboratory	UCSD2026f		
+_chapters/biotechnology.programs.UCSD.md	4	BS in bioengineering: biotechnology	CHEM 6C General Chemistry III	UCSD2026f		
+_chapters/biotechnology.programs.UCSD.md	5	BS in bioengineering: biotechnology	CHEM 40A Organic Chemistry for Life Sciences I	UCSD2026f	orgchem	sure
+_chapters/biotechnology.programs.UCSD.md	6	BS in bioengineering: biotechnology	CHEM 41A Organic Chemistry I: Structure and Reactivity	UCSD2026f	orgchem	sure
+_chapters/biotechnology.programs.UCSD.md	7	BS in bioengineering: biotechnology	PHYS 2C Physics—Fluids, Waves, Thermodynamics, and Optics	UCSD2026g		
+_chapters/biotechnology.programs.UCSD.md	8	BS in bioengineering: biotechnology	PHYS 2CL Physics Laboratory—Electricity and Magnetism	UCSD2026g		
+_chapters/biotechnology.programs.UCSD.md	9	BS in bioengineering: biotechnology	CHEM 40B Organic Chemistry for Life Sciences II	UCSD2026f	orgchem	sure
+_chapters/biotechnology.programs.UCSD.md	10	BS in bioengineering: biotechnology	CHEM 41B Organic Chemistry II: Reactivity and Synthesis	UCSD2026f	orgchem	sure
+_chapters/biotechnology.programs.UCSD.md	14	BS in bioengineering: biotechnology	MATH 20A Calculus for Science and Engineering	UCSD2026e		
+_chapters/biotechnology.programs.UCSD.md	15	BS in bioengineering: biotechnology	MATH 20B Calculus for Science and Engineering	UCSD2026e		
+_chapters/biotechnology.programs.UCSD.md	16	BS in bioengineering: biotechnology	MATH 20C Calculus and Analytic Geometry for Science and Engineering	UCSD2026e		
+_chapters/biotechnology.programs.UCSD.md	17	BS in bioengineering: biotechnology	CHEM 6A General Chemistry I	UCSD2026f		
+_chapters/biotechnology.programs.UCSD.md	18	BS in bioengineering: biotechnology	CHEM 6B General Chemistry II	UCSD2026f		
+_chapters/biotechnology.programs.UCSD.md	19	BS in bioengineering: biotechnology	PHYS 2A Physics—Mechanics	UCSD2026g		
+_chapters/biotechnology.programs.UCSD.md	20	BS in bioengineering: biotechnology	PHYS 2B Physics—Electricity and Magnetism	UCSD2026g		
+_chapters/biotechnology.programs.UCSD.md	21	BS in bioengineering: biotechnology	BENG 1 Introduction to Bioengineering	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	22	BS in bioengineering: biotechnology	MATH 18 Linear Algebra	UCSD2026e		
+_chapters/biotechnology.programs.UCSD.md	23	BS in bioengineering: biotechnology	MATH 20D Introduction to Differential Equations	UCSD2026e		
+_chapters/biotechnology.programs.UCSD.md	24	BS in bioengineering: biotechnology	MATH 20E Vector Calculus	UCSD2026e		
+_chapters/biotechnology.programs.UCSD.md	25	BS in bioengineering: biotechnology	BENG 100 Introduction to Probability and Statistics for Bioengineers	UCSD2026h	biostat	sure
+_chapters/biotechnology.programs.UCSD.md	26	BS in bioengineering: biotechnology	BILD 1 The Cell	UCSD2026i	biology	sure
+_chapters/biotechnology.programs.UCSD.md	27	BS in bioengineering: biotechnology	MAE 08 MATLAB Programming for Engineering Analysis	UCSD2026j		
+_chapters/biotechnology.programs.UCSD.md	28	BS in bioengineering: biotechnology	CENG 101A Introductory Fluid Mechanics	UCSD2026k	transport	doubtful
+_chapters/biotechnology.programs.UCSD.md	29	BS in bioengineering: biotechnology	BENG 130 Biotechnology Thermodynamics and Kinetics	UCSD2026h	biotech	sure
+_chapters/biotechnology.programs.UCSD.md	30	BS in bioengineering: biotechnology	BENG 103B Bioengineering Mass Transfer	UCSD2026h	transport	sure
+_chapters/biotechnology.programs.UCSD.md	31	BS in bioengineering: biotechnology	BENG 166A Cell and Tissue Engineering	UCSD2026h	biotech	doubtful
+_chapters/biotechnology.programs.UCSD.md	32	BS in bioengineering: biotechnology	BENG 160 Chemical and Molecular Bioengineering Techniques	UCSD2026h	biotech	doubtful
+_chapters/biotechnology.programs.UCSD.md	33	BS in bioengineering: biotechnology	BENG 186A Principles of Biomaterials Design	UCSD2026h	biomat	sure
+_chapters/biotechnology.programs.UCSD.md	34	BS in bioengineering: biotechnology	BICD 100 Genetics	UCSD2026i	genetics	sure
+_chapters/biotechnology.programs.UCSD.md	35	BS in bioengineering: biotechnology	BENG 158 Biomaterials Laboratory for BTEC	UCSD2026l	biomat	sure
+_chapters/biotechnology.programs.UCSD.md	36	BS in bioengineering: biotechnology	BENG 187A Bioengineering Design Project: Planning	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	37	BS in bioengineering: biotechnology	BENG 168 Biomolecular Engineering	UCSD2026h	biotech	doubtful
+_chapters/biotechnology.programs.UCSD.md	38	BS in bioengineering: biotechnology	BENG 161A Bioreactor Engineering	UCSD2026h	biotech	doubtful
+_chapters/biotechnology.programs.UCSD.md	39	BS in bioengineering: biotechnology	BENG 161B Biochemical Engineering	UCSD2026h	biotech	doubtful
+_chapters/biotechnology.programs.UCSD.md	40	BS in bioengineering: biotechnology	BENG 125 Modeling and Computation in Bioengineering	UCSD2026h	sysbio	doubtful
+_chapters/biotechnology.programs.UCSD.md	41	BS in bioengineering: biotechnology	BENG 187C Bioengineering Design Project: Implementation	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	42	BS in bioengineering: biotechnology	BENG 187D Bioengineering Design Project: Presentation	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	43	BS in bioengineering: biotechnology	BENG 187B Bioengineering Design Project: Development	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	44	BS in bioengineering: biotechnology	BENG 188B Design Implementation in Bioengineering	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	45	BS in bioengineering: biotechnology	BENG 188A Design Development in Bioengineering	UCSD2026h		
+_chapters/biotechnology.programs.UCSD.md	46	BS in bioengineering: biotechnology	BENG 123 Dynamic Simulation in Bioengineering	UCSD2026h	sysbio	doubtful
+_chapters/biotechnology.programs.UCSD.md	47	BS in bioengineering: biotechnology	BENG 162 Biotechnology Laboratory	UCSD2026h	biotech	sure
+_chapters/biotechnology.programs.UGR.md	5	Graduado o Graduada en Biotecnología	Física	UGR2026a		
+_chapters/biotechnology.programs.UGR.md	6	Graduado o Graduada en Biotecnología	Biología Tisular	UGR2026a	histology	sure
+_chapters/biotechnology.programs.UGR.md	7	Graduado o Graduada en Biotecnología	Procesos Biotecnológicos Industriales	UGR2026a	biotech	sure
+_chapters/biotechnology.programs.UGR.md	8	Graduado o Graduada en Biotecnología	Técnicas Instrumentales Aplicadas a la. Biotecnología	UGR2026a	instrum	doubtful
+_chapters/biotechnology.programs.UGR.md	9	Graduado o Graduada en Biotecnología	Implicaciones Sociales de la Biotecnología	UGR2026a	biotech	doubtful
+_chapters/biotechnology.programs.UGR.md	10	Graduado o Graduada en Biotecnología	Trabajo Fin de Grado	UGR2026a		
+_chapters/biotechnology.programs.UNL.md	3	Licenciatura en Biotecnología	Química General	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	4	Licenciatura en Biotecnología	Matemática General	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	5	Licenciatura en Biotecnología	Seguridad en Laboratorios	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	6	Licenciatura en Biotecnología	Química Inorgánica	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	7	Licenciatura en Biotecnología	Análisis Matemático	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	8	Licenciatura en Biotecnología	Biología General	UNL2026a	biology	sure
+_chapters/biotechnology.programs.UNL.md	9	Licenciatura en Biotecnología	Introducción a la Biotecnología	UNL2026a	biotech	sure
+_chapters/biotechnology.programs.UNL.md	10	Licenciatura en Biotecnología	Química Orgánica I	UNL2026a	orgchem	sure
+_chapters/biotechnology.programs.UNL.md	11	Licenciatura en Biotecnología	Física I	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	12	Licenciatura en Biotecnología	Fisicoquímica	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	13	Licenciatura en Biotecnología	Química Orgánica II	UNL2026a	orgchem	sure
+_chapters/biotechnology.programs.UNL.md	14	Licenciatura en Biotecnología	Física II	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	15	Licenciatura en Biotecnología	Química Analítica I	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	16	Licenciatura en Biotecnología	Estadística	UNL2026a	biostat	doubtful
+_chapters/biotechnology.programs.UNL.md	17	Licenciatura en Biotecnología	Biología Celular y Molecular	UNL2026a	biology	sure
+_chapters/biotechnology.programs.UNL.md	18	Licenciatura en Biotecnología	Bioquímica Básica de Macromoléculas	UNL2026a	biochem	sure
+_chapters/biotechnology.programs.UNL.md	19	Licenciatura en Biotecnología	Química Analítica II	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	20	Licenciatura en Biotecnología	Bioinformática	UNL2026a	bioinf	sure
+_chapters/biotechnology.programs.UNL.md	21	Licenciatura en Biotecnología	Química Biológica	UNL2026a	biochem	sure
+_chapters/biotechnology.programs.UNL.md	22	Licenciatura en Biotecnología	Métodos Matemáticos aplicados a la Química y a la Biología	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	23	Licenciatura en Biotecnología	Microbiología General	UNL2026a	biology	doubtful
+_chapters/biotechnology.programs.UNL.md	24	Licenciatura en Biotecnología	Tópicos de Fisiología Animal	UNL2026a	physio	sure
+_chapters/biotechnology.programs.UNL.md	25	Licenciatura en Biotecnología	Inmunología Básica	UNL2026a	biology	doubtful
+_chapters/biotechnology.programs.UNL.md	26	Licenciatura en Biotecnología	Operaciones y Procesos Biotecnológicos I	UNL2026a	biotech	sure
+_chapters/biotechnology.programs.UNL.md	27	Licenciatura en Biotecnología	Ética Profesional	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	28	Licenciatura en Biotecnología	Operaciones y Procesos Biotecnológicos II	UNL2026a	biotech	sure
+_chapters/biotechnology.programs.UNL.md	29	Licenciatura en Biotecnología	Bioeconomía	UNL2026a		
+_chapters/biotechnology.programs.UNL.md	30	Licenciatura en Biotecnología	Ingeniería Genética	UNL2026a	genetics	doubtful
+_chapters/biotechnology.programs.UNL.md	31	Licenciatura en Biotecnología	Biotecnología Ambiental	UNL2026a	biotech	sure
+_chapters/biotechnology.programs.UNL.md	32	Licenciatura en Biotecnología	Tecnología Inmunológica	UNL2026a	biotech	doubtful
+_chapters/biotechnology.programs.UNL.md	33	Licenciatura en Biotecnología	Biología y Biotecnología Vegetal	UNL2026a	biotech	doubtful
+_chapters/biotechnology.programs.UNL.md	34	Licenciatura en Biotecnología	Biotecnología Animal	UNL2026a	biotech	sure
+_chapters/biotechnology.programs.UNL.md	35	Licenciatura en Biotecnología	Ingeniería y Diseño Enzimático	UNL2026a	biochem	doubtful
+_chapters/biotechnology.programs.UNL.md	36	Licenciatura en Biotecnología	Tesina de Licenciatura	UNL2026a		
+_chapters/biotechnology.programs.UNQ.md	5	Licenciatura en Biotecnología	Lectura y Escritura Académica	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	6	Licenciatura en Biotecnología	Matemática	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	7	Licenciatura en Biotecnología	Introducción al Conocimiento de la Física y la Química	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	8	Licenciatura en Biotecnología	Álgebra y Geometría Analítica	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	9	Licenciatura en Biotecnología	Análisis Matemático I	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	10	Licenciatura en Biotecnología	Análisis Matemático II	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	11	Licenciatura en Biotecnología	Química I	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	12	Licenciatura en Biotecnología	Química II	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	13	Licenciatura en Biotecnología	Química Orgánica I	UNQ2026b	orgchem	sure
+_chapters/biotechnology.programs.UNQ.md	14	Licenciatura en Biotecnología	Fisicoquímica	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	15	Licenciatura en Biotecnología	Técnicas Analíticas Instrumentales	UNQ2026b	instrum	doubtful
+_chapters/biotechnology.programs.UNQ.md	16	Licenciatura en Biotecnología	Física I	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	17	Licenciatura en Biotecnología	Física II	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	18	Licenciatura en Biotecnología	Biología General	UNQ2026b	biology	sure
+_chapters/biotechnology.programs.UNQ.md	19	Licenciatura en Biotecnología	Microbiología General	UNQ2026b	biology	doubtful
+_chapters/biotechnology.programs.UNQ.md	20	Licenciatura en Biotecnología	Elementos de Higiene y Seguridad	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	21	Licenciatura en Biotecnología	Bioquímica Celular y Molecular	UNQ2026b	biochem	sure
+_chapters/biotechnology.programs.UNQ.md	22	Licenciatura en Biotecnología	Bioquímica I	UNQ2026b	biochem	sure
+_chapters/biotechnology.programs.UNQ.md	23	Licenciatura en Biotecnología	Inglés	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	24	Licenciatura en Biotecnología	Informática	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	25	Licenciatura en Biotecnología	Bioquímica II	UNQ2026b	biochem	sure
+_chapters/biotechnology.programs.UNQ.md	26	Licenciatura en Biotecnología	Genética Molecular	UNQ2026b	genetics	sure
+_chapters/biotechnology.programs.UNQ.md	27	Licenciatura en Biotecnología	Ingeniería Genética I	UNQ2026b	genetics	doubtful
+_chapters/biotechnology.programs.UNQ.md	28	Licenciatura en Biotecnología	Bioinformática	UNQ2026b	bioinf	sure
+_chapters/biotechnology.programs.UNQ.md	29	Licenciatura en Biotecnología	Inmunología	UNQ2026b	biology	doubtful
+_chapters/biotechnology.programs.UNQ.md	30	Licenciatura en Biotecnología	Fisiología y Genética de Bacterias	UNQ2026b	physio	doubtful
+_chapters/biotechnology.programs.UNQ.md	31	Licenciatura en Biotecnología	Bioprocesos I	UNQ2026b	biotech	doubtful
+_chapters/biotechnology.programs.UNQ.md	32	Licenciatura en Biotecnología	Recuperación y Purificación de Proteínas	UNQ2026b	biochem	doubtful
+_chapters/biotechnology.programs.UNQ.md	33	Licenciatura en Biotecnología	Biodepuraciones y Biorremediación	UNQ2026b	biotech	doubtful
+_chapters/biotechnology.programs.UNQ.md	34	Licenciatura en Biotecnología	Ética y Legislación	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	38	Licenciatura en Biotecnología	Taller de Trabajo Intelectual	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	39	Licenciatura en Biotecnología	Problemas Actuales de Ciencia y Tecnología	UNQ2026b		
+_chapters/biotechnology.programs.UNQ.md	40	Licenciatura en Biotecnología	Bioprocesos II	UNQ2026b	biotech	doubtful
+_chapters/biotechnology.programs.UNQ.md	41	Licenciatura en Biotecnología	Producción de Proteínas Recombinantes	UNQ2026b	biotech	doubtful
+_chapters/biotechnology.programs.UNQ.md	42	Licenciatura en Biotecnología	Ingeniería Genética II	UNQ2026b	genetics	doubtful
+_chapters/biotechnology.programs.UNQ.md	43	Licenciatura en Biotecnología	Biología Celular y Molecular	UNQ2026b	biology	sure
+_chapters/biotechnology.programs.UPM.md	5	Grado en Biotecnología	20504111 Matemáticas I	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	6	Grado en Biotecnología	20504112 Física	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	7	Grado en Biotecnología	20504113 Química	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	8	Grado en Biotecnología	20504114 Fundamentos de Programación	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	9	Grado en Biotecnología	20504124 Biología Celular e Histología	UPM2026b	histology	doubtful
+_chapters/biotechnology.programs.UPM.md	10	Grado en Biotecnología	20505084 Conceptos de Biología	UPM2026b	biology	sure
+_chapters/biotechnology.programs.UPM.md	11	Grado en Biotecnología	20505083 Biología Vegetal y Animal	UPM2026b	biology	sure
+_chapters/biotechnology.programs.UPM.md	12	Grado en Biotecnología	20504121 Matemáticas II	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	13	Grado en Biotecnología	20504122 Estadística	UPM2026b	biostat	doubtful
+_chapters/biotechnology.programs.UPM.md	14	Grado en Biotecnología	20504123 Bioquímica Estructural	UPM2026b	biochem	sure
+_chapters/biotechnology.programs.UPM.md	15	Grado en Biotecnología	20504125 Ampliación de Química	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	16	Grado en Biotecnología	20504212 Análisis Instrumental	UPM2026b	instrum	doubtful
+_chapters/biotechnology.programs.UPM.md	17	Grado en Biotecnología	20504222 Economía y Gestión de Empresas	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	18	Grado en Biotecnología	20504214 Genética	UPM2026b	genetics	sure
+_chapters/biotechnology.programs.UPM.md	19	Grado en Biotecnología	20504225 Genética Molecular y Regulación de la Expresión Génica	UPM2026b	genetics	sure
+_chapters/biotechnology.programs.UPM.md	20	Grado en Biotecnología	20504215 Microbiología	UPM2026b	biology	doubtful
+_chapters/biotechnology.programs.UPM.md	21	Grado en Biotecnología	20504312 Bioinformática	UPM2026b	bioinf	sure
+_chapters/biotechnology.programs.UPM.md	22	Grado en Biotecnología	20504311 Cultivos Celulares	UPM2026b	biotech	doubtful
+_chapters/biotechnology.programs.UPM.md	23	Grado en Biotecnología	20504221 Fisiología de Sistemas	UPM2026b	physio	sure
+_chapters/biotechnology.programs.UPM.md	24	Grado en Biotecnología	20504223 Técnicas Avanzadas en Biotecnología	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	25	Grado en Biotecnología	20504213 Metabolismo y su Regulación	UPM2026b	biochem	doubtful
+_chapters/biotechnology.programs.UPM.md	26	Grado en Biotecnología	20504211 Inglés para la Comunicación Profesional y Académica (dos grupos)	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	27	Grado en Biotecnología	20504224 Biorreactores / Bioreactors (docencia en inglés)	UPM2026b	biotech	doubtful
+_chapters/biotechnology.programs.UPM.md	28	Grado en Biotecnología	20504313 Ingeniería Genética (dos grupos)	UPM2026b	genetics	doubtful
+_chapters/biotechnology.programs.UPM.md	29	Grado en Biotecnología	20504321 Inmunología / Immunology (docencia en inglés)	UPM2026b	biology	doubtful
+_chapters/biotechnology.programs.UPM.md	30	Grado en Biotecnología	20504314 Biología Molecular de Plantas / Plant Molecular Biology (docencia en inglés)	UPM2026b	biology	sure
+_chapters/biotechnology.programs.UPM.md	31	Grado en Biotecnología	20504322 Procesos y Productos Biotecnológico (dos grupos)	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	32	Grado en Biotecnología	20504323 Biómica/ Biomic (docencia en inglés)	UPM2026b	bioinf	doubtful
+_chapters/biotechnology.programs.UPM.md	33	Grado en Biotecnología	20504324 Virología (dos grupos)	UPM2026b	biology	doubtful
+_chapters/biotechnology.programs.UPM.md	34	Grado en Biotecnología	20504421 Aspectos Legales y Sociales de la Biotecnología (dos grupos)	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	35	Grado en Biotecnología	20504411 Estructura e Ingeniería de Proteínas / Protein Structure And Engineering (docencia en inglés)	UPM2026b	biochem	doubtful
+_chapters/biotechnology.programs.UPM.md	36	Grado en Biotecnología	20504000 TRABAJO FIN DE GRADO	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	40	Grado en Biotecnología	20504315 Fundamentos de la Producción Vegetal	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	41	Grado en Biotecnología	20504316 Fisiología Vegetal	UPM2026b	physio	sure
+_chapters/biotechnology.programs.UPM.md	42	Grado en Biotecnología	20504414 Microbiología Agrícola	UPM2026b	biology	doubtful
+_chapters/biotechnology.programs.UPM.md	43	Grado en Biotecnología	20504325 Retos en los Cultivos Agrícolas	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	44	Grado en Biotecnología	20504326 Producción Forestal	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	45	Grado en Biotecnología	20504422 Biotecnología Agrícola	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	46	Grado en Biotecnología	20504412 Patología y Protección Vegetal	UPM2026b	pathology	sure
+_chapters/biotechnology.programs.UPM.md	47	Grado en Biotecnología	20505085 Biotecnología microbiana aplicada a la producción de alimentos	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	48	Grado en Biotecnología	20504423 Biotecnología Forestal	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	49	Grado en Biotecnología	20504413 Mejora Genética Vegetal	UPM2026b	genetics	sure
+_chapters/biotechnology.programs.UPM.md	50	Grado en Biotecnología	20504317 Sistemas Informáticos	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	51	Grado en Biotecnología	20505086 Biología Matemática	UPM2026b	sysbio	doubtful
+_chapters/biotechnology.programs.UPM.md	52	Grado en Biotecnología	20504417 Programación para Bioinformática	UPM2026b	bioinf	sure
+_chapters/biotechnology.programs.UPM.md	53	Grado en Biotecnología	20504329 Evolución Molecular y Filogenia	UPM2026b	genetics	doubtful
+_chapters/biotechnology.programs.UPM.md	54	Grado en Biotecnología	20504415 Bases de Datos	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	55	Grado en Biotecnología	20504416 Modelización de Sistemas Biológicos	UPM2026b	sysbio	doubtful
+_chapters/biotechnology.programs.UPM.md	56	Grado en Biotecnología	20504425 Introducción al Aprendizaje Automático	UPM2026b		
+_chapters/biotechnology.programs.UPM.md	57	Grado en Biotecnología	20504424 Biología Estructural Computacional	UPM2026b	bioinf	doubtful
+_chapters/biotechnology.programs.UPM.md	58	Grado en Biotecnología	20504330 Genética Humana	UPM2026b	genetics	sure
+_chapters/biotechnology.programs.UPM.md	59	Grado en Biotecnología	20504332 Biomateriales	UPM2026b	biomat	sure
+_chapters/biotechnology.programs.UPM.md	60	Grado en Biotecnología	20504331 Patología Molecular	UPM2026b	pathology	sure
+_chapters/biotechnology.programs.UPM.md	61	Grado en Biotecnología	20504427 Biotecnología Aplicada al Desarrollo de Fármacos	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	62	Grado en Biotecnología	20504429 Biotecnología Regenerativa	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	63	Grado en Biotecnología	20505032 Biotecnología y Experimentación Animal	UPM2026b	biotech	sure
+_chapters/biotechnology.programs.UPM.md	64	Grado en Biotecnología	20504430 Diagnóstico Molecular	UPM2026b	pathology	doubtful
+_chapters/biotechnology.programs.UPM.md	65	Grado en Biotecnología	20504431 Inmunología Aplicada	UPM2026b	biology	doubtful
+_chapters/biotechnology.programs.USC.md	5	Graduado o Graduada en Biotecnología	Bioinformática	USC2026a	bioinf	sure
+_chapters/biotechnology.programs.USC.md	6	Graduado o Graduada en Biotecnología	Biorreactores	USC2026a	biotech	doubtful
+_chapters/biotechnology.programs.USC.md	7	Graduado o Graduada en Biotecnología	Biotecnología ambiental	USC2026a	biotech	sure
+_chapters/biotechnology.programs.USC.md	8	Graduado o Graduada en Biotecnología	Biotecnología animal	USC2026a	biotech	sure
+_chapters/biotechnology.programs.USC.md	9	Graduado o Graduada en Biotecnología	Biotecnología de alimentos	USC2026a	biotech	sure
+_chapters/biotechnology.programs.USC.md	10	Graduado o Graduada en Biotecnología	Biotecnología microbiana	USC2026a	biotech	sure
+_chapters/biotechnology.programs.USC.md	11	Graduado o Graduada en Biotecnología	Biotecnología vegetal	USC2026a	biotech	sure
+_chapters/biotechnology.programs.USC.md	12	Graduado o Graduada en Biotecnología	Cultivos celulares e ingeniería tisular	USC2026a	biotech	doubtful
+_chapters/biotechnology.programs.USC.md	13	Graduado o Graduada en Biotecnología	Control de calidad	USC2026a		
+_chapters/biotechnology.programs.USC.md	14	Graduado o Graduada en Biotecnología	Economía y gestión de empresas	USC2026a		
+_chapters/biotechnology.programs.USC.md	15	Graduado o Graduada en Biotecnología	Estructura e Ingeniería de las proteínas	USC2026a	biochem	doubtful
+_chapters/biotechnology.programs.USC.md	16	Graduado o Graduada en Biotecnología	Fisiología vegetal	USC2026a	physio	sure
+_chapters/biotechnology.programs.USC.md	17	Graduado o Graduada en Biotecnología	Fundamentos de ingeniería de bioprocesos	USC2026a	biotech	doubtful
+_chapters/biotechnology.programs.USC.md	18	Graduado o Graduada en Biotecnología	Genética I	USC2026a	genetics	sure
+_chapters/biotechnology.programs.USC.md	19	Graduado o Graduada en Biotecnología	Genética II	USC2026a	genetics	sure
+_chapters/biotechnology.programs.USC.md	20	Graduado o Graduada en Biotecnología	Ingeniería genética	USC2026a	genetics	doubtful
+_chapters/biotechnology.programs.USC.md	21	Graduado o Graduada en Biotecnología	Inmunología	USC2026a	biology	doubtful
+_chapters/biotechnology.programs.USC.md	22	Graduado o Graduada en Biotecnología	Microbiología I	USC2026a	biology	doubtful
+_chapters/biotechnology.programs.USC.md	23	Graduado o Graduada en Biotecnología	Microbiología II	USC2026a	biology	doubtful
+_chapters/biotechnology.programs.USC.md	24	Graduado o Graduada en Biotecnología	Proteómica y metabolómica	USC2026a	biochem	doubtful
+_chapters/biotechnology.programs.USC.md	25	Graduado o Graduada en Biotecnología	Seguridad y aspectos legales y éticos de la biotecnología	USC2026a		
+_chapters/biotechnology.programs.USC.md	26	Graduado o Graduada en Biotecnología	Termodinámica y cinética química	USC2026a		
+_chapters/biotechnology.programs.USC.md	27	Graduado o Graduada en Biotecnología	Transferencia de materia	USC2026a	transport	sure
+_chapters/biotechnology.programs.USC.md	28	Graduado o Graduada en Biotecnología	Transporte de fluidos y transmisión de calor	USC2026a	transport	sure
+_chapters/biotechnology.programs.USC.md	29	Graduado o Graduada en Biotecnología	Prácticas externas obligatorias	USC2026a		
+_chapters/biotechnology.programs.USC.md	30	Graduado o Graduada en Biotecnología	Trabajo fin de grado	USC2026a		
+_chapters/cs.programs.Edinburgh.md	5	Computer Science (BSc Hons)	INFR07003 Informatics 1 - Critical Skills and Practice	Edinburgh2026c		
+_chapters/cs.programs.Edinburgh.md	6	Computer Science (BSc Hons)	INFR08035 Informatics 1 - Foundations of Computing	Edinburgh2026c	theory	doubtful
+_chapters/cs.programs.Edinburgh.md	7	Computer Science (BSc Hons)	MATH08079 Linear Algebra 1	Edinburgh2026c		
+_chapters/cs.programs.Edinburgh.md	8	Computer Science (BSc Hons)	INFR08026 Informatics 2 - Introduction to Algorithms and Data Structures	Edinburgh2026c	algorithms	sure
+_chapters/cs.programs.Edinburgh.md	9	Computer Science (BSc Hons)	INFR08027 Informatics 2C - Introduction to Computer Systems	Edinburgh2026c	architecture	doubtful
+_chapters/cs.programs.Edinburgh.md	10	Computer Science (BSc Hons)	INFR08030 Informatics 2 - Foundations of Data Science	Edinburgh2026c	data	sure
+_chapters/cs.programs.Edinburgh.md	11	Computer Science (BSc Hons)	INFR08032 Informatics 2 - Software Engineering and Professional Practice	Edinburgh2026c	software	sure
+_chapters/cs.programs.Edinburgh.md	12	Computer Science (BSc Hons)	INFR08031 Discrete Mathematics and Probability	Edinburgh2026c	discrete	sure
+_chapters/cs.programs.Edinburgh.md	13	Computer Science (BSc Hons)	INFR10022 Professional Issues (Level 10)	Edinburgh2026c		
+_chapters/cs.programs.Edinburgh.md	14	Computer Science (BSc Hons)	INFR10067 Computer Security	Edinburgh2026c	security	sure
+_chapters/cs.programs.Edinburgh.md	15	Computer Science (BSc Hons)	INFR09051 Informatics Large Practical	Edinburgh2026c		
+_chapters/cs.programs.Edinburgh.md	16	Computer Science (BSc Hons)	INFR09032 System Design Project	Edinburgh2026c		
+_chapters/cs.programs.Edinburgh.md	17	Computer Science (BSc Hons)	INFR10044 Honours Project (Informatics)	Edinburgh2026c		
+_chapters/cs.programs.Edinburgh.md	21	Computer Science (BSc Hons)	INFR07004 Informatics 1 - Introduction to Programming	Edinburgh2026c	programming	sure
+_chapters/cs.programs.Edinburgh.md	22	Computer Science (BSc Hons)	MATH07005 Calculus and Algebra Fundamentals for Informatics	Edinburgh2026c		
+_chapters/cs.programs.JHU.md	5	Computer Science, Bachelor of Science	EN.661.250 Oral Presentations	JHU2026l		
+_chapters/cs.programs.JHU.md	7	Computer Science, Bachelor of Science	EN.601.220 Intermediate Programming	JHU2026l	programming	sure
+_chapters/cs.programs.JHU.md	8	Computer Science, Bachelor of Science	EN.601.226 Data Structures	JHU2026l	algorithms	doubtful
+_chapters/cs.programs.JHU.md	9	Computer Science, Bachelor of Science	EN.601.229 Computer System Fundamentals	JHU2026l	architecture	doubtful
+_chapters/cs.programs.JHU.md	10	Computer Science, Bachelor of Science	EN.601.433 Intro Algorithms	JHU2026l	algorithms	sure
+_chapters/cs.programs.JHU.md	14	Computer Science, Bachelor of Science	AS.004.101 Reintroduction to Writing	JHU2026l		
+_chapters/cs.programs.JHU.md	15	Computer Science, Bachelor of Science	EN.661.110 Professional Writing and Ethics	JHU2026l		
+_chapters/cs.programs.JHU.md	16	Computer Science, Bachelor of Science	AS.020.151 General Biology I	JHU2026l		
+_chapters/cs.programs.JHU.md	16	Computer Science, Bachelor of Science	AS.020.153 General Biology Laboratory I	JHU2026l		
+_chapters/cs.programs.JHU.md	17	Computer Science, Bachelor of Science	AS.020.152 General Biology II	JHU2026l		
+_chapters/cs.programs.JHU.md	17	Computer Science, Bachelor of Science	AS.020.154 General Biology Lab II	JHU2026l		
+_chapters/cs.programs.JHU.md	18	Computer Science, Bachelor of Science	AS.030.101 Introductory Chemistry I	JHU2026l		
+_chapters/cs.programs.JHU.md	18	Computer Science, Bachelor of Science	AS.030.105 Introductory Chemistry Laboratory I	JHU2026l		
+_chapters/cs.programs.JHU.md	19	Computer Science, Bachelor of Science	AS.030.102 Introductory Chemistry II	JHU2026l		
+_chapters/cs.programs.JHU.md	19	Computer Science, Bachelor of Science	AS.030.106 Introductory Chemistry Laboratory II	JHU2026l		
+_chapters/cs.programs.JHU.md	20	Computer Science, Bachelor of Science	AS.171.101 General Physics: Physical Science Major I	JHU2026l		
+_chapters/cs.programs.JHU.md	20	Computer Science, Bachelor of Science	AS.173.111 General Physics Laboratory I	JHU2026l		
+_chapters/cs.programs.JHU.md	21	Computer Science, Bachelor of Science	AS.171.102 General Physics: Physical Science Major II	JHU2026l		
+_chapters/cs.programs.JHU.md	21	Computer Science, Bachelor of Science	AS.173.112 General Physics Laboratory II	JHU2026l		
+_chapters/cs.programs.JHU.md	22	Computer Science, Bachelor of Science	AS.171.107 General Physics for Physical Sciences Majors (AL)	JHU2026l		
+_chapters/cs.programs.JHU.md	22	Computer Science, Bachelor of Science	AS.173.111 General Physics Laboratory I	JHU2026l		
+_chapters/cs.programs.JHU.md	23	Computer Science, Bachelor of Science	AS.171.108 General Physics for Physical Science Majors (AL)	JHU2026l		
+_chapters/cs.programs.JHU.md	23	Computer Science, Bachelor of Science	AS.173.112 General Physics Laboratory II	JHU2026l		
+_chapters/cs.programs.JHU.md	24	Computer Science, Bachelor of Science	EN.601.104 Computer Ethics	JHU2026l		
+_chapters/cs.programs.JHU.md	25	Computer Science, Bachelor of Science	EN.601.124 The Ethics of Artificial Intelligence and Automation	JHU2026l	ai	doubtful
+_chapters/cs.programs.JHU.md	26	Computer Science, Bachelor of Science	EN.601.164 Human and Machine Intelligence Alignment	JHU2026l	ai	doubtful
+_chapters/cs.programs.JHU.md	27	Computer Science, Bachelor of Science	AS.110.108 Calculus I (Physical Sciences & Engineering)	JHU2026l		
+_chapters/cs.programs.JHU.md	28	Computer Science, Bachelor of Science	AS.110.106 Calculus I (Biology and Social Sciences)	JHU2026l		
+_chapters/cs.programs.JHU.md	29	Computer Science, Bachelor of Science	AS.110.109 Calculus II (For Physical Sciences and Engineering)	JHU2026l		
+_chapters/cs.programs.JHU.md	30	Computer Science, Bachelor of Science	AS.110.107 Calculus II (For Biological and Social Science)	JHU2026l		
+_chapters/cs.programs.JHU.md	31	Computer Science, Bachelor of Science	EN.553.211 Probability and Statistics for the Life Sciences	JHU2026l		
+_chapters/cs.programs.JHU.md	32	Computer Science, Bachelor of Science	EN.553.311 Intermediate Probability and Statistics	JHU2026l		
+_chapters/cs.programs.JHU.md	33	Computer Science, Bachelor of Science	EN.553.420 Probability	JHU2026l		
+_chapters/cs.programs.JHU.md	34	Computer Science, Bachelor of Science	EN.553.421 Honors Probability	JHU2026l		
+_chapters/cs.programs.JHU.md	35	Computer Science, Bachelor of Science	EN.553.111 Statistical Analysis I	JHU2026l	data	doubtful
+_chapters/cs.programs.JHU.md	36	Computer Science, Bachelor of Science	EN.553.413 Applied Statistics & Data Analysis I	JHU2026l	data	doubtful
+_chapters/cs.programs.JHU.md	37	Computer Science, Bachelor of Science	EN.553.430 Mathematical Statistics	JHU2026l		
+_chapters/cs.programs.JHU.md	38	Computer Science, Bachelor of Science	EN.553.431 Honors Mathematical Statistics	JHU2026l		
+_chapters/cs.programs.JHU.md	39	Computer Science, Bachelor of Science	EN.500.112 Gateway Computing: JAVA	JHU2026l	programming	sure
+_chapters/cs.programs.JHU.md	40	Computer Science, Bachelor of Science	EN.500.113 Gateway Computing: Python	JHU2026l	programming	sure
+_chapters/cs.programs.JHU.md	41	Computer Science, Bachelor of Science	EN.601.230 Mathematical Foundations for Computer Science	JHU2026l	discrete	doubtful
+_chapters/cs.programs.JHU.md	42	Computer Science, Bachelor of Science	EN.553.171 Discrete Mathematics	JHU2026l	discrete	sure
+_chapters/cs.programs.JHU.md	43	Computer Science, Bachelor of Science	EN.553.172 Honors Discrete Mathematics	JHU2026l	discrete	sure
+_chapters/cs.programs.JHU.md	44	Computer Science, Bachelor of Science	EN.601.431 Theory of Computation	JHU2026l	theory	sure
+_chapters/cs.programs.MIT.md	7	Computer Science and Engineering (Course 6-3)	6.1010 Fundamentals of Programming	MIT2026d	programming	sure
+_chapters/cs.programs.MIT.md	8	Computer Science and Engineering (Course 6-3)	6.1020 Software Construction	MIT2026d	software	sure
+_chapters/cs.programs.MIT.md	9	Computer Science and Engineering (Course 6-3)	6.1200[J] Mathematics for Computer Science	MIT2026d	discrete	doubtful
+_chapters/cs.programs.MIT.md	10	Computer Science and Engineering (Course 6-3)	6.1210 Introduction to Algorithms	MIT2026d	algorithms	sure
+_chapters/cs.programs.MIT.md	11	Computer Science and Engineering (Course 6-3)	6.1903 Introduction to Low-level Programming in C and Assembly	MIT2026d	programming	sure
+_chapters/cs.programs.MIT.md	12	Computer Science and Engineering (Course 6-3)	6.1910 Computation Structures	MIT2026d	architecture	doubtful
+_chapters/cs.programs.MIT.md	16	Computer Science and Engineering (Course 6-3)	7.012 Introductory Biology	MIT2026c		
+_chapters/cs.programs.MIT.md	17	Computer Science and Engineering (Course 6-3)	7.014 Introductory Biology	MIT2026c		
+_chapters/cs.programs.MIT.md	18	Computer Science and Engineering (Course 6-3)	7.015 Introductory Biology	MIT2026c		
+_chapters/cs.programs.MIT.md	19	Computer Science and Engineering (Course 6-3)	7.016 Introductory Biology	MIT2026c		
+_chapters/cs.programs.MIT.md	20	Computer Science and Engineering (Course 6-3)	3.091 Introduction to Solid-State Chemistry	MIT2026c		
+_chapters/cs.programs.MIT.md	21	Computer Science and Engineering (Course 6-3)	5.111 Principles of Chemical Science	MIT2026c		
+_chapters/cs.programs.MIT.md	22	Computer Science and Engineering (Course 6-3)	5.112 Principles of Chemical Science	MIT2026c		
+_chapters/cs.programs.MIT.md	23	Computer Science and Engineering (Course 6-3)	18.01 Calculus	MIT2026c		
+_chapters/cs.programs.MIT.md	24	Computer Science and Engineering (Course 6-3)	18.01A Calculus	MIT2026c		
+_chapters/cs.programs.MIT.md	25	Computer Science and Engineering (Course 6-3)	18.01L Calculus	MIT2026c		
+_chapters/cs.programs.MIT.md	26	Computer Science and Engineering (Course 6-3)	18.02 Calculus	MIT2026c		
+_chapters/cs.programs.MIT.md	27	Computer Science and Engineering (Course 6-3)	18.02A Calculus	MIT2026c		
+_chapters/cs.programs.MIT.md	28	Computer Science and Engineering (Course 6-3)	18.022 Calculus	MIT2026c		
+_chapters/cs.programs.MIT.md	29	Computer Science and Engineering (Course 6-3)	8.01 Physics I	MIT2026c		
+_chapters/cs.programs.MIT.md	30	Computer Science and Engineering (Course 6-3)	8.01L Physics I	MIT2026c		
+_chapters/cs.programs.MIT.md	31	Computer Science and Engineering (Course 6-3)	8.011 Physics I	MIT2026c		
+_chapters/cs.programs.MIT.md	32	Computer Science and Engineering (Course 6-3)	8.012 Physics I	MIT2026c		
+_chapters/cs.programs.MIT.md	33	Computer Science and Engineering (Course 6-3)	8.02 Physics II	MIT2026c		
+_chapters/cs.programs.MIT.md	34	Computer Science and Engineering (Course 6-3)	8.021 Physics II	MIT2026c		
+_chapters/cs.programs.MIT.md	35	Computer Science and Engineering (Course 6-3)	8.022 Physics II	MIT2026c		
+_chapters/cs.programs.MIT.md	36	Computer Science and Engineering (Course 6-3)	6.1000 Introduction to Programming and Computer Science	MIT2026d	programming	sure
+_chapters/cs.programs.MIT.md	37	Computer Science and Engineering (Course 6-3)	6.100A Introduction to Computer Science Programming in Python	MIT2026d	programming	sure
+_chapters/cs.programs.MIT.md	37	Computer Science and Engineering (Course 6-3)	6.100B Introduction to Computational Thinking and Data Science	MIT2026d	data	sure
+_chapters/cs.programs.MIT.md	38	Computer Science and Engineering (Course 6-3)	6.100A Introduction to Computer Science Programming in Python	MIT2026d	programming	sure
+_chapters/cs.programs.MIT.md	38	Computer Science and Engineering (Course 6-3)	16.C20[J] Introduction to Computational Science and Engineering	MIT2026d		
+_chapters/cs.programs.MIT.md	39	Computer Science and Engineering (Course 6-3)	6.1400[J] Computability and Complexity Theory	MIT2026d	theory	sure
+_chapters/cs.programs.MIT.md	40	Computer Science and Engineering (Course 6-3)	6.1220[J] Design and Analysis of Algorithms	MIT2026d	algorithms	sure
+_chapters/cs.programs.MIT.md	41	Computer Science and Engineering (Course 6-3)	6.1800 Computer Systems Engineering	MIT2026d	os	doubtful
+_chapters/cs.programs.MIT.md	42	Computer Science and Engineering (Course 6-3)	6.1810 Operating System Engineering	MIT2026d	os	sure
+_chapters/cs.programs.MIT.md	43	Computer Science and Engineering (Course 6-3)	6.5831 Database Systems	MIT2026d	databases	sure
+_chapters/cs.programs.MIT.md	44	Computer Science and Engineering (Course 6-3)	6.3700 Introduction to Probability	MIT2026d		
+_chapters/cs.programs.MIT.md	45	Computer Science and Engineering (Course 6-3)	6.3800 Introduction to Inference	MIT2026d	data	doubtful
+_chapters/cs.programs.MIT.md	46	Computer Science and Engineering (Course 6-3)	18.05 Introduction to Probability and Statistics	MIT2026d		
+_chapters/cs.programs.MIT.md	47	Computer Science and Engineering (Course 6-3)	18.06 Linear Algebra	MIT2026d		
+_chapters/cs.programs.MIT.md	48	Computer Science and Engineering (Course 6-3)	18.C06[J] Linear Algebra and Optimization	MIT2026d		
+_chapters/cs.programs.Stanford.md	5	Computer Science	CS 103 Mathematical Foundations of Computing	Stanford2026b	discrete	doubtful
+_chapters/cs.programs.Stanford.md	6	Computer Science	CS 109 Introduction to Probability for Computer Scientists	Stanford2026b		
+_chapters/cs.programs.Stanford.md	7	Computer Science	MATH 19 Calculus	Stanford2026b		
+_chapters/cs.programs.Stanford.md	8	Computer Science	MATH 20 Calculus	Stanford2026b		
+_chapters/cs.programs.Stanford.md	9	Computer Science	MATH 21 Calculus	Stanford2026b		
+_chapters/cs.programs.Stanford.md	10	Computer Science	CS 106B Programming Abstractions	Stanford2026b	programming	sure
+_chapters/cs.programs.Stanford.md	11	Computer Science	CS 111 Operating Systems Principles	Stanford2026b	os	sure
+_chapters/cs.programs.Stanford.md	12	Computer Science	CS 161 Design and Analysis of Algorithms	Stanford2026b	algorithms	sure
+_chapters/cs.programs.Stanford.md	16	Computer Science	PHYSICS 41 Mechanics	Stanford2026b		
+_chapters/cs.programs.Stanford.md	17	Computer Science	PHYSICS 21 Mechanics and Fluids	Stanford2026b		
+_chapters/cs.programs.Stanford.md	18	Computer Science	PHYSICS 61 Mechanics and Special Relativity	Stanford2026b		
+_chapters/cs.programs.Stanford.md	19	Computer Science	PHYSICS 41E Mechanics, Concepts, Calculations, and Context	Stanford2026b		
+_chapters/cs.programs.Stanford.md	20	Computer Science	PHYSICS 43 Electricity and Magnetism	Stanford2026b		
+_chapters/cs.programs.Stanford.md	21	Computer Science	PHYSICS 23 Electricity, Magnetism, and Optics	Stanford2026b		
+_chapters/cs.programs.Stanford.md	22	Computer Science	PHYSICS 81 Electricity and Magnetism Using Special Relativity and Vector Calculus	Stanford2026b		
+_chapters/cs.programs.Stanford.md	23	Computer Science	OSPPARIS 53 Electricity, Magnetism and Optics with Laboratory	Stanford2026b		
+_chapters/cs.programs.Stanford.md	24	Computer Science	ENGR 40M An Intro to Making: What is EE	Stanford2026b		
+_chapters/cs.programs.Stanford.md	25	Computer Science	ENGR 76 Information Science and Engineering	Stanford2026b		
+_chapters/cs.programs.Stanford.md	26	Computer Science	CS 107 Computer Organization and Systems	Stanford2026b	architecture	sure
+_chapters/cs.programs.Stanford.md	27	Computer Science	CS 107E Computer Systems from the Ground Up	Stanford2026b	architecture	doubtful
+_chapters/cs.programs.Stanford.md	28	Computer Science	CS 121 Equity and Governance for Artificial Intelligence	Stanford2026b	ai	doubtful
+_chapters/cs.programs.Stanford.md	29	Computer Science	CS 182W Ethics, Public Policy, and Technological Change (WIM)	Stanford2026b		
+_chapters/cs.programs.Stanford.md	30	Computer Science	CS 191W Writing Intensive Senior Research Project	Stanford2026b		
+_chapters/cs.programs.Stanford.md	31	Computer Science	CS 194W Software Project (WIM)	Stanford2026b		
+_chapters/cs.programs.Stanford.md	32	Computer Science	CS 210B Industry Innovation Lab	Stanford2026b		
+_chapters/cs.programs.Stanford.md	33	Computer Science	CS 191 Senior Project	Stanford2026b		
+_chapters/cs.programs.Stanford.md	34	Computer Science	CS 191W Writing Intensive Senior Research Project	Stanford2026b		
+_chapters/cs.programs.Stanford.md	35	Computer Science	CS 194 Software Project	Stanford2026b		
+_chapters/cs.programs.Stanford.md	36	Computer Science	CS 194W Software Project (WIM)	Stanford2026b		
+_chapters/cs.programs.Stanford.md	37	Computer Science	CS 210B Industry Innovation Lab	Stanford2026b		
+_chapters/cs.programs.UTAustin.md	5	Bachelor of Science in Computer Science (BSCompSci)	C S 312 Introduction to Programming	UTAustin2026f	programming	sure
+_chapters/cs.programs.UTAustin.md	10	Bachelor of Science in Computer Science (BSCompSci)	GEO 303 Introduction to Geology	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	11	Bachelor of Science in Computer Science (BSCompSci)	GEO 301 Physical Geology	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	13	Bachelor of Science in Computer Science (BSCompSci)	C S 349 Contemporary Issues in Computer Science	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	14	Bachelor of Science in Computer Science (BSCompSci)	C S 103F Ethical Foundations of Computer Science	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	16	Bachelor of Science in Computer Science (BSCompSci)	M 408C Differential and Integral Calculus	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	17	Bachelor of Science in Computer Science (BSCompSci)	M 408D Sequences, Series, and Multivariable Calculus	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	18	Bachelor of Science in Computer Science (BSCompSci)	M 408N Differential Calculus for Science	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	19	Bachelor of Science in Computer Science (BSCompSci)	M 408S Integral Calculus for Science	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	20	Bachelor of Science in Computer Science (BSCompSci)	M 408M Multivariable Calculus	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	21	Bachelor of Science in Computer Science (BSCompSci)	M 340L Matrices and Matrix Calculations	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	22	Bachelor of Science in Computer Science (BSCompSci)	M 341 Linear Algebra and Matrix Theory	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	23	Bachelor of Science in Computer Science (BSCompSci)	M 362K Probability I	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	24	Bachelor of Science in Computer Science (BSCompSci)	SDS 321 Introduction to Probability and Statistics	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	25	Bachelor of Science in Computer Science (BSCompSci)	BIO 311C Introductory Biology I	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	26	Bachelor of Science in Computer Science (BSCompSci)	BIO 311D Introductory Biology II	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	27	Bachelor of Science in Computer Science (BSCompSci)	BIO 315H Advanced Introduction to Genetics: Honors	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	28	Bachelor of Science in Computer Science (BSCompSci)	BIO 325H Genetics: Honors	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	29	Bachelor of Science in Computer Science (BSCompSci)	CH 301 Principles of Chemistry I	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	30	Bachelor of Science in Computer Science (BSCompSci)	CH 301C Foundations of Chemistry I	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	31	Bachelor of Science in Computer Science (BSCompSci)	CH 302 Principles of Chemistry II	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	32	Bachelor of Science in Computer Science (BSCompSci)	CH 302C Foundations of Chemistry II	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	33	Bachelor of Science in Computer Science (BSCompSci)	PHY 303K Engineering Physics I	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	34	Bachelor of Science in Computer Science (BSCompSci)	PHY 105M Laboratory For Physics 302K, 303K, and 317K	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	35	Bachelor of Science in Computer Science (BSCompSci)	PHY 301 Mechanics	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	36	Bachelor of Science in Computer Science (BSCompSci)	PHY 101L Laboratory for Physics 301	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	37	Bachelor of Science in Computer Science (BSCompSci)	PHY 317K General Physics I	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	38	Bachelor of Science in Computer Science (BSCompSci)	PHY 105M Laboratory For Physics 302K, 303K, and 317K	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	39	Bachelor of Science in Computer Science (BSCompSci)	PHY 303L Engineering Physics II	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	40	Bachelor of Science in Computer Science (BSCompSci)	PHY 105N Laboratory For Physics 302L, 303L, and 317L	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	41	Bachelor of Science in Computer Science (BSCompSci)	PHY 316 Electricity and Magnetism	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	42	Bachelor of Science in Computer Science (BSCompSci)	PHY 116L Laboratory for Physics 316	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	43	Bachelor of Science in Computer Science (BSCompSci)	PHY 317L General Physics II	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	44	Bachelor of Science in Computer Science (BSCompSci)	PHY 105N Laboratory For Physics 302L, 303L, and 317L	UTAustin2026f		
+_chapters/cs.programs.UTAustin.md	45	Bachelor of Science in Computer Science (BSCompSci)	C S 311 Discrete Mathematics for Computer Science	UTAustin2026f	discrete	sure
+_chapters/cs.programs.UTAustin.md	46	Bachelor of Science in Computer Science (BSCompSci)	C S 311H Discrete Mathematics for Computer Science: Honors	UTAustin2026f	discrete	sure
+_chapters/cs.programs.UTAustin.md	47	Bachelor of Science in Computer Science (BSCompSci)	C S 331 Algorithms and Complexity	UTAustin2026f	algorithms	sure
+_chapters/cs.programs.UTAustin.md	48	Bachelor of Science in Computer Science (BSCompSci)	C S 331H Algorithms and Complexity: Honors	UTAustin2026f	algorithms	sure
+_chapters/cs.programs.UTAustin.md	49	Bachelor of Science in Computer Science (BSCompSci)	C S 314 Data Structures	UTAustin2026f	algorithms	doubtful
+_chapters/cs.programs.UTAustin.md	50	Bachelor of Science in Computer Science (BSCompSci)	C S 314H Data Structures: Honors	UTAustin2026f	algorithms	doubtful
+_chapters/cs.programs.UTAustin.md	51	Bachelor of Science in Computer Science (BSCompSci)	C S 429 Computer Organization and Architecture	UTAustin2026f	architecture	sure
+_chapters/cs.programs.UTAustin.md	52	Bachelor of Science in Computer Science (BSCompSci)	C S 429H Computer Organization and Architecture: Honors	UTAustin2026f	architecture	sure
+_chapters/cs.programs.UTAustin.md	53	Bachelor of Science in Computer Science (BSCompSci)	C S 439 Principles of Computer Systems	UTAustin2026f	os	doubtful
+_chapters/cs.programs.UTAustin.md	54	Bachelor of Science in Computer Science (BSCompSci)	C S 439H Principles of Computer Systems: Honors	UTAustin2026f	os	doubtful

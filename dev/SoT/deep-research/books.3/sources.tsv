@@ -1,0 +1,473 @@
+subject	match	book	university	program	course	page	url	host	copy
+genetics	sure	bioengineering	Harvard	Biomedical Engineering	Life Sciences 1b Genetics, Genomics, and Evolution	Harvard2026l			
+physio	sure	bioengineering	Harvard	Biomedical Engineering	ES 53 Quantitative Physiology	Harvard2026l			
+physio	sure	bioengineering	Harvard	Biomedical Engineering	BE 110 Physiological Systems	Harvard2026l			
+transport	doubtful	bioengineering	Harvard	Biomedical Engineering	ES 123 Fluid Mechanics	Harvard2026l			
+biostat	doubtful	bioengineering	Harvard	Biomedical Engineering	AM 101 Statistical Inference for Scientists & Engineers	Harvard2026l			
+biology	sure	bioengineering	Harvard	Biomedical Engineering	Life Sciences 1a Chemistry, Molecular Biology, and Cell Biology	Harvard2026l			
+orgchem	sure	bioengineering	Harvard	Biomedical Engineering	Chemistry 17 Principles of Organic Chemistry	Harvard2026l			
+biostat	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.553.311 Intermediate Probability and Statistics	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.553.311		
+biostat	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.553.430 Mathematical Statistics	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.553.430		
+biostat	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.553.431 Honors Mathematical Statistics	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.553.431		
+biostat	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.553.413 Applied Statistics & Data Analysis I	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.553.413		
+physio	sure	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.111 Biomedical Engineering: Health and Human Physiology	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.111		
+biology	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.151 Cellular and Molecular Foundations	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.151		
+biochem	sure	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.231 Biochemistry and Molecular Engineering	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.231		
+biochem	sure	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.233 Biochemistry and Molecular Engineering Laboratory	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.233		
+bioinf	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.240 Introduction to Biomedical Data Science	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.240		
+sysbio	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.242 Biological Models and Simulations	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.242		
+signals	sure	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.243 Linear Signals and Systems	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.243		
+signals	doubtful	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.246 Systems and Controls	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.246		
+sysbio	sure	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.248 Systems Biology of the Cell	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.248		
+instrum	sure	bioengineering	JHU	Biomedical Engineering, Bachelor of Science	EN.580.471 Principles of Design of BME Instrumentation	JHU2026h	https://e-catalogue.jhu.edu/search/?P=EN.580.471		
+orgchem	sure	bioengineering	MIT	Master of Engineering in Biomedical Engineering	5.12 Organic Chemistry I	MIT2026a	https://catalog.mit.edu/search/?P=5.12		
+biochem	sure	bioengineering	MIT	Master of Engineering in Biomedical Engineering	5.07[J] Introduction to Biological Chemistry	MIT2026a	https://catalog.mit.edu/search/?P=5.07		
+biochem	sure	bioengineering	MIT	Master of Engineering in Biomedical Engineering	7.05 General Biochemistry	MIT2026a	https://catalog.mit.edu/search/?P=7.05		
+transport	doubtful	bioengineering	MIT	Master of Engineering in Biomedical Engineering	2.005 Thermal-Fluids Engineering I	MIT2026a	https://catalog.mit.edu/search/?P=2.005		
+biostat	doubtful	bioengineering	MIT	Master of Engineering in Biomedical Engineering	1.010 Probability and Causal Inference	MIT2026a	https://catalog.mit.edu/search/?P=1.010		
+biostat	doubtful	bioengineering	MIT	Master of Engineering in Biomedical Engineering	18.05 Introduction to Probability and Statistics	MIT2026a	https://catalog.mit.edu/search/?P=18.05		
+biomech	sure	bioengineering	MIT	Master of Engineering in Biomedical Engineering	20.410[J] Molecular, Cellular, and Tissue Biomechanics	MIT2026a	https://catalog.mit.edu/search/?P=20.410		
+biotech	doubtful	bioengineering	MIT	Master of Engineering in Biomedical Engineering	20.420[J] Principles of Molecular Bioengineering	MIT2026a	https://catalog.mit.edu/search/?P=20.420		
+transport	doubtful	bioengineering	MIT	Master of Engineering in Biomedical Engineering	20.430[J] Fields, Forces, and Flows in Biological Systems	MIT2026a	https://catalog.mit.edu/search/?P=20.430		
+orgchem	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	5.12 Organic Chemistry I	MIT2026b	https://catalog.mit.edu/search/?P=5.12		
+genetics	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.03 Genetics	MIT2026b	https://catalog.mit.edu/search/?P=7.03		
+biochem	doubtful	bioengineering	MIT	Bachelor of Science in Biological Engineering	20.110[J] Thermodynamics of Biomolecular Systems	MIT2026b	https://catalog.mit.edu/search/?P=20.110		
+biology	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.06 Cell Biology	MIT2026b	https://catalog.mit.edu/search/?P=7.06		
+instrum	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	20.309[J] Instrumentation and Measurement for Biological Systems	MIT2026b	https://catalog.mit.edu/search/?P=20.309		
+sysbio	doubtful	bioengineering	MIT	Bachelor of Science in Biological Engineering	20.320 Analysis of Biomolecular and Cellular Systems	MIT2026b	https://catalog.mit.edu/search/?P=20.320		
+transport	doubtful	bioengineering	MIT	Bachelor of Science in Biological Engineering	20.330[J] Fields, Forces and Flows in Biological Systems	MIT2026b	https://catalog.mit.edu/search/?P=20.330		
+biology	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.012 Biology	MIT2026c	https://catalog.mit.edu/search/?P=7.012		
+biology	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.014 Biology	MIT2026c	https://catalog.mit.edu/search/?P=7.014		
+biology	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.015 Biology	MIT2026c	https://catalog.mit.edu/search/?P=7.015		
+biology	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.016 Biology	MIT2026c	https://catalog.mit.edu/search/?P=7.016		
+biochem	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	5.07[J] Introduction to Biological Chemistry	MIT2026b	https://catalog.mit.edu/search/?P=5.07		
+biochem	sure	bioengineering	MIT	Bachelor of Science in Biological Engineering	7.05 General Biochemistry	MIT2026b	https://catalog.mit.edu/search/?P=7.05		
+physio	sure	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIO 84 Physiology	Stanford2026a	https://bulletin.stanford.edu/course/bio-84		
+orgchem	doubtful	bioengineering	Stanford	Bachelor of Science in Bioengineering	CHEM 33 Structure and Reactivity of Carbon-Based Molecules	Stanford2026a	https://bulletin.stanford.edu/course/chem-33		
+biotech	doubtful	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIOE 44 Fundamentals for Engineering Biology Lab	Stanford2026a	https://bulletin.stanford.edu/course/bioe-44		
+sysbio	sure	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIOE 101 Systems Biology	Stanford2026a	https://bulletin.stanford.edu/course/bioe-101		
+biology	sure	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIOE 102 Physical Biology	Stanford2026a	https://bulletin.stanford.edu/course/bioe-102		
+physio	sure	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIOE 103 Systems Physiology and Design	Stanford2026a	https://bulletin.stanford.edu/course/bioe-103		
+biostat	doubtful	bioengineering	Stanford	Bachelor of Science in Bioengineering	CME 106 Introduction to Probability and Statistics for Engineers	Stanford2026a	https://bulletin.stanford.edu/course/cme-106		
+biostat	doubtful	bioengineering	Stanford	Bachelor of Science in Bioengineering	STATS 110 Introduction to Statistics for Engineering and the Sciences	Stanford2026a	https://bulletin.stanford.edu/course/stats-110		
+biostat	sure	bioengineering	Stanford	Bachelor of Science in Bioengineering	STATS 141 Introduction to Statistics for Biology	Stanford2026a	https://bulletin.stanford.edu/course/stats-141		
+genetics	sure	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIO 82 Genetics	Stanford2026a	https://bulletin.stanford.edu/course/bio-82		
+biochem	doubtful	bioengineering	Stanford	Bachelor of Science in Bioengineering	BIO 83 Biochemistry & Molecular Biology	Stanford2026a	https://bulletin.stanford.edu/course/bio-83		
+biology	sure	bioengineering	UF	Bachelor of Science in Biological Engineering	BSC 2010 Integrated Principles of Biology 1	UF2026i	https://catalog.ufl.edu/search/?P=BSC%202010		
+transport	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	EML 3007 Elements of Thermodynamics and Heat Transfer	UF2026i	https://catalog.ufl.edu/search/?P=EML%203007		
+transport	sure	bioengineering	UF	Bachelor of Science in Biological Engineering	ABE 3612C Heat and Mass Transfer in Biological Systems	UF2026i	https://catalog.ufl.edu/search/?P=ABE%203612C		
+sysbio	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	ABE 4662 Quantification of Biological Processes	UF2026i	https://catalog.ufl.edu/search/?P=ABE%204662		
+instrum	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	ABE 4033 Fundamentals and Applications of Biosensors	UF2026i	https://catalog.ufl.edu/search/?P=ABE%204033		
+instrum	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	CGN 3710 Experimentation and Instrumentation in Civil Engineering	UF2026i	https://catalog.ufl.edu/search/?P=CGN%203710		
+biomat	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	ABE 3652C Physical and Rheological Properties of Biological Materials	UF2026i	https://catalog.ufl.edu/search/?P=ABE%203652C		
+orgchem	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	BCH 3023 Elementary Organic and Biological Chemistry	UF2026i	https://catalog.ufl.edu/search/?P=BCH%203023		
+orgchem	sure	bioengineering	UF	Bachelor of Science in Biological Engineering	CHM 2200 Fundamentals of Organic Chemistry	UF2026i	https://catalog.ufl.edu/search/?P=CHM%202200		
+orgchem	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	BCH 3023 Elementary Organic and Biological Chemistry	UF2026i	https://catalog.ufl.edu/search/?P=BCH%203023		
+orgchem	sure	bioengineering	UF	Bachelor of Science in Biological Engineering	CHM 2210 Organic Chemistry 1	UF2026i	https://catalog.ufl.edu/search/?P=CHM%202210		
+transport	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	EGN 3353C Fluid Mechanics	UF2026i	https://catalog.ufl.edu/search/?P=EGN%203353C		
+transport	doubtful	bioengineering	UF	Bachelor of Science in Biological Engineering	CWR 3201 Hydrodynamics	UF2026i	https://catalog.ufl.edu/search/?P=CWR%203201		
+biostat	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Bioestadística	UOC2026a			
+physio	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Fisiología	UOC2026a			
+bioinf	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Bioinformática	UOC2026a			
+biomech	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Biomecánica	UOC2026a			
+pathology	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Fisiopatología	UOC2026a			
+imaging	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Sistemas de imagen biomédica	UOC2026a			
+sysbio	doubtful	bioengineering	UOC	Grado en Ingeniería Biomédica	Modelización de sistemas biológicos	UOC2026a			
+biomat	sure	bioengineering	UOC	Grado en Ingeniería Biomédica	Ingeniería de materiales y biomateriales	UOC2026a			
+instrum	doubtful	bioengineering	UOC	Grado en Ingeniería Biomédica	Biosensores	UOC2026a			
+bioinf	doubtful	bioengineering	UOC	Grado en Ingeniería Biomédica	Gestión de información biomédica	UOC2026a			
+biology	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	General Biology	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390101/general-biology.pdf		
+biology	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Plant Biology	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390107/plant-biology.pdf		
+transport	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Hydraulics	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390204/hydraulics.pdf		
+biostat	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Statistics	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390203/statistics.pdf		
+biochem	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Biochemistry	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390211/biochemistry.pdf		
+transport	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Heat Transfer in Biological Systems	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390214/heat-transfer-in-biological-systems.pdf		
+biology	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Microbiology and Microbial Metabolism	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390212/microbiology-and-microbial-metabolism.pdf		
+biotech	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Molecular Biology and Biotechnology Tools	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390339/molecular-biology-and-biotechnology-tools.pdf		
+instrum	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Bioinstrumentation and Control	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390337/bioinstrumentation-and-control.pdf		
+biotech	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Bioreactors	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390336/bioreactors.pdf		
+biotech	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Environmental Bioremediation	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390335/environmental-bioremediation.pdf		
+genetics	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Genomics and Breeding	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390353/genomics-and-breeding.pdf		
+transport	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Mass Transfer in Biological Systems	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390333/mass-transfer-in-biological-systems.pdf		
+biotech	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Biological Treatment of Waste	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390432/biological-treatment-of-waste.pdf		
+biotech	sure	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Biotechnology for Production	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390332/biotechnology-for-production.pdf		
+sysbio	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Modelling and Simulation of Biological Systems	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390338/modelling-and-simulation-of-biological-systems.pdf		
+biostat	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Data Analysis and Visualization	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390462/data-analysis-and-visualization.pdf		
+transport	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Introduction to Fluid Modelling in Bio-Engineering	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390438/introduction-to-fluid-modelling-in-bio-engineering.pdf		
+biomat	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Properties and Applications of Biological Materials	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390461/properties-and-applications-of-biological-materials.pdf		
+instrum	doubtful	bioengineering	UPC	Bachelor's degree in Biosystems Engineering	Sensors and Digital Mapping in Agriculture and Environmental Sciences	UPC2026a	https://www.upc.edu/content/../grau/guiadocent/pdf/ing/390439/sensors-and-digital-mapping-in-agriculture-and-environmental-sciences.pdf		
+biostat	doubtful	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 335 Engineering Probability and Statistics	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X35		
+signals	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 343 Biomedical Engineering Signal and Systems Analysis	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X43		
+biomech	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 344 Biomechanics	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X44		
+instrum	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 349 Biomedical Instrumentation	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X49		
+biomat	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 352 Engineering Biomaterials	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X52		
+transport	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 353 Transport Phenomena in Living Systems	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X53		
+biotech	doubtful	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 355 Molecular Engineering	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X55		
+physio	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 365R Quantitative Engineering Physiology I	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X65R		
+physio	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BME 365S Quantitative Engineering Physiology II	UTAustin2026a	https://catalog.utexas.edu/search/?P=BME%20X65S		
+biochem	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BCH 369 Fundamentals of Biochemistry	UTAustin2026a	https://catalog.utexas.edu/search/?P=BCH%20X69		
+biology	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BIO 206L Introductory Laboratory Experiments in Biology	UTAustin2026a	https://catalog.utexas.edu/search/?P=BIO%20X06L		
+biology	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	BIO 311C Introductory Biology I	UTAustin2026a	https://catalog.utexas.edu/search/?P=BIO%20X11C		
+orgchem	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	CH 320M Organic Chemistry I	UTAustin2026a	https://catalog.utexas.edu/search/?P=CH%20X20M		
+orgchem	sure	bioengineering	UTAustin	Bachelor of Science in Biomedical Engineering (BSBiomedE)	CH 328M Organic Chemistry I	UTAustin2026a	https://catalog.utexas.edu/search/?P=CH%20X28M		
+biology	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.602 Molecular Biology	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.602		evidence/jhu.ep/text/search.AS.410.602.txt
+genetics	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.610 Epigenetics, Gene Organization & Expression	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.610		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.633 Introduction to Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.633		evidence/jhu.ep/text/search.AS.410.633.txt
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	EN.605.652 Biological Databases and Database Tools	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.652		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.634 Practical Computer Concepts for Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.634		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	EN.605.620 Algorithms for Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.620		evidence/jhu.ep/text/search.EN.605.620.txt
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.635 Bioinformatics: Tools for Genome Analysis	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.635		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.639 Protein Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.639		
+genetics	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.640 Molecular Phylogenetic Techniques	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.640		
+bioinf	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.662 Molecular Modeling for Drug Discovery Lab	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.662		
+bioinf	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.666 Next Generation DNA Sequencing and Analysis	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.666		evidence/jhu.ep/text/search.AS.410.666.txt
+bioinf	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.671 Gene Expression Data Analysis and Visualization	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.671		
+genetics	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.709 Cancer Genomics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.709		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.712 Advanced Practical Computer Concepts for Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.712		
+genetics	sure	bioinformatics	JHU	MS in Bioinformatics	AS.410.713 Advanced Genomics and Genetics Analyses	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.713		
+genetics	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.733 Library Preparation in Next Generation Sequencing	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.733		
+genetics	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.734 Practical Introduction to Metagenomics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.734		
+genetics	doubtful	bioinformatics	JHU	MS in Bioinformatics	AS.410.736 Genomic and Personalized Medicine	JHU2026j	https://e-catalogue.jhu.edu/search/?P=AS.410.736		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	EN.605.651 Principles of Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.651		evidence/jhu.ep/text/search.EN.605.651.txt
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	EN.605.653 Computational Genomics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.653		evidence/jhu.ep/text/search.EN.605.653.txt
+bioinf	doubtful	bioinformatics	JHU	MS in Bioinformatics	EN.605.656 Computational Drug Discovery,Dev	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.656		
+biostat	doubtful	bioinformatics	JHU	MS in Bioinformatics	EN.605.657 Statistics for Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.657		
+sysbio	doubtful	bioinformatics	JHU	MS in Bioinformatics	EN.605.716 Modeling and Simulation of Complex Systems	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.716		
+bioinf	sure	bioinformatics	JHU	MS in Bioinformatics	EN.605.751 Algorithms for Structural Bioinformatics	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.751		
+sysbio	sure	bioinformatics	JHU	MS in Bioinformatics	EN.605.755 Systems Biology	JHU2026j	https://e-catalogue.jhu.edu/search/?P=EN.605.755		evidence/jhu.ep/text/search.EN.605.755.txt
+bioinf	sure	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7453 Algorithms and Data Structures for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207453		evidence/nyu.visiting/text/7453.txt
+bioinf	sure	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207653		evidence/nyu.visiting/text/7653.txt
+bioinf	sure	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7663 Problem Solving For Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207663		
+biostat	doubtful	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7673 Applied Biostatistics for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207673		evidence/nyu.visiting/text/7673.txt
+biotech	doubtful	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7683 Biology and Biotechnology for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207683		evidence/nyu.visiting/text/7683.txt
+bioinf	sure	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7743 Machine Learning and Data Science for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207743		evidence/nyu.visiting/text/7743.txt
+bioinf	sure	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7543 Proteomics for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207543		evidence/nyu.visiting/text/7543.txt
+genetics	doubtful	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207693		evidence/nyu.visiting/text/7693.txt
+bioinf	doubtful	bioinformatics	NYU	Bioinformatics (MS)	BI-GY 7733 Translational Genomics and Computational Biology	NYU2026a	https://bulletins.nyu.edu/search/?P=BI-GY%207733		evidence/nyu.visiting/text/7733.txt
+bioinf	sure	bioinformatics	Northeastern	Bioinformatics, MS (Online)	BINF 6200 Bioinformatics Programming	Northeastern2026b	https://catalog.northeastern.edu/search/?P=BINF%206200		
+bioinf	sure	bioinformatics	Northeastern	Bioinformatics, MS (Online)	BINF 6310 Introduction to Bioinformatics	Northeastern2026b	https://catalog.northeastern.edu/search/?P=BINF%206310		
+biostat	doubtful	bioinformatics	Northeastern	Bioinformatics, MS (Online)	MATH 7340 Statistics for Bioinformatics	Northeastern2026b	https://catalog.northeastern.edu/search/?P=MATH%207340		
+orgchem	sure	bioinformatics	UCSD	Bioinformatics Specialization	CHEM 40A Organic Chemistry	UCSD2026m			
+orgchem	sure	bioinformatics	UCSD	Bioinformatics Specialization	CHEM 40B Organic Chemistry	UCSD2026m			
+biology	sure	bioinformatics	UCSD	Bioinformatics Specialization	BILD 1 Biology	UCSD2026m			
+biology	sure	bioinformatics	UCSD	Bioinformatics Specialization	BILD 3 Biology	UCSD2026m			
+biology	sure	bioinformatics	UCSD	Bioinformatics Specialization	BILD 4 Biology	UCSD2026m			
+biology	sure	bioinformatics	UCSD	Bioinformatics Specialization	BILD 5 Biology	UCSD2026m			
+genetics	sure	bioinformatics	UCSD	Bioinformatics Specialization	BICD 100 Genetics	UCSD2026m			
+biology	sure	bioinformatics	UCSD	Bioinformatics Specialization	BIMM 100 Molecular Biology	UCSD2026m			
+bioinf	doubtful	bioinformatics	UCSD	Bioinformatics Specialization	BIMM 181 Molecular Sequence Analysis	UCSD2026m			
+bioinf	sure	bioinformatics	UCSD	Bioinformatics Specialization	BIMM 182 Biological Databases	UCSD2026m			
+genetics	doubtful	bioinformatics	UCSD	Bioinformatics Specialization	BENG 183 Applied Genomic Technologies	UCSD2026m			
+bioinf	sure	bioinformatics	UCSD	Bioinformatics Specialization	CSE 185 Bioinformatics Lab	UCSD2026m			
+biostat	doubtful	bioinformatics	UCSD	Bioinformatics Specialization	MATH 186 Probability and Statistics	UCSD2026m			
+biochem	sure	bioinformatics	UCSD	Bioinformatics Specialization	BIBC 100 Structural Biochemistry	UCSD2026m			
+biochem	sure	bioinformatics	UCSD	Bioinformatics Specialization	CHEM 114A Biochemical Structure and Function	UCSD2026m			
+biochem	sure	bioinformatics	UCSD	Bioinformatics Specialization	BIBC 102 Metabolic Biochemistry	UCSD2026m			
+biochem	sure	bioinformatics	UCSD	Bioinformatics Specialization	CHEM 114B Biochemical Energetics and Metabolism	UCSD2026m			
+bioinf	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Introducción a la Bioinformática	UNER2026b			
+biostat	doubtful	bioinformatics	UNER	Licenciatura en Bioinformática	Probabilidad y Estadística	UNER2026b			
+biology	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Biología Molecular y Celular	UNER2026b			
+biochem	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Biofísica y Bioquímica	UNER2026b			
+bioinf	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Bioinformática 1	UNER2026b			
+genetics	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Genética	UNER2026b			
+biostat	doubtful	bioinformatics	UNER	Licenciatura en Bioinformática	Métodos Estadísticos	UNER2026b			
+bioinf	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Bioinformática 2	UNER2026b			
+biostat	doubtful	bioinformatics	UNER	Licenciatura en Bioinformática	Exploración de Datos Multivariados	UNER2026b			
+sysbio	doubtful	bioinformatics	UNER	Licenciatura en Bioinformática	Modelado de Sistemas Biológicos	UNER2026b			
+bioinf	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Bioinformática 3	UNER2026b			
+bioinf	sure	bioinformatics	UNER	Licenciatura en Bioinformática	Taller de Bioinformática	UNER2026b			
+bioinf	doubtful	bioinformatics	UNER	Licenciatura en Bioinformática	Inmunoinformática	UNER2026b			
+bioinf	doubtful	bioinformatics	UNER	Licenciatura en Bioinformática	Modelado y Simulación De Estructuras Biomoleculares	UNER2026b			
+biostat	sure	bioinformatics	UPC	Bachelor Degree in Bioinformatics	BDA Biostatistics and Data Analysis	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/BDA-BBI		
+genetics	sure	bioinformatics	UPC	Bachelor Degree in Bioinformatics	GG Genetics and Genomics	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/GG-BBI		
+physio	doubtful	bioinformatics	UPC	Bachelor Degree in Bioinformatics	PN Physiology and Neurobiology	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/PN-BBI		
+bioinf	doubtful	bioinformatics	UPC	Bachelor Degree in Bioinformatics	AB Algorithms in Biology	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/AB-BBI		
+sysbio	sure	bioinformatics	UPC	Bachelor Degree in Bioinformatics	NSB Networks and Systems Biology	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/NSB-BBI		
+biostat	doubtful	bioinformatics	UPC	Bachelor Degree in Bioinformatics	SMSP Statistical Models and Stochastic Processes	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/SMSP-BBI		
+genetics	sure	bioinformatics	UPC	Bachelor Degree in Bioinformatics	PGME Population Genetics and Molecular Evolution	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/PGME-BBI		
+biostat	doubtful	bioinformatics	UPC	Bachelor Degree in Bioinformatics	SL Statistical Learning	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/SL-BBI		
+bioinf	sure	bioinformatics	UPC	Bachelor Degree in Bioinformatics	CG Computational Genomics	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/CG-BBI		
+bioinf	doubtful	bioinformatics	UPC	Bachelor Degree in Bioinformatics	OT Omics Techniques	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/OT-BBI		
+bioinf	sure	bioinformatics	UPC	Bachelor Degree in Bioinformatics	SB Structural Bioinformatics	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/SB-BBI		
+genetics	doubtful	bioinformatics	UPC	Bachelor Degree in Bioinformatics	PCG Phylogenomics and Comparative Genomics	UPC2026c	https://www.fib.upc.edu/en/bachelors/bachelor-degree-bioinformatics/curriculum/syllabus/PCG-BBI		
+biology	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08020 Biology 1A: Variation	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08020.htm		
+biology	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08021 Biology 1B: Life	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08021.htm		
+biology	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08022 Biology 1C: Discovery	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08022.htm		
+biology	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08023 Biology 1D: Environment	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08023.htm		
+biostat	doubtful	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08024 Biology 2A: Data Exploration in Biology	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08024.htm		
+genetics	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08025 Biology 2B: Genetics and Evolution	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08025.htm		
+sysbio	doubtful	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG08026 Biology 2C: Systems and Regulation	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg08026.htm		
+biotech	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG09014 Biotechnology 3	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg09014.htm		
+biology	doubtful	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG09013 Molecular Microbiology 3	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg09013.htm		
+genetics	sure	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BILG09002 Molecular Genetics 3	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbilg09002.htm		
+biochem	doubtful	biotechnology	Edinburgh	Biological Sciences (Biotechnology) (BSc Hons)	BITE10001 Enzymology and Biological Production	Edinburgh2026a	https://www.drps.ed.ac.uk/26-27/dpt/cxbite10001.htm		
+biotech	sure	biotechnology	Harvard	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOT 100 Introduction to the Business & Science of Biotechnology	Harvard2026m			
+biotech	doubtful	biotechnology	Harvard	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	LSCI 100 Proseminar: Introduction to Graduate Studies in Biology and Biotechnology	Harvard2026m			
+biostat	doubtful	biotechnology	Harvard	Master of Liberal Arts (ALM) in Extension Studies, field: Biotechnology	BIOS 597 Precapstone: Meta-Analysis: From Theory to Practice	Harvard2026m			
+biology	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.604 Cellular Signal Transduction	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.604		
+biotech	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.605 Experimental Design in Biotechnology	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.605		
+biotech	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.606 Emerging Applications in Biotechnology	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.606		
+biotech	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.607 The Biotechnology Enterprise	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.607		
+biotech	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.605 Experimental Design in Biotechnology	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.605		
+biotech	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.606 Emerging Applications in Biotechnology	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.606		
+pathology	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.613 Microbiological Threats & Emerging Infectious Diseases	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.613		
+bioinf	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.633 Introduction to Bioinformatics	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.633		evidence/jhu.ep/text/search.AS.410.633.txt
+biotech	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.696 Bioassay Development	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.696		
+pathology	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.750 Molecular Targets & Cancer	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.750		
+biotech	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.751 Drug Design and Chemical Libraries	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.751		
+genetics	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.630 Gene Therapy	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.630		
+biotech	doubtful	biotechnology	JHU	Master of Science in Biotechnology	AS.410.653 Regenerative Medicine: from Bench to Bedside	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.653		
+biology	sure	biotechnology	JHU	Master of Science in Biotechnology	AS.410.753 Stem Cell Biology	JHU2026i	https://e-catalogue.jhu.edu/search/?P=AS.410.753		
+biology	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 1100 Principles of Biology 1	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%201100		
+biology	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 1101 Lab for BIO 1100	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%201101		
+biology	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 1200 Principles of Biology 2	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%201200		
+biology	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 1201 Lab for BIO 1200	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%201201		
+biotech	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BTC 1300 Introduction to Biotechnology	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BTC%201300		
+biotech	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BTC 1301 Lab for BTC 1300	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BTC%201301		
+biotech	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BTC 4300 Biotechnology and Pharmaceutical Processing	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BTC%204300		
+biotech	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BTC 4301 Lab for BTC 4300	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BTC%204301		
+orgchem	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	CHM 2110 Organic Chemistry 1	Northeastern2026a	https://catalog.northeastern.edu/search/?P=CHM%202110		
+orgchem	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	CHM 2111 Lab for CHM 2110	Northeastern2026a	https://catalog.northeastern.edu/search/?P=CHM%202111		
+orgchem	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	CHM 2200 Organic Chemistry 2	Northeastern2026a	https://catalog.northeastern.edu/search/?P=CHM%202200		
+orgchem	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	CHM 2201 Lab for CHM 2200	Northeastern2026a	https://catalog.northeastern.edu/search/?P=CHM%202201		
+biology	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 2100 Microbiology	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%202100		
+biology	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 2101 Lab for BIO 2100	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%202101		
+biology	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 2300 Cell Biology	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%202300		
+genetics	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 2500 Genetics and Molecular Biology	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%202500		
+genetics	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 2501 Lab for BIO 2500	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%202501		
+biochem	sure	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 3100 Biochemistry	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%203100		
+biochem	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BIO 3101 Lab for BIO 3100	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BIO%203101		
+biology	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BTC 3210 Immunology	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BTC%203210		
+biology	doubtful	biotechnology	Northeastern	Bachelor of Science in Biotechnology	BTC 3210 Immunology	Northeastern2026a	https://catalog.northeastern.edu/search/?P=BTC%203210		
+biology	sure	biotechnology	Rutgers	Biotechnology Major	01:119:115 General Biology 1	Rutgers2026a			
+biology	sure	biotechnology	Rutgers	Biotechnology Major	01:119:116 General Biology 2	Rutgers2026a			
+biology	sure	biotechnology	Rutgers	Biotechnology Major	01:119:117 General Biology Laboratory	Rutgers2026a			
+bioinf	doubtful	biotechnology	Rutgers	Biotechnology Major	11:126:383 Nucleotide Sequence Analysis	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-383		
+biology	doubtful	biotechnology	Rutgers	Biotechnology Major	11:680:390 General Microbiology	Rutgers2026a			
+orgchem	sure	biotechnology	Rutgers	Biotechnology Major	01:160:307 Organic Chemistry	Rutgers2026a			
+orgchem	sure	biotechnology	Rutgers	Biotechnology Major	01:160:308 Organic Chemistry	Rutgers2026a			
+biochem	sure	biotechnology	Rutgers	Biotechnology Major	11:115:403 General Biochemistry	Rutgers2026a			
+biochem	sure	biotechnology	Rutgers	Biotechnology Major	11:115:404 General Biochemistry	Rutgers2026a			
+biochem	sure	biotechnology	Rutgers	Biotechnology Major	11:115:313 Introductory Biochemistry Laboratory	Rutgers2026a			
+genetics	sure	biotechnology	Rutgers	Biotechnology Major	11:126:481 Molecular Genetics	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-481		
+genetics	sure	biotechnology	Rutgers	Biotechnology Major	11:126:482 Molecular Genetics Laboratory	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-482		
+biotech	sure	biotechnology	Rutgers	Biotechnology Major	11:126:401 Seminar in Biotechnology	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-401		
+biology	sure	biotechnology	Rutgers	Biotechnology Major	11:126:427 Methods and Applications in Molecular Biology	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-427		
+biotech	doubtful	biotechnology	Rutgers	Biotechnology Major	11:067:430 Animal Microtechniques and Tissue Culture	Rutgers2026a			
+bioinf	sure	biotechnology	Rutgers	Biotechnology Major	11:126:485 Bioinformatics	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-485		
+biology	doubtful	biotechnology	Rutgers	Biotechnology Major	11:680:494 Applied Microbiology	Rutgers2026a			
+biology	doubtful	biotechnology	Rutgers	Biotechnology Major	11:776:242 Plant Science	Rutgers2026a			
+biotech	doubtful	biotechnology	Rutgers	Biotechnology Major	11:776:452 Plant Tissue Culture and Engineering	Rutgers2026a			
+biostat	doubtful	biotechnology	Rutgers	Biotechnology Major	01:960:401 Basic Statistics for Research	Rutgers2026a			
+biostat	doubtful	biotechnology	Rutgers	Biotechnology Major	01:960:212 Statistics II	Rutgers2026a			
+biotech	doubtful	biotechnology	Rutgers	Biotechnology Major	11:126:111 Ethical and Scientific Challenges in Biotechnology	Rutgers2026a			
+biotech	sure	biotechnology	Rutgers	Biotechnology Major	11:126:110 Concepts and Issues in Biotechnology	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-110		
+genetics	sure	biotechnology	Rutgers	Biotechnology Major	01:447:380 Genetics	Rutgers2026a			
+genetics	sure	biotechnology	Rutgers	Biotechnology Major	11:776:305 Plant Genetics	Rutgers2026a			
+biotech	doubtful	biotechnology	Rutgers	Biotechnology Major	11:067:430 Animal Microtechniques and Tissue Culture	Rutgers2026a			
+biotech	doubtful	biotechnology	Rutgers	Biotechnology Major	11:776:452 Plant Tissue Culture	Rutgers2026a			
+physio	sure	biotechnology	Rutgers	Biotechnology Major	11:067:300 Integrative Physiology	Rutgers2026a			
+physio	sure	biotechnology	Rutgers	Biotechnology Major	11:067:492 Molecular and Cellular Physiology	Rutgers2026a			
+bioinf	sure	biotechnology	Rutgers	Biotechnology Major	11:126:484 Tools for Bioinformatic Analysis	Rutgers2026a	https://plantbiology.rutgers.edu/undergraduate/biotechnology-major/courses/11-126-484		
+genetics	doubtful	biotechnology	Rutgers	Biotechnology Major	11:776:485 Functional Genomics for Research	Rutgers2026a			
+biology	sure	biotechnology	UAB	Grado en Biotecnología	100946 Biología Animal y Vegetal	UAB2026b	https://apps.uab.cat/guies/public/html/2026/assignatura/100946/es		evidence/sources/2026-12-26/UAB2026b
+physio	sure	biotechnology	UAB	Grado en Biotecnología	100945 Fisiología Vegetal	UAB2026c	https://apps.uab.cat/guies/public/html/2026/assignatura/100945/es		evidence/sources/2026-12-26/UAB2026c
+genetics	sure	biotechnology	UAB	Grado en Biotecnología	100944 Genética	UAB2026d	https://apps.uab.cat/guies/public/html/2026/assignatura/100944/es		evidence/sources/2026-12-26/UAB2026d
+instrum	doubtful	biotechnology	UAB	Grado en Biotecnología	100921 Técnicas Instrumentales Básicas	UAB2026g	https://apps.uab.cat/guies/public/html/2026/assignatura/100921/es		evidence/sources/2026-12-26/UAB2026g
+genetics	doubtful	biotechnology	UAB	Grado en Biotecnología	100936 Biología y Genética Molecular	UAB2026h	https://apps.uab.cat/guies/public/html/2026/assignatura/100936/es		evidence/sources/2026-12-26/UAB2026h
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100961 Biorreactores	UAB2026i	https://apps.uab.cat/guies/public/html/2026/assignatura/100961/es		evidence/sources/2026-12-26/UAB2026i
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100960 Fundamentos de Ingeniería de Bioprocesos	UAB2026k	https://apps.uab.cat/guies/public/html/2026/assignatura/100960/es		evidence/sources/2026-12-26/UAB2026k
+biology	doubtful	biotechnology	UAB	Grado en Biotecnología	100953 Microbiología	UAB2026n	https://apps.uab.cat/guies/public/html/2026/assignatura/100953/es		evidence/sources/2026-12-26/UAB2026n
+biology	doubtful	biotechnology	UAB	Grado en Biotecnología	100952 Microbiología Molecular	UAB2026o	https://apps.uab.cat/guies/public/html/2026/assignatura/100952/es		evidence/sources/2026-12-26/UAB2026o
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100934 Tecnología del DNA Recombinante	UAB2026p	https://apps.uab.cat/guies/public/html/2026/assignatura/100934/es		evidence/sources/2026-12-26/UAB2026p
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100962 Análisis y Síntesis de Bioprocesos	UAB2026q	https://apps.uab.cat/guies/public/html/2026/assignatura/100962/es		evidence/sources/2026-12-26/UAB2026q
+bioinf	sure	biotechnology	UAB	Grado en Biotecnología	100948 Bioinformática	UAB2026s	https://apps.uab.cat/guies/public/html/2026/assignatura/100948/es		evidence/sources/2026-12-26/UAB2026s
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100970 Biotecnología y Sociedad	UAB2026t	https://apps.uab.cat/guies/public/html/2026/assignatura/100970/es		evidence/sources/2026-12-26/UAB2026t
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100929 Cultivos Celulares	UAB2026u	https://apps.uab.cat/guies/public/html/2026/assignatura/100929/es		evidence/sources/2026-12-26/UAB2026u
+bioinf	doubtful	biotechnology	UAB	Grado en Biotecnología	100947 Genómica, Proteómica E Interactómica	UAB2026v	https://apps.uab.cat/guies/public/html/2026/assignatura/100947/es		evidence/sources/2026-12-26/UAB2026v
+biology	doubtful	biotechnology	UAB	Grado en Biotecnología	100918 Inmunología	UAB2026w	https://apps.uab.cat/guies/public/html/2026/assignatura/100918/es		evidence/sources/2026-12-26/UAB2026w
+biotech	doubtful	biotechnology	UAB	Grado en Biotecnología	100959 Procesos de Separación y Purificación	UAB2026z	https://apps.uab.cat/guies/public/html/2026/assignatura/100959/es		evidence/sources/2026-12-26/UAB2026z
+biochem	doubtful	biotechnology	UAB	Grado en Biotecnología	100935 Química E Ingeniería de Proteínas	UAB2026aa	https://apps.uab.cat/guies/public/html/2026/assignatura/100935/es		evidence/sources/2026-12-26/UAB2026aa
+instrum	doubtful	biotechnology	UAB	Grado en Biotecnología	100922 Técnicas Instrumentales Avanzadas	UAB2026ab	https://apps.uab.cat/guies/public/html/2026/assignatura/100922/es		evidence/sources/2026-12-26/UAB2026ab
+biology	doubtful	biotechnology	UAB	Grado en Biotecnología	100951 Virología	UAB2026ac	https://apps.uab.cat/guies/public/html/2026/assignatura/100951/es		evidence/sources/2026-12-26/UAB2026ac
+orgchem	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	CHEM 40A Organic Chemistry for Life Sciences I	UCSD2026f			
+orgchem	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	CHEM 41A Organic Chemistry I: Structure and Reactivity	UCSD2026f			
+orgchem	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	CHEM 40B Organic Chemistry for Life Sciences II	UCSD2026f			
+orgchem	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	CHEM 41B Organic Chemistry II: Reactivity and Synthesis	UCSD2026f			
+biostat	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 100 Introduction to Probability and Statistics for Bioengineers	UCSD2026h			
+biology	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BILD 1 The Cell	UCSD2026i			
+transport	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	CENG 101A Introductory Fluid Mechanics	UCSD2026k			
+biotech	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 130 Biotechnology Thermodynamics and Kinetics	UCSD2026h			
+transport	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 103B Bioengineering Mass Transfer	UCSD2026h			
+biotech	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 166A Cell and Tissue Engineering	UCSD2026h			
+biotech	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 160 Chemical and Molecular Bioengineering Techniques	UCSD2026h			
+biomat	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 186A Principles of Biomaterials Design	UCSD2026h			
+genetics	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BICD 100 Genetics	UCSD2026i			
+biomat	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 158 Biomaterials Laboratory for BTEC	UCSD2026l	https://catalog.ucsd.edu/courses/BENG.html#BENG158		
+biotech	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 168 Biomolecular Engineering	UCSD2026h			
+biotech	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 161A Bioreactor Engineering	UCSD2026h			
+biotech	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 161B Biochemical Engineering	UCSD2026h			
+sysbio	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 125 Modeling and Computation in Bioengineering	UCSD2026h			
+sysbio	doubtful	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 123 Dynamic Simulation in Bioengineering	UCSD2026h			
+biotech	sure	biotechnology	UCSD	BS in bioengineering: biotechnology	BENG 162 Biotechnology Laboratory	UCSD2026h			
+histology	sure	biotechnology	UGR	Graduado o Graduada en Biotecnología	Biología Tisular	UGR2026a			
+biotech	sure	biotechnology	UGR	Graduado o Graduada en Biotecnología	Procesos Biotecnológicos Industriales	UGR2026a			
+instrum	doubtful	biotechnology	UGR	Graduado o Graduada en Biotecnología	Técnicas Instrumentales Aplicadas a la. Biotecnología	UGR2026a			
+biotech	doubtful	biotechnology	UGR	Graduado o Graduada en Biotecnología	Implicaciones Sociales de la Biotecnología	UGR2026a			
+biology	sure	biotechnology	UNL	Licenciatura en Biotecnología	Biología General	UNL2026a			
+biotech	sure	biotechnology	UNL	Licenciatura en Biotecnología	Introducción a la Biotecnología	UNL2026a			
+orgchem	sure	biotechnology	UNL	Licenciatura en Biotecnología	Química Orgánica I	UNL2026a			
+orgchem	sure	biotechnology	UNL	Licenciatura en Biotecnología	Química Orgánica II	UNL2026a			
+biostat	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Estadística	UNL2026a			
+biology	sure	biotechnology	UNL	Licenciatura en Biotecnología	Biología Celular y Molecular	UNL2026a			
+biochem	sure	biotechnology	UNL	Licenciatura en Biotecnología	Bioquímica Básica de Macromoléculas	UNL2026a			
+bioinf	sure	biotechnology	UNL	Licenciatura en Biotecnología	Bioinformática	UNL2026a			
+biochem	sure	biotechnology	UNL	Licenciatura en Biotecnología	Química Biológica	UNL2026a			
+biology	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Microbiología General	UNL2026a			
+physio	sure	biotechnology	UNL	Licenciatura en Biotecnología	Tópicos de Fisiología Animal	UNL2026a			
+biology	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Inmunología Básica	UNL2026a			
+biotech	sure	biotechnology	UNL	Licenciatura en Biotecnología	Operaciones y Procesos Biotecnológicos I	UNL2026a			
+biotech	sure	biotechnology	UNL	Licenciatura en Biotecnología	Operaciones y Procesos Biotecnológicos II	UNL2026a			
+genetics	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Ingeniería Genética	UNL2026a			
+biotech	sure	biotechnology	UNL	Licenciatura en Biotecnología	Biotecnología Ambiental	UNL2026a			
+biotech	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Tecnología Inmunológica	UNL2026a			
+biotech	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Biología y Biotecnología Vegetal	UNL2026a			
+biotech	sure	biotechnology	UNL	Licenciatura en Biotecnología	Biotecnología Animal	UNL2026a			
+biochem	doubtful	biotechnology	UNL	Licenciatura en Biotecnología	Ingeniería y Diseño Enzimático	UNL2026a			
+orgchem	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Química Orgánica I	UNQ2026b			
+instrum	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Técnicas Analíticas Instrumentales	UNQ2026b			
+biology	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Biología General	UNQ2026b			
+biology	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Microbiología General	UNQ2026b			
+biochem	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Bioquímica Celular y Molecular	UNQ2026b			
+biochem	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Bioquímica I	UNQ2026b			
+biochem	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Bioquímica II	UNQ2026b			
+genetics	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Genética Molecular	UNQ2026b			
+genetics	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Ingeniería Genética I	UNQ2026b			
+bioinf	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Bioinformática	UNQ2026b			
+biology	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Inmunología	UNQ2026b			
+physio	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Fisiología y Genética de Bacterias	UNQ2026b			
+biotech	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Bioprocesos I	UNQ2026b			
+biochem	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Recuperación y Purificación de Proteínas	UNQ2026b			
+biotech	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Biodepuraciones y Biorremediación	UNQ2026b			
+biotech	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Bioprocesos II	UNQ2026b			
+biotech	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Producción de Proteínas Recombinantes	UNQ2026b			
+genetics	doubtful	biotechnology	UNQ	Licenciatura en Biotecnología	Ingeniería Genética II	UNQ2026b			
+biology	sure	biotechnology	UNQ	Licenciatura en Biotecnología	Biología Celular y Molecular	UNQ2026b			
+histology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504124 Biología Celular e Histología	UPM2026b			
+biology	sure	biotechnology	UPM	Grado en Biotecnología	20505084 Conceptos de Biología	UPM2026b			
+biology	sure	biotechnology	UPM	Grado en Biotecnología	20505083 Biología Vegetal y Animal	UPM2026b			
+biostat	doubtful	biotechnology	UPM	Grado en Biotecnología	20504122 Estadística	UPM2026b			
+biochem	sure	biotechnology	UPM	Grado en Biotecnología	20504123 Bioquímica Estructural	UPM2026b			
+instrum	doubtful	biotechnology	UPM	Grado en Biotecnología	20504212 Análisis Instrumental	UPM2026b			
+genetics	sure	biotechnology	UPM	Grado en Biotecnología	20504214 Genética	UPM2026b			
+genetics	sure	biotechnology	UPM	Grado en Biotecnología	20504225 Genética Molecular y Regulación de la Expresión Génica	UPM2026b			
+biology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504215 Microbiología	UPM2026b			
+bioinf	sure	biotechnology	UPM	Grado en Biotecnología	20504312 Bioinformática	UPM2026b			
+biotech	doubtful	biotechnology	UPM	Grado en Biotecnología	20504311 Cultivos Celulares	UPM2026b			
+physio	sure	biotechnology	UPM	Grado en Biotecnología	20504221 Fisiología de Sistemas	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20504223 Técnicas Avanzadas en Biotecnología	UPM2026b			
+biochem	doubtful	biotechnology	UPM	Grado en Biotecnología	20504213 Metabolismo y su Regulación	UPM2026b			
+biotech	doubtful	biotechnology	UPM	Grado en Biotecnología	20504224 Biorreactores / Bioreactors (docencia en inglés)	UPM2026b			
+genetics	doubtful	biotechnology	UPM	Grado en Biotecnología	20504313 Ingeniería Genética (dos grupos)	UPM2026b			
+biology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504321 Inmunología / Immunology (docencia en inglés)	UPM2026b			
+biology	sure	biotechnology	UPM	Grado en Biotecnología	20504314 Biología Molecular de Plantas / Plant Molecular Biology (docencia en inglés)	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20504322 Procesos y Productos Biotecnológico (dos grupos)	UPM2026b			
+bioinf	doubtful	biotechnology	UPM	Grado en Biotecnología	20504323 Biómica/ Biomic (docencia en inglés)	UPM2026b			
+biology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504324 Virología (dos grupos)	UPM2026b			
+biochem	doubtful	biotechnology	UPM	Grado en Biotecnología	20504411 Estructura e Ingeniería de Proteínas / Protein Structure And Engineering (docencia en inglés)	UPM2026b			
+physio	sure	biotechnology	UPM	Grado en Biotecnología	20504316 Fisiología Vegetal	UPM2026b			
+biology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504414 Microbiología Agrícola	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20504422 Biotecnología Agrícola	UPM2026b			
+pathology	sure	biotechnology	UPM	Grado en Biotecnología	20504412 Patología y Protección Vegetal	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20505085 Biotecnología microbiana aplicada a la producción de alimentos	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20504423 Biotecnología Forestal	UPM2026b			
+genetics	sure	biotechnology	UPM	Grado en Biotecnología	20504413 Mejora Genética Vegetal	UPM2026b			
+sysbio	doubtful	biotechnology	UPM	Grado en Biotecnología	20505086 Biología Matemática	UPM2026b			
+bioinf	sure	biotechnology	UPM	Grado en Biotecnología	20504417 Programación para Bioinformática	UPM2026b			
+genetics	doubtful	biotechnology	UPM	Grado en Biotecnología	20504329 Evolución Molecular y Filogenia	UPM2026b			
+sysbio	doubtful	biotechnology	UPM	Grado en Biotecnología	20504416 Modelización de Sistemas Biológicos	UPM2026b			
+bioinf	doubtful	biotechnology	UPM	Grado en Biotecnología	20504424 Biología Estructural Computacional	UPM2026b			
+genetics	sure	biotechnology	UPM	Grado en Biotecnología	20504330 Genética Humana	UPM2026b			
+biomat	sure	biotechnology	UPM	Grado en Biotecnología	20504332 Biomateriales	UPM2026b			
+pathology	sure	biotechnology	UPM	Grado en Biotecnología	20504331 Patología Molecular	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20504427 Biotecnología Aplicada al Desarrollo de Fármacos	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20504429 Biotecnología Regenerativa	UPM2026b			
+biotech	sure	biotechnology	UPM	Grado en Biotecnología	20505032 Biotecnología y Experimentación Animal	UPM2026b			
+pathology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504430 Diagnóstico Molecular	UPM2026b			
+biology	doubtful	biotechnology	UPM	Grado en Biotecnología	20504431 Inmunología Aplicada	UPM2026b			
+bioinf	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Bioinformática	USC2026a			
+biotech	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Biorreactores	USC2026a			
+biotech	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Biotecnología ambiental	USC2026a			
+biotech	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Biotecnología animal	USC2026a			
+biotech	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Biotecnología de alimentos	USC2026a			
+biotech	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Biotecnología microbiana	USC2026a			
+biotech	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Biotecnología vegetal	USC2026a			
+biotech	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Cultivos celulares e ingeniería tisular	USC2026a			
+biochem	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Estructura e Ingeniería de las proteínas	USC2026a			
+physio	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Fisiología vegetal	USC2026a			
+biotech	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Fundamentos de ingeniería de bioprocesos	USC2026a			
+genetics	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Genética I	USC2026a			
+genetics	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Genética II	USC2026a			
+genetics	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Ingeniería genética	USC2026a			
+biology	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Inmunología	USC2026a			
+biology	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Microbiología I	USC2026a			
+biology	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Microbiología II	USC2026a			
+biochem	doubtful	biotechnology	USC	Graduado o Graduada en Biotecnología	Proteómica y metabolómica	USC2026a			
+transport	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Transferencia de materia	USC2026a			
+transport	sure	biotechnology	USC	Graduado o Graduada en Biotecnología	Transporte de fluidos y transmisión de calor	USC2026a			
+theory	doubtful	cs	Edinburgh	Computer Science (BSc Hons)	INFR08035 Informatics 1 - Foundations of Computing	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr08035.htm		
+algorithms	sure	cs	Edinburgh	Computer Science (BSc Hons)	INFR08026 Informatics 2 - Introduction to Algorithms and Data Structures	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr08026.htm		
+architecture	doubtful	cs	Edinburgh	Computer Science (BSc Hons)	INFR08027 Informatics 2C - Introduction to Computer Systems	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr08027.htm		
+data	sure	cs	Edinburgh	Computer Science (BSc Hons)	INFR08030 Informatics 2 - Foundations of Data Science	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr08030.htm		
+software	sure	cs	Edinburgh	Computer Science (BSc Hons)	INFR08032 Informatics 2 - Software Engineering and Professional Practice	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr08032.htm		
+discrete	sure	cs	Edinburgh	Computer Science (BSc Hons)	INFR08031 Discrete Mathematics and Probability	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr08031.htm		
+security	sure	cs	Edinburgh	Computer Science (BSc Hons)	INFR10067 Computer Security	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr10067.htm		
+programming	sure	cs	Edinburgh	Computer Science (BSc Hons)	INFR07004 Informatics 1 - Introduction to Programming	Edinburgh2026c	https://www.drps.ed.ac.uk/26-27/dpt/cxinfr07004.htm		
+programming	sure	cs	JHU	Computer Science, Bachelor of Science	EN.601.220 Intermediate Programming	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.220		
+algorithms	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.601.226 Data Structures	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.226		
+architecture	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.601.229 Computer System Fundamentals	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.229		
+algorithms	sure	cs	JHU	Computer Science, Bachelor of Science	EN.601.433 Intro Algorithms	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.433		
+ai	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.601.124 The Ethics of Artificial Intelligence and Automation	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.124		
+ai	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.601.164 Human and Machine Intelligence Alignment	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.164		
+data	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.553.111 Statistical Analysis I	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.553.111		
+data	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.553.413 Applied Statistics & Data Analysis I	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.553.413		
+programming	sure	cs	JHU	Computer Science, Bachelor of Science	EN.500.112 Gateway Computing: JAVA	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.500.112		
+programming	sure	cs	JHU	Computer Science, Bachelor of Science	EN.500.113 Gateway Computing: Python	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.500.113		
+discrete	doubtful	cs	JHU	Computer Science, Bachelor of Science	EN.601.230 Mathematical Foundations for Computer Science	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.230		
+discrete	sure	cs	JHU	Computer Science, Bachelor of Science	EN.553.171 Discrete Mathematics	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.553.171		
+discrete	sure	cs	JHU	Computer Science, Bachelor of Science	EN.553.172 Honors Discrete Mathematics	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.553.172		
+theory	sure	cs	JHU	Computer Science, Bachelor of Science	EN.601.431 Theory of Computation	JHU2026l	https://e-catalogue.jhu.edu/search/?P=EN.601.431		
+programming	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1010 Fundamentals of Programming	MIT2026d	https://catalog.mit.edu/search/?P=6.1010		
+software	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1020 Software Construction	MIT2026d	https://catalog.mit.edu/search/?P=6.1020		
+discrete	doubtful	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1200[J] Mathematics for Computer Science	MIT2026d	https://catalog.mit.edu/search/?P=6.1200		
+algorithms	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1210 Introduction to Algorithms	MIT2026d	https://catalog.mit.edu/search/?P=6.1210		
+programming	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1903 Introduction to Low-level Programming in C and Assembly	MIT2026d	https://catalog.mit.edu/search/?P=6.1903		
+architecture	doubtful	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1910 Computation Structures	MIT2026d	https://catalog.mit.edu/search/?P=6.1910		
+programming	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1000 Introduction to Programming and Computer Science	MIT2026d	https://catalog.mit.edu/search/?P=6.1000		
+programming	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.100A Introduction to Computer Science Programming in Python	MIT2026d	https://catalog.mit.edu/search/?P=6.100A		
+data	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.100B Introduction to Computational Thinking and Data Science	MIT2026d	https://catalog.mit.edu/search/?P=6.100B		
+programming	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.100A Introduction to Computer Science Programming in Python	MIT2026d	https://catalog.mit.edu/search/?P=6.100A		
+theory	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1400[J] Computability and Complexity Theory	MIT2026d	https://catalog.mit.edu/search/?P=6.1400		
+algorithms	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1220[J] Design and Analysis of Algorithms	MIT2026d	https://catalog.mit.edu/search/?P=6.1220		
+os	doubtful	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1800 Computer Systems Engineering	MIT2026d	https://catalog.mit.edu/search/?P=6.1800		
+os	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.1810 Operating System Engineering	MIT2026d	https://catalog.mit.edu/search/?P=6.1810		
+databases	sure	cs	MIT	Computer Science and Engineering (Course 6-3)	6.5831 Database Systems	MIT2026d	https://catalog.mit.edu/search/?P=6.5831		
+data	doubtful	cs	MIT	Computer Science and Engineering (Course 6-3)	6.3800 Introduction to Inference	MIT2026d	https://catalog.mit.edu/search/?P=6.3800		
+discrete	doubtful	cs	Stanford	Computer Science	CS 103 Mathematical Foundations of Computing	Stanford2026b	https://bulletin.stanford.edu/course/cs-103		
+programming	sure	cs	Stanford	Computer Science	CS 106B Programming Abstractions	Stanford2026b	https://bulletin.stanford.edu/course/cs-106b		
+os	sure	cs	Stanford	Computer Science	CS 111 Operating Systems Principles	Stanford2026b	https://bulletin.stanford.edu/course/cs-111		
+algorithms	sure	cs	Stanford	Computer Science	CS 161 Design and Analysis of Algorithms	Stanford2026b	https://bulletin.stanford.edu/course/cs-161		
+architecture	sure	cs	Stanford	Computer Science	CS 107 Computer Organization and Systems	Stanford2026b	https://bulletin.stanford.edu/course/cs-107		
+architecture	doubtful	cs	Stanford	Computer Science	CS 107E Computer Systems from the Ground Up	Stanford2026b	https://bulletin.stanford.edu/course/cs-107e		
+ai	doubtful	cs	Stanford	Computer Science	CS 121 Equity and Governance for Artificial Intelligence	Stanford2026b	https://bulletin.stanford.edu/course/cs-121		
+programming	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 312 Introduction to Programming	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20312		
+discrete	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 311 Discrete Mathematics for Computer Science	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20311		
+discrete	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 311H Discrete Mathematics for Computer Science: Honors	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20311H		
+algorithms	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 331 Algorithms and Complexity	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20X31		
+algorithms	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 331H Algorithms and Complexity: Honors	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20X31H		
+algorithms	doubtful	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 314 Data Structures	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20314		
+algorithms	doubtful	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 314H Data Structures: Honors	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20314H		
+architecture	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 429 Computer Organization and Architecture	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20X29		
+architecture	sure	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 429H Computer Organization and Architecture: Honors	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20X29H		
+os	doubtful	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 439 Principles of Computer Systems	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20X39		
+os	doubtful	cs	UTAustin	Bachelor of Science in Computer Science (BSCompSci)	C S 439H Principles of Computer Systems: Honors	UTAustin2026f	https://catalog.utexas.edu/search/?P=C%20S%20X39H		

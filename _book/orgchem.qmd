@@ -14,8 +14,8 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CHEM E-17x Principles of Organic Chemistry](#sec-orgchem-harvard-cheme17x) | UG | Online Synchronous |  |
-| Harvard | [CHEM E-27x Organic Chemistry of Life](#sec-orgchem-harvard-cheme27x) | UG | Online Synchronous |  |
+| Harvard | [CHEM E-17x Principles of Organic Chemistry](#sec-orgchem-harvard-cheme17x) | Undergraduate | Online Synchronous |  |
+| Harvard | [CHEM E-27x Organic Chemistry of Life](#sec-orgchem-harvard-cheme27x) | Undergraduate | Online Synchronous |  |
 | Oregon State | [CH 331 Organic Chemistry](#sec-orgchem-osu-ch331) |  | Online |  |
 | UC San Diego | [CHEM-X400.10 Organic Chemistry I](#sec-orgchem-ucsd-chemx40010) |  | Online |  |
 | UC San Diego | [CHEM-X400.11 Organic Chemistry II](#sec-orgchem-ucsd-chemx40011) |  | Online |  |

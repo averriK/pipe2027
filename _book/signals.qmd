@@ -1,4 +1,4 @@
-# Signals and Imaging
+# Signals
 
 ```{=html}
 <style>
@@ -14,53 +14,18 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Case Western | [EBME 410 Medical Imaging Fundamentals](#sec-signals-cwru-ebme410) |  | online |  |
 | Case Western | [EBME 421 Bioelectric Phenomena](#sec-signals-cwru-ebme421) |  | online |  |
-| Columbia | [BMEN E4410 Prin of Ultrasound in Medicine](#sec-signals-columbia-bmene4410)† | G |  |  |
-| Columbia | [BMEN E4420 Signal Modeling](#sec-signals-columbia-bmene4420)† | G |  |  |
-| Columbia | [BMEN E4430 Principles of Magnetic Resonance Imaging](#sec-signals-columbia-bmene4430)† | G |  |  |
-| Edinburgh | [BIME11110 Imaging](#sec-signals-edinburgh-bime11110) | G | Online Distance Learning | 1 |
-| Florida | [EEE 6512 Image Processing and Computer Vision](#sec-signals-uf-eee6512)† | G | online |  |
+| Columbia | [BMEN E4420 Signal Modeling](#sec-signals-columbia-bmene4420)† | Graduate |  |  |
 | Johns Hopkins | [EN.585.732 Advanced Signal Processing for Biomedical Engineers](#sec-signals-jhu-en585732)† |  |  |  |
-| Johns Hopkins | [EN.585.703 Applied Medical Image Processing](#sec-signals-jhu-en585703)† |  |  |  |
-| Johns Hopkins | [EN.585.704 Principles of Medical Imaging](#sec-signals-jhu-en585704)† |  |  |  |
-| Johns Hopkins | [EN.585.741 MR Imaging in Medicine](#sec-signals-jhu-en585741)† |  |  |  |
-| Maryland | [BIOE658B Introduction to Medical Image Analysis](#sec-signals-umd-bioe658b) |  | online |  |
 | Purdue | [BME51100 Biomedical Signal Processing](#sec-signals-purdue-bme51100)† |  | Online | 24 |
-| Purdue | [BME53000 Medical Imaging Diagnostic Technologies](#sec-signals-purdue-bme53000)† |  | Online | 10 |
-| Purdue | [BME55500/ECE59500 Magnetic Resonance Imaging (MRI) Theory](#sec-signals-purdue-bme55500ece59500)† |  | Online | 20 |
-| Stanford | [BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation](#sec-signals-stanford-bmds260)† | G |  |  |
-| UIUC | [BIOE 484 Stat Analys Biomed Images](#sec-signals-uiuc-bioe484) |  | Online |  |
-| UIUC | [BIOE 486 Appl Deep Learn Biomed Imaging](#sec-signals-uiuc-bioe486) |  | Online |  |
-| UIUC | [BIOE 580 Foundations of Imaging Science](#sec-signals-uiuc-bioe580) |  | Online |  |
-| UOC | [Sistemas de imagen biomédica](#sec-signals-uoc-sistemasdeimagenbiomedica)† |  | online |  |
-| UOC | [Procesamiento de imágenes biomédicas](#sec-signals-uoc-procesamientodeimagenesbiomedicas)† |  | online |  |
-| USC | [BME 513 Signal and Systems Analysis](#sec-signals-southerncalifornia-bme513) |  | online |  |
-| USC | [BME 525 Advanced Biomedical Imaging](#sec-signals-southerncalifornia-bme525) |  | online |  |
-| USC | [BME 527 Integration of Medical Imaging Systems](#sec-signals-southerncalifornia-bme527) |  | online | 13 |
-| UTHealth Houston | [BMI 6331 Medical Imaging and Signal Pattern Recognition](#sec-signals-uthealth-bmi6331) | G | online |  |
+| Southern California | [BME 513 Signal and Systems Analysis](#sec-signals-southerncalifornia-bme513) |  | online |  |
+| UTHealth Houston | [BMI 6331 Medical Imaging and Signal Pattern Recognition](#sec-signals-uthealth-bmi6331) | Graduate | online |  |
 
-: Courses in Signals and Imaging {#tbl-signals tbl-colwidths="[14,48,9,22,7]"}
+: Courses in Signals {#tbl-signals tbl-colwidths="[14,48,9,22,7]"}
 
 :::
 
 † No current distance section confirmed in the pages read.
-
-## Bibliography {#sec-signals-bibliography .unnumbered .unlisted}
-
-- Weir & Abrahams. *Imaging Atlas of Human Anatomy*. Elsevier. [@Edinburgh2026i]
-- Douglas B. Murphy. *Fundamentals of Light Microscopy and Electronic Imaging*. 2nd. Wiley-Blackwell. ISBN 9780471692140. [@Purdue2026m]
-- Andrew G. Webb. *Introduction to Biomedical Imaging*. 1st. Wiley-IEEE Press. ISBN 9780471237662. [@Purdue2026m]
-- Jerrold T. Bushberg. *The Essential Physics of Medical Imaging*. Third Edition. LWW. ISBN 9780781780575. [@Purdue2026m]
-- Robert Brown, Yu-Chung Cheng, Mark Haacke, Michael Thompson, Ramesh Venkatesan. *Magnetic Resonance Imaging: Physical Principles and Sequence Design*. 2nd Edition. Wiley, 2014. ISBN 9780471720850. [@Purdue2026n]
-- Dwight Nishimura. *Principles of Magnetic Resonance Imaging*. 1.2 Edition. Lulu.com, 2016. [@Purdue2026n]
-- H.K. Huang. *PACS and Imaging Informatics*. 2nd edition. Wiley & Sons, 2010. [@SouthernCalifornia2026g]
-
-## EBME 410 Medical Imaging Fundamentals {#sec-signals-cwru-ebme410 .unnumbered .unlisted}
-
-Case Western · <https://webapps.case.edu/registrar/course-listings?subject=EBME&term=2268>
-
-{{< include /_chapters/signals.CWRU.EBME410.md >}}
 
 ## EBME 421 Bioelectric Phenomena {#sec-signals-cwru-ebme421 .unnumbered .unlisted}
 
@@ -68,35 +33,11 @@ Case Western · listed in <https://online-engineering.case.edu/ms-biomedical-eng
 
 {{< include /_chapters/signals.CWRU.EBME421.md >}}
 
-## BMEN E4410 Prin of Ultrasound in Medicine {#sec-signals-columbia-bmene4410 .unnumbered .unlisted}
-
-Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
-
-{{< include /_chapters/signals.Columbia.BMENE4410.md >}}
-
 ## BMEN E4420 Signal Modeling {#sec-signals-columbia-bmene4420 .unnumbered .unlisted}
 
 Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
 
 {{< include /_chapters/signals.Columbia.BMENE4420.md >}}
-
-## BMEN E4430 Principles of Magnetic Resonance Imaging {#sec-signals-columbia-bmene4430 .unnumbered .unlisted}
-
-Columbia · listed in <https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/biomedical-engineering/>
-
-{{< include /_chapters/signals.Columbia.BMENE4430.md >}}
-
-## BIME11110 Imaging {#sec-signals-edinburgh-bime11110 .unnumbered .unlisted}
-
-Edinburgh · <https://www.drps.ed.ac.uk/26-27/dpt/cxbime11110.htm>
-
-{{< include /_chapters/signals.Edinburgh.BIME11110.md >}}
-
-## EEE 6512 Image Processing and Computer Vision {#sec-signals-uf-eee6512 .unnumbered .unlisted}
-
-Florida · <https://gradcatalog.ufl.edu/search/?P=EEE%206512>
-
-{{< include /_chapters/signals.UF.EEE6512.md >}}
 
 ## EN.585.732 Advanced Signal Processing for Biomedical Engineers {#sec-signals-jhu-en585732 .unnumbered .unlisted}
 
@@ -104,95 +45,17 @@ Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.732>
 
 {{< include /_chapters/signals.JHU.EN585732.md >}}
 
-## EN.585.703 Applied Medical Image Processing {#sec-signals-jhu-en585703 .unnumbered .unlisted}
-
-Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.703>
-
-{{< include /_chapters/signals.JHU.EN585703.md >}}
-
-## EN.585.704 Principles of Medical Imaging {#sec-signals-jhu-en585704 .unnumbered .unlisted}
-
-Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.704>
-
-{{< include /_chapters/signals.JHU.EN585704.md >}}
-
-## EN.585.741 MR Imaging in Medicine {#sec-signals-jhu-en585741 .unnumbered .unlisted}
-
-Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=EN.585.741>
-
-{{< include /_chapters/signals.JHU.EN585741.md >}}
-
-## BIOE658B Introduction to Medical Image Analysis {#sec-signals-umd-bioe658b .unnumbered .unlisted}
-
-Maryland · listed in <https://academiccatalog.umd.edu/graduate/programs/bioengineering-online-mebi/bioengineering-meng/>
-
 ## BME51100 Biomedical Signal Processing {#sec-signals-purdue-bme51100 .unnumbered .unlisted}
 
 Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/biomedical-signal-processing>
 
 {{< include /_chapters/signals.Purdue.BME51100.md >}}
 
-## BME53000 Medical Imaging Diagnostic Technologies {#sec-signals-purdue-bme53000 .unnumbered .unlisted}
-
-Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/medical-imaging-diagnostic-technologies>
-
-{{< include /_chapters/signals.Purdue.BME53000.md >}}
-
-## BME55500/ECE59500 Magnetic Resonance Imaging (MRI) Theory {#sec-signals-purdue-bme55500ece59500 .unnumbered .unlisted}
-
-Purdue · <https://engineering.purdue.edu/online/courses/tagged_items/magnetic-resonance-imaging-mri-theory>
-
-{{< include /_chapters/signals.Purdue.BME55500ECE59500.md >}}
-
-## BMDS 260 Computational Methods for Biomedical Image Analysis and Interpretation {#sec-signals-stanford-bmds260 .unnumbered .unlisted}
-
-Stanford · <https://bulletin.stanford.edu/courses/bmds-260>
-
-{{< include /_chapters/signals.Stanford.BMDS260.md >}}
-
-## BIOE 484 Stat Analys Biomed Images {#sec-signals-uiuc-bioe484 .unnumbered .unlisted}
-
-UIUC · <https://online.illinois.edu/online-courses/section/120271-76030/>
-
-{{< include /_chapters/signals.UIUC.BIOE484.md >}}
-
-## BIOE 486 Appl Deep Learn Biomed Imaging {#sec-signals-uiuc-bioe486 .unnumbered .unlisted}
-
-UIUC · <https://online.illinois.edu/online-courses/section/120271-76031/>
-
-{{< include /_chapters/signals.UIUC.BIOE486.md >}}
-
-## BIOE 580 Foundations of Imaging Science {#sec-signals-uiuc-bioe580 .unnumbered .unlisted}
-
-UIUC · <https://online.illinois.edu/online-courses/section/120271-77093/>
-
-{{< include /_chapters/signals.UIUC.BIOE580.md >}}
-
-## Sistemas de imagen biomédica {#sec-signals-uoc-sistemasdeimagenbiomedica .unnumbered .unlisted}
-
-UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
-
-## Procesamiento de imágenes biomédicas {#sec-signals-uoc-procesamientodeimagenesbiomedicas .unnumbered .unlisted}
-
-UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
-
 ## BME 513 Signal and Systems Analysis {#sec-signals-southerncalifornia-bme513 .unnumbered .unlisted}
 
-USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
+Southern California · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
 
 {{< include /_chapters/signals.SouthernCalifornia.BME513.md >}}
-
-## BME 525 Advanced Biomedical Imaging {#sec-signals-southerncalifornia-bme525 .unnumbered .unlisted}
-
-USC · listed in <https://viterbigradadmission.usc.edu/programs/masters/msprograms/biomedical-engineering/ms-biomedical-engineering/>
-
-{{< include /_chapters/signals.SouthernCalifornia.BME525.md >}}
-
-## BME 527 Integration of Medical Imaging Systems {#sec-signals-southerncalifornia-bme527 .unnumbered .unlisted}
-
-USC · <https://datascience.usc.edu/courses/>
-
-{{< include /_chapters/signals.SouthernCalifornia.BME527.md >}}
 
 ## BMI 6331 Medical Imaging and Signal Pattern Recognition {#sec-signals-uthealth-bmi6331 .unnumbered .unlisted}
 

@@ -36,6 +36,7 @@
 | UIUC | [CS 427 Software Engineering I](#sec-software-uiuc-cs427) |  | ONL |  |
 | UOC | [Ingeniería del Software](#sec-software-uoc-ingenieriadelsoftware) |  | 100% Online | 4 |
 | UOC | [Ing. del software de componentes y sistemas distribuidos](#sec-software-uoc-ingdelsoftwaredecomponentesysistemasdist) |  | 100% Online | 7 |
+| Complutense | [Contenerización de Aplicaciones Usando Docker en Linux](#sec-software-ucm-m0282701) |  | Online |  |
 
 : Courses in Software Engineering {#tbl-software tbl-colwidths="[14,48,9,22,7]"}
 
@@ -178,4 +179,10 @@ UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria
 UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-ingenieria-software-sistemas-distribuidos>
 
 {{< include /_chapters/software.UOC.Ingdelsoftwaredecomponentesysistemasdist.md >}}
+
+## Contenerización de Aplicaciones Usando Docker en Linux {#sec-software-ucm-m0282701 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/microcredenciales-contenerizaciononline2701-detalles>
+
+{{< include /_chapters/software.UCM.M0282701.md >}}
 

@@ -17,27 +17,27 @@
 | Berkeley | [MCELLBI X116 Cell Biology](#sec-biology-berkeley-mcellbix116) |  | Online |  |
 | Berkeley | [MCELLBI X121 Molecular Cell Biology](#sec-biology-berkeley-mcellbix121) |  | Online | 10 |
 | Berkeley | [MCELLBI X110 Immunology](#sec-biology-berkeley-mcellbix110) |  | Online |  |
-| Brandeis | [RBIF 102 Molecular Biology, Genetics, and Disease](#sec-biology-brandeis-rbif102)† | G | online |  |
-| Brandeis | [RABE 105 Molecular and Cellular Biology](#sec-biology-brandeis-rabe105)† | G | online |  |
+| Brandeis | [RBIF 102 Molecular Biology, Genetics, and Disease](#sec-biology-brandeis-rbif102)† | Graduate | online |  |
+| Brandeis | [RABE 105 Molecular and Cellular Biology](#sec-biology-brandeis-rabe105)† | Graduate | online |  |
 | Case Western | [EBME 451 Cellular and Molecular Physiology](#sec-biology-cwru-ebme451) |  | online |  |
-| Columbia | [NURS4110N Microbiology with Lab](#sec-biology-columbia-nurs4110n) | UG | fully online |  |
-| Harvard | [BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture)](#sec-biology-harvard-biose1ax) | UG | Online Synchronous |  |
-| Harvard | [BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture)](#sec-biology-harvard-biose1bx) | UG | Online Synchronous |  |
-| Harvard | [BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab)](#sec-biology-harvard-biose1axl) | UG | Online Synchronous |  |
-| Harvard | [BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab)](#sec-biology-harvard-biose1bxl) | UG | Online Synchronous |  |
-| Harvard | [BIOS E-16 Cell Biology](#sec-biology-harvard-biose16) | UG, G | Online Synchronous |  |
-| Harvard | [BIOS E-12 Principles and Techniques of Molecular Biology](#sec-biology-harvard-biose12) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Johns Hopkins | [NR.110.208 Introduction to Biology with Lab](#sec-biology-jhu-nr110208)† | UG | online |  |
+| Columbia | [NURS4110N Microbiology with Lab](#sec-biology-columbia-nurs4110n) | Undergraduate | fully online |  |
+| Harvard | [BIOS E-1ax Introduction to Molecular and Cellular Biology (Lecture)](#sec-biology-harvard-biose1ax) | Undergraduate | Online Synchronous |  |
+| Harvard | [BIOS E-1bx Introduction to Organismic and Evolutionary Biology (Lecture)](#sec-biology-harvard-biose1bx) | Undergraduate | Online Synchronous |  |
+| Harvard | [BIOS E-1axl Introduction to Molecular and Cellular Biology (Lab)](#sec-biology-harvard-biose1axl) | Undergraduate | Online Synchronous |  |
+| Harvard | [BIOS E-1bxl Introduction to Organismic and Evolutionary Biology (Lab)](#sec-biology-harvard-biose1bxl) | Undergraduate | Online Synchronous |  |
+| Harvard | [BIOS E-16 Cell Biology](#sec-biology-harvard-biose16) | Undergraduate, Graduate | Online Synchronous |  |
+| Harvard | [BIOS E-12 Principles and Techniques of Molecular Biology](#sec-biology-harvard-biose12) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [NR.110.208 Introduction to Biology with Lab](#sec-biology-jhu-nr110208)† | Undergraduate | online |  |
 | Johns Hopkins | [EN.585.607 Molecular Biology](#sec-biology-jhu-en585607)† |  |  |  |
 | Johns Hopkins | [AS.410.602 Molecular Biology](#sec-biology-jhu-as410602)† |  |  |  |
 | Johns Hopkins | [AS.410.603 Advanced Cell Biology](#sec-biology-jhu-as410603)† |  |  |  |
-| NYU | [BI-GY 7683 Biology and Biotechnology for Bioinformatics](#sec-biology-nyu-bigy7683) | G | online |  |
-| Open University | [S296 Cell and molecular biology](#sec-biology-ou-s296) | UG | online |  |
+| NYU | [BI-GY 7683 Biology and Biotechnology for Bioinformatics](#sec-biology-nyu-bigy7683) | Graduate | online |  |
+| Open University | [S296 Cell and molecular biology](#sec-biology-ou-s296) | Undergraduate | online |  |
 | Oregon State | [BI 204 Introductory Biology I](#sec-biology-osu-bi204) |  | Online |  |
 | Oregon State | [BB 314 Cell and Molecular Biology](#sec-biology-osu-bb314) |  | Online |  |
-| Penn | [PHYL 1200 Foundations of Life Sciences](#sec-biology-penn-phyl1200)† | UG | online |  |
-| Queen's | [BCHM 218 Molecular Biology](#sec-biology-queens-bchm218) | UG | online |  |
-| Queen's | [MICR 270 Infection, Immunity and Inflammation](#sec-biology-queens-micr270) | UG | online |  |
+| Penn | [PHYL 1200 Foundations of Life Sciences](#sec-biology-penn-phyl1200)† | Undergraduate | online |  |
+| Queen's | [BCHM 218 Molecular Biology](#sec-biology-queens-bchm218) | Undergraduate | online |  |
+| Queen's | [MICR 270 Infection, Immunity and Inflammation](#sec-biology-queens-micr270) | Undergraduate | online |  |
 | UC San Diego | [BIOL-X403.48 General Biology with Lab](#sec-biology-ucsd-biolx40348) |  | Online | 7 |
 | UC San Diego | [BIOL-X403.64 General Biology II with Lab](#sec-biology-ucsd-biolx40364) |  | Online |  |
 | UC San Diego | [BIOL-X403.58 Cell and Molecular Biology](#sec-biology-ucsd-biolx40358) |  | Online |  |
@@ -47,8 +47,11 @@
 | UOC | [M0.150 Biología molecular](#sec-biology-uoc-m0150) |  |  | 28 |
 | UOC | [81.679 Biología celular](#sec-biology-uoc-81679) |  |  | 6 |
 | UOC | [Biología molecular](#sec-biology-uoc-biologiamolecular)† |  | online |  |
-| UT Arlington | [BIOL 5359 Medical Molecular Biology](#sec-biology-utarlington-biol5359) | G | online and asynchronous |  |
-| Washington | [PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I](#sec-biology-uw-pharbe500) | G | online |  |
+| UT Arlington | [BIOL 5359 Medical Molecular Biology](#sec-biology-utarlington-biol5359) | Graduate | online and asynchronous |  |
+| University of Washington | [PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I](#sec-biology-uw-pharbe500) | Graduate | online |  |
+| UBA | [Biología (008)](#sec-biology-uba-biologia008) |  |  |  |
+| UBA | [Biología e Introducción a la Biología Celular (054)](#sec-biology-uba-biologia054) |  |  |  |
+| UBA | [Biología e Introducción a la Biología Celular B (091)](#sec-biology-uba-biologia091) |  |  |  |
 
 : Courses in Biology {#tbl-biology tbl-colwidths="[14,48,9,22,7]"}
 
@@ -263,7 +266,19 @@ UT Arlington · listed in <https://catalog.uta.edu/science/biology/graduate/bio-
 
 ## PHARBE 500 Molecular and Cellular Biology for Pharmaceutical Bioengineering I {#sec-biology-uw-pharbe500 .unnumbered .unlisted}
 
-Washington · listed in <https://www.washington.edu/students/crscat/pharbe.html>
+University of Washington · listed in <https://www.washington.edu/students/crscat/pharbe.html>
 
 {{< include /_chapters/biology.UW.PHARBE500.md >}}
+
+## Biología (008) {#sec-biology-uba-biologia008 .unnumbered .unlisted}
+
+UBA · listed in <https://ubaxxi.uba.ar/materias/>
+
+## Biología e Introducción a la Biología Celular (054) {#sec-biology-uba-biologia054 .unnumbered .unlisted}
+
+UBA · listed in <https://ubaxxi.uba.ar/materias/>
+
+## Biología e Introducción a la Biología Celular B (091) {#sec-biology-uba-biologia091 .unnumbered .unlisted}
+
+UBA · listed in <https://ubaxxi.uba.ar/materias/>
 

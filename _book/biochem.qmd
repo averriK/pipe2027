@@ -15,13 +15,13 @@
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
 | Berkeley | [MCELLBI X115A Biochemistry](#sec-biochem-berkeley-mcellbix115a) |  | Online |  |
-| Florida | [BCH 4024 Introduction to Biochemistry and Molecular Biology](#sec-biochem-uf-bch4024) | UG | Online | 3 |
-| Harvard | [BIOS E-10 Introduction to Biochemistry](#sec-biochem-harvard-biose10) | UG, G | Online Synchronous |  |
-| Johns Hopkins | [NR.110.207 Biochemistry with Lab](#sec-biochem-jhu-nr110207)† | UG | online |  |
+| Florida | [BCH 4024 Introduction to Biochemistry and Molecular Biology](#sec-biochem-uf-bch4024) | Undergraduate | Online | 3 |
+| Harvard | [BIOS E-10 Introduction to Biochemistry](#sec-biochem-harvard-biose10) | Undergraduate, Graduate | Online Synchronous |  |
+| Johns Hopkins | [NR.110.207 Biochemistry with Lab](#sec-biochem-jhu-nr110207)† | Undergraduate | online |  |
 | Oregon State | [BB 450 General Biochemistry](#sec-biochem-osu-bb450) |  | Online |  |
 | Oregon State | [BB 451 General Biochemistry](#sec-biochem-osu-bb451) |  | Online |  |
-| Penn | [PHYL 2200 Biochemistry – Chemical Principles of Living Systems](#sec-biochem-penn-phyl2200)† | UG | online |  |
-| Queen's | [BCHM 270 Biochemical Basis of Health and Disease](#sec-biochem-queens-bchm270) | UG | online |  |
+| Penn | [PHYL 2200 Biochemistry – Chemical Principles of Living Systems](#sec-biochem-penn-phyl2200)† | Undergraduate | online |  |
+| Queen's | [BCHM 270 Biochemical Basis of Health and Disease](#sec-biochem-queens-bchm270) | Undergraduate | online |  |
 | UC San Diego | [BIOL-X403.57 Biochemistry](#sec-biochem-ucsd-biolx40357) |  | Online | 10 |
 | UCLA | [CHEM XL 153A Biochemistry: Introduction to Structure, Enzymes and Metabolism](#sec-biochem-ucla-chemxl153a) |  | Live Online |  |
 | UOC | [Bioquímica](#sec-biochem-uoc-bioquimica)† |  | online |  |

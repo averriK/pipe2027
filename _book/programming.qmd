@@ -14,9 +14,9 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-7 Introduction to Computer Science with Python](#sec-programming-harvard-cscie7) | UG, G | Online Synchronous |  |
-| Harvard | [CSCI E-10B Introduction to Computer Science Using Java II](#sec-programming-harvard-cscie10b) | UG, G | Online Asynchronous |  |
-| Harvard | [CSCI E-50 Intensive Introduction to Computer Science](#sec-programming-harvard-cscie50) | UG, G | Online Asynchronous |  |
+| Harvard | [CSCI E-7 Introduction to Computer Science with Python](#sec-programming-harvard-cscie7) | Undergraduate, Graduate | Online Synchronous |  |
+| Harvard | [CSCI E-10B Introduction to Computer Science Using Java II](#sec-programming-harvard-cscie10b) | Undergraduate, Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-50 Intensive Introduction to Computer Science](#sec-programming-harvard-cscie50) | Undergraduate, Graduate | Online Asynchronous |  |
 | Johns Hopkins | [EN.605.201 Introduction to Programming Using Java](#sec-programming-jhu-en605201)† |  |  |  |
 | Johns Hopkins | [EN.605.206 Introduction to Programming Using Python](#sec-programming-jhu-en605206)† |  |  |  |
 | Johns Hopkins | [EN.605.207 Introduction to Programming Using C++](#sec-programming-jhu-en605207)† |  |  |  |

@@ -15,16 +15,16 @@
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
 | Berkeley | [MCELLBI X143 Genetics](#sec-genetics-berkeley-mcellbix143) |  | Online |  |
-| Brandeis | [RBIF 102 Molecular Biology, Genetics, and Disease](#sec-genetics-brandeis-rbif102)† | G | online |  |
-| Brandeis | [RABE 105 Molecular and Cellular Biology](#sec-genetics-brandeis-rabe105)† | G | online |  |
-| Harvard | [BIOS E-14 Principles of Genetics](#sec-genetics-harvard-biose14) | UG, G | Online Synchronous |  |
+| Brandeis | [RBIF 102 Molecular Biology, Genetics, and Disease](#sec-genetics-brandeis-rbif102)† | Graduate | online |  |
+| Brandeis | [RABE 105 Molecular and Cellular Biology](#sec-genetics-brandeis-rabe105)† | Graduate | online |  |
+| Harvard | [BIOS E-14 Principles of Genetics](#sec-genetics-harvard-biose14) | Undergraduate, Graduate | Online Synchronous |  |
 | Johns Hopkins | [AS.410.612 Human Molecular Genetics](#sec-genetics-jhu-as410612)† |  |  |  |
 | Johns Hopkins | [AS.410.629 Genes & Disease](#sec-genetics-jhu-as410629)† |  |  |  |
-| NYU | [BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics](#sec-genetics-nyu-bigy7693) | G | online |  |
-| Open University | [S296 Cell and molecular biology](#sec-genetics-ou-s296) | UG | online |  |
+| NYU | [BI-GY 7693 Population Genetics and Evolutionary Biology for Bioinformatics](#sec-genetics-nyu-bigy7693) | Graduate | online |  |
+| Open University | [S296 Cell and molecular biology](#sec-genetics-ou-s296) | Undergraduate | online |  |
 | Oregon State | [BI 311 Genetics](#sec-genetics-osu-bi311) |  | Online |  |
-| Queen's | [BCHM 370 Genetics and Genomics](#sec-genetics-queens-bchm370) | UG | online |  |
-| Stanford | [BMDS 224 Principles of Pharmacogenomics](#sec-genetics-stanford-bmds224)† | G |  |  |
+| Queen's | [BCHM 370 Genetics and Genomics](#sec-genetics-queens-bchm370) | Undergraduate | online |  |
+| Stanford | [BMDS 224 Principles of Pharmacogenomics](#sec-genetics-stanford-bmds224)† | Graduate |  |  |
 | UC San Diego | [BIOL-X403.38 Genetics](#sec-genetics-ucsd-biolx40338) |  | Online |  |
 | UCLA | [LIFESCI XL 7B Genetics, Evolution and Ecology](#sec-genetics-ucla-lifescixl7b) |  | Live Online |  |
 | UCLA | [LIFESCI XL 107 Genetics](#sec-genetics-ucla-lifescixl107) |  | Live Online |  |

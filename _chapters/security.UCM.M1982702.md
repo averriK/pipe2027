@@ -1,0 +1,3 @@
+La seguridad se ha convertido en una necesidad fundamental de todas las organizaciones debido a la dependencia de éstas de los recursos de TI para procesar e intercambiar información. Ya sea a nivel personal o profesional, estamos constantemente bajo amenazas de seguridad. Este curso desarrollará habilidades para pensar desde la perspectiva de un hacker y con un mecanismo de protección. [@UCM2026f]
+
+Los estudiantes aprenderán a proteger un sistema, aplicar las metodologías adecuadas y proteger la infraestructura y los datos de la empresa. Asimismo, aprenderán a identificar amenazas antes de que exploten. [@UCM2026f]

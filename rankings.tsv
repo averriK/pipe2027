@@ -26,7 +26,6 @@ Rutgers	THE	2027	World University Rankings	bioengineering biotechnology bioinfor
 USC	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	801–1000	University of Santiago de Compostela	Spain	THE2026a
 Stanford	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	=3	Stanford University	United States	THE2026a
 UAB	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	175	Universitat Autònoma de Barcelona (UAB)	Spain	THE2026a
-UAM	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	351–375	Autonomous University of Madrid	Spain	THE2026a
 UCSD	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	37	University of California, San Diego	United States	THE2026a
 UCLA	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	20	University of California, Los Angeles	United States	THE2026a
 UIC	THE	2027	World University Rankings	bioengineering biotechnology bioinformatics cs	801–1000	Universitat Internacional de Catalunya	Spain	THE2026a
@@ -63,7 +62,6 @@ Rutgers	THE	2026	Engineering	bioengineering	251–300	Rutgers University–New B
 USC	THE	2026	Engineering	bioengineering	801–1000	University of Santiago de Compostela	Spain	THE2026c
 Stanford	THE	2026	Engineering	bioengineering	=3	Stanford University	United States	THE2026c
 UAB	THE	2026	Engineering	bioengineering	251–300	Universitat Autònoma de Barcelona (UAB)	Spain	THE2026c
-UAM	THE	2026	Engineering	bioengineering	401–500	Autonomous University of Madrid	Spain	THE2026c
 UCSD	THE	2026	Engineering	bioengineering	=52	University of California, San Diego	United States	THE2026c
 UCLA	THE	2026	Engineering	bioengineering	18	University of California, Los Angeles	United States	THE2026c
 UIUC	THE	2026	Engineering	bioengineering	26	University of Illinois at Urbana-Champaign	United States	THE2026c
@@ -98,7 +96,6 @@ Rutgers	THE	2026	Life Sciences	biotechnology bioinformatics	201–250	Rutgers Un
 USC	THE	2026	Life Sciences	biotechnology bioinformatics	601–800	University of Santiago de Compostela	Spain	THE2026d
 Stanford	THE	2026	Life Sciences	biotechnology bioinformatics	4	Stanford University	United States	THE2026d
 UAB	THE	2026	Life Sciences	biotechnology bioinformatics	176–200	Universitat Autònoma de Barcelona (UAB)	Spain	THE2026d
-UAM	THE	2026	Life Sciences	biotechnology bioinformatics	301–400	Autonomous University of Madrid	Spain	THE2026d
 UCSD	THE	2026	Life Sciences	biotechnology bioinformatics	27	University of California, San Diego	United States	THE2026d
 UCLA	THE	2026	Life Sciences	biotechnology bioinformatics	23	University of California, Los Angeles	United States	THE2026d
 UIUC	THE	2026	Life Sciences	biotechnology bioinformatics	89	University of Illinois at Urbana-Champaign	United States	THE2026d
@@ -129,7 +126,6 @@ Rutgers	THE	2026	Computer Science	bioinformatics cs	176–200	Rutgers University
 USC	THE	2026	Computer Science	bioinformatics cs	601–800	University of Santiago de Compostela	Spain	THE2026b
 Stanford	THE	2026	Computer Science	bioinformatics cs	6	Stanford University	United States	THE2026b
 UAB	THE	2026	Computer Science	bioinformatics cs	401–500	Universitat Autònoma de Barcelona (UAB)	Spain	THE2026b
-UAM	THE	2026	Computer Science	bioinformatics cs	501–600	Autonomous University of Madrid	Spain	THE2026b
 UCSD	THE	2026	Computer Science	bioinformatics cs	36	University of California, San Diego	United States	THE2026b
 UCLA	THE	2026	Computer Science	bioinformatics cs	18	University of California, Los Angeles	United States	THE2026b
 UIUC	THE	2026	Computer Science	bioinformatics cs	19	University of Illinois at Urbana-Champaign	United States	THE2026b
@@ -165,7 +161,6 @@ Rutgers	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechn
 USC	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	501-600	University of Santiago Compostela	Spain	ARWU2026a
 Stanford	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	2	Stanford University	United States	ARWU2026a
 UAB	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	201-300	Autonomous University of Barcelona	Spain	ARWU2026a
-UAM	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	301-400	Autonomous University of Madrid	Spain	ARWU2026a
 UBA	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	201-300	University of Buenos Aires	Argentina	ARWU2026a
 UCSD	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	20	University of California, San Diego	United States	ARWU2026a
 UCLA	ARWU	2026	Academic Ranking of World Universities	bioengineering biotechnology bioinformatics cs	14	University of California, Los Angeles	United States	ARWU2026a
@@ -250,7 +245,6 @@ Purdue	ARWU	2026	Biological Sciences	bioinformatics	101-150	Purdue University, W
 Rutgers	ARWU	2026	Biological Sciences	bioinformatics	51-75	Rutgers, The State University of New Jersey - New Brunswick	United States	ARWU2026d
 Stanford	ARWU	2026	Biological Sciences	bioinformatics	2	Stanford University	United States	ARWU2026d
 UAB	ARWU	2026	Biological Sciences	bioinformatics	201-300	Autonomous University of Barcelona	Spain	ARWU2026d
-UAM	ARWU	2026	Biological Sciences	bioinformatics	401-500	Autonomous University of Madrid	Spain	ARWU2026d
 UBA	ARWU	2026	Biological Sciences	bioinformatics	301-400	University of Buenos Aires	Argentina	ARWU2026d
 UCSD	ARWU	2026	Biological Sciences	bioinformatics	15	University of California, San Diego	United States	ARWU2026d
 UCLA	ARWU	2026	Biological Sciences	bioinformatics	25	University of California, Los Angeles	United States	ARWU2026d
@@ -282,7 +276,6 @@ Queens	ARWU	2026	Human Biological Sciences		101-150	Queen's University	Canada	AR
 Rutgers	ARWU	2026	Human Biological Sciences		101-150	Rutgers, The State University of New Jersey - New Brunswick	United States	ARWU2026e
 Stanford	ARWU	2026	Human Biological Sciences		5	Stanford University	United States	ARWU2026e
 UAB	ARWU	2026	Human Biological Sciences		151-200	Autonomous University of Barcelona	Spain	ARWU2026e
-UAM	ARWU	2026	Human Biological Sciences		301-400	Autonomous University of Madrid	Spain	ARWU2026e
 UBA	ARWU	2026	Human Biological Sciences		401-500	University of Buenos Aires	Argentina	ARWU2026e
 UCSD	ARWU	2026	Human Biological Sciences		25	University of California, San Diego	United States	ARWU2026e
 UCLA	ARWU	2026	Human Biological Sciences		14	University of California, Los Angeles	United States	ARWU2026e

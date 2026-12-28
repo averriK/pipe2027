@@ -14,28 +14,28 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Brandeis | [RBIF 100 Bioinformatics Scripting and Databases with Python](#sec-bioinf-brandeis-rbif100)† | G | online |  |
-| Brandeis | [RBIF 109 Biological Sequence Analysis](#sec-bioinf-brandeis-rbif109)† | G | online |  |
-| Brandeis | [RBIF 114 Molecular Profiling and Biomarker Discovery](#sec-bioinf-brandeis-rbif114)† | G | online |  |
-| Brandeis | [RBIF 115 Statistical Genetics](#sec-bioinf-brandeis-rbif115)† | G | online |  |
-| Harvard | [BIOT E-104 Introductory Bioinformatics](#sec-bioinf-harvard-biote104) | G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [BIOT E-105 Bioinformatics: Fundamentals of Sequence Analysis](#sec-bioinf-harvard-biote105) | G | Online Synchronous |  |
-| Harvard | [BIOS E-45 Introduction to Genomics](#sec-bioinf-harvard-biose45) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [BIOS E-40 Introduction to Proteomics](#sec-bioinf-harvard-biose40) | UG, G | online |  |
+| Brandeis | [RBIF 100 Bioinformatics Scripting and Databases with Python](#sec-bioinf-brandeis-rbif100)† | Graduate | online |  |
+| Brandeis | [RBIF 109 Biological Sequence Analysis](#sec-bioinf-brandeis-rbif109)† | Graduate | online |  |
+| Brandeis | [RBIF 114 Molecular Profiling and Biomarker Discovery](#sec-bioinf-brandeis-rbif114)† | Graduate | online |  |
+| Brandeis | [RBIF 115 Statistical Genetics](#sec-bioinf-brandeis-rbif115)† | Graduate | online |  |
+| Harvard | [BIOT E-104 Introductory Bioinformatics](#sec-bioinf-harvard-biote104) | Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [BIOT E-105 Bioinformatics: Fundamentals of Sequence Analysis](#sec-bioinf-harvard-biote105) | Graduate | Online Synchronous |  |
+| Harvard | [BIOS E-45 Introduction to Genomics](#sec-bioinf-harvard-biose45) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [BIOS E-40 Introduction to Proteomics](#sec-bioinf-harvard-biose40) | Undergraduate, Graduate | online |  |
 | Johns Hopkins | [EN.605.651 Principles of Bioinformatics](#sec-bioinf-jhu-en605651)† |  |  |  |
 | Johns Hopkins | [EN.605.653 Computational Genomics](#sec-bioinf-jhu-en605653)† |  |  |  |
 | Johns Hopkins | [AS.410.633 Introduction to Bioinformatics](#sec-bioinf-jhu-as410633)† |  |  |  |
 | Johns Hopkins | [AS.410.666 Next Generation DNA Sequencing and Analysis](#sec-bioinf-jhu-as410666)† |  |  |  |
 | Maryland | [BIOE658F Applications of Bioinformatics](#sec-bioinf-umd-bioe658f) |  | online |  |
-| Northeastern | [BINF 6310 Introduction to Bioinformatics](#sec-bioinf-northeastern-binf6310) | G | Online |  |
-| Northeastern | [BINF 6400 Genomics in Bioinformatics](#sec-bioinf-northeastern-binf6400) | G | Online |  |
-| Northeastern | [BINF 6420 Omics in Bioinformatics](#sec-bioinf-northeastern-binf6420) | G | Online |  |
-| Northeastern | [BINF 6430 Transcriptomics in Bioinformatics](#sec-bioinf-northeastern-binf6430) | G | Online |  |
-| NYU | [BI-GY 7453 Algorithms and Data Structures for Bioinformatics](#sec-bioinf-nyu-bigy7453) | G | online |  |
-| NYU | [BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics](#sec-bioinf-nyu-bigy7653) | G | online |  |
-| NYU | [BI-GY 7633 Transcriptomics](#sec-bioinf-nyu-bigy7633) | G | online |  |
-| NYU | [BI-GY 7543 Proteomics for Bioinformatics](#sec-bioinf-nyu-bigy7543) | G | online |  |
-| Stanford | [BMDS 214 Representations and Algorithms for Computational Molecular Biology](#sec-bioinf-stanford-bmds214)† | G |  |  |
+| Northeastern | [BINF 6310 Introduction to Bioinformatics](#sec-bioinf-northeastern-binf6310) | Graduate | Online |  |
+| Northeastern | [BINF 6400 Genomics in Bioinformatics](#sec-bioinf-northeastern-binf6400) | Graduate | Online |  |
+| Northeastern | [BINF 6420 Omics in Bioinformatics](#sec-bioinf-northeastern-binf6420) | Graduate | Online |  |
+| Northeastern | [BINF 6430 Transcriptomics in Bioinformatics](#sec-bioinf-northeastern-binf6430) | Graduate | Online |  |
+| NYU | [BI-GY 7453 Algorithms and Data Structures for Bioinformatics](#sec-bioinf-nyu-bigy7453) | Graduate | online |  |
+| NYU | [BI-GY 7653 Next Generation Sequence Analysis for Bioinformatics](#sec-bioinf-nyu-bigy7653) | Graduate | online |  |
+| NYU | [BI-GY 7633 Transcriptomics](#sec-bioinf-nyu-bigy7633) | Graduate | online |  |
+| NYU | [BI-GY 7543 Proteomics for Bioinformatics](#sec-bioinf-nyu-bigy7543) | Graduate | online |  |
+| Stanford | [BMDS 214 Representations and Algorithms for Computational Molecular Biology](#sec-bioinf-stanford-bmds214)† | Graduate |  |  |
 | UC San Diego | [BIOL-X402.36 Bioinformatics Fundamentals](#sec-bioinf-ucsd-biolx40236) |  | Online |  |
 | UOC | [M0.151 Herramientas informáticas para la bioinformática](#sec-bioinf-uoc-m0151) |  |  | 5 |
 | UOC | [M0.152 Programación para la bioinformática](#sec-bioinf-uoc-m0152) |  |  | 16 |
@@ -44,11 +44,12 @@
 | UOC | [M0.159 Biología estructural](#sec-bioinf-uoc-m0159) |  |  | 56 |
 | UOC | [M0.163 Machine Learning](#sec-bioinf-uoc-m0163) |  |  | 88 |
 | UOC | [Bioinformática](#sec-bioinf-uoc-bioinformatica)† |  | online |  |
-| UT Arlington | [BIOL 5340 Bioinformatics](#sec-bioinf-utarlington-biol5340) | G | online and asynchronous |  |
-| UT Arlington | [BIOL 5335 Essentials of Genomics](#sec-bioinf-utarlington-biol5335) | G | online and asynchronous |  |
-| UTHealth Houston | [BMI 5330 Introduction to Bioinformatics](#sec-bioinf-uthealth-bmi5330) | G | online |  |
-| UTHealth Houston | [BMI 5332 Statistical Analysis of Genomic Data](#sec-bioinf-uthealth-bmi5332) | G | online |  |
-| UTHealth Houston | [BMI 6332 Genomics and Precision Medicine](#sec-bioinf-uthealth-bmi6332) | G | online |  |
+| UT Arlington | [BIOL 5340 Bioinformatics](#sec-bioinf-utarlington-biol5340) | Graduate | online and asynchronous |  |
+| UT Arlington | [BIOL 5335 Essentials of Genomics](#sec-bioinf-utarlington-biol5335) | Graduate | online and asynchronous |  |
+| UTHealth Houston | [BMI 5330 Introduction to Bioinformatics](#sec-bioinf-uthealth-bmi5330) | Graduate | online |  |
+| UTHealth Houston | [BMI 5332 Statistical Analysis of Genomic Data](#sec-bioinf-uthealth-bmi5332) | Graduate | online |  |
+| UTHealth Houston | [BMI 6332 Genomics and Precision Medicine](#sec-bioinf-uthealth-bmi6332) | Graduate | online |  |
+| Barcelona | [Inteligencia Artificial, Gestión de Datos y Bioinformática en el Ámbito de la Salud](#sec-bioinf-ub-inteligenciaartificialsalud) |  | Online | 6 |
 
 : Courses in Bioinformatics {#tbl-bioinf tbl-colwidths="[14,48,9,22,7]"}
 
@@ -259,4 +260,10 @@ UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/co
 UTHealth Houston · listed in <https://catalog.uth.edu/biomedical-informatics/course-descriptions/>
 
 {{< include /_chapters/bioinf.UTHealth.BMI6332.md >}}
+
+## Inteligencia Artificial, Gestión de Datos y Bioinformática en el Ámbito de la Salud {#sec-bioinf-ub-inteligenciaartificialsalud .unnumbered .unlisted}
+
+Barcelona · <https://www.il3.ub.edu/microcredenciales-inteligencia-artificial-gestion-datos-bioinformatica-en-ambito-salud>
+
+{{< include /_chapters/bioinf.UB.InteligenciaArtificialSalud.md >}}
 

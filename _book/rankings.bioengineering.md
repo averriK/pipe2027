@@ -1,6 +1,7 @@
 | University | THE 2027 | ARWU 2026 | THE Engineering 2026 | ARWU Biomedical Engineering 2026 |
 |:--|--:|--:|--:|--:|
 | Arizona State | 200 | 101-150 | 151–175 | 101-150 |
+| Barcelona | =143 | 151-200 | 251–300 | 201-300 |
 | Berkeley | =9 | 5 | 6 | 151-200 |
 | Brandeis | 501–550 | 401-500 |  |  |
 | Case Western | =147 | 151-200 | 251–300 | 201-300 |
@@ -19,16 +20,18 @@
 | Purdue | 84 | 100 | 31 |  |
 | Queen's | =269 | 201-300 | 301–400 | 201-300 |
 | Stanford | =3 | 2 | =3 | 12 |
+| UBA |  | 201-300 |  |  |
 | UC San Diego | 37 | 20 | =52 | 21 |
 | UCLA | 20 | 14 | 18 | 42 |
+| UIC | 801–1000 |  |  |  |
 | UIUC | 48 | 46 | 26 | 151-200 |
 | UOC | 801–1000 |  |  |  |
 | UPC | 601–650 | 701-800 | 301–400 |  |
-| USC | =71 | 68 | 101–125 | 101-150 |
+| Southern California | =71 | 68 | 101–125 | 101-150 |
 | UT Arlington | 801–1000 | 601-700 | 251–300 |  |
 | UT Austin | =53 | 47 | 28 | 101-150 |
 | UTHealth Houston |  | 201-300 |  |  |
-| Washington | 26 | 16 | 56 | 21 |
+| University of Washington | 26 | 16 | 56 | 21 |
 
 : Rankings [@THE2026a; @ARWU2026a; @THE2026c; @ARWU2026b] {#tbl-rankings}
 

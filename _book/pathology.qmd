@@ -1,0 +1,88 @@
+# Pathology
+
+```{=html}
+<style>
+.courses table{font-size:.85rem;line-height:1.35}
+.courses th,.courses td{padding:.3rem .45rem;text-align:left;vertical-align:top}
+.courses th:nth-child(n+5),.courses td:nth-child(n+5){text-align:right}
+.courses caption,.courses figcaption{text-align:left;font-weight:600;font-size:.8rem}
+.courses + p{font-size:.8rem;color:#555}
+</style>
+```
+
+::: {.courses}
+
+| University | Course | Level | Format | Topics |
+|:--|:--|:--|:--|--:|
+| Berkeley | [MCELLBI X475 Pathophysiology](#sec-pathology-berkeley-mcellbix475) |  | Online |  |
+| Harvard | [BIOS E-162b Human Pathophysiology II](#sec-pathology-harvard-biose162b) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Johns Hopkins | [AS.410.614 Clinicopathologic Foundations of Cancer](#sec-pathology-jhu-as410614)† |  |  |  |
+| Oregon State | [BHS 329 Mechanisms of Disease: Introduction to General Pathology](#sec-pathology-osu-bhs329) |  | Online |  |
+| Queen's | [PATH 310 Foundational Pathology and Molecular Medicine](#sec-pathology-queens-path310) | Undergraduate | online |  |
+| UC San Diego | [FPM-X406.17 Pathophysiology of Human Disease](#sec-pathology-ucsd-fpmx40617) |  | Online | 6 |
+| UCLA | [PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body](#sec-pathology-ucla-physcix45910) |  | Online |  |
+| UOC | [Fisiopatología](#sec-pathology-uoc-fisiopatologia)† |  | online |  |
+| University of Washington | [PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering](#sec-pathology-uw-pharbe505) | Graduate | online |  |
+
+: Courses in Pathology {#tbl-pathology tbl-colwidths="[14,48,9,22,7]"}
+
+:::
+
+† No current distance section confirmed in the pages read.
+
+## Bibliography {#sec-pathology-bibliography .unnumbered .unlisted}
+
+- Thomas H. McConnell. *The Nature of Disease: Pathology for the Health Professions*. 2d edition. Wolters Kluwer Health / LWW, 2014. ISBN 9781609133696. [@Berkeley2026k]
+- Braun. *Applied Pathophysiology*. 4th Edition. Lippincott Williams & Wilkins, 2022. ISBN 9781975179199. [@OSU2026cp]
+- *Understanding Pathophysiology*. ISBN 9780323937283. [@UCLA2026au]
+
+## MCELLBI X475 Pathophysiology {#sec-pathology-berkeley-mcellbix475 .unnumbered .unlisted}
+
+Berkeley · <https://extension.berkeley.edu/search/publicCourseSearchDetails.do?method=load&courseId=30483385>
+
+{{< include /_chapters/pathology.Berkeley.MCELLBIX475.md >}}
+
+## BIOS E-162b Human Pathophysiology II {#sec-pathology-harvard-biose162b .unnumbered .unlisted}
+
+Harvard · <https://coursebrowser.dce.harvard.edu/course/human-pathophysiology-ii/>
+
+{{< include /_chapters/pathology.Harvard.BIOSE162b.md >}}
+
+## AS.410.614 Clinicopathologic Foundations of Cancer {#sec-pathology-jhu-as410614 .unnumbered .unlisted}
+
+Johns Hopkins · <https://e-catalogue.jhu.edu/search/?P=AS.410.614>
+
+{{< include /_chapters/pathology.JHU.AS410614.md >}}
+
+## BHS 329 Mechanisms of Disease: Introduction to General Pathology {#sec-pathology-osu-bhs329 .unnumbered .unlisted}
+
+Oregon State · <https://ecampus.oregonstate.edu/soc/ecatalog/ecoursedetail.htm?subject=BHS&coursenumber=329&termcode=all>
+
+{{< include /_chapters/pathology.OSU.BHS329.md >}}
+
+## PATH 310 Foundational Pathology and Molecular Medicine {#sec-pathology-queens-path310 .unnumbered .unlisted}
+
+Queen's · listed in <https://www.queensu.ca/academic-calendar/health-sciences/bhsc/courses-instruction/>
+
+## FPM-X406.17 Pathophysiology of Human Disease {#sec-pathology-ucsd-fpmx40617 .unnumbered .unlisted}
+
+UC San Diego · <https://extendedstudies.ucsd.edu/courses/pathophysiology-of-human-disease-fpm-x406-17>
+
+{{< include /_chapters/pathology.UCSD.FPMX40617.md >}}
+
+## PHYSCI X 459.10 Introduction to Pathophysiology: Disease States in the Human Body {#sec-pathology-ucla-physcix45910 .unnumbered .unlisted}
+
+UCLA · <https://www.uclaextension.edu/sciences-math/sciences/course/introduction-pathophysiology-disease-states-human-body-physci-x-45910>
+
+{{< include /_chapters/pathology.UCLA.PHYSCIX45910.md >}}
+
+## Fisiopatología {#sec-pathology-uoc-fisiopatologia .unnumbered .unlisted}
+
+UOC · listed in <https://www.uoc.edu/es/estudios/grados/grado-ingenieria-biomedica>
+
+## PHARBE 505 Pathophysiology for Pharmaceutical Bioengineering {#sec-pathology-uw-pharbe505 .unnumbered .unlisted}
+
+University of Washington · listed in <https://www.washington.edu/students/crscat/pharbe.html>
+
+{{< include /_chapters/pathology.UW.PHARBE505.md >}}
+

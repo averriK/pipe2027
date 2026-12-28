@@ -14,15 +14,15 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity](#sec-ai-harvard-cscie11) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-25 Computer Vision](#sec-ai-harvard-cscie25) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-80 Introduction to Artificial Intelligence with Python](#sec-ai-harvard-cscie80) | UG, G | Online Asynchronous |  |
-| Harvard | [CSCI E-89 Deep Learning](#sec-ai-harvard-cscie89) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-89B Introduction to Natural Language Processing](#sec-ai-harvard-cscie89b) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-104 Advanced Deep Learning](#sec-ai-harvard-cscie104) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-221 Artificial Intelligence and Human Cognition: An Exploration](#sec-ai-harvard-cscie221) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-222 Foundations of Large Language Models](#sec-ai-harvard-cscie222) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [DGMD E-17 Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence](#sec-ai-harvard-dgmde17) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-11 Artificial Intelligence, the Internet-of-Things, and Cybersecurity](#sec-ai-harvard-cscie11) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-25 Computer Vision](#sec-ai-harvard-cscie25) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-80 Introduction to Artificial Intelligence with Python](#sec-ai-harvard-cscie80) | Undergraduate, Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-89 Deep Learning](#sec-ai-harvard-cscie89) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-89B Introduction to Natural Language Processing](#sec-ai-harvard-cscie89b) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-104 Advanced Deep Learning](#sec-ai-harvard-cscie104) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-221 Artificial Intelligence and Human Cognition: An Exploration](#sec-ai-harvard-cscie221) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-222 Foundations of Large Language Models](#sec-ai-harvard-cscie222) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [DGMD E-17 Robotics, Autonomous Vehicles, Drones, and Artificial Intelligence](#sec-ai-harvard-dgmde17) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
 | Johns Hopkins | [EN.605.645 Artificial Intelligence](#sec-ai-jhu-en605645)† |  |  |  |
 | Johns Hopkins | [EN.605.646 Natural Language Processing](#sec-ai-jhu-en605646)† |  |  |  |
 | Johns Hopkins | [EN.605.647 Neural Networks](#sec-ai-jhu-en605647)† |  |  |  |
@@ -57,6 +57,10 @@
 | UIUC | [CS 447 Natural Language Processing](#sec-ai-uiuc-cs447) |  | ONL |  |
 | UOC | [Inteligencia artificial](#sec-ai-uoc-inteligenciaartificial) |  | 100% Online | 5 |
 | UOC | [aprendizaje computacional](#sec-ai-uoc-aprendizajecomputacional) |  | 100% Online | 7 |
+| Barcelona | [Bases para la Integración de la IA Generativa y el Programa R en Investigación de Medicina y Ciencias de la Salud](#sec-ai-ub-iagenerativaprogramar) |  | Online | 18 |
+| Complutense | [Fundamentos de Inteligencia Artificial](#sec-ai-ucm-m0702701) |  | Online | 3 |
+| Complutense | [Técnicas de aprendizaje automático con Python](#sec-ai-ucm-m0672701) |  | Online | 5 |
+| Pompeu Fabra | [Microcredential in AI for Leaders](#sec-ai-upf-aiforleaders) |  | Online | 10 |
 
 : Courses in Artificial Intelligence {#tbl-ai tbl-colwidths="[14,48,9,22,7]"}
 
@@ -336,4 +340,28 @@ UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-inteligenc
 UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-aprendizaje-computacional>
 
 {{< include /_chapters/ai.UOC.aprendizajecomputacional.md >}}
+
+## Bases para la Integración de la IA Generativa y el Programa R en Investigación de Medicina y Ciencias de la Salud {#sec-ai-ub-iagenerativaprogramar .unnumbered .unlisted}
+
+Barcelona · <https://www.il3.ub.edu/microcredenciales-bases-integracion-ia-generativa-programa-r-en-investigacion-medicina-ciencias-salud>
+
+{{< include /_chapters/ai.UB.IAGenerativaProgramaR.md >}}
+
+## Fundamentos de Inteligencia Artificial {#sec-ai-ucm-m0702701 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/microcredenciales-fundamentosiaonline2701-detalles>
+
+{{< include /_chapters/ai.UCM.M0702701.md >}}
+
+## Técnicas de aprendizaje automático con Python {#sec-ai-ucm-m0672701 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/microcredenciales-tecnicasphyton2701-detalles>
+
+{{< include /_chapters/ai.UCM.M0672701.md >}}
+
+## Microcredential in AI for Leaders {#sec-ai-upf-aiforleaders .unnumbered .unlisted}
+
+Pompeu Fabra · <https://www.bsm.upf.edu/en/ai-for-leaders>
+
+{{< include /_chapters/ai.UPF.AIforLeaders.md >}}
 

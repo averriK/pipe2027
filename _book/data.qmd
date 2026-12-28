@@ -14,18 +14,18 @@
 
 | University | Course | Level | Format | Topics |
 |:--|:--|:--|:--|--:|
-| Harvard | [CSCI E-83 Fundamentals of Data Science II](#sec-data-harvard-cscie83) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-101 Foundations of Data Science and Engineering](#sec-data-harvard-cscie101) | G | Online Asynchronous |  |
-| Harvard | [CSCI E-102 Econometrics and Causal Inference with R](#sec-data-harvard-cscie102) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-103 Data Engineering for Analytics to Solve Business Challenges](#sec-data-harvard-cscie103) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-106 Statistical Data Modeling](#sec-data-harvard-cscie106) | G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-108 Data Mining, Discovery, and Exploration](#sec-data-harvard-cscie108) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-109A Introduction to Data Science](#sec-data-harvard-cscie109a) | G | Online Asynchronous |  |
-| Harvard | [CSCI E-109B Advanced Topics in Data Science](#sec-data-harvard-cscie109b) | G | Online Asynchronous |  |
-| Harvard | [CSCI E-115 Advanced Practical Data Science](#sec-data-harvard-cscie115) | G | Online Asynchronous |  |
-| Harvard | [CSCI E-116 Dynamic Modeling and Forecasting in Big Data](#sec-data-harvard-cscie116) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-161 Computational Bayesian Inference](#sec-data-harvard-cscie161) | UG, G | Online Asynchronous or Online Synchronous |  |
-| Harvard | [CSCI E-192 Modern Data Analytics](#sec-data-harvard-cscie192) | UG, G | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-83 Fundamentals of Data Science II](#sec-data-harvard-cscie83) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-101 Foundations of Data Science and Engineering](#sec-data-harvard-cscie101) | Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-102 Econometrics and Causal Inference with R](#sec-data-harvard-cscie102) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-103 Data Engineering for Analytics to Solve Business Challenges](#sec-data-harvard-cscie103) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-106 Statistical Data Modeling](#sec-data-harvard-cscie106) | Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-108 Data Mining, Discovery, and Exploration](#sec-data-harvard-cscie108) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-109A Introduction to Data Science](#sec-data-harvard-cscie109a) | Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-109B Advanced Topics in Data Science](#sec-data-harvard-cscie109b) | Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-115 Advanced Practical Data Science](#sec-data-harvard-cscie115) | Graduate | Online Asynchronous |  |
+| Harvard | [CSCI E-116 Dynamic Modeling and Forecasting in Big Data](#sec-data-harvard-cscie116) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-161 Computational Bayesian Inference](#sec-data-harvard-cscie161) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
+| Harvard | [CSCI E-192 Modern Data Analytics](#sec-data-harvard-cscie192) | Undergraduate, Graduate | Online Asynchronous or Online Synchronous |  |
 | Johns Hopkins | [EN.605.631 Statistical Methods for Computer Science](#sec-data-jhu-en605631)† |  |  |  |
 | Johns Hopkins | [EN.605.632 Graph Analytics](#sec-data-jhu-en605632)† |  |  |  |
 | Johns Hopkins | [EN.605.633 Social Media Analytics](#sec-data-jhu-en605633)† |  |  |  |
@@ -43,6 +43,9 @@
 | UIUC | [CS 598 Advanced Bayesian Modeling](#sec-data-uiuc-cs598) |  | ONL |  |
 | UOC | [Fundamentos de programación para la ciencia de datos, en Python](#sec-data-uoc-fundamentosdeprogramacionparalacienciade) |  | 100% Online | 20 |
 | UOC | [Minería de datos](#sec-data-uoc-mineriadedatos) |  | 100% Online | 9 |
+| Barcelona | [Ciencia de los Datos (Data Science), Aplicaciones en Biología y Medicina con Python y R](#sec-data-ub-cienciadelosdatos) |  | Online | 31 |
+| Complutense | [Análisis de datos con Python](#sec-data-ucm-m0682702) |  | Online | 4 |
+| Complutense | [Data Science: Python para análisis de datos e Inteligencia Artificial](#sec-data-ucm-c8732701) |  | VIRTUAL |  |
 
 : Courses in Data Science {#tbl-data tbl-colwidths="[14,48,9,22,7]"}
 
@@ -230,4 +233,22 @@ UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-programaci
 UOC · <https://www.uoc.edu/es/estudios/formacion-continua/asignatura-mineria-datos>
 
 {{< include /_chapters/data.UOC.Mineriadedatos.md >}}
+
+## Ciencia de los Datos (Data Science), Aplicaciones en Biología y Medicina con Python y R {#sec-data-ub-cienciadelosdatos .unnumbered .unlisted}
+
+Barcelona · <https://www.il3.ub.edu/curso-ciencia-datos-data-science-aplicaciones-biologia-medicina-python-r>
+
+{{< include /_chapters/data.UB.CienciadelosDatos.md >}}
+
+## Análisis de datos con Python {#sec-data-ucm-m0682702 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/microcredenciales-analisisphytononline2701-detalles>
+
+{{< include /_chapters/data.UCM.M0682702.md >}}
+
+## Data Science: Python para análisis de datos e Inteligencia Artificial {#sec-data-ucm-c8732701 .unnumbered .unlisted}
+
+Complutense · <https://www.ucm.es/estudios/2026-27/certificado-datasciencephytononline2701-detalles>
+
+{{< include /_chapters/data.UCM.C8732701.md >}}
 

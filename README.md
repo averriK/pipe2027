@@ -44,12 +44,12 @@ Cada libro tiene tres clases de capítulo:
   `open`, `graduate` y `degrees`).
 - `Subjects`: un capítulo por materia. La página de una materia es la tabla de
   sus cursos, la bibliografía de la materia y una sección por curso con su
-  ficha. Los tres libros de bio llevan las mismas 16 materias, escritas una
+  ficha. Los tres libros de bio llevan las mismas 18 materias, escritas una
   sola vez.
 
 Materias de los tres libros de bio: Biology, Biochemistry, Genetics, Organic Chemistry, Anatomy,
-Physiology, Histology and Pathology, Biostatistics, Biomechanics, Biomaterials,
-Instrumentation, Signals and Imaging, Transport Phenomena, Bioinformatics, Systems
+Physiology, Histology, Pathology, Biostatistics, Biomechanics, Biomaterials,
+Instrumentation, Signals, Imaging, Transport Phenomena, Bioinformatics, Systems
 Biology y Biotechnology.
 
 Materias de CS: Programming, Discrete Mathematics, Algorithms, Theory of
