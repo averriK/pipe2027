@@ -1,6 +1,6 @@
 # The callers of _book/ and the chapter and bibliography lists of the book
-# masters, written from the registry of params.yml, the courses of courses.tsv,
-# the books of books.tsv and the files of _chapters/. Quarto builds the navigation of a book from its
+# masters, written from the registry of params.yml, the courses of _local/courses.tsv,
+# the books of _local/books.tsv and the files of _chapters/. Quarto builds the navigation of a book from its
 # unexecuted sources, so a chapter gets its sidebar entry only from its own
 # file with a static heading, listed by each master that carries it. Run from
 # the project root after a change of params.book, of courses.tsv, of books.tsv,
@@ -27,7 +27,7 @@
 #
 # A cover also includes the rankings of its book, _book/rankings.<alias>.md:
 # one row for each university the book cites, with its place in each table of
-# rankings.tsv that lists the book, the tables of every book first and then
+# _local/rankings.tsv that lists the book, the tables of every book first and then
 # those of its discipline, in the order of rankings.tsv.
 #
 # A master keeps the entries it lists outside the registry (its cover before
@@ -52,7 +52,7 @@ Blocks[, cited := lapply(file.path(root, "_chapters", file), function(path) {
   unique(unlist(regmatches(AUX, gregexpr(PREFIX, AUX, perl = TRUE))))
 })]
 
-Courses <- fread(file.path(root, "courses.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = list(
+Courses <- fread(file.path(root, "_local", "courses.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = list(
   character = c("chapter", "university", "course", "name", "level", "format", "page"), logical = c("own", "confirmed")
 ))
 AUX <- vapply(Filter(function(x) is.null(x$sections), Book$chapters), `[[`, character(1L), "key")
@@ -65,7 +65,7 @@ AUX <- Blocks[chapter %chin% Courses$chapter & !file %chin% Courses$file, file]
 if (length(AUX)) stop("chapters: file of a subject that courses.tsv does not list: ", paste(AUX, collapse = ", "), ".", call. = FALSE)
 Courses[, anchor := tolower(paste("sec", chapter, university, course, sep = "-"))]
 
-Books <- fread(file.path(root, "books.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = "character")
+Books <- fread(file.path(root, "_local", "books.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = "character")
 if (!all(Books$subject %chin% Courses$chapter)) stop("chapters: books.tsv lists a book of a subject that courses.tsv does not list.", call. = FALSE)
 if (!all(nzchar(Books$title))) stop("chapters: books.tsv lists a book without a title.", call. = FALSE)
 if (anyDuplicated(unique(Books[, .(work, author, title, edition, publisher, year, isbn)]), by = "work")) stop("chapters: books.tsv gives a work two references.", call. = FALSE)
@@ -74,7 +74,7 @@ AUX <- Books[, cbind(author, paste0("*", title, "*"), edition, fifelse(nzchar(pu
 AUX[] <- sub("\\.$", "", AUX)
 Books[, reference := apply(AUX, 1L, function(x) paste0(paste(x[nzchar(x)], collapse = ". "), "."))]
 
-Rankings <- fread(file.path(root, "rankings.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = "character")
+Rankings <- fread(file.path(root, "_local", "rankings.tsv"), sep = "\t", quote = "", encoding = "UTF-8", colClasses = "character")
 if (!all(Rankings$university %chin% Universities$key)) stop("chapters: rankings.tsv lists a university that params.book.universities does not list.", call. = FALSE)
 # The note of the table of rankings of a cover.
 NOTE <- "THE is the ranking of Times Higher Education and ARWU that of ShanghaiRanking. A place is written as its table prints it; an empty cell is a university the table does not list."

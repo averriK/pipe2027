@@ -209,7 +209,7 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
 5. **Candidates.** `writeLot` writes them, named as their blocks, under `<lot>/_chapters/`,
    with `references.add.bib`, `PENDING.md` and `urls.tsv`; a run that adds no entry leaves
    `references.add.bib` as an earlier run wrote it. Forms are below.
-6. **Check.** From the root, `python3 -I -B checks/lot.py . <lot> evidence/<route>`, zero
+6. **Check.** From the root, `python3 -I -B scripts/check/lot.py . <lot> evidence/<route>`, zero
    failures before the join, run by the session that joins: the count reported by whoever
    compiled the lot, script or agent, is not evidence. It flags `FORM` (a heading, table or `:::` line, or an indented
    bullet), `NO-KEY` (a bullet or quote line not ending in its key), a key defined other than
@@ -228,7 +228,7 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
    and on a course in the other group that the lot lists under Candidates or that only its
    title names; it leaves a candidate of another section, such as `routes`, with
    `not joined:`. Those are joined by hand; then `Rscript scripts/setup/chapters.R`.
-8. **Book check.** From the root, `python3 -I -B checks/lines.py . ledgers/lines.csv`: it
+8. **Book check.** From the root, `python3 -I -B scripts/check/lines.py . ledgers/lines.csv`: it
    requests nothing and compares every cited line of `_chapters/` with the saved copies of
    its pages, those of the route folders and those of the registry run. It writes one row
    for each quote, each head of a bullet without quotes and each of its other elements,
@@ -236,7 +236,7 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
    corrected in the block before the route closes. The text of a registry PDF that has a
    text layer is saved once beside the copies, `evidence/sources/<date>/text/<Key>.txt`,
    with `pdf2md convert --no-ocr --raw-text-out`.
-9. **Registry.** `Rscript checks/sources.R <project> evidence/sources/<date>` requests once
+9. **Registry.** `Rscript scripts/check/sources.R <project> evidence/sources/<date>` requests once
    each page the book cites, compares every quoted text of the book with its page and
    writes `ledgers/sources.csv` and `ledgers/quotes.csv`. It is the run that says whether
    a page changed; it is not needed to join a lot.
@@ -298,8 +298,8 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
   fact as class (`Topic` for a topic), period and cited text, in block order; it adds no key.
 - **A page's `@`**, when it is text and not a citation, is written `\@`: the render reads `@`
   and a word as a citation (on 2026-12-27, "Citeproc: citation Bookstore-Purchasing not
-  found"). `checks/sources.R` drops a backslash before punctuation when it compares a quote
-  with its page; `checks/lot.py` compares the quote as written, and no lot script writes the
+  found"). `scripts/check/sources.R` drops a backslash before punctuation when it compares a quote
+  with its page; `scripts/check/lot.py` compares the quote as written, and no lot script writes the
   backslash yet (`PENDIENTE.md`).
 - **Route condition**: `- <condition in a few words>: "<quote>" [@Key]`.
 - **Bibliography entry**: `@online{<Key><year><letters>, author, title, url, urldate}`, the
@@ -309,9 +309,9 @@ blocks in a folder under the task's (here `dev/SoT/deep-research/<lot>/`) and ch
 
 ## What the checks prove
 
-A green `checks/lot.py` proves that each quoted text of the lot is in the copy of its page
+A green `scripts/check/lot.py` proves that each quoted text of the lot is in the copy of its page
 and that each element of its course bullets is printed in one of their pages.
-`checks/lines.py` proves both for the whole book against the copies already saved, and a
+`scripts/check/lines.py` proves both for the whole book against the copies already saved, and a
 clean registry proves that the pages still print what the book quotes. Three things get no
 verdict: a cited line that neither quotes nor is a bullet; the words of a line outside
 its quotes, such as the label before a quoted date; and a line whose page has no readable

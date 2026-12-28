@@ -1,18 +1,18 @@
 """Checks every cited line of the book against the saved copies of its pages.
 
-python3 -I -B checks/lines.py <root> <output.csv>
+python3 -I -B scripts/check/lines.py <root> <output.csv>
 
 Nothing is requested: the page of a key is read from the route folders of evidence/ and from the source
 registry. A quoted phrase is searched in the pages of the first citation that follows it on its line, compared
-as checks/sources.R compares it. The head of a bullet that quotes nothing, its code and title, and each of its
-other elements are searched as checks/lot.py searches them. Any other cited line that quotes nothing gets no
+as scripts/check/sources.R compares it. The head of a bullet that quotes nothing, its code and title, and each of its
+other elements are searched as scripts/check/lot.py searches them. Any other cited line that quotes nothing gets no
 verdict.
 
-A fragment, the file of a course of courses.tsv, quotes nothing: the text before each citation is searched
+A fragment, the file of a course of _local/courses.tsv, quotes nothing: the text before each citation is searched
 whole in the pages of that citation, and an item of a list without one in the pages of the citation of its
 label. The name and the format of each course of courses.tsv are searched in its page as a head and an element.
 
-Each row of books.tsv is a book as one page prints it: its text is searched whole in the page of its key. The
+Each row of _local/books.tsv is a book as one page prints it: its text is searched whole in the page of its key. The
 reference of a work is checked once: each of its fields, reduced to its letters and digits, has to be in the
 text of one of the rows of the work, so no field of a reference comes from outside the pages.
 """
@@ -26,7 +26,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
-# The run of checks/sources.R whose index.csv lists each page with its key, the name of its copy.
+# The run of scripts/check/sources.R whose index.csv lists each page with its key, the name of its copy.
 REGISTRY = Path("evidence/sources/2026-12-26")
 # Bold and italics do not break a word of the page (scripts/lot/copies.py takes the same tags out).
 TAGS = r"</?(strong|b|em|i)(\s[^>]*)?>"
@@ -56,7 +56,7 @@ def flat(s):
 
 
 def fold(s):
-    """Returns `s` without whitespace or format characters, the form in which checks/sources.R compares a page and a phrase."""
+    """Returns `s` without whitespace or format characters, the form in which scripts/check/sources.R compares a page and a phrase."""
     s = "".join(x for x in unicodedata.normalize("NFKC", s) if not x.isspace() and unicodedata.category(x) != "Cf")
     return s.replace("\u2019", "'")
 
@@ -87,7 +87,7 @@ def isCourse(x, Pages):
 
 
 class PageText(HTMLParser):
-    """Collects the text of an HTML page outside script and style, the text checks/sources.R compares."""
+    """Collects the text of an HTML page outside script and style, the text scripts/check/sources.R compares."""
 
     def __init__(self):
         super().__init__()
@@ -236,10 +236,10 @@ def main():
     ROOT = Path(sys.argv[1])
     OUTPUT = Path(sys.argv[2])
     readKeys = openCopies(ROOT)
-    with open(ROOT / "courses.tsv", encoding="utf-8", newline="") as stream:
+    with open(ROOT / "_local" / "courses.tsv", encoding="utf-8", newline="") as stream:
         Courses = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
     Fragments = {".".join([ROW["chapter"], ROW["university"], ROW["course"], "md"]) for ROW in Courses}
-    with open(ROOT / "books.tsv", encoding="utf-8", newline="") as stream:
+    with open(ROOT / "_local" / "books.tsv", encoding="utf-8", newline="") as stream:
         Books = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
     Texts = {}
     for ROW in Books:
@@ -278,7 +278,7 @@ def main():
                 continue
             Group = classify(FILE.name)
             for i, s in enumerate(FILE.read_text(encoding="utf-8").splitlines(), start=1):
-                # A Pandoc attribute block carries quoted values that are not text of the book (checks/sources.R).
+                # A Pandoc attribute block carries quoted values that are not text of the book (scripts/check/sources.R).
                 s = re.sub(r"\{[^}]*\}", "", s)
                 if not re.search(CITE, s):
                     continue

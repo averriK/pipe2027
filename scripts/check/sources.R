@@ -1,5 +1,5 @@
 # Compares the pages the book cites with what the book quotes from them.
-# Rscript checks/sources.R <project> <copies>
+# Rscript scripts/check/sources.R <project> <copies>
 # <copies> is the directory of one run. A page listed in its index.csv is not
 # requested again, so an interrupted run resumes and a finished one repeats the
 # comparison without network. The run rewrites ledgers/sources.csv and

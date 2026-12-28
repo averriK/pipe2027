@@ -82,12 +82,12 @@ la página del curso y su ficha.
   tabla de una materia. `params.book.chapters` da de cada capítulo la clave, el
   título, la parte y los libros que lo llevan; un capítulo en bloques lleva
   además sus secciones, y un capítulo sin secciones es una página de materia.
-- `courses.tsv`: un renglón por curso de una materia, en el orden de la tabla:
+- `_local/courses.tsv`: un renglón por curso de una materia, en el orden de la tabla:
   materia, universidad, el nombre de archivo del curso, su nombre, el nivel, la
   modalidad, la clave de la página que enlaza (`page`), si esa página es la
   propia del curso o una que lo lista (`own`) y si tiene confirmada una sección
   a distancia vigente (`confirmed`).
-- `books.tsv`: un renglón por libro de una materia y página que lo lista: la
+- `_local/books.tsv`: un renglón por libro de una materia y página que lo lista: la
   materia, la obra (`work`, la misma clave en cada renglón del mismo libro), su
   referencia (autor, título, edición, editorial, año e ISBN) y, como evidencia,
   la clave de la página (`page`) y el texto con que esa página imprime el libro
@@ -98,7 +98,7 @@ la página del curso y su ficha.
   curso del libro entra con esa sola página; uno que viene de otra fuente entra
   cuando lo listan dos o más. Se escribe la edición más nueva que liste una
   fuente.
-- `rankings.tsv`: un renglón por universidad y tabla de ranking que la lista:
+- `_local/rankings.tsv`: un renglón por universidad y tabla de ranking que la lista:
   universidad, ranking, edición, tabla, los libros cuya portada la muestra
   (`books`, alias separados por un espacio; la tabla que nombra a todos va
   primera), el lugar, el nombre y el país como los imprime la tabla, y la clave
@@ -151,13 +151,13 @@ en sus páginas públicas. Las reglas están en
   bloques candidatos en la carpeta del lote, `dev/SoT/deep-research/<lote>/`.
   `scripts/lot/copies.py` lleva las copias y las claves de cita;
   `scripts/lot/block.py` arma el bloque de un curso.
-- `checks/lot.py` coteja el lote con las copias: cada frase entre comillas
+- `scripts/check/lot.py` coteja el lote con las copias: cada frase entre comillas
   tiene que estar en la página de su clave.
 - `scripts/lot/join.py` une el lote a los bloques y suma sus referencias a
   `bib/<Clave>.bib`.
 
 ```text
-python3 -I -B checks/lot.py . dev/SoT/deep-research/<lote> evidence/<vía>
+python3 -I -B scripts/check/lot.py . dev/SoT/deep-research/<lote> evidence/<vía>
 python3 -I -B scripts/lot/join.py . dev/SoT/deep-research/<lote>
 ```
 
@@ -166,18 +166,18 @@ del zip de cada vía.
 
 ## Fuentes
 
-`checks/sources.R` pide una vez cada página que el libro cita y compara con
+`scripts/check/sources.R` pide una vez cada página que el libro cita y compara con
 ella las frases entre comillas del libro:
 
 ```text
-Rscript checks/sources.R <proyecto> <copias>
+Rscript scripts/check/sources.R <proyecto> <copias>
 ```
 
 Reescribe `ledgers/sources.csv`, con una fila por fuente, y
 `ledgers/quotes.csv`, con una por frase y página. `ledgers/hosts.csv` lista los
 hosts que no se piden (`refused`) y los que piden navegador (`browser`).
 
-`checks/lines.py` coteja, sin pedir nada, cada línea con cita del libro contra
+`scripts/check/lines.py` coteja, sin pedir nada, cada línea con cita del libro contra
 las copias ya guardadas de sus páginas, las de cada vía y las del registro: las
 frases entre comillas y, en los bullets sin comillas, el código, el título y
 los demás elementos. De una materia coteja cada texto de cada fragmento,
@@ -187,7 +187,7 @@ renglón, entero, contra la página de su clave, y cada campo de la referencia d
 una obra, reducido a sus letras y números, contra los textos de esa obra:
 
 ```text
-python3 -I -B checks/lines.py . ledgers/lines.csv
+python3 -I -B scripts/check/lines.py . ledgers/lines.csv
 ```
 
 Reescribe `ledgers/lines.csv`, con una fila por cosa comparada (`TRUE`, `FALSE`
