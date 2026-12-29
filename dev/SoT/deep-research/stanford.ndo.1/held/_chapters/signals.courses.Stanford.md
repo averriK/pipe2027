@@ -1,2 +1,0 @@
-- EE 369B Medical Imaging Systems II, Units: 3, Graduate, In Person [@Stanford2026m]
-- EE 225 Biochips and Medical Imaging, Units: 3, Graduate, In Person [@Stanford2026n]

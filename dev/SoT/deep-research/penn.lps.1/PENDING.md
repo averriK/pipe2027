@@ -1,6 +1,0 @@
-- PHYL 1200 Foundations of Life Sciences — term of the year of the course guide — the guide prints no term for it — https://lpsonline.sas.upenn.edu/academics/course-guide-results?field_subject_area_target_id=139
-- PHYL 1200 Foundations of Life Sciences — syllabus: topics by week, examinations and grading — not printed in the pages read — https://lpsonline.sas.upenn.edu/academics/courses/phyl-1200-foundations-life-sciences
-- PHYL 1200 Foundations of Life Sciences — books — not printed in the pages read — https://lpsonline.sas.upenn.edu/academics/courses/phyl-1200-foundations-life-sciences
-- PHYL 2200 Biochemistry – Chemical Principles of Living Systems — term of the year of the course guide — the guide prints no term for it — https://lpsonline.sas.upenn.edu/academics/course-guide-results?field_subject_area_target_id=139
-- PHYL 2200 Biochemistry – Chemical Principles of Living Systems — syllabus: topics by week, examinations and grading — not printed in the pages read — https://lpsonline.sas.upenn.edu/academics/courses/phyl-2200-biochemistry-chemical-principles-living-systems
-- PHYL 2200 Biochemistry – Chemical Principles of Living Systems — books — not printed in the pages read — https://lpsonline.sas.upenn.edu/academics/courses/phyl-2200-biochemistry-chemical-principles-living-systems

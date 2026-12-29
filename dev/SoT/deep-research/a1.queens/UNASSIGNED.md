@@ -1,1 +1,0 @@
-- Purdue University — Clinical medicine — BME55600 Introduction to Clinical Medicine
