@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ariadneX</title>
+</head>
+<body>
+<div id="ariadneX">
+<style>
+:is(:root:has(#ariadneX), #ariadneX) { color-scheme: light; --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+  --grid: #ebebeb; --axis: #c2c2c2; --signal: #257de0; --lit: #bd4d10; --band: rgba(58,128,145,.12); }
+@media (prefers-color-scheme: dark) {
+  :is(:root:has(#ariadneX), #ariadneX) { color-scheme: dark; --page: #121212; --surface: #1c1c1e; --ink: #f2f2f2; --ink2: #a3a3a3;
+    --grid: #2e2e30; --axis: #4a4a4d; --signal: #67aaff; --lit: #ff9659; --band: rgba(112,194,210,.14); }
+}
+body:has(#ariadneX) { margin: 0; background-color: var(--page); }
+#ariadneX { background: var(--page); color: var(--ink); font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 0 12px 16px; text-align: left; }
+#ariadneX * { box-sizing: border-box; }
+#ariadneX [hidden] { display: none !important; }
+#ariadneX a { color: var(--signal); text-decoration: none; }
+#ariadneX a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+#ariadneX :is(a, select, input, tr):focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; }
+/* The names of the tables, of the columns and of the fields, and the keys, in a fixed-width face. */
+#ariadneX :is(.bar, .head, .path, .k, .key, th, code) { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+#ariadneX code { font-size: .96em; color: inherit; background: transparent; padding: 0; }
+#ariadneX .bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+#ariadneX-bar { position: sticky; top: 0; z-index: 1; background: var(--page); padding: 10px 0 8px; }
+#ariadneX-tables a[aria-current] { color: var(--ink); font-weight: 600; }
+#ariadneX .n { color: var(--ink2); margin-left: 5px; font-variant-numeric: tabular-nums; }
+#ariadneX select, #ariadneX input { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 5px; margin: 0; }
+#ariadneX input { padding: 5px 10px; margin-left: auto; width: 16em; max-width: 100%; }
+#ariadneX select { padding: 3px 7px; max-width: 16em; }
+#ariadneX select.on { border-color: var(--signal); color: var(--signal); }
+#ariadneX-status { color: var(--lit); font-weight: 600; overflow-wrap: anywhere; }
+#ariadneX-view { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; }
+#ariadneX .top { flex: 0 0 100%; min-width: 0; }
+#ariadneX .path { color: var(--ink2); }
+#ariadneX h1 { font-size: 16px; font-weight: 600; line-height: 1.3; margin: 2px 0 0; }
+#ariadneX .facts { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 8px 0 0; }
+#ariadneX .k { color: var(--ink2); margin-right: 6px; }
+#ariadneX .panel { background: var(--surface); border: 1px solid var(--grid); border-radius: 6px; padding: 8px; min-width: 0; max-width: 100%; }
+#ariadneX .head { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; min-height: 20px; margin-bottom: 6px; }
+#ariadneX .head b { font-weight: 600; }
+#ariadneX .head .n { margin-left: 0; }
+#ariadneX .scroll { overflow: auto; }
+/* The compact table of the subject pages of the books, with the line under each row of gmdb. */
+#ariadneX table { border-collapse: collapse; margin: 0; font-size: .85rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+#ariadneX th, #ariadneX td { text-align: left; vertical-align: top; padding: .3rem .45rem; border: 0; border-bottom: 1px solid var(--grid); }
+/* A long text takes the width of a line of prose at most, so that it does not leave the other columns without room. */
+#ariadneX td { max-width: 26em; }
+/* The name of a record keeps room in its row. */
+#ariadneX .named { min-width: 17em; }
+#ariadneX th { color: var(--ink2); font-weight: 600; background: var(--surface); white-space: nowrap; }
+#ariadneX th a { color: inherit; }
+#ariadneX .sign { color: var(--signal); margin-left: 4px; }
+#ariadneX .count { text-align: right; white-space: nowrap; }
+#ariadneX .line { white-space: nowrap; }
+#ariadneX .url { overflow-wrap: anywhere; min-width: 14em; }
+#ariadneX tr.row { cursor: pointer; }
+#ariadneX tr.row:hover td { background: var(--band); }
+#ariadneX .prose { max-width: min(36em, 85vw); line-height: 1.5; }
+#ariadneX .prose :is(p, ul) { margin: 0 0 6px; }
+#ariadneX .prose ul { padding-left: 18px; }
+#ariadneX .prose :last-child { margin-bottom: 0; }
+@media (max-width: 500px) { #ariadneX { padding: 0 6px 12px; } #ariadneX .bar { gap: 6px; } #ariadneX .facts { gap: 2px 10px; } }
+</style>
+<div class="bar" id="ariadneX-bar">
+  <b id="ariadneX-name"></b>
+  <span class="bar" id="ariadneX-tables"></span>
+  <input type="search" id="ariadneX-text" hidden>
+  <span id="ariadneX-status" role="status"></span>
+</div>
+<div id="ariadneX-view"></div>
+<script>
+(() => {
+"use strict";
+// The page of the ariadneX database. Every name and every value on the page comes from its data file, ariadneX.js,
+// which buildDashboard.R writes from the records: the tables in the order of the bar, what each of their columns
+// holds, the key of the record of each row, the records, the field that names the records of each collection.
+//   #table       a table as a list: the rows that its drop-downs and the text of the box choose, in its order or in
+//                that of a column (#table?column=value&+column&=text)
+//   #table/key   a record: its name, the cells of its row, its other fields and the tables that name it
+// The address carries every choice. The page chooses rows, orders them and counts those in view; it computes
+// nothing else and deduces nothing that the file declares. Its only words are the causes of a file or of an
+// address that it refuses.
+const NAME = "ariadneX";
+const page = document.getElementById(NAME), $ = id => document.getElementById(NAME + "-" + id);
+// The signs, which are not words: what is missing, between two values, between a table and a key, and the order.
+const NONE = "–", AND = " · ", OF = " / ", UP = "▲", DOWN = "▼";
+// What a column or a field holds.
+const KINDS = ["key", "flag", "count", "text", "url", "page"];
+const ORDER = new Intl.Collator("en");
+// D is the data of the file. S is what is shown: a table, and the key of a record or the choices of a list, which
+// are its filters (a value of a column each), its order (a column and its direction) and the text of the box.
+let D = null, S = null;
+// Where each address was left, to come back to it, and whether the change under way follows a link of the page.
+const places = new Map();
+let followed = false;
+
+// The data file is a script that calls receive(): a browser reads it from disk and from a site alike.
+window.receive = (key, value) => { document.currentScript.record = { key, value }; };
+function load() {
+  const s = document.createElement("script"), file = NAME + ".js", refuse = cause => { $("status").textContent = file + ": " + cause; };
+  s.src = file;
+  s.onload = () => {
+    s.remove();
+    if (!s.record) return refuse("missing receive()");
+    if (s.record.key !== NAME) return refuse("receive() returned " + s.record.key);
+    const lacks = lacking(s.record.value);
+    if (lacks) return refuse(lacks);
+    D = s.record.value;
+    addEventListener("hashchange", show);
+    show();
+  };
+  s.onerror = () => { s.remove(); refuse("not loaded"); };
+  document.head.append(s);
+}
+// A file is taken whole or refused: the page draws only what it has checked. What the data lack of what the page
+// draws, or null.
+function lacking(V) {
+  const isList = Array.isArray, has = Object.hasOwn, isText = v => typeof v === "string";
+  const isObject = v => v !== null && typeof v === "object" && !isList(v);
+  const isPlain = v => v === null || ["string", "number", "boolean"].includes(typeof v);
+  if (!isObject(V)) return "data";
+  for (const part of ["tables", "records", "names", "fields", "pages"]) if (!isObject(V[part])) return part;
+  if (!isText(V.marked)) return "marked";
+  if (!Object.keys(V.tables).length) return "tables";
+  // What a column or a field holds, declared whole.
+  const declares = c => isObject(c) && KINDS.includes(c.kind) && (c.kind !== "key" || has(V.records, c.collection));
+  for (const [name, T] of Object.entries(V.tables)) {
+    if (!isObject(T) || !isList(T.columns) || !isList(T.rows) || !(T.keys === null || isList(T.keys))) return "tables." + name;
+    if (!T.columns.every(c => declares(c) && isText(c.name) && [c.many, c.listed, c.filtered].every(v => typeof v === "boolean"))) return "tables." + name + ".columns";
+  }
+  if (!has(V.tables, V.pages.table) || !V.tables[V.pages.table].columns.some(c => c.name === V.pages.column)) return "pages";
+  for (const [name, c] of Object.entries(V.fields)) if (!declares(c)) return "fields." + name;
+  // A value that the view of a record draws: a plain one, a list of texts, or a list of things whose fields are
+  // plain or lists of texts. A field that its name declares as keys names records that are there.
+  const names = (field, v) => !has(V.fields, field) || V.fields[field].kind !== "key" || v === null || has(V.records[V.fields[field].collection], v);
+  const isSimple = (field, v) => isPlain(v) ? names(field, v) : isList(v) && v.every(x => isText(x) && names(field, x));
+  const isDrawn = (field, v) => isSimple(field, v) || isList(v) && v.every(thing => isObject(thing) && Object.entries(thing).every(([name, x]) => isSimple(name, x)));
+  for (const [name, records] of Object.entries(V.records)) {
+    const naming = V.names[name];
+    if (!isObject(records) || !has(V.tables, name) || !V.tables[name].keys) return "records." + name;
+    if (naming !== null && !isText(naming)) return "names." + name;
+    for (const [key, record] of Object.entries(records)) {
+      if (!isObject(record) || naming !== null && !isText(record[naming])) return "records." + name + "." + key;
+      for (const [field, value] of Object.entries(record)) if (!isDrawn(field, value)) return "records." + name + "." + key + "." + field;
+    }
+  }
+  const fits = (c, v) => c.kind === "flag" ? typeof v === "boolean" : c.kind === "count" ? Number.isInteger(v) : isText(v) && (c.kind !== "key" || has(V.records[c.collection], v));
+  for (const [name, T] of Object.entries(V.tables)) {
+    if (T.keys && (!has(V.records, name) || T.keys.length !== T.rows.length || !T.keys.every(key => has(V.records[name], key)))) return "tables." + name + ".keys";
+    for (const [i, row] of T.rows.entries()) {
+      if (!isList(row) || row.length !== T.columns.length) return "tables." + name + ".rows[" + i + "]";
+      for (const [j, c] of T.columns.entries()) {
+        if (!(c.many ? isList(row[j]) && row[j].every(v => fits(c, v)) : row[j] === null || fits(c, row[j]))) return "tables." + name + ".rows[" + i + "]." + c.name;
+      }
+    }
+  }
+  // A cell that titles a part: a row of the table of the part names its row, and the marked field of the record of
+  // that row has a line with that title.
+  for (const [name, T] of Object.entries(V.tables)) for (const [j, c] of T.columns.entries()) {
+    if (c.part === undefined) continue;
+    const P = isObject(c.part) && has(V.records, c.part.table) ? V.tables[c.part.table] : null;
+    const k = P ? P.columns.findIndex(x => x.name === c.part.column && x.kind === "key" && x.many && x.collection === name) : -1;
+    if (k < 0 || !T.keys) return "tables." + name + ".columns." + c.name + ".part";
+    for (const [i, row] of T.rows.entries()) {
+      const titled = n => { const texts = V.records[c.part.table][P.keys[n]][V.marked]; return isList(texts) && texts.some(text => isText(text) && titleOf(text) === row[j]); };
+      if (row[j] !== null && !P.rows.some((r, n) => r[k].includes(T.keys[i]) && titled(n))) return "tables." + name + ".rows[" + i + "]." + c.name;
+    }
+  }
+  return null;
+}
+
+// An element with its content: a text, a node or a list of them. A text enters as a text, never as markup.
+function el(tag, content = [], className = "") {
+  const e = document.createElement(tag);
+  if (className) e.className = className;
+  e.append(...[].concat(content));
+  return e;
+}
+const link = (href, content, className) => { const a = el("a", content, className); a.href = href; return a; };
+const enc = encodeURIComponent, dec = text => { try { return decodeURIComponent(text); } catch (error) { return text; } };
+// The state of a list of a table, with the filters and the text given.
+const list = (table, filters = [], text = "") => ({ table, key: null, filters: new Map(filters), order: null, text });
+// The address of a state: its filters in the order of the columns, then its order and its text.
+function address(s) {
+  if (s.key !== null) return "#" + enc(s.table) + "/" + enc(s.key);
+  const parts = D.tables[s.table].columns.filter(c => s.filters.has(c.name)).map(c => enc(c.name) + "=" + enc(s.filters.get(c.name)));
+  if (s.order) parts.push((s.order.down ? "-" : "+") + enc(s.order.column));
+  if (s.text) parts.push("=" + enc(s.text));
+  return "#" + enc(s.table) + (parts.length ? "?" + parts.join("&") : "");
+}
+const recordAddress = (table, key) => address({ table, key });
+const pageLink = key => link(address(list(D.pages.table, [[D.pages.column, key]])), key, "key");
+// The state that an address names. An address supplies only explicit choices: one that names a table, a record, a
+// column or a value that the file does not have fails, and falls back on nothing. Without a table it names the
+// first one.
+function read(hash) {
+  const body = hash.replace(/^#/, ""), at = body.search(/[/?]/), name = dec(at < 0 ? body : body.slice(0, at)) || Object.keys(D.tables)[0];
+  if (!Object.hasOwn(D.tables, name)) throw new Error("Unknown table: " + name);
+  const T = D.tables[name], s = list(name), rest = at < 0 ? "" : body.slice(at + 1);
+  if (body[at] === "/") {
+    s.key = dec(rest);
+    if (!T.keys || !T.keys.includes(s.key)) throw new Error("Unknown record: " + s.key + " in " + name);
+    return s;
+  }
+  const column = text => {
+    const j = T.columns.findIndex(c => c.name === text);
+    if (j < 0) throw new Error("Unknown column: " + text + " in " + name);
+    return j;
+  };
+  for (const part of rest.split("&")) {
+    const cut = part.indexOf("=");
+    if (part === "") continue;
+    if (part[0] === "+" || part[0] === "-") s.order = { column: T.columns[column(dec(part.slice(1)))].name, down: part[0] === "-" };
+    else if (cut === 0) s.text = dec(part.slice(1));
+    else {
+      const j = column(dec(cut < 0 ? part : part.slice(0, cut))), c = T.columns[j], value = cut < 0 ? "" : dec(part.slice(cut + 1));
+      if (!T.rows.some(row => held(c, row[j]).includes(value))) throw new Error("Unknown value: " + value + " in " + name + "." + c.name);
+      s.filters.set(c.name, value);
+    }
+  }
+  return s;
+}
+
+// The name of a record on the page: the field that names its collection, or its key when the collection has none.
+const nameOf = (collection, key) => D.names[collection] === null ? key : D.records[collection][key][D.names[collection]];
+// The values of a cell as an address writes them: a text for each one, and the empty text for a cell without any.
+const held = (c, cell) => cell === null || c.many && !cell.length ? [""] : (c.many ? cell : [cell]).map(v => typeof v === "boolean" ? String(v).toUpperCase() : String(v));
+// A text of the database without the backslash that writes a bracket or an asterisk.
+const plain = text => text.replace(/\\([\[\]*])/g, "$1");
+// The text that names one of the values of a cell in a drop-down and in an order.
+const label = (c, v) => plain(c.kind === "key" ? nameOf(c.collection, v) : v);
+// The rows of a table that hold a text, by their index. The box searches the key of the record of a row and every
+// value of that record, or the cells of a row without a record, whatever the case and the accents.
+const fold = text => text.normalize("NFD").replace(/\p{M}+/gu, "").toLowerCase(), texts = new Map();
+function matching(name, text) {
+  const T = D.tables[name], all = T.rows.map((row, i) => i), flat = v => v === null ? [] : typeof v === "object" ? Object.values(v).flatMap(flat) : [String(v)];
+  if (!text) return all;
+  if (!texts.has(name)) texts.set(name, T.rows.map((row, i) => fold((T.keys ? [T.keys[i], ...flat(D.records[name][T.keys[i]])] : flat(row)).join("\n"))));
+  return all.filter(i => texts.get(name)[i].includes(fold(text)));
+}
+// The rows of a list: those that hold its text and the value of each of its filters, in the order of the table or
+// in that of a column, by their index. A count orders as a number and everything else as the text that the page
+// shows; a cell without a value comes last.
+function rowsIn(s) {
+  const T = D.tables[s.table], at = name => T.columns.findIndex(c => c.name === name);
+  let rows = matching(s.table, s.text);
+  for (const [name, value] of s.filters) {
+    const j = at(name);
+    rows = rows.filter(i => held(T.columns[j], T.rows[i][j]).includes(value));
+  }
+  if (!s.order) return rows;
+  const j = at(s.order.column), c = T.columns[j], turn = s.order.down ? -1 : 1;
+  const rank = cell => cell === null || c.many && !cell.length ? null : c.kind === "count" ? cell : held(c, cell).map(v => label(c, v)).join(AND);
+  return rows.map(i => [i, rank(T.rows[i][j])]).sort(([, a], [, b]) => a === null || b === null ? (a === null) - (b === null)
+    : turn * (c.kind === "count" ? a - b : ORDER.compare(a, b))).map(([i]) => i);
+}
+
+// A text of the database with its marks: [@key], or [@key; @key], cites pages, and a backslash writes the bracket
+// or the asterisk after it. Everything else is the text as it is. The references of the pages carry no marks.
+function prose(text) {
+  const nodes = [], add = node => { if (typeof node === "string" && typeof nodes.at(-1) === "string") nodes.push(nodes.pop() + node); else nodes.push(node); };
+  let from = 0;
+  for (const mark of text.matchAll(/\[@[^\]]+\]|\\[\[\]*]/g)) {
+    const keys = [...mark[0].matchAll(/@([A-Za-z0-9]+)/g)].map(cite => cite[1]);
+    add(text.slice(from, mark.index));
+    if (mark[0][0] === "\\") add(mark[0][1]);
+    else if (keys.length) keys.forEach((key, k) => { if (k) add(AND); add(pageLink(key)); });
+    else add(mark[0]);
+    from = mark.index + mark[0].length;
+  }
+  add(text.slice(from));
+  return nodes.filter(node => node !== "");
+}
+// The title of a line of the marked field that "**...**" opens in bold, or null.
+const titleOf = text => /^\*\*([^*]+)\*\*/.exec(text)?.[1] ?? null;
+// The lines of the marked field: "- " opens an item of a list, a title opens a line in bold, and an empty line
+// parts what comes before it from what follows.
+function lines(texts) {
+  const nodes = [];
+  let items = null;
+  for (const text of texts) {
+    const title = titleOf(text);
+    if (text.startsWith("- ")) {
+      if (!items) nodes.push(items = el("ul"));
+      items.append(el("li", prose(text.slice(2))));
+      continue;
+    }
+    items = null;
+    if (text) nodes.push(el("p", title === null ? prose(text) : [el("b", prose(title)), ...prose(text.slice(title.length + 4))]));
+  }
+  return nodes;
+}
+// One value of a cell or of a field, as what it holds draws it: a key as the name of its record, which leads to
+// it; the key of a page, which leads to its reference; an address, written whole; a flag as the tables write it.
+function one(c, v, raw) {
+  if (c.kind === "key") return [link(recordAddress(c.collection, v), label(c, v))];
+  if (c.kind === "page") return [pageLink(v)];
+  if (c.kind === "url") return [link(v, v)];
+  if (typeof v === "boolean") return [String(v).toUpperCase()];
+  return raw || typeof v !== "string" ? [String(v)] : prose(v);
+}
+// The content of a cell: its values with the sign between them, or the sign of what is missing.
+function cells(c, cell, raw) {
+  const values = cell === null ? [] : c.many ? cell : [cell];
+  return values.length ? values.flatMap((v, k) => [...(k ? [AND] : []), ...one(c, v, raw)]) : [NONE];
+}
+// How a cell sits: a count to the right, a key, a flag or one value of another kind on one line, a text as it runs.
+const sits = (c, v) => c.kind === "count" || typeof v === "number" ? "count" : c.kind === "url" ? "url" : c.kind === "text" || c.many ? "" : "line";
+
+// A table: its listed columns and the rows given. A row leads to its record. With the state of a list, the name
+// of a column leads to the list in its order, then in the reverse one, then in the order of the table.
+function table(name, rows, s) {
+  const T = D.tables[name], raw = name === D.pages.table, shown = T.columns.map((c, j) => j).filter(j => T.columns[j].listed);
+  const head = shown.map(j => {
+    const c = T.columns[j], on = s && s.order && s.order.column === c.name ? s.order : null;
+    const th = el("th", s ? link(address({ ...s, order: !on ? { column: c.name, down: false } : on.down ? null : { column: c.name, down: true } }),
+      on ? [c.name, el("span", on.down ? DOWN : UP, "sign")] : c.name) : c.name, sits(c, null));
+    if (on) th.setAttribute("aria-sort", on.down ? "descending" : "ascending");
+    return th;
+  });
+  const body = rows.map(i => {
+    const to = T.keys && recordAddress(name, T.keys[i]);
+    const tr = el("tr", shown.map(j => {
+      const c = T.columns[j], cell = T.rows[i][j];
+      return T.keys && c.name === D.names[name] ? el("td", link(to, plain(cell)), "named") : el("td", cells(c, cell, raw), sits(c, cell));
+    }), to ? "row" : "");
+    if (!to) return tr;
+    tr.addEventListener("click", event => { if (!event.target.closest("a") && !String(getSelection())) follow(to); });
+    if (D.names[name] !== null) return tr;
+    tr.tabIndex = 0;
+    tr.addEventListener("keydown", event => { if (event.key === "Enter") follow(to); });
+    return tr;
+  });
+  return el("div", el("table", [el("thead", el("tr", head)), el("tbody", body)]), "scroll");
+}
+// The list of a table: its name, the count of the rows in view, a drop-down for each listed column that has one and
+// for each column that the address filters, and the table. Without a choice a drop-down shows the name of its
+// column; its values are those of the column, the records in the order of their table and the rest as texts.
+function buildList(s) {
+  const T = D.tables[s.table], rows = rowsIn(s), head = el("div", [el("b", s.table), el("span", String(rows.length), "n")], "head");
+  T.columns.forEach((c, j) => {
+    if (!(c.listed && c.filtered) && !s.filters.has(c.name)) return;
+    const found = new Set(T.rows.flatMap(row => held(c, row[j]))), chosen = s.filters.has(c.name) ? s.filters.get(c.name) : null;
+    const values = c.kind === "key" ? D.tables[c.collection].keys.filter(key => found.has(key)) : [...found].filter(v => v !== "").sort(ORDER.compare);
+    const choices = [null, ...(found.has("") ? [""] : []), ...values];
+    const select = el("select", choices.map(v => {
+      const option = el("option", v === null ? c.name : v === "" ? NONE : label(c, v));
+      option.selected = v === chosen;
+      return option;
+    }), chosen === null ? "" : "on");
+    select.setAttribute("aria-label", c.name);
+    select.addEventListener("change", () => {
+      const filters = new Map(s.filters), v = choices[select.selectedIndex];
+      if (v === null) filters.delete(c.name); else filters.set(c.name, v);
+      location.hash = address({ ...s, filters });
+    });
+    head.append(select);
+  });
+  return [el("div", [head, table(s.table, rows, s)], "panel")];
+}
+// A field that holds a list of things, as a table with a column for each of their fields. A field holds what its
+// name says; of several texts, each one is on its line.
+function things(field, items) {
+  const names = [...new Set(items.flatMap(Object.keys))], raw = field === D.pages.table;
+  return el("div", el("table", [el("thead", el("tr", names.map(name => el("th", name)))), el("tbody", items.map(thing => el("tr", names.map(name => {
+    const v = thing[name] ?? null, c = { ...(Object.hasOwn(D.fields, name) ? D.fields[name] : { kind: "text" }), many: Array.isArray(v) };
+    return el("td", c.many && c.kind === "text" && v.length ? v.map(text => el("div", one(c, text, raw))) : cells(c, v, raw), sits(c, v));
+  }))))]), "scroll");
+}
+// The view of a record: the table and the key, the name, the cells of its row with the names of their columns, the
+// part of a text that one of them titles, the fields that the row does not show, each table that names the record,
+// with the rows that name it, and at the end the references of the pages that the record cites.
+function buildRecord(s) {
+  const T = D.tables[s.table], row = T.rows[T.keys.indexOf(s.key)], record = D.records[s.table][s.key], naming = D.names[s.table];
+  const facts = el("div", [], "facts"), panels = [], fact = (name, content) => facts.append(el("span", [el("span", name, "k"), ...content]));
+  const panel = (head, body, className = "panel") => panels.push(el("div", [el("div", head, "head"), ...body], className));
+  // The tables that name the records of this collection, by the column that names them.
+  const names = Object.entries(D.tables).flatMap(([name, N]) => N.columns.map((c, j) => ({ name, N, c, j })).filter(({ c }) => c.kind === "key" && c.collection === s.table));
+  T.columns.forEach((c, j) => {
+    if (c.name !== naming) fact(c.name, cells(c, row[j]));
+    if (!c.part || row[j] === null) return;
+    // The part of the marked field that the line in bold with this title opens, up to the next line in bold.
+    const P = D.tables[c.part.table], k = P.columns.findIndex(x => x.name === c.part.column);
+    P.rows.forEach((r, i) => {
+      if (!r[k].includes(s.key)) return;
+      const texts = D.records[c.part.table][P.keys[i]][D.marked], from = texts.findIndex(text => titleOf(text) === row[j]);
+      const next = texts.findIndex((text, n) => n > from && titleOf(text) !== null);
+      panel([link(recordAddress(c.part.table, P.keys[i]), c.part.table), OF, el("code", P.keys[i])], lines(texts.slice(from, next < 0 ? texts.length : next)), "panel prose");
+    });
+  });
+  const fields = Object.entries(record), tail = fields.findIndex(([field]) => field === D.pages.table), last = tail < 0 ? [] : fields.splice(tail, 1);
+  const draw = ([field, value]) => {
+    const j = T.columns.findIndex(c => c.name === field), c = { ...(Object.hasOwn(D.fields, field) ? D.fields[field] : { kind: "text" }), many: Array.isArray(value) };
+    // The row shows a field that is one of its cells, and a table that names the record shows the field of its name.
+    if (j >= 0 && JSON.stringify(value) === JSON.stringify(row[j]) || names.some(block => block.name === field)) return;
+    if (c.many && value.length && typeof value[0] === "object") panel([el("b", field), el("span", String(value.length), "n")], [things(field, value)]);
+    else if (c.kind !== "text" || value === null || typeof value !== "string" && !(c.many && value.length)) fact(field, cells(c, value));
+    else panel(el("b", field), !c.many ? [el("p", prose(value))] : field === D.marked ? lines(value) : value.map(text => el("p", prose(text))), "panel prose");
+  };
+  fields.forEach(draw);
+  for (const { name, N, c, j } of names) {
+    const rows = N.rows.map((r, i) => i).filter(i => held(c, N.rows[i][j]).includes(s.key));
+    if (rows.length) panel([link(address(list(name, [[c.name, s.key]])), name), el("span", String(rows.length), "n"), el("span", c.name, "k")], [table(name, rows, null)]);
+  }
+  last.forEach(draw);
+  return [el("div", [el("div", [link(address(list(s.table)), s.table), OF, el("code", s.key)], "path"), ...(naming === null ? [] : [el("h1", plain(record[naming]))]), facts], "top"), ...panels];
+}
+
+// A change of address builds the next state and its view, and only then draws: one that fails leaves what was shown
+// and says its cause. The bar lists the tables, each with the count of its rows that hold the text of the box.
+function show() {
+  let next, view;
+  try {
+    next = read(location.hash);
+    view = next.key === null ? buildList(next) : buildRecord(next);
+  } catch (error) {
+    $("status").textContent = error.message;
+    return;
+  }
+  const moved = S !== null && (S.table !== next.table || S.key !== next.key);
+  if (S) places.set(address(S), scrollY);
+  S = next;
+  $("name").textContent = NAME;
+  $("tables").replaceChildren(...Object.keys(D.tables).map(name => {
+    const a = link(address(list(name, [], S.text)), [name, el("span", String(matching(name, S.text).length), "n")]);
+    if (name === S.table) a.setAttribute("aria-current", "page");
+    return a;
+  }));
+  $("text").hidden = false;
+  $("text").setAttribute("aria-label", S.table);
+  if ($("text").value !== S.text) $("text").value = S.text;
+  $("view").replaceChildren(...view);
+  $("status").textContent = "";
+  if (address(S) !== location.hash) history.replaceState(null, "", address(S));
+  // A link of the page opens another table or record at its top; coming back to one returns to where it was left.
+  // The first view stays where the browser puts it.
+  if (moved) scrollTo(0, followed ? 0 : places.get(address(S)) ?? 0);
+  followed = false;
+}
+function follow(to) { followed = true; location.hash = to; }
+page.addEventListener("click", event => { if (event.target.closest("a")?.getAttribute("href")[0] === "#") followed = true; });
+// The text of the box goes to the address of the list of the table in view, which keeps its filters and its order.
+$("text").addEventListener("input", () => {
+  const next = { ...(S.key === null ? S : list(S.table)), text: $("text").value };
+  if (S.key === null) history.replaceState(null, "", address(next)); else history.pushState(null, "", address(next));
+  show();
+});
+load();
+})();
+</script>
+</div>
+</body>
+</html>

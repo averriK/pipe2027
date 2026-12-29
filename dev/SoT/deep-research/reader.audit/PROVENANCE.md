@@ -1,0 +1,81 @@
+# Procedencia de FINDINGS.md
+
+Numeración por línea y oración en orden. F indica hecho, M método, E juicio y C composición. Para cada E rige el pedido «puedes poner a una gente a auditar? usa el estilo de programacioj robusto que implementamos en otros dashboards como el de newmark (~/github/libraries/newmark  o ~/github/libraries/gmdb) , que tienen codigo robusto en R y javascript. y estilos y cosas mc ompactas. aqui no se si aplican esas reglas» (STATE.md, Rulings). Las recomendaciones son criterios de corrección de la auditoría, sin decisión de implementación. Rutas de CONTRACT.md. JS significa reader.js, R significa build.R, GM significa el records.html candidato y NM significa newmark/lib/R/buildProjectDashboard.R.
+
+- 1 C. Título del encargo, STATE.md:1-2.
+- 3.1 F. Rama y versión observadas mediante git status y rev-parse en Ariadne, 157bdf69999bde3aee80c4e57d278edee8c71522.
+- 3.2 F. Edición incluida en R:4-7,44-58, content/REVISION:1 y comienzo de site/index.html:189. README.md:21-33 distingue generación local y modo Git.
+- 3.3 F. Directorios de las lecturas de NM y GM, según las rutas verificadas de CONTRACT.md.
+- 5 C. La gravedad ordena los casos según las consecuencias observadas, como pide Next de la delegación.
+- 7.1 F. La ruta usa school y la ficha usa el curso en JS:103-108,173-186.
+- 7.2 F. Filtros de JS:195-197,215 en content/courses.tsv:439-444. Queda JHU con FALSE.
+- 7.3 F. JS:199-201,215 y content/_book/transport.qmd:17-22. El relevo dev/handoff/HANDOFF-ARIADNE-20261228.md:43 exige lectura completa.
+- 7.4 F. Enlace de JS:218-221 y vuelta de JS:175-186,215 con school=JHU y course=sec-transport-uf-eml6934.
+- 7.5 E. Conservar filtros compatibles protege la identidad que se usa en JS:173,178,181,215.
+- 8.1 F. Diferencia entre JS:108 y JS:127 comprobada con Computer Science.
+- 8.2 F. Clave de content/courses.tsv:77 y content/bib/JHU.bib:358-363 en JS:94,101,108, R:232-234.
+- 8.3 F. content/_book/databases.qmd:68-72 da enlace sin cuerpo incluido. R:187-192,207-213 y JS:119-127 dejan refs vacío para ese pasaje. El máster content/_master/book.cs.en.qmd:55 incluye Databases.
+- 8.4 E. El conjunto del índice general en R:232 ofrece el criterio para incluir las páginas de catálogo sin modificar el original.
+- 9.1 F. Vía modificada en JS:121,137.
+- 9.2 F. Enlaces de JS:119-125,134-146 sobre el orden de content/params.yml:120-126.
+- 9.3 F. school y read son las opciones del enlace de JS:121. route sólo pasa en JS:140,143.
+- 9.4 F. content/_chapters/routes.degrees.JHU.md:1-10 y routes.open.JHU.md:1-8 describen condiciones diferentes.
+- 9.5 E. Conservar la selección evita el cambio implícito de JS:137.
+- 10.1 F. Flechas de JS:189-191 con la lista de JS:172.
+- 10.2 F. Vecinos verificados en content/courses.tsv:439-444 y los enlaces generados.
+- 10.3 F. JS:32,172-178,189-191 no aplica el filtro de JS:215.
+- 10.4 E. En Explore interesa la selección del lector. El caso 1 preserva la excepción de lectura completa.
+- 11.1 F. Rama de inicio de site/index.html:464 y plantilla generada en 232-246,260-262.
+- 11.2 F. dev/handoff/HANDOFF-ARIADNE-20261228.md:30 describe la entrada previa. Su alcance temporal impide atribuir la versión actual a esa entrega.
+- 11.3 F. JS:41-52,60-71,273. Resultado de home() con hero y sky.
+- 11.4 F. JS:53-56 inserta el mismo dibujo en banner.
+- 11.5 E. dev/handoff/HANDOFF-ARIADNE-20261228.md:11-13 y dev/bugs/BUG-ARIADNE-INTERFAZ-SIN-RESPALDO-20261228.md:7-9 separan el rechazo de la portada de los textos originales.
+- 12.1 F. Contraste de JS:242 y JS:321.
+- 12.2 F. El contexto de JS:239-250 incluye la clave de content/courses.tsv:441.
+- 12.3 F. Conteos de JS:316-325 con las filas de JS:79-82, clave y nombre en content/courses.tsv:441.
+- 12.4 F. JS:321 compara textContent.
+- 12.5 E. JS:242 aporta el dato existente para distinguir un fallo de búsqueda de una ausencia del catálogo.
+- 13.1 F. check.R:111 retira el parámetro field.
+- 13.2 F. R:119-142 lo escribe. check.R:105-118 compara después de suprimirlo.
+- 13.3 F. JS:169-176,202-206 usa esa carrera para construir los enlaces.
+- 13.4 E. check.R:55-66 dispone de la carrera y las materias del máster para el cotejo.
+- 13.5 F. En la línea 189 de site/index.html las tres tablas examinadas de BIO apuntan a transport con el valor esperado para su carrera.
+- 15 C. Separa el juicio sobre aplicabilidad de los defectos observados.
+- 17.1 F. GM:1,134-157 en la ruta del candidato indicada en CONTRACT.md.
+- 17.2 F. gmdb/app/README.md:1-5 acota el carácter de la referencia.
+- 19.1 E. Cumplimiento parcial por las fuentes de títulos y notas.
+- 19.2 F. NM:228-239 y GM:149-157.
+- 19.3 F. Títulos en R:121-128. Nota repetida en R:180-182 y JS:107.
+- 19.4 E. Regla de declaración de gmdb/dev/dashboard/AUDIT.md:103-109 aplicada a ariadneX/README.md:20-40.
+- 19.5 F. Dos distinciones explícitas de ariadneX/README.md:28-29,59-65.
+- 20.1 E. El selector existe, con los límites demostrados en 7, 9 y 10.
+- 20.2 F. GM:107-117,378-415 comprueba identificadores de los enlaces.
+- 20.3 F. JS:193-197 y las pérdidas de selección documentadas en 7, 9 y 10.
+- 20.4 E. Varias vías en content/params.yml:120-126 y más de una materia para BMI 6331 en content/courses.tsv:437-438.
+- 21.1 E. Se comparan las declaraciones de estilo, sin afirmar una medición de pantalla.
+- 21.2 F. GM:15-19,50-58. El margen interno corresponde a la regla base de las celdas.
+- 21.3 F. reader.css:12,96-100, también visible en site/index.html:104-107.
+- 21.4 E. Valor de comparar filas sustentado por la alineación de tablas en gmdb/dev/newmark/LECCIONES-pagina-taludes-20261225.md:151-153.
+- 21.5 E. Esa lección limita el ancho según contenido a tablas angostas en pantallas amplias.
+- 21.6 E. content/_book/transport.qmd:17-22 y reader.css:84-88 distinguen títulos largos y texto continuo.
+- 22.1 E. Comparación de las llamadas, diagnósticos y limpieza.
+- 22.2 F. NM:104-114,241-251,274-277 y newmark/lib/tests/testthat/test-buildProjectDashboard.R:333-344.
+- 22.3 F. R:59-65,256-260 valida claves y usa un archivo temporal.
+- 22.4 F. R:105-108,191-192 muestra cinco textos antes de school. R:39-42,63 da el valor sin el archivo o el curso. R:256-260 detiene el proceso tras un cambio de nombre fallido, sin limpieza explícita. Criterio de argumentos en .agents/skills/r/SKILL.md:108-113.
+- 22.5 E. ariadneX/README.md:9-18,48 relaciona archivo y clave. NM:241-251 mantiene la salida temporal aparte.
+- 23.1 E. Exclusión por el objeto del visor.
+- 23.2 F. README.md:9,28 y R:247-255 describen una página con datos integrados.
+- 23.3 E. GM:170-209 atiende archivos independientes. gmdb/dev/newmark/LECCIONES-pagina-taludes-20261225.md:135-145 trata espectros y gmdb/dev/dashboard/PLAN-records.md:73-83 trata el tejido. ariadneX/README.md:9-18,37-40 identifica fichas y fuentes.
+- 25 C. Encabeza aciertos y límites.
+- 27.1 E. reader.html:12-16 y JS:7-12,73-81,144-150,184-188 conservan los accesos, el vínculo entre filas de content/courses.tsv:437-438 y la selección de MIT del README.md:14.
+- 29.1 M. Se comparó la plantilla con estilos y el JavaScript en los extremos del HTML según R:253-255.
+- 29.2 M. Ejecuciones con Node de JS:1-263,316-325 descritas en FORMAL.md.
+- 29.3 M. Límite de la observación por funciones y de las consultas externas conforme a STATE.md, Rulings.
+- 29.4 M. Se leyeron R:1-260 y check.R:1-122. No se lanzó el generador ni el cotejo.
+
+## Resolución de entidades
+
+- Los nombres aparentes Pierde, Densidad y Compactar son verbo, encabezado y verbo. Se refieren a las líneas 13 y 21, con el parámetro eliminado y los márgenes de celdas citados allí.
+- Los 44 avisos numéricos corresponden a líneas de archivo, incluidas parejas de extremos separados por comas que el programa trata como decimales. Los localizadores se comprobaron por rango en cada fuente con las líneas indicadas arriba. Los tramos del HTML se verificaron desde la cabecera y el cierre, con el comienzo del JSON en la línea 189.
+- Not es literal del control en JS:196. Debe expresa la corrección solicitada por el criterio de revisión de .agents/skills/code/references/review.md:35-51. Sin acota la ficha de catálogo (8), la prueba (13), el mensaje de error (22) y la cobertura (25, 29). Ni acota ese mensaje (22) y las dependencias excluidas (23). No en 23 contrapone la autonomía de README.md:9,28 con las operaciones de los visores de referencia.
+- No se traducen términos de producto. Los controles y claves identifican los originales ingleses para repetir la consulta.

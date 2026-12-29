@@ -1,0 +1,327 @@
+{
+  "candidate_sha256": "37bac2e628fa260c15a993b18cad1e7dfdeb06284ce2ebf1dd5bafd50afc884a",
+  "reviewer": "Codex, auditor delegado del visor de Ariadne",
+  "records": {
+    "contract": {
+      "sha256": "84eb16cca09042145e99d014c48495ea9a24a0cd3031ea7cddbbc7c73cb1243c",
+      "path": "CONTRACT.md"
+    },
+    "provenance": {
+      "sha256": "e3c5f31c01488339e8a4d6fe2e84f48bbbb0d2a0bea26b4373fcbadde9683e3c",
+      "path": "PROVENANCE.md"
+    },
+    "entities": {
+      "sha256": "63749335c2a2a31bd9e9fd8e7d5289fe57a0a26744870b48b0356a0ebe591ce8",
+      "path": "FINDINGS.md.entities.txt"
+    },
+    "formal": {
+      "sha256": "67bda5021bb3d39fd978632394c1a37f114a9547bfec6c009709d8b991ea2da3",
+      "path": "FORMAL.md"
+    }
+  },
+  "baseline": {
+    "sha256": "a5ec46f2aca683b93109a8602b1d2afd855ce8de72cbaa04becb2251cdac544e",
+    "path": "draft.md"
+  },
+  "units": [
+    {
+      "text": "# Auditoría del visor de Ariadne",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 1. La misión nombra el visor de Ariadne."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "El título identifica la aplicación entre los visores que sirven de referencia."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La revisión se circunscribe al visor delegado."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Auditoría describe el encargo sin prometer una corrección."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se conserva el nombre Ariadne del producto local."
+        }
+      }
+    },
+    {
+      "text": "Ariadne en `~/github/projects/ariadne`, rama `dev`, revisión `157bdf6`. El visor lee la edición `28dfad5` de `content/` (`build.R:4-7,44-58`, `content/REVISION:1`, `site/index.html:189`). Las rutas de newmark y gmdb parten de `~/github/libraries/`.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 3.1-3.3. El HEAD de Ariadne es distinto de la revisión que abre el JSON y de los repositorios de contraste."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "La raíz resuelve los localizadores, la rama distingue la entrega revisada y la edición permite repetir los casos sobre el mismo contenido."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Se identifica la lectura local de content/ de R:4-7. No se atribuye a ariadneX la edición antigua."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Los dos identificadores son revisiones, no cifras de resultados."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se conservaron los prefijos 157bdf6 y 28dfad5 del checkout y su material."
+        }
+      }
+    },
+    {
+      "text": "## Defectos por gravedad",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 5. La delegación pide ordenar los defectos del más grave al menos grave."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "El título explica qué significa el orden de los números."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La gravedad califica el impacto de las consultas, sin asignar niveles de producción."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "La sección anuncia hallazgos observados, sin generalizaciones sobre la calidad del proyecto."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "La prioridad se mantiene al separar los fallos de selección."
+        }
+      }
+    },
+    {
+      "text": "1. **Una ficha de Florida queda bajo Johns Hopkins.** En Transport Phenomena, Johns Hopkins y `Not confirmed in source` dejan EN.545.604. `Full reading` muestra correctamente los seis cursos. Al elegir EML 6934 y volver con `Explore`, la ficha indica Florida, la ruta superior dice Johns Hopkins y `Course list` excluye el curso abierto. La vuelta debe conservar los filtros compatibles con el curso seleccionado (`reader.js:168-186,210-222`, `content/_book/transport.qmd:17-28`).\n2. **Falta una fuente en Computer Science.** La ficha de EN.605.748 y el índice general ofrecen `JHU2026az`. En `Computer Science > References` falta porque el índice reúne citas del texto y este curso tiene página de catálogo sin descripción. Falta incluir también las páginas de curso por clave (`content/courses.tsv:77`, `content/_book/databases.qmd:68-72`, `build.R:187-192,207-213,232-234`, `reader.js:103-108,119-127`).\n3. **Cambia la vía de inscripción.** En Bioengineering, `Enrollment > Degrees > Johns Hopkins > Programs > Enrollment` vuelve a `Open Enrollment`. Las pestañas conservan la universidad y pierden `route`. Así se muestran las condiciones de la primera vía en lugar de las elegidas. Falta conservar la vía al volver (`reader.js:119-125,134-146`, `content/_chapters/routes.degrees.JHU.md:1-10`, `content/_chapters/routes.open.JHU.md:1-8`).\n4. **Las flechas abandonan los filtros.** Desde EN.545.604 en el primer caso, ofrecen EML 6934 de Florida y ME 383M de UT Austin. El recorrido usa la materia entera. En `Explore` corresponde recorrer el resultado filtrado (`reader.js:32,172-178,189-191`, `content/courses.tsv:439-444`).\n5. **La portada ilustrada sigue en el HTML.** El relevo describe una entrada directa por materias. La versión examinada genera una portada con ilustración, buscador y tarjetas. También inserta el dibujo en los títulos interiores. Corresponde retirar la decoración cuestionada y conservar los textos originales de apertura de los libros (`dev/handoff/HANDOFF-ARIADNE-20261228.md:11-13,30`, `reader.js:41-71,273`, `site/index.html:232-246,260-262,464`).\n6. **La clave del curso falla en el filtro.** `Search` encuentra `EML6934`. En `Courses`, la misma clave da cero resultados y `EML 6934` da uno. El filtro busca en el texto de la fila. Falta incluir la clave que usa el buscador (`content/courses.tsv:441`, `reader.js:79-82,239-250,316-325`).\n7. **El cotejo descarta la carrera.** En el enlace a Transport Phenomena, `check.R` borra `?field=...` antes de comparar. Pierde el dato que decide la vuelta y la materia siguiente. Falta cotejarlo con el máster. El defecto está en la prueba, sin evidencia de un enlace equivocado (`build.R:119-142`, `check.R:55-66,105-118`, `reader.js:169-176,202-206`).",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 7-13. JS:181,215,221 explica la combinación JHU y UF. R:211,232 y JS:108,127 separan catálogo y citas. JS:121,137 y 190 omite vía o filtros. JS:55,69,273 coincide con la portada del HTML. JS:242,321 usa campos distintos. check.R:111 borra field."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "El primer recorrido distingue la lectura íntegra correcta del retorno incoherente. El segundo permite localizar la fuente aun cuando el índice la omite. Los siguientes identifican vía, vecinos y condiciones distintas. El quinto contrasta el relevo con la entrega. El sexto da las dos grafías y los resultados. El séptimo separa una pérdida de cobertura de una dirección rota. Las condiciones finales delimitan qué corregir."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Se conservan por caso los filtros, la clave y la vista que explican la intervención del código. La portada se contrasta con el relevo y el archivo actual, sin atribución a un commit ni juicio de derechos."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Not confirmed in source es el control literal. La recomendación de mantener filtros se limita a los compatibles. La ausencia de descripción se refiere al curso que sí tiene página. La falta de evidencia de enlace equivocado limita el defecto al cotejo."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "El borrador agrupaba dos causas. Separarlas preservó escuelas, vía inicial y vía final. Se verificaron los seis cursos de la lectura completa, JHU2026az, enlaces de flechas, ilustración interior, discrepancia de búsqueda y el alcance del cotejo."
+        }
+      }
+    },
+    {
+      "text": "## Qué se aplica a ariadneX",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 15. La consulta pide distinguir las reglas trasladables a ariadneX."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Separa la base futura del lector actual."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Se valora la aplicación de criterios, sin diseñar pantallas."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "El nombre de la base conserva su escritura en el README."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se mantiene la separación de revisión y diseño asignada por la coordinación."
+        }
+      }
+    },
+    {
+      "text": "La referencia de JavaScript es el candidato de gmdb en `dev/SoT/visor-sismos-plan-20261227/candidato-unico/scripts/app/records.html`, citado como `records.html`. La carpeta de aplicación de gmdb figura reservada (`gmdb/app/README.md:1-5`).",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 17. El candidato consultado tiene código en GM:134-157. gmdb/app/README.md:1-5 dice que ese directorio está reservado."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "La ruta completa hace verificables las citas cortas y la reserva evita presentar el candidato como instalación."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La afirmación trata sólo de app/ y del candidato examinado."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "La palabra candidato corresponde al archivo de trabajo y no presupone aceptación."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "No se confunden el plan, el ejemplo examinado y la ubicación de la aplicación."
+        }
+      }
+    },
+    {
+      "text": "- **Datos y texto, parcial.** newmark conserva las notas recibidas y gmdb toma rótulos de la edición (`newmark/lib/R/buildProjectDashboard.R:228-239`, `records.html:149-157`). Ariadne lee títulos del máster y duplica la nota de distancia en R y JavaScript (`build.R:121-128,180-182`, `reader.js:107`). En ariadneX rige lo que declara la ficha. Modalidad y confirmación son distintas, como también lo son el vínculo por programa y el vínculo por materia (`gmdb/dev/dashboard/AUDIT.md:103-109`, `ariadneX/README.md:28-29,59-65`).\n- **Selección, parcial.** gmdb usa listas y comprueba los identificadores pedidos (`records.html:107-117,378-415`). Ariadne usa listas para las universidades, pero pierde la selección al cambiar de vista (`reader.js:193-197` y casos 1, 3 y 4). El control de identidad sirve cuando hay varias vías o materias.\n- **Densidad, parcial.** gmdb agrupa controles y usa `padding: 2px 6px` en celdas. Ariadne agrupa controles y usa `13px 15px` (`records.html:15-19,50-58`, `reader.css:12,96-100`). Compactar tablas ayuda a comparar filas. El ancho según contenido de newmark sirve para tablas cortas. Los títulos largos y la prosa requieren espacio (`gmdb/dev/newmark/LECCIONES-pagina-taludes-20261225.md:151-153`, `content/_book/transport.qmd:17-22`, `reader.css:84-88`).\n- **R, parcial.** newmark nombra argumentos, identifica la entrada fallida y limpia el temporal (`newmark/lib/R/buildProjectDashboard.R:104-114,241-251,274-277`, `newmark/lib/tests/testthat/test-buildProjectDashboard.R:333-344`). Ariadne comprueba claves y renombra al final. Pasa cinco textos por posición, informa `Invalid catalog flag` sin archivo ni curso y carece de limpieza si falla el cambio de nombre (`build.R:39-42,59-65,105-108,191-192,256-260`). Estas precauciones permiten localizar la ficha por su clave y evitar salidas parciales (`ariadneX/README.md:9-18,48`).\n- **Fuera de alcance.** El visor autónomo ya incluye sus datos (`README.md:9,28`). No requiere la carga por archivos de gmdb, las bandas de espectros de newmark ni el tejido de informes para consultar fichas y fuentes (`records.html:170-209`, `gmdb/dev/newmark/LECCIONES-pagina-taludes-20261225.md:135-145`, `gmdb/dev/dashboard/PLAN-records.md:73-83`).",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 19-23. Contraste de notas de NM:238 y GM:153 con JS:107 y R:180. Selección comprobada en GM:378-415 y JS:193-197. Márgenes de GM:56 y reader.css:100. Llamadas, errores y limpieza de NM:107,244,276 y R:63,191,259. El HTML de README.md:9 ya incluye catálogo y lector."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "La primera regla distingue fidelidad de texto y significado de los campos. La segunda protege la elección entre vías. La tercera identifica el coste de espacio por celda y el límite del ejemplo de tabla corta. La cuarta distingue selección de argumentos, diagnóstico y limpieza. La última explica por qué los mecanismos para espectros y entrega de archivos no constituyen requisitos de esta consulta."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Los ejemplos del otro dominio se limitan a su función. Los márgenes se comparan como reglas CSS de base, sin medición de layout. No se propone copiar la arquitectura de informes."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Parcial identifica una práctica existente y la diferencia concreta. La ausencia de limpieza y de contexto se une al fallo que detiene R. La autonomía del HTML justifica las exclusiones sin atribuir requisitos nuevos a la base."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "La revisión sustituyó una dimensión ambigua de fila por márgenes de celdas equivalentes. Conserva los argumentos posicionales, la condición de fallo, las notas y los dos caminos de la carrera según ariadneX/README.md:63-64."
+        }
+      }
+    },
+    {
+      "text": "## Qué conservar y qué quedó sin probar",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 25. El encargo exige aciertos y límites."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Indica dónde termina la comparación y dónde se distinguen las comprobaciones pendientes."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "La sección conserva el cierre de la revisión de solo lectura."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Sin probar limita expresamente la cobertura."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se preservan ambos apartados del cierre pedido."
+        }
+      }
+    },
+    {
+      "text": "Conviene conservar las entradas por materia, carrera, universidad y curso, la fila de BMI 6331 con acceso a sus dos materias y la selección de MIT cuando falta un pasaje de inscripción (`reader.html:12-16`, `reader.js:7-12,73-81,144-150,184-188`, `content/courses.tsv:437-438`).",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 27. El menú y las filas de JS:73-81 dan acceso a la colección. JS:7-12,184-188 y los dos registros de BMI 6331 sostienen el vínculo. JS:149 mantiene MIT."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Las entradas preservan la consulta por cuatro caminos, BMI distingue agrupación de pérdida de materia y MIT muestra un vacío legítimo."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "Los ejemplos son los del relevo y limitan el juicio positivo a esas funciones."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Conviene conservar es juicio de la auditoría pedido expresamente, sin aceptación del diseño."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "Se corrigió ficha compartida por la fila visible de BMI 6331. MIT queda seleccionado en la ausencia de pasajes."
+        }
+      }
+    },
+    {
+      "text": "La plantilla, los estilos y el JavaScript coincidieron con los extremos del HTML generado. Las pruebas en Node usaron fragmentos del catálogo y elementos simulados. Quedaron sin comprobar el aspecto en pantalla, el teclado, el historial del navegador y la vigencia externa. La revisión de `build.R` y `check.R` fue estática.",
+      "checks": {
+        "support": {
+          "verdict": "pass",
+          "evidence": "Procedencia 29.1-29.4 y FORMAL.md identifican cotejo textual, funciones de Node, datos por tramos y lectura de fuentes R."
+        },
+        "contribution": {
+          "verdict": "pass",
+          "evidence": "Cada oración delimita una evidencia distinta. La igualdad de plantilla y código no afirma lectura de todo el archivo. La simulación excluye teclado e historial. La vigencia externa y las ejecuciones de R quedan fuera."
+        },
+        "scope": {
+          "verdict": "pass",
+          "evidence": "El método es reproducible a nivel de enlaces, sin ampliar a una certificación de navegador o contenido académico."
+        },
+        "register": {
+          "verdict": "pass",
+          "evidence": "Se declara lo observado y después los límites de la prueba. No se informa como ejecutado un cotejo estático."
+        },
+        "preservation": {
+          "verdict": "pass",
+          "evidence": "El cierre conserva la lectura acotada, el uso de elementos simulados y las restricciones de red y escritura."
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "secuencia",
+      "fragment": "La navegación abandona la selección.",
+      "rule": "contribution",
+      "diagnosis": "El título englobaba dos recorridos con causas distintas y dificultaba repetirlos por separado.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "Cambia la vía de inscripción.",
+        "evidence": "Releídos 9 y 10 de la entrega con sus enlaces. Se distinguen route en las pestañas y los vecinos calculados sobre la materia. Filas 9 y 10 de procedencia.",
+        "verified": true
+      }
+    },
+    {
+      "id": "compartido",
+      "fragment": "la ficha compartida de BMI 6331",
+      "rule": "support",
+      "diagnosis": "La expresión podía interpretarse como una ficha única de origen aunque el catálogo agrupa dos filas.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "la fila de BMI 6331 con acceso a sus dos materias",
+        "evidence": "Línea 27 releída. Conserva los dos capítulos del registro 437-438 y la entrada común observada en courseRows. JS:184-188 enlaza las apariciones.",
+        "verified": true
+      }
+    },
+    {
+      "id": "margen",
+      "fragment": "`18px` verticales por fila de índice",
+      "rule": "scope",
+      "diagnosis": "La frase confundía el margen por lado con la altura añadida a la fila. Para comparar celdas importa el mismo objeto en las dos páginas.",
+      "resolution": {
+        "action": "remove",
+        "evidence": "Releída la línea 21 con reader.css:56,100 y GM:56. Quedan las dos declaraciones de padding de celda y la distinción entre tabla corta y texto largo.",
+        "verified": true
+      }
+    },
+    {
+      "id": "cierre",
+      "fragment": "deja el temporal si falla el cambio de nombre",
+      "rule": "preservation",
+      "diagnosis": "El fallo del cambio de nombre no se provocó. La observación es la falta de limpieza en el código.",
+      "resolution": {
+        "action": "revise",
+        "replacement": "carece de limpieza si falla el cambio de nombre",
+        "evidence": "Líneas 22 y 29 releídas con R:256-260 y NM:241-251. Se informa el límite de la inspección de código y se conserva la condición de fallo.",
+        "verified": true
+      }
+    }
+  ]
+}
